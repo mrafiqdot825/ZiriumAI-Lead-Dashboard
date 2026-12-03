@@ -1,0 +1,92 @@
+[
+ {
+  "owner": "Haseeb",
+  "linkedin_account": "Haseeb",
+  "full_name": "Michel Kim gpu",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Meeting Done",
+    "status_confidence": "high",
+    "status": "meeting_done"
+   }
+  },
+  "notes": "Proposal sent discussion goin on",
+  "first_name_guess": "Michel",
+  "display_name": "Michel Kim gpu",
+  "lead_type": "person",
+  "contact_points": [],
+  "overall_status": "meeting_done",
+  "lead_key": "weak:f31e0e94cd",
+  "lead_id": "ld_f7422179be95",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "tracker.haseeb_linkedin",
+   "source_file": "249a654b-LinkedIn_Meetings_TrackRecord_.xlsx",
+   "source_sheet": "Haseeb LinkedIn ",
+   "source_row": 2,
+   "source_list": "Meetings tracker / Haseeb",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "owner": "Haseeb",
+  "linkedin_account": "Haseeb",
+  "full_name": "Marline Holistiq",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Meeting Done",
+    "status_confidence": "high",
+    "status": "meeting_done"
+   }
+  },
+  "notes": "proposal for referal platform shared she will respond till friday",
+  "first_name_guess": "Marline",
+  "display_name": "Marline Holistiq",
+  "lead_type": "person",
+  "contact_points": [],
+  "overall_status": "meeting_done",
+  "lead_key": "weak:ce2ffecf30",
+  "lead_id": "ld_0392db1146a3",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "tracker.haseeb_linkedin",
+   "source_file": "249a654b-LinkedIn_Meetings_TrackRecord_.xlsx",
+   "source_sheet": "Haseeb LinkedIn ",
+   "source_row": 3,
+   "source_list": "Meetings tracker / Haseeb",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "owner": "Haseeb",
+  "linkedin_account": "Haseeb",
+  "full_name": "Adumu onionting",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Meeting Pending",
+    "status_confidence": "medium",
+    "status": "meeting_agreed"
+   }
+  },
+  "notes": "proposal before meeting shared",
+  "first_name_guess": "Adumu",
+  "display_name": "Adumu onionting",
+  "lead_type": "person",
+  "contact_points": [],
+  "overall_status": "meeting_agreed",
+  "lead_key": "weak:5aaf49e8d5",
+  "lead_id": "ld_7a177d1e26dd",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "tracker.haseeb_linkedin",
+   "source_file": "249a654b-LinkedIn_Meetings_TrackRecord_.xlsx",
+   "source_sheet": "Haseeb LinkedIn ",
+   "source_row": 4,
+   "source_list": "Meetings tracker / Haseeb",
+   "batch_label": null
+  },
+  "tags": []
+ }
+]

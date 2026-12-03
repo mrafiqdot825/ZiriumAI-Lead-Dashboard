@@ -1,0 +1,33 @@
+{
+  "$schema": "../format/mapping.schema.json",
+  "mapping_id": "edtech.settings",
+  "version": 1,
+  "kind": "settings_kv",
+  "description": "Key/value settings used by the edtech message formulas (name, company, descriptor, links). Not leads.",
+  "match": {
+    "file_name_regex": "(?i)edtech",
+    "sheet_name": "Settings",
+    "header_fingerprint": [],
+    "min_fingerprint_ratio": 0.7
+  },
+  "layout": {
+    "headerless": true,
+    "header_row": null,
+    "first_data_row": 2,
+    "section_markers": {
+      "enabled": false
+    }
+  },
+  "columns": [],
+  "ignore_columns": [],
+  "assumptions": [
+    {
+      "id": "settings_become_template_vars",
+      "text": "These become template variables: sender_first_name, sender_company, descriptor, portfolio_link, booking_link.",
+      "needs_confirmation": false
+    }
+  ],
+  "known_issues": [
+    "Read me sheet is documentation only and is not imported."
+  ]
+}

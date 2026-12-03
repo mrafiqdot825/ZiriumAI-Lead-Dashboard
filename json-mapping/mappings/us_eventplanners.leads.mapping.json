@@ -1,0 +1,168 @@
+{
+  "$schema": "../format/mapping.schema.json",
+  "mapping_id": "us_eventplanners.leads",
+  "version": 1,
+  "kind": "leads",
+  "description": "US event planners found on Instagram.",
+  "match": {
+    "file_name_regex": "(?i)eventplanners",
+    "sheet_name": "Leads",
+    "header_fingerprint": [
+      "#",
+      "Business / Planner",
+      "Instagram Handle",
+      "Instagram Link",
+      "City",
+      "State",
+      "Followers",
+      "Fit Tier",
+      "Specialty / Niche (detailed)",
+      "Suggested Pitch / Digital Product",
+      "Outreach Status",
+      "Date Contacted",
+      "Follow-up Date",
+      "Response",
+      "Your Notes"
+    ],
+    "min_fingerprint_ratio": 0.7
+  },
+  "layout": {
+    "headerless": false,
+    "header_row": 1,
+    "first_data_row": null,
+    "section_markers": {
+      "enabled": false
+    }
+  },
+  "columns": [
+    {
+      "source": "Business / Planner",
+      "to": "company_name",
+      "transforms": [
+        "text"
+      ]
+    },
+    {
+      "source": "Instagram Handle",
+      "to": "instagram_handle",
+      "transforms": [
+        "instagram"
+      ]
+    },
+    {
+      "source": "Instagram Link",
+      "to": "instagram_url",
+      "transforms": [
+        "url"
+      ],
+      "use_hyperlink": true
+    },
+    {
+      "source": "City",
+      "to": "city",
+      "transforms": [
+        "text"
+      ]
+    },
+    {
+      "source": "State",
+      "to": "country_iso2",
+      "transforms": [
+        "country"
+      ]
+    },
+    {
+      "source": "Followers",
+      "to": "followers",
+      "transforms": [
+        "int"
+      ]
+    },
+    {
+      "source": "Fit Tier",
+      "to": "fit_tier",
+      "transforms": [
+        "fit_tier"
+      ]
+    },
+    {
+      "source": "Specialty / Niche (detailed)",
+      "to": "industry",
+      "transforms": [
+        "text"
+      ]
+    },
+    {
+      "source": "Suggested Pitch / Digital Product",
+      "to": "suggested_pitch",
+      "transforms": [
+        "text"
+      ]
+    },
+    {
+      "source": "Outreach Status",
+      "to": "channels.instagram.status",
+      "transforms": [
+        "status:instagram"
+      ]
+    },
+    {
+      "source": "Date Contacted",
+      "to": "channels.instagram.date_contacted",
+      "transforms": [
+        "date"
+      ]
+    },
+    {
+      "source": "Follow-up Date",
+      "to": "follow_up_date",
+      "transforms": [
+        "date"
+      ]
+    },
+    {
+      "source": "Response",
+      "to": "reply_text",
+      "transforms": [
+        "text"
+      ]
+    },
+    {
+      "source": "Your Notes",
+      "to": "notes",
+      "transforms": [
+        "text"
+      ]
+    }
+  ],
+  "ignore_columns": [
+    {
+      "source": "#",
+      "reason": "Row numbers restart inside the sheet (e.g. 1.0 appears again lower down), so they cannot be used as an ID."
+    }
+  ],
+  "defaults": {
+    "fields": {
+      "source_list": "US event planners (Instagram)"
+    },
+    "tags": [
+      "event_planner"
+    ]
+  },
+  "assumptions": [
+    {
+      "id": "state_column_has_states",
+      "text": "'State' holds US states or 'United States'; the country is always US, the state goes to region_state.",
+      "needs_confirmation": false
+    },
+    {
+      "id": "instagram_is_channel",
+      "text": "Outreach is on Instagram (no email/phone in this file).",
+      "needs_confirmation": true
+    }
+  ],
+  "known_issues": [
+    "Instagram Link cells are =HYPERLINK() formulas.",
+    "'New York / New Jersey' resolves to the last state only."
+  ]
+}

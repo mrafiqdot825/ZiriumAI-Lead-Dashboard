@@ -1,0 +1,476 @@
+{
+  "blocks": [
+    {
+      "title": "WEEKLY PROGRESS  (Friday 18th September 2026  -  Friday 25th September 2026)",
+      "days": [
+        {
+          "row": 3,
+          "date_raw": "Fri,18th Sep 2026",
+          "date": "2026-09-18",
+          "flags": [
+            "left_on_seen_not_verified"
+          ],
+          "requests_sent": 3,
+          "accepted_or_messages_sent": 3,
+          "meetings_booked": 0,
+          "replied": 0,
+          "left_on_seen": null,
+          "not_interested": 0
+        },
+        {
+          "row": 4,
+          "date_raw": "Sat, 19th Sep 2026",
+          "date": "2026-09-19",
+          "flags": [
+            "left_on_seen_not_verified"
+          ],
+          "requests_sent": 20,
+          "accepted_or_messages_sent": 10,
+          "meetings_booked": 0,
+          "replied": 0,
+          "left_on_seen": null,
+          "not_interested": 1
+        },
+        {
+          "row": 5,
+          "date_raw": "Sun, 20th Sep 2026",
+          "date": "2026-09-20",
+          "flags": [
+            "left_on_seen_not_verified"
+          ],
+          "requests_sent": 55,
+          "accepted_or_messages_sent": 17,
+          "meetings_booked": 0,
+          "replied": 1,
+          "notes": {
+            "replied": "Follow up"
+          },
+          "left_on_seen": null,
+          "not_interested": 0
+        },
+        {
+          "row": 6,
+          "date_raw": "Mon, 21st Sep 2026",
+          "date": "2026-09-21",
+          "flags": [
+            "left_on_seen_not_verified"
+          ],
+          "requests_sent": 45,
+          "accepted_or_messages_sent": 18,
+          "meetings_booked": 1,
+          "notes": {
+            "meetings_booked": "Tareq dw"
+          },
+          "replied": 0,
+          "left_on_seen": null,
+          "not_interested": 0,
+          "meeting_lead_name": "Maneesh Manmadan"
+        },
+        {
+          "row": 7,
+          "date_raw": "Tue, 22nd Sep 2026",
+          "date": "2026-09-22",
+          "flags": [
+            "left_on_seen_not_verified"
+          ],
+          "requests_sent": 20,
+          "accepted_or_messages_sent": 13,
+          "meetings_booked": 1,
+          "notes": {
+            "meetings_booked": "Christian Zigler",
+            "replied": "Follow up"
+          },
+          "replied": 1,
+          "left_on_seen": null,
+          "not_interested": 0
+        },
+        {
+          "row": 8,
+          "date_raw": "Wed, 23rd Sep 2026",
+          "date": "2026-09-23",
+          "flags": [
+            "left_on_seen_not_verified"
+          ],
+          "requests_sent": 40,
+          "accepted_or_messages_sent": 15,
+          "meetings_booked": 1,
+          "notes": {
+            "meetings_booked": "Joshua Blundell"
+          },
+          "replied": 0,
+          "left_on_seen": null,
+          "not_interested": 0
+        },
+        {
+          "row": 9,
+          "date_raw": "Thurs, 24th Sep 2026",
+          "date": "2026-09-24",
+          "flags": [
+            "left_on_seen_not_verified"
+          ],
+          "requests_sent": 35,
+          "accepted_or_messages_sent": 11,
+          "meetings_booked": 0,
+          "replied": 1,
+          "notes": {
+            "replied": "Builds everything in house"
+          },
+          "left_on_seen": null,
+          "not_interested": 0
+        },
+        {
+          "row": 10,
+          "date_raw": "Fri, 25th Sep 2026",
+          "date": "2026-09-25",
+          "flags": [
+            "left_on_seen_not_verified"
+          ],
+          "requests_sent": 20,
+          "accepted_or_messages_sent": 4,
+          "meetings_booked": 0,
+          "replied": 0,
+          "left_on_seen": null,
+          "not_interested": 0
+        }
+      ],
+      "declared_totals": {
+        "row": 11,
+        "numbers_in_order": [
+          238,
+          91,
+          3,
+          4,
+          1
+        ],
+        "by_name_guess": {
+          "requests_sent": 238,
+          "accepted_or_messages_sent": 91,
+          "meetings_booked": 3,
+          "replied": 4,
+          "not_interested": 1
+        }
+      },
+      "last_updated": "Report Last Updated on: Sunday, 4th October 2026",
+      "row": 1,
+      "computed_totals": {
+        "requests_sent": 238,
+        "accepted_or_messages_sent": 91,
+        "meetings_booked": 3,
+        "replied": 3,
+        "not_interested": 1
+      },
+      "total_mismatches": {
+        "replied": {
+          "declared": 4,
+          "computed": 3
+        }
+      }
+    },
+    {
+      "title": "WEEKLY PROGRESS  (Saturday 26th September 2026  -  Saturday 3rd October 2026)",
+      "days": [
+        {
+          "row": 17,
+          "date_raw": "Sat, 26th Sep 2026",
+          "date": "2026-09-26",
+          "flags": [
+            "left_on_seen_not_verified"
+          ],
+          "requests_sent": 41,
+          "accepted_or_messages_sent": 14,
+          "meetings_booked": 0,
+          "replied": 0,
+          "left_on_seen": null,
+          "not_interested": 0
+        },
+        {
+          "row": 18,
+          "date_raw": "Sun, 27th Sep 2026",
+          "date": "2026-09-27",
+          "flags": [],
+          "requests_sent": null,
+          "limit_hit": true,
+          "accepted_or_messages_sent": null,
+          "meetings_booked": null,
+          "replied": null,
+          "left_on_seen": null,
+          "not_interested": null
+        },
+        {
+          "row": 19,
+          "date_raw": "Mon, 28th Sep 2026",
+          "date": "2026-09-28",
+          "flags": [
+            "left_on_seen_not_verified"
+          ],
+          "requests_sent": 50,
+          "accepted_or_messages_sent": 9,
+          "meetings_booked": 0,
+          "replied": 0,
+          "left_on_seen": null,
+          "not_interested": 0
+        },
+        {
+          "row": 20,
+          "date_raw": "Tue, 29th Sep 2026",
+          "date": "2026-09-29",
+          "flags": [
+            "left_on_seen_not_verified"
+          ],
+          "requests_sent": 15,
+          "accepted_or_messages_sent": 8,
+          "meetings_booked": 0,
+          "replied": 0,
+          "left_on_seen": null,
+          "not_interested": 1,
+          "notes": {
+            "not_interested": "Not Interested"
+          }
+        },
+        {
+          "row": 21,
+          "date_raw": "Wed, 30th Sep 2026",
+          "date": "2026-09-30",
+          "flags": [
+            "left_on_seen_not_verified"
+          ],
+          "requests_sent": 35,
+          "accepted_or_messages_sent": 12,
+          "meetings_booked": 0,
+          "replied": 1,
+          "notes": {
+            "replied": "Siou Teck Chew",
+            "not_interested": "Cold Lead"
+          },
+          "left_on_seen": null,
+          "not_interested": 1
+        },
+        {
+          "row": 22,
+          "date_raw": "Thur, 1st Oct 2026",
+          "date": "2026-10-01",
+          "flags": [
+            "left_on_seen_not_verified"
+          ],
+          "requests_sent": 11,
+          "notes": {
+            "requests_sent": "Leave for Quiz"
+          },
+          "accepted_or_messages_sent": 1,
+          "meetings_booked": 0,
+          "replied": 0,
+          "left_on_seen": null,
+          "not_interested": 0
+        },
+        {
+          "row": 23,
+          "date_raw": "Fri, 2nd Oct 2026",
+          "date": "2026-10-02",
+          "flags": [
+            "left_on_seen_not_verified"
+          ],
+          "requests_sent": 15,
+          "accepted_or_messages_sent": 2,
+          "meetings_booked": 0,
+          "replied": 0,
+          "left_on_seen": null,
+          "not_interested": 0
+        },
+        {
+          "row": 24,
+          "date_raw": "Sat, 3rd Oct 2026",
+          "date": "2026-10-03",
+          "flags": [
+            "left_on_seen_not_verified"
+          ],
+          "requests_sent": 27,
+          "accepted_or_messages_sent": 4,
+          "meetings_booked": 0,
+          "replied": 1,
+          "notes": {
+            "replied": "Shaxzod Ahmedov"
+          },
+          "left_on_seen": null,
+          "not_interested": 0
+        }
+      ],
+      "declared_totals": {
+        "row": 25,
+        "numbers_in_order": [
+          194,
+          50,
+          0,
+          2,
+          2
+        ],
+        "by_name_guess": {
+          "requests_sent": 194,
+          "accepted_or_messages_sent": 50,
+          "meetings_booked": 0,
+          "replied": 2,
+          "not_interested": 2
+        }
+      },
+      "last_updated": "Report Last Updated on: Sunday, 4th October 2026",
+      "row": 15,
+      "computed_totals": {
+        "requests_sent": 194,
+        "accepted_or_messages_sent": 50,
+        "meetings_booked": 0,
+        "replied": 2,
+        "not_interested": 2
+      },
+      "total_mismatches": {}
+    },
+    {
+      "title": "WEEKLY PROGRESS  (Sunday 4th October 2026  -  Sunday 11th October 2026)",
+      "days": [
+        {
+          "row": 31,
+          "date_raw": "Sun, 4th Oct 2026",
+          "date": "2026-10-04",
+          "flags": [],
+          "requests_sent": null,
+          "limit_hit": true,
+          "accepted_or_messages_sent": null,
+          "meetings_booked": null,
+          "replied": null,
+          "left_on_seen": null,
+          "not_interested": null
+        },
+        {
+          "row": 32,
+          "date_raw": "Mon, 5th Oct 2026",
+          "date": "2026-10-05",
+          "flags": [],
+          "requests_sent": null,
+          "accepted_or_messages_sent": null,
+          "meetings_booked": null,
+          "replied": null,
+          "left_on_seen": null,
+          "not_interested": null
+        },
+        {
+          "row": 33,
+          "date_raw": "Tue, 6th Oct 2027",
+          "date": "2027-10-06",
+          "flags": [
+            "weekday_mismatch",
+            "date_year_suspect"
+          ],
+          "date_suggested": "2026-10-06",
+          "requests_sent": null,
+          "accepted_or_messages_sent": null,
+          "meetings_booked": null,
+          "replied": null,
+          "left_on_seen": null,
+          "not_interested": null
+        },
+        {
+          "row": 34,
+          "date_raw": "Wed, 7th Oct 2028",
+          "date": "2028-10-07",
+          "flags": [
+            "weekday_mismatch",
+            "date_year_suspect"
+          ],
+          "date_suggested": "2026-10-07",
+          "requests_sent": null,
+          "accepted_or_messages_sent": null,
+          "meetings_booked": null,
+          "replied": null,
+          "left_on_seen": null,
+          "not_interested": null
+        },
+        {
+          "row": 35,
+          "date_raw": "Thur, 8th Oct 2029",
+          "date": "2029-10-08",
+          "flags": [
+            "weekday_mismatch",
+            "date_year_suspect"
+          ],
+          "date_suggested": "2026-10-08",
+          "requests_sent": null,
+          "accepted_or_messages_sent": null,
+          "meetings_booked": null,
+          "replied": null,
+          "left_on_seen": null,
+          "not_interested": null
+        },
+        {
+          "row": 36,
+          "date_raw": "Fri, 9th Oct 2030",
+          "date": "2030-10-09",
+          "flags": [
+            "weekday_mismatch",
+            "date_year_suspect"
+          ],
+          "date_suggested": "2026-10-09",
+          "requests_sent": null,
+          "accepted_or_messages_sent": null,
+          "meetings_booked": null,
+          "replied": null,
+          "left_on_seen": null,
+          "not_interested": null
+        },
+        {
+          "row": 37,
+          "date_raw": "Sat, 10th Oct 2031",
+          "date": "2031-10-10",
+          "flags": [
+            "weekday_mismatch",
+            "date_year_suspect"
+          ],
+          "date_suggested": "2026-10-10",
+          "requests_sent": null,
+          "accepted_or_messages_sent": null,
+          "meetings_booked": null,
+          "replied": null,
+          "left_on_seen": null,
+          "not_interested": null
+        },
+        {
+          "row": 38,
+          "date_raw": "Sun, 11th Oct 2032",
+          "date": "2032-10-11",
+          "flags": [
+            "weekday_mismatch",
+            "date_year_suspect"
+          ],
+          "date_suggested": "2026-10-11",
+          "requests_sent": null,
+          "accepted_or_messages_sent": null,
+          "meetings_booked": null,
+          "replied": null,
+          "left_on_seen": null,
+          "not_interested": null
+        }
+      ],
+      "declared_totals": null,
+      "last_updated": null,
+      "row": 29,
+      "computed_totals": {
+        "requests_sent": 0,
+        "accepted_or_messages_sent": 0,
+        "meetings_booked": 0,
+        "replied": 0,
+        "not_interested": 0
+      }
+    }
+  ],
+  "events": [
+    {
+      "row": 18,
+      "date": "2026-09-27",
+      "kind": "linkedin_limit_event",
+      "text": "LinkedIn Connection Requests Limit"
+    },
+    {
+      "row": 31,
+      "date": "2026-10-04",
+      "kind": "linkedin_limit_event",
+      "text": "LinkedIn Connection Requests Limit"
+    }
+  ]
+}

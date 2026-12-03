@@ -1,0 +1,6328 @@
+[
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Croatia",
+  "country_iso2": "HR",
+  "full_name": "Gabrijela Radić",
+  "linkedin_slug": "gabrijela-radi%c4%87-584b8171",
+  "linkedin_url": "https://www.linkedin.com/in/gabrijela-radi%c4%87-584b8171",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Seen",
+    "status_confidence": "high",
+    "status": "seen",
+    "date_contacted": "2026-09-07",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Gabrijela",
+  "display_name": "Gabrijela Radić",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "seen",
+  "lead_key": "li:gabrijela-radi%c4%87-584b8171",
+  "lead_id": "ld_a1eec1730263",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 3,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "7th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "full_name": "Armin Mazlumi",
+  "linkedin_slug": "armin-mazlumi-14395117b",
+  "linkedin_url": "https://www.linkedin.com/in/armin-mazlumi-14395117b",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message Sent",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-07",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Armin",
+  "display_name": "Armin Mazlumi",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "li:armin-mazlumi-14395117b",
+  "lead_id": "ld_67a39da25c9a",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 4,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "7th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Qatar",
+  "country_iso2": "QA",
+  "full_name": "Ahmed Taha",
+  "linkedin_slug": "ahmed-taha-536b75181",
+  "linkedin_url": "https://www.linkedin.com/in/ahmed-taha-536b75181",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message Sent",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-07",
+    "date_source": "section_banner"
+   }
+  },
+  "company_name": "FANZAT INC",
+  "notes": "Company is non active, but lead: active,",
+  "first_name_guess": "Ahmed",
+  "display_name": "Ahmed Taha",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "li:ahmed-taha-536b75181",
+  "lead_id": "ld_30f748f79cc3",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 5,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "7th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Saudi Arabia",
+  "country_iso2": "SA",
+  "full_name": "Syed Muhammad Razi",
+  "linkedin_slug": "syed-muhammad-razi-4693354a",
+  "linkedin_url": "https://www.linkedin.com/in/syed-muhammad-razi-4693354a",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-08",
+    "date_source": "section_banner"
+   }
+  },
+  "company_name": "SMR Tech Consulting",
+  "notes": "Company+Lead both active, >50 employees",
+  "first_name_guess": "Syed",
+  "display_name": "Syed Muhammad Razi",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:syed-muhammad-razi-4693354a",
+  "lead_id": "ld_31c33cda8d00",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 7,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "8th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Saudi Arabia",
+  "country_iso2": "SA",
+  "full_name": "ABDULLAH ALMUQAYYID",
+  "linkedin_slug": "abdullah-almuqayyid-2115001b",
+  "linkedin_url": "https://www.linkedin.com/in/abdullah-almuqayyid-2115001b",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-08",
+    "date_source": "section_banner"
+   }
+  },
+  "company_name": "Golden Electron InfoTech",
+  "notes": "2015 founded, 50 employees,",
+  "first_name_guess": "ABDULLAH",
+  "display_name": "ABDULLAH ALMUQAYYID",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:abdullah-almuqayyid-2115001b",
+  "lead_id": "ld_f3068e1c65f6",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 8,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "8th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Saudi Arabia",
+  "country_iso2": "SA",
+  "full_name": "Ashraf Zaitoun",
+  "linkedin_slug": "ashraf-zaitoun-b29b6818",
+  "linkedin_url": "https://www.linkedin.com/in/ashraf-zaitoun-b29b6818",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-08",
+    "date_source": "section_banner"
+   }
+  },
+  "company_name": "Bayt Almaloumat Alarabiya For Information Technology (BTECH)",
+  "first_name_guess": "Ashraf",
+  "display_name": "Ashraf Zaitoun",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:ashraf-zaitoun-b29b6818",
+  "lead_id": "ld_dfb4e48e09c6",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 9,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "8th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "full_name": "Salman Ali Sheikh",
+  "linkedin_slug": "salman-ali-sheikh-0768901aa",
+  "linkedin_url": "https://www.linkedin.com/in/salman-ali-sheikh-0768901aa",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message Sent",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-09",
+    "date_source": "section_banner"
+   }
+  },
+  "company_name": "Evon Intelligence",
+  "notes": "Lead and Company both active.",
+  "first_name_guess": "Salman",
+  "display_name": "Salman Ali Sheikh",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "li:salman-ali-sheikh-0768901aa",
+  "lead_id": "ld_ce443d7551d9",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 11,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "9th Sepetember 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "full_name": "Muhammad Yasir",
+  "linkedin_slug": "muhammadyasiriqbal",
+  "linkedin_url": "https://www.linkedin.com/in/muhammadyasiriqbal",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message Sent",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-09",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Muhammad",
+  "display_name": "Muhammad Yasir",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "li:muhammadyasiriqbal",
+  "lead_id": "ld_a47ab206dc4d",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 12,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "9th Sepetember 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "linkedin_slug": "mabubakars",
+  "linkedin_url": "https://www.linkedin.com/in/mabubakars",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-09",
+    "date_source": "section_banner"
+   }
+  },
+  "display_name": "Mabubakars",
+  "lead_type": "unknown",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:mabubakars",
+  "lead_id": "ld_7d768ffff548",
+  "flags": [
+   "name_missing_used_linkedin_slug",
+   "needs_enrichment_no_name"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 13,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "9th Sepetember 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "linkedin_slug": "mohamed-atif-626b177a",
+  "linkedin_url": "https://www.linkedin.com/in/mohamed-atif-626b177a",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-09",
+    "date_source": "section_banner"
+   }
+  },
+  "display_name": "Mohamed Atif 626B177A",
+  "lead_type": "unknown",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:mohamed-atif-626b177a",
+  "lead_id": "ld_0c0533330424",
+  "flags": [
+   "name_missing_used_linkedin_slug",
+   "needs_enrichment_no_name"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 14,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "9th Sepetember 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "linkedin_slug": "abdul-qadir-sheikh-a950b51b5",
+  "linkedin_url": "https://www.linkedin.com/in/abdul-qadir-sheikh-a950b51b5",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-09",
+    "date_source": "section_banner"
+   }
+  },
+  "display_name": "Abdul Qadir Sheikh A950B51B5",
+  "lead_type": "unknown",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:abdul-qadir-sheikh-a950b51b5",
+  "lead_id": "ld_069d3fde50dc",
+  "flags": [
+   "name_missing_used_linkedin_slug",
+   "needs_enrichment_no_name"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 15,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "9th Sepetember 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "full_name": "Jover De la Cruz",
+  "linkedin_slug": "jover-de-la-cruz-306a83176",
+  "linkedin_url": "https://www.linkedin.com/in/jover-de-la-cruz-306a83176",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message Sent",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-09",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Jover",
+  "display_name": "Jover De la Cruz",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "li:jover-de-la-cruz-306a83176",
+  "lead_id": "ld_aa88661bd11d",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 16,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "9th Sepetember 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "linkedin_slug": "deep-shikha-m",
+  "linkedin_url": "https://www.linkedin.com/in/deep-shikha-m",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-09",
+    "date_source": "section_banner"
+   }
+  },
+  "display_name": "Deep Shikha M",
+  "lead_type": "unknown",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:deep-shikha-m",
+  "lead_id": "ld_edfd87a45d93",
+  "flags": [
+   "name_missing_used_linkedin_slug",
+   "needs_enrichment_no_name"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 17,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "9th Sepetember 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "full_name": "Bakhtawar Naz",
+  "linkedin_slug": "bakhtawar-naz",
+  "linkedin_url": "https://www.linkedin.com/in/bakhtawar-naz",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message Sent",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-09",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Bakhtawar",
+  "display_name": "Bakhtawar Naz",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "li:bakhtawar-naz",
+  "lead_id": "ld_f0cbb97a9382",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 18,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "9th Sepetember 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "linkedin_slug": "joy-beisser-a33921295",
+  "linkedin_url": "https://www.linkedin.com/in/joy-beisser-a33921295",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-09",
+    "date_source": "section_banner"
+   }
+  },
+  "display_name": "Joy Beisser A33921295",
+  "lead_type": "unknown",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:joy-beisser-a33921295",
+  "lead_id": "ld_728552dc792c",
+  "flags": [
+   "name_missing_used_linkedin_slug",
+   "needs_enrichment_no_name"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 19,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "9th Sepetember 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "linkedin_slug": "faiza-alawadhi-57a12541",
+  "linkedin_url": "https://www.linkedin.com/in/faiza-alawadhi-57a12541",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-09",
+    "date_source": "section_banner"
+   }
+  },
+  "display_name": "Faiza Alawadhi 57A12541",
+  "lead_type": "unknown",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:faiza-alawadhi-57a12541",
+  "lead_id": "ld_072b90032a27",
+  "flags": [
+   "name_missing_used_linkedin_slug",
+   "needs_enrichment_no_name"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 20,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "9th Sepetember 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "linkedin_slug": "ola-qodmani-0400a2114",
+  "linkedin_url": "https://www.linkedin.com/in/ola-qodmani-0400a2114",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-09",
+    "date_source": "section_banner"
+   }
+  },
+  "display_name": "Ola Qodmani 0400A2114",
+  "lead_type": "unknown",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:ola-qodmani-0400a2114",
+  "lead_id": "ld_ab44f1c9a2bb",
+  "flags": [
+   "name_missing_used_linkedin_slug",
+   "needs_enrichment_no_name"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 21,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "9th Sepetember 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "linkedin_slug": "emad-alnajaar-47775a228",
+  "linkedin_url": "https://www.linkedin.com/in/emad-alnajaar-47775a228",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-09",
+    "date_source": "section_banner"
+   }
+  },
+  "display_name": "Emad Alnajaar 47775A228",
+  "lead_type": "unknown",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:emad-alnajaar-47775a228",
+  "lead_id": "ld_15d5fcd7bb68",
+  "flags": [
+   "name_missing_used_linkedin_slug",
+   "needs_enrichment_no_name"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 22,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "9th Sepetember 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "full_name": "Osama Naim",
+  "linkedin_slug": "osama-naim-7684a0167",
+  "linkedin_url": "https://www.linkedin.com/in/osama-naim-7684a0167",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message Sent",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-09",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Osama",
+  "display_name": "Osama Naim",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "li:osama-naim-7684a0167",
+  "lead_id": "ld_39d4f7c67f72",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 23,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "9th Sepetember 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "linkedin_slug": "riccardo-bisutti-ab4895a3",
+  "linkedin_url": "https://www.linkedin.com/in/riccardo-bisutti-ab4895a3",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-09",
+    "date_source": "section_banner"
+   }
+  },
+  "display_name": "Riccardo Bisutti Ab4895A3",
+  "lead_type": "unknown",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:riccardo-bisutti-ab4895a3",
+  "lead_id": "ld_09fe4929de33",
+  "flags": [
+   "name_missing_used_linkedin_slug",
+   "needs_enrichment_no_name"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 24,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "9th Sepetember 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "linkedin_slug": "raja-adeel-abid-95223561",
+  "linkedin_url": "https://www.linkedin.com/in/raja-adeel-abid-95223561",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-09",
+    "date_source": "section_banner"
+   }
+  },
+  "display_name": "Raja Adeel Abid 95223561",
+  "lead_type": "unknown",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:raja-adeel-abid-95223561",
+  "lead_id": "ld_be43533e7995",
+  "flags": [
+   "name_missing_used_linkedin_slug",
+   "needs_enrichment_no_name"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 25,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "9th Sepetember 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "linkedin_slug": "salem-albreiki-0b99741a0",
+  "linkedin_url": "https://www.linkedin.com/in/salem-albreiki-0b99741a0",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-09",
+    "date_source": "section_banner"
+   }
+  },
+  "display_name": "Salem Albreiki 0B99741A0",
+  "lead_type": "unknown",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:salem-albreiki-0b99741a0",
+  "lead_id": "ld_7b9933423b39",
+  "flags": [
+   "name_missing_used_linkedin_slug",
+   "needs_enrichment_no_name"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 26,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "9th Sepetember 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "linkedin_slug": "yazan-madanat-81937b8",
+  "linkedin_url": "https://www.linkedin.com/in/yazan-madanat-81937b8",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-09",
+    "date_source": "section_banner"
+   }
+  },
+  "display_name": "Yazan Madanat 81937B8",
+  "lead_type": "unknown",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:yazan-madanat-81937b8",
+  "lead_id": "ld_ba0d4745f841",
+  "flags": [
+   "name_missing_used_linkedin_slug",
+   "needs_enrichment_no_name"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 27,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "9th Sepetember 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "full_name": "Abdul Haq",
+  "linkedin_slug": "abdul-haq-50778167",
+  "linkedin_url": "https://www.linkedin.com/in/abdul-haq-50778167",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message Sent",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-09",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Abdul",
+  "display_name": "Abdul Haq",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "li:abdul-haq-50778167",
+  "lead_id": "ld_dbc38cc6bdb7",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 28,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "9th Sepetember 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "linkedin_slug": "john-lyons-00329a8a",
+  "linkedin_url": "https://www.linkedin.com/in/john-lyons-00329a8a",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-09",
+    "date_source": "section_banner"
+   }
+  },
+  "display_name": "John Lyons 00329A8A",
+  "lead_type": "unknown",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:john-lyons-00329a8a",
+  "lead_id": "ld_a451edcd583f",
+  "flags": [
+   "name_missing_used_linkedin_slug",
+   "needs_enrichment_no_name"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 29,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "9th Sepetember 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "linkedin_slug": "muhammad-zk-alizai-80653a220",
+  "linkedin_url": "https://www.linkedin.com/in/muhammad-zk-alizai-80653a220",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-10",
+    "date_source": "section_banner"
+   }
+  },
+  "display_name": "Muhammad Zk Alizai 80653A220",
+  "lead_type": "unknown",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:muhammad-zk-alizai-80653a220",
+  "lead_id": "ld_0da44c8618f9",
+  "flags": [
+   "name_missing_used_linkedin_slug",
+   "needs_enrichment_no_name"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 31,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "10th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "linkedin_slug": "ciaranrusselldevcon",
+  "linkedin_url": "https://www.linkedin.com/in/ciaranrusselldevcon",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-10",
+    "date_source": "section_banner"
+   }
+  },
+  "display_name": "Ciaranrusselldevcon",
+  "lead_type": "unknown",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:ciaranrusselldevcon",
+  "lead_id": "ld_a29000aaa617",
+  "flags": [
+   "name_missing_used_linkedin_slug",
+   "needs_enrichment_no_name"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 32,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "10th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "linkedin_slug": "nirajmasand",
+  "linkedin_url": "https://www.linkedin.com/in/nirajmasand",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-10",
+    "date_source": "section_banner"
+   }
+  },
+  "display_name": "Nirajmasand",
+  "lead_type": "unknown",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:nirajmasand",
+  "lead_id": "ld_3ed4ecd5deb0",
+  "flags": [
+   "name_missing_used_linkedin_slug",
+   "needs_enrichment_no_name"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 33,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "10th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "linkedin_slug": "salah-naji-551246a2",
+  "linkedin_url": "https://www.linkedin.com/in/salah-naji-551246a2",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-10",
+    "date_source": "section_banner"
+   }
+  },
+  "display_name": "Salah Naji 551246A2",
+  "lead_type": "unknown",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:salah-naji-551246a2",
+  "lead_id": "ld_d2e15d6a7638",
+  "flags": [
+   "name_missing_used_linkedin_slug",
+   "needs_enrichment_no_name"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 34,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "10th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "linkedin_slug": "mohamed-shabeer-pilakott-34b000263",
+  "linkedin_url": "https://www.linkedin.com/in/mohamed-shabeer-pilakott-34b000263",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-10",
+    "date_source": "section_banner"
+   }
+  },
+  "display_name": "Mohamed Shabeer Pilakott 34B000263",
+  "lead_type": "unknown",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:mohamed-shabeer-pilakott-34b000263",
+  "lead_id": "ld_04c60efe2807",
+  "flags": [
+   "name_missing_used_linkedin_slug",
+   "needs_enrichment_no_name"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 35,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "10th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "linkedin_slug": "tariqzaman7",
+  "linkedin_url": "https://www.linkedin.com/in/tariqzaman7",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-10",
+    "date_source": "section_banner"
+   }
+  },
+  "display_name": "Tariqzaman7",
+  "lead_type": "unknown",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:tariqzaman7",
+  "lead_id": "ld_abfa287bde25",
+  "flags": [
+   "name_missing_used_linkedin_slug",
+   "needs_enrichment_no_name"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 36,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "10th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "linkedin_slug": "sam-brownrigg-26896611",
+  "linkedin_url": "https://www.linkedin.com/in/sam-brownrigg-26896611",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-10",
+    "date_source": "section_banner"
+   }
+  },
+  "display_name": "Sam Brownrigg 26896611",
+  "lead_type": "unknown",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:sam-brownrigg-26896611",
+  "lead_id": "ld_d17540fd97b3",
+  "flags": [
+   "name_missing_used_linkedin_slug",
+   "needs_enrichment_no_name"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 37,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "10th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "linkedin_slug": "hamza-butt-31639a179",
+  "linkedin_url": "https://www.linkedin.com/in/hamza-butt-31639a179",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-10",
+    "date_source": "section_banner"
+   }
+  },
+  "display_name": "Hamza Butt 31639A179",
+  "lead_type": "unknown",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:hamza-butt-31639a179",
+  "lead_id": "ld_b778c6aba11a",
+  "flags": [
+   "name_missing_used_linkedin_slug",
+   "needs_enrichment_no_name"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 38,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "10th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "linkedin_slug": "hussain-alshakri-4a547031",
+  "linkedin_url": "https://www.linkedin.com/in/hussain-alshakri-4a547031",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-10",
+    "date_source": "section_banner"
+   }
+  },
+  "display_name": "Hussain Alshakri 4A547031",
+  "lead_type": "unknown",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:hussain-alshakri-4a547031",
+  "lead_id": "ld_acef646e3fdc",
+  "flags": [
+   "name_missing_used_linkedin_slug",
+   "needs_enrichment_no_name"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 39,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "10th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "full_name": "Ali R.",
+  "linkedin_slug": "ali-r-2045019a",
+  "linkedin_url": "https://www.linkedin.com/in/ali-r-2045019a",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-10",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Ali",
+  "display_name": "Ali R.",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:ali-r-2045019a",
+  "lead_id": "ld_67237cbefe9d",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 40,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "10th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "full_name": "Ashik S Hussain",
+  "linkedin_slug": "ashikshussain",
+  "linkedin_url": "https://www.linkedin.com/in/ashikshussain",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-10",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Ashik",
+  "display_name": "Ashik S Hussain",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:ashikshussain",
+  "lead_id": "ld_f1dd98be9b85",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 41,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "10th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "full_name": "Yousuf Al Hashimi",
+  "linkedin_slug": "yousuf-al-hashimi-884abb53",
+  "linkedin_url": "https://www.linkedin.com/in/yousuf-al-hashimi-884abb53",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-10",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Yousuf",
+  "display_name": "Yousuf Al Hashimi",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:yousuf-al-hashimi-884abb53",
+  "lead_id": "ld_6beefdcad19c",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 42,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "10th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "full_name": "Vikram Tah",
+  "linkedin_slug": "vikramtah",
+  "linkedin_url": "https://www.linkedin.com/in/vikramtah",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-10",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Vikram",
+  "display_name": "Vikram Tah",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:vikramtah",
+  "lead_id": "ld_b235638b60f8",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 43,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "10th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "full_name": "Vipul Pandya",
+  "linkedin_slug": "vipulpandya",
+  "linkedin_url": "https://www.linkedin.com/in/vipulpandya",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-10",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Vipul",
+  "display_name": "Vipul Pandya",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:vipulpandya",
+  "lead_id": "ld_fa9f27273229",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 44,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "10th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "full_name": "Khalil Ebraheim",
+  "linkedin_slug": "khalil-ebraheim-98260187",
+  "linkedin_url": "https://www.linkedin.com/in/khalil-ebraheim-98260187",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-11",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Khalil",
+  "display_name": "Khalil Ebraheim",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:khalil-ebraheim-98260187",
+  "lead_id": "ld_8330a072c333",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 46,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "11th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "full_name": "Seyed Ali Ashraf",
+  "linkedin_slug": "seyed-ali-ashraf-460545154",
+  "linkedin_url": "https://www.linkedin.com/in/seyed-ali-ashraf-460545154",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-11",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Seyed",
+  "display_name": "Seyed Ali Ashraf",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:seyed-ali-ashraf-460545154",
+  "lead_id": "ld_63c7685a6fd1",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 47,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "11th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "full_name": "Vinita Madhur Kakkar",
+  "linkedin_slug": "vinita-kakkar",
+  "linkedin_url": "https://www.linkedin.com/in/vinita-kakkar",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-11",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Vinita",
+  "display_name": "Vinita Madhur Kakkar",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:vinita-kakkar",
+  "lead_id": "ld_36c2a6f972a9",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 48,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "11th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "full_name": "Muhammad Ahmad Zafar",
+  "linkedin_slug": "mahmadzafar",
+  "linkedin_url": "https://www.linkedin.com/in/mahmadzafar",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-11",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Muhammad",
+  "display_name": "Muhammad Ahmad Zafar",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:mahmadzafar",
+  "lead_id": "ld_0524b357be12",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 49,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "11th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "full_name": "Payal Jagasia",
+  "linkedin_slug": "payal-jagasia-467b6283",
+  "linkedin_url": "https://www.linkedin.com/in/payal-jagasia-467b6283",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-11",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Payal",
+  "display_name": "Payal Jagasia",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:payal-jagasia-467b6283",
+  "lead_id": "ld_d06d1b518780",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 50,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "11th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "full_name": "Lekshmi V",
+  "linkedin_slug": "lekshmi-v-83441090",
+  "linkedin_url": "https://www.linkedin.com/in/lekshmi-v-83441090",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-11",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Lekshmi",
+  "display_name": "Lekshmi V",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:lekshmi-v-83441090",
+  "lead_id": "ld_747077e0adfe",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 51,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "11th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Qatar",
+  "country_iso2": "QA",
+  "full_name": "Jenifer M.",
+  "linkedin_slug": "jenifer-m-a18a70222",
+  "linkedin_url": "https://www.linkedin.com/in/jenifer-m-a18a70222",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-11",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Jenifer",
+  "display_name": "Jenifer M.",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:jenifer-m-a18a70222",
+  "lead_id": "ld_b99fddce6c63",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 52,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "11th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Qatar",
+  "country_iso2": "QA",
+  "full_name": "Masoud Mohammed",
+  "linkedin_slug": "masoud-mohammed-7a389a1b1",
+  "linkedin_url": "https://www.linkedin.com/in/masoud-mohammed-7a389a1b1",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-11",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Masoud",
+  "display_name": "Masoud Mohammed",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:masoud-mohammed-7a389a1b1",
+  "lead_id": "ld_719e993e8206",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 53,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "11th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Qatar",
+  "country_iso2": "QA",
+  "full_name": "SHEBIN KANDOTH",
+  "linkedin_slug": "shebin-kandoth-85b1269b",
+  "linkedin_url": "https://www.linkedin.com/in/shebin-kandoth-85b1269b",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-11",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "SHEBIN",
+  "display_name": "SHEBIN KANDOTH",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:shebin-kandoth-85b1269b",
+  "lead_id": "ld_4b9d10dd84f6",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 54,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "11th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Qatar",
+  "country_iso2": "QA",
+  "full_name": "Mahmoud Ghubn",
+  "linkedin_slug": "mahmoudghubn",
+  "linkedin_url": "https://www.linkedin.com/in/mahmoudghubn",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-11",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Mahmoud",
+  "display_name": "Mahmoud Ghubn",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:mahmoudghubn",
+  "lead_id": "ld_99391bc82d42",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 55,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "11th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Qatar",
+  "country_iso2": "QA",
+  "full_name": "Vinish Faizal Ibrahim",
+  "linkedin_slug": "vinish-faizal-ibrahim-3a732326b",
+  "linkedin_url": "https://www.linkedin.com/in/vinish-faizal-ibrahim-3a732326b",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-11",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Vinish",
+  "display_name": "Vinish Faizal Ibrahim",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:vinish-faizal-ibrahim-3a732326b",
+  "lead_id": "ld_fd97c3fd8f3c",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 56,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "11th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Qatar",
+  "country_iso2": "QA",
+  "full_name": "Waseem Kazi",
+  "linkedin_slug": "waseem-kazi-33349b5b",
+  "linkedin_url": "https://www.linkedin.com/in/waseem-kazi-33349b5b",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-11",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Waseem",
+  "display_name": "Waseem Kazi",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:waseem-kazi-33349b5b",
+  "lead_id": "ld_c5a405329890",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 57,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "11th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Qatar",
+  "country_iso2": "QA",
+  "full_name": "Anton Chinthaka",
+  "linkedin_slug": "anton-chinthaka-a5384412a",
+  "linkedin_url": "https://www.linkedin.com/in/anton-chinthaka-a5384412a",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-11",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Anton",
+  "display_name": "Anton Chinthaka",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:anton-chinthaka-a5384412a",
+  "lead_id": "ld_76fdb61eacb2",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 58,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "11th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Qatar",
+  "country_iso2": "QA",
+  "full_name": "Abir ZAQUI",
+  "linkedin_slug": "abir-zaqui-103a29134",
+  "linkedin_url": "https://www.linkedin.com/in/abir-zaqui-103a29134",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-11",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Abir",
+  "display_name": "Abir ZAQUI",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:abir-zaqui-103a29134",
+  "lead_id": "ld_8b1d3a7c8ba4",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 59,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "11th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Qatar",
+  "country_iso2": "QA",
+  "full_name": "Gireesan Pillai",
+  "linkedin_slug": "gireesan-pillai-815982294",
+  "linkedin_url": "https://www.linkedin.com/in/gireesan-pillai-815982294",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-11",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Gireesan",
+  "display_name": "Gireesan Pillai",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:gireesan-pillai-815982294",
+  "lead_id": "ld_05b30e9fe676",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 60,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "11th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Qatar",
+  "country_iso2": "QA",
+  "full_name": "Khalid Musharbash",
+  "linkedin_slug": "khalid-musharbash-a0496737",
+  "linkedin_url": "https://www.linkedin.com/in/khalid-musharbash-a0496737",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-11",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Khalid",
+  "display_name": "Khalid Musharbash",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:khalid-musharbash-a0496737",
+  "lead_id": "ld_ae3d56d365e1",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 61,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "11th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Qatar",
+  "country_iso2": "QA",
+  "full_name": "Rajab Al Ja'abari",
+  "linkedin_slug": "rajab-al-ja-abari-4269a549",
+  "linkedin_url": "https://www.linkedin.com/in/rajab-al-ja-abari-4269a549",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-11",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Rajab",
+  "display_name": "Rajab Al Ja'abari",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:rajab-al-ja-abari-4269a549",
+  "lead_id": "ld_1bb49a50a4ba",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 62,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "11th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Qatar",
+  "country_iso2": "QA",
+  "full_name": "Salman Ahamed Kabeer",
+  "linkedin_slug": "salman-ahamed-kabeer-387940a9",
+  "linkedin_url": "https://www.linkedin.com/in/salman-ahamed-kabeer-387940a9",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-11",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Salman",
+  "display_name": "Salman Ahamed Kabeer",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:salman-ahamed-kabeer-387940a9",
+  "lead_id": "ld_5f805a5a87ea",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 63,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "11th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Qatar",
+  "country_iso2": "QA",
+  "full_name": "Besher Zarnaji",
+  "linkedin_slug": "besher-zarnaji-1834461b3",
+  "linkedin_url": "https://www.linkedin.com/in/besher-zarnaji-1834461b3",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-11",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Besher",
+  "display_name": "Besher Zarnaji",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:besher-zarnaji-1834461b3",
+  "lead_id": "ld_ffd1401290e1",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 64,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "11th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Qatar",
+  "country_iso2": "QA",
+  "full_name": "Ranish khan",
+  "linkedin_slug": "ranish-khan-48924519",
+  "linkedin_url": "https://www.linkedin.com/in/ranish-khan-48924519",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-11",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Ranish",
+  "display_name": "Ranish khan",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:ranish-khan-48924519",
+  "lead_id": "ld_12d1e08fa499",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 65,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "11th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Qatar",
+  "country_iso2": "QA",
+  "full_name": "Aymen Gharbi (_) MBA",
+  "linkedin_slug": "aymen-gharbi-mba-a6704a88",
+  "linkedin_url": "https://www.linkedin.com/in/aymen-gharbi-mba-a6704a88",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-12",
+    "date_source": "section_banner"
+   }
+  },
+  "company_name": "Step In Property WLL",
+  "first_name_guess": "Aymen",
+  "display_name": "Aymen Gharbi (_) MBA",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:aymen-gharbi-mba-a6704a88",
+  "lead_id": "ld_90f143002ef3",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 67,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "12th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Qatar",
+  "country_iso2": "QA",
+  "full_name": "Taj Eddin AlSadeq",
+  "linkedin_slug": "taj-eddin-alsadeq-011241223",
+  "linkedin_url": "https://www.linkedin.com/in/taj-eddin-alsadeq-011241223",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-12",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Taj",
+  "display_name": "Taj Eddin AlSadeq",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:taj-eddin-alsadeq-011241223",
+  "lead_id": "ld_295eb0caeb1f",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 68,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "12th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Qatar",
+  "country_iso2": "QA",
+  "full_name": "Mohammed Ali Al Khelaifi",
+  "linkedin_slug": "mohammed-ali-al-khelaifi-42a46062",
+  "linkedin_url": "https://www.linkedin.com/in/mohammed-ali-al-khelaifi-42a46062",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-12",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Mohammed",
+  "display_name": "Mohammed Ali Al Khelaifi",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:mohammed-ali-al-khelaifi-42a46062",
+  "lead_id": "ld_af71b01baca7",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 69,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "12th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Wajeeha",
+  "country_raw": "Qatar",
+  "country_iso2": "QA",
+  "full_name": "Houssam Chaalan",
+  "linkedin_slug": "houssam-chaalan-b7ab8637",
+  "linkedin_url": "https://www.linkedin.com/in/houssam-chaalan-b7ab8637",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-12",
+    "date_source": "section_banner"
+   }
+  },
+  "company_name": "Smart Pro Trading & Contracting",
+  "first_name_guess": "Houssam",
+  "display_name": "Houssam Chaalan",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:houssam-chaalan-b7ab8637",
+  "lead_id": "ld_a2da733ebebc",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 70,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "12th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Wajeeha",
+  "country_raw": "Qatar",
+  "country_iso2": "QA",
+  "full_name": "Amrit Kaur",
+  "linkedin_slug": "amrit-kaur-a670aa279",
+  "linkedin_url": "https://www.linkedin.com/in/amrit-kaur-a670aa279",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-12",
+    "date_source": "section_banner"
+   }
+  },
+  "company_name": "AAFAT AN AGENCY",
+  "first_name_guess": "Amrit",
+  "display_name": "Amrit Kaur",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:amrit-kaur-a670aa279",
+  "lead_id": "ld_597bfbf2979d",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 71,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "12th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Qatar",
+  "country_iso2": "QA",
+  "full_name": "Nanci Echevarria",
+  "linkedin_slug": "nancieche",
+  "linkedin_url": "https://www.linkedin.com/in/nancieche",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-12",
+    "date_source": "section_banner"
+   }
+  },
+  "company_name": "Trinity Talent Qatar",
+  "first_name_guess": "Nanci",
+  "display_name": "Nanci Echevarria",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:nancieche",
+  "lead_id": "ld_90b527bee7e0",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 72,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "12th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Qatar",
+  "country_iso2": "QA",
+  "full_name": "Safwat Kelada",
+  "linkedin_slug": "safwat-kelada-87ba85139",
+  "linkedin_url": "https://www.linkedin.com/in/safwat-kelada-87ba85139",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-12",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Safwat",
+  "display_name": "Safwat Kelada",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:safwat-kelada-87ba85139",
+  "lead_id": "ld_6ba77cff0d49",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 73,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "12th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Qatar",
+  "country_iso2": "QA",
+  "full_name": "Hakkeem Arukadan",
+  "linkedin_slug": "hakkeem-arukadan-38981548",
+  "linkedin_url": "https://www.linkedin.com/in/hakkeem-arukadan-38981548",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-12",
+    "date_source": "section_banner"
+   }
+  },
+  "company_name": "Grace Qatar Trading & Contracting W.L.L",
+  "first_name_guess": "Hakkeem",
+  "display_name": "Hakkeem Arukadan",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:hakkeem-arukadan-38981548",
+  "lead_id": "ld_7ba4e910ff99",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 74,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "12th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Qatar",
+  "country_iso2": "QA",
+  "full_name": "MOHAMMED AHMED HADIS ANSARI",
+  "linkedin_slug": "mohammed-ahmed-hadis-ansari-64675a324",
+  "linkedin_url": "https://www.linkedin.com/in/mohammed-ahmed-hadis-ansari-64675a324",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-12",
+    "date_source": "section_banner"
+   }
+  },
+  "company_name": "NICE MHASLA CONTRACTING AND SERVICES W.L.L.",
+  "first_name_guess": "MOHAMMED",
+  "display_name": "MOHAMMED AHMED HADIS ANSARI",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:mohammed-ahmed-hadis-ansari-64675a324",
+  "lead_id": "ld_64c3b7a40514",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 75,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "12th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Qatar",
+  "country_iso2": "QA",
+  "full_name": "Intekhab Shaikh",
+  "linkedin_slug": "intekhab-shaikh-a0285721",
+  "linkedin_url": "https://www.linkedin.com/in/intekhab-shaikh-a0285721",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-12",
+    "date_source": "section_banner"
+   }
+  },
+  "company_name": "Ascentra",
+  "first_name_guess": "Intekhab",
+  "display_name": "Intekhab Shaikh",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:intekhab-shaikh-a0285721",
+  "lead_id": "ld_daf97969da95",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 76,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "12th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Qatar",
+  "country_iso2": "QA",
+  "full_name": "Moazzam Malik",
+  "linkedin_slug": "moazzam-malik-68967296",
+  "linkedin_url": "https://www.linkedin.com/in/moazzam-malik-68967296",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-12",
+    "date_source": "section_banner"
+   }
+  },
+  "company_name": "Dynamite Trading and Contracting Services",
+  "first_name_guess": "Moazzam",
+  "display_name": "Moazzam Malik",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:moazzam-malik-68967296",
+  "lead_id": "ld_87ff653b9b9c",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 77,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "12th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Qatar",
+  "country_iso2": "QA",
+  "full_name": "Omar AlRawe , MBA",
+  "linkedin_slug": "omar-alrawe-mba-3a069196",
+  "linkedin_url": "https://www.linkedin.com/in/omar-alrawe-mba-3a069196",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-12",
+    "date_source": "section_banner"
+   }
+  },
+  "company_name": "Spazio Middle East Trading and contracting",
+  "first_name_guess": "Omar",
+  "display_name": "Omar AlRawe , MBA",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:omar-alrawe-mba-3a069196",
+  "lead_id": "ld_165ccb4ee61b",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 78,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "12th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Qatar",
+  "country_iso2": "QA",
+  "full_name": "Mahesh Harangi",
+  "linkedin_slug": "mahesh-harangi-62435432",
+  "linkedin_url": "https://www.linkedin.com/in/mahesh-harangi-62435432",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-12",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Mahesh",
+  "display_name": "Mahesh Harangi",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:mahesh-harangi-62435432",
+  "lead_id": "ld_1a44c7888e0f",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 79,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "12th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Qatar",
+  "country_iso2": "QA",
+  "full_name": "Abdalla Fayad",
+  "linkedin_slug": "abdalla-fayad-9686bb162",
+  "linkedin_url": "https://www.linkedin.com/in/abdalla-fayad-9686bb162",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-12",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Abdalla",
+  "display_name": "Abdalla Fayad",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:abdalla-fayad-9686bb162",
+  "lead_id": "ld_2fc91e7fd725",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 80,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "12th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Qatar",
+  "country_iso2": "QA",
+  "full_name": "BD Trading Contracting And Services W.L.L",
+  "linkedin_slug": "bd-trading-contracting-and-services-w-l-l-b068a0268",
+  "linkedin_url": "https://www.linkedin.com/in/bd-trading-contracting-and-services-w-l-l-b068a0268",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-12",
+    "date_source": "section_banner"
+   }
+  },
+  "company_name": "Lead's page is the company's page",
+  "first_name_guess": "BD",
+  "display_name": "BD Trading Contracting And Services W.L.L",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:bd-trading-contracting-and-services-w-l-l-b068a0268",
+  "lead_id": "ld_131c4f654de8",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 81,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "12th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Qatar",
+  "country_iso2": "QA",
+  "full_name": "Manal Fawaz",
+  "linkedin_slug": "manal-fawaz-13b092b3",
+  "linkedin_url": "https://www.linkedin.com/in/manal-fawaz-13b092b3",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-13",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Manal",
+  "display_name": "Manal Fawaz",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:manal-fawaz-13b092b3",
+  "lead_id": "ld_6656b6d237f0",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 83,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "13th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Qatar",
+  "country_iso2": "QA",
+  "full_name": "Justin Murray",
+  "linkedin_slug": "justin-h-murray",
+  "linkedin_url": "https://www.linkedin.com/in/justin-h-murray",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-13",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Justin",
+  "display_name": "Justin Murray",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:justin-h-murray",
+  "lead_id": "ld_4bcc23f7063a",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 84,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "13th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "US",
+  "country_iso2": "US",
+  "full_name": "Asad Khan",
+  "linkedin_slug": "asadkhan07",
+  "linkedin_url": "https://www.linkedin.com/in/asadkhan07",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message Sent",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-13",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Asad",
+  "display_name": "Asad Khan",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "li:asadkhan07",
+  "lead_id": "ld_252aeb8f3301",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 85,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "13th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Qatar",
+  "country_iso2": "QA",
+  "full_name": "Mohamed Ali",
+  "linkedin_slug": "mohamed-ali-seashore-qatar",
+  "linkedin_url": "https://www.linkedin.com/in/mohamed-ali-seashore-qatar",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-13",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Mohamed",
+  "display_name": "Mohamed Ali",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:mohamed-ali-seashore-qatar",
+  "lead_id": "ld_c5d7966b742a",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 86,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "13th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Qatar",
+  "country_iso2": "QA",
+  "full_name": "Al Alwan Contracting LLC",
+  "linkedin_slug": "al-alwan-contracting-llc-b24b8919b",
+  "linkedin_url": "https://www.linkedin.com/in/al-alwan-contracting-llc-b24b8919b",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-13",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Al",
+  "display_name": "Al Alwan Contracting LLC",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:al-alwan-contracting-llc-b24b8919b",
+  "lead_id": "ld_1dd64f3161e1",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 87,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "13th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Qatar",
+  "country_iso2": "QA",
+  "full_name": "Aamer Shahzad",
+  "linkedin_slug": "aamer-shahzad-5671303a",
+  "linkedin_url": "https://www.linkedin.com/in/aamer-shahzad-5671303a",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-13",
+    "date_source": "section_banner"
+   }
+  },
+  "company_name": "Blue Candle Trading & Contracting Co",
+  "first_name_guess": "Aamer",
+  "display_name": "Aamer Shahzad",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:aamer-shahzad-5671303a",
+  "lead_id": "ld_421b5e2d4be2",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 88,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "13th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Saudi Arabia",
+  "country_iso2": "SA",
+  "full_name": "Matar Albanaqi",
+  "linkedin_slug": "matar-albanaqi-b85b851bb",
+  "linkedin_url": "https://www.linkedin.com/in/matar-albanaqi-b85b851bb",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message Sent",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-13",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Matar",
+  "display_name": "Matar Albanaqi",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "li:matar-albanaqi-b85b851bb",
+  "lead_id": "ld_f7dac1dd04ec",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 89,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "13th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Qatar",
+  "country_iso2": "QA",
+  "full_name": "Thomas Olakkattu",
+  "linkedin_slug": "thomas-olakkattu-05331363",
+  "linkedin_url": "https://www.linkedin.com/in/thomas-olakkattu-05331363",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-13",
+    "date_source": "section_banner"
+   }
+  },
+  "company_name": "Rational Trading & Contracting",
+  "first_name_guess": "Thomas",
+  "display_name": "Thomas Olakkattu",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:thomas-olakkattu-05331363",
+  "lead_id": "ld_314d2715f5d6",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 90,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "13th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Oman",
+  "country_iso2": "OM",
+  "full_name": "Mbarak Al Araimi",
+  "linkedin_slug": "mbarak-al-araimi-70937371",
+  "linkedin_url": "https://www.linkedin.com/in/mbarak-al-araimi-70937371",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message Sent",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-13",
+    "date_source": "section_banner"
+   }
+  },
+  "company_name": "CEPS",
+  "first_name_guess": "Mbarak",
+  "display_name": "Mbarak Al Araimi",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "li:mbarak-al-araimi-70937371",
+  "lead_id": "ld_2f36de1f88c4",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 91,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "13th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Oman",
+  "country_iso2": "OM",
+  "full_name": "Ashfaque Ahmed",
+  "linkedin_slug": "ashfaque-ahmed-89a040196",
+  "linkedin_url": "https://www.linkedin.com/in/ashfaque-ahmed-89a040196",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-13",
+    "date_source": "section_banner"
+   }
+  },
+  "company_name": "Vision Innovative Technologies LLC",
+  "first_name_guess": "Ashfaque",
+  "display_name": "Ashfaque Ahmed",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:ashfaque-ahmed-89a040196",
+  "lead_id": "ld_7f41dac9f1c8",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 92,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "13th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Oman",
+  "country_iso2": "OM",
+  "full_name": "Ahmed (Al Qassab) Al Ajmi",
+  "linkedin_slug": "ahmedajmi",
+  "linkedin_url": "https://www.linkedin.com/in/ahmedajmi",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-13",
+    "date_source": "section_banner"
+   }
+  },
+  "company_name": "Oman Metal Industries & Contracting Co",
+  "first_name_guess": "Ahmed",
+  "display_name": "Ahmed (Al Qassab) Al Ajmi",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:ahmedajmi",
+  "lead_id": "ld_056f255627e9",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 93,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "13th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Oman",
+  "country_iso2": "OM",
+  "full_name": "Seju George",
+  "linkedin_slug": "seju-george-834575385",
+  "linkedin_url": "https://www.linkedin.com/in/seju-george-834575385",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message Sent",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-13",
+    "date_source": "section_banner"
+   }
+  },
+  "company_name": "Golden Axis Advertising & Print Solutions",
+  "first_name_guess": "Seju",
+  "display_name": "Seju George",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "li:seju-george-834575385",
+  "lead_id": "ld_be674fb4bbf5",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 94,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "13th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Oman",
+  "country_iso2": "OM",
+  "full_name": "Anwar Baabood",
+  "linkedin_slug": "anwar-baabood-b6b51380",
+  "linkedin_url": "https://www.linkedin.com/in/anwar-baabood-b6b51380",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-14",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Anwar",
+  "display_name": "Anwar Baabood",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:anwar-baabood-b6b51380",
+  "lead_id": "ld_467cb42f8f5c",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 96,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "14th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Oman",
+  "country_iso2": "OM",
+  "full_name": "Robiul Hosen",
+  "linkedin_slug": "robiulhosenb",
+  "linkedin_url": "https://www.linkedin.com/in/robiulhosenb",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-14",
+    "date_source": "section_banner"
+   }
+  },
+  "company_name": "Reliance Global Pioneers",
+  "first_name_guess": "Robiul",
+  "display_name": "Robiul Hosen",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:robiulhosenb",
+  "lead_id": "ld_740e575f1642",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 97,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "14th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Oman",
+  "country_iso2": "OM",
+  "full_name": "Khalid albalushi",
+  "linkedin_slug": "khalid-albalushi-49b555123",
+  "linkedin_url": "https://www.linkedin.com/in/khalid-albalushi-49b555123",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-14",
+    "date_source": "section_banner"
+   }
+  },
+  "company_name": "Jal Technology",
+  "first_name_guess": "Khalid",
+  "display_name": "Khalid albalushi",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:khalid-albalushi-49b555123",
+  "lead_id": "ld_715d0f5fdb59",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 98,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "14th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Oman",
+  "country_iso2": "OM",
+  "full_name": "Shammy Oommen",
+  "linkedin_slug": "shammy-oommen-5b4517207",
+  "linkedin_url": "https://www.linkedin.com/in/shammy-oommen-5b4517207",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-14",
+    "date_source": "section_banner"
+   }
+  },
+  "company_name": "Inspire Muscat Services",
+  "first_name_guess": "Shammy",
+  "display_name": "Shammy Oommen",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:shammy-oommen-5b4517207",
+  "lead_id": "ld_eb4ec8e128ed",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 99,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "14th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Oman",
+  "country_iso2": "OM",
+  "full_name": "Akha Sree",
+  "linkedin_slug": "akha-sree-57740741",
+  "linkedin_url": "https://www.linkedin.com/in/akha-sree-57740741",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-14",
+    "date_source": "section_banner"
+   }
+  },
+  "company_name": "Chettikulangara Pravasi Trading & Contracting PVT Limited",
+  "first_name_guess": "Akha",
+  "display_name": "Akha Sree",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:akha-sree-57740741",
+  "lead_id": "ld_09fea26c435c",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 100,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "14th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Oman",
+  "country_iso2": "OM",
+  "full_name": "Suhail Batooq",
+  "linkedin_slug": "suhail-batooq-783a2884",
+  "linkedin_url": "https://www.linkedin.com/in/suhail-batooq-783a2884",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-14",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Suhail",
+  "display_name": "Suhail Batooq",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:suhail-batooq-783a2884",
+  "lead_id": "ld_59ff210fe974",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 101,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "14th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Oman",
+  "country_iso2": "OM",
+  "full_name": "Thomas Demant",
+  "linkedin_slug": "thomas-demant-6b617618",
+  "linkedin_url": "https://www.linkedin.com/in/thomas-demant-6b617618",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-14",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Thomas",
+  "display_name": "Thomas Demant",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:thomas-demant-6b617618",
+  "lead_id": "ld_bdc62857a5a8",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 102,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "14th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Wajeeha",
+  "country_raw": "Qatar",
+  "country_iso2": "QA",
+  "full_name": "Jason Turner",
+  "linkedin_slug": "jason-turner-72b642177",
+  "linkedin_url": "https://www.linkedin.com/in/jason-turner-72b642177",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-14",
+    "date_source": "section_banner"
+   }
+  },
+  "company_name": "First class cleaning hospitality contracting · Full-time",
+  "first_name_guess": "Jason",
+  "display_name": "Jason Turner",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:jason-turner-72b642177",
+  "lead_id": "ld_c9524ef7515f",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 103,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "14th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Malaysia",
+  "country_iso2": "MY",
+  "full_name": "Md Hasan Molla",
+  "linkedin_slug": "irhasanmolla",
+  "linkedin_url": "https://www.linkedin.com/in/irhasanmolla",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message Sent",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-14",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Md",
+  "display_name": "Md Hasan Molla",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "li:irhasanmolla",
+  "lead_id": "ld_b2b26b2964ab",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 104,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "14th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Oman",
+  "country_iso2": "OM",
+  "full_name": "hussain alshidi",
+  "linkedin_slug": "hussain-alshidi-4b775841",
+  "linkedin_url": "https://www.linkedin.com/in/hussain-alshidi-4b775841",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-14",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "hussain",
+  "display_name": "hussain alshidi",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:hussain-alshidi-4b775841",
+  "lead_id": "ld_995e29f7a331",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 105,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "14th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Oman",
+  "country_iso2": "OM",
+  "full_name": "Akheel Mohammed",
+  "linkedin_slug": "akheel-mohammed-486673191",
+  "linkedin_url": "https://www.linkedin.com/in/akheel-mohammed-486673191",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-14",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Akheel",
+  "display_name": "Akheel Mohammed",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:akheel-mohammed-486673191",
+  "lead_id": "ld_a8f0174f7d24",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 106,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "14th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Oman",
+  "country_iso2": "OM",
+  "full_name": "Nayif Abdulghani",
+  "linkedin_slug": "nayif-abdulghani-al-kathiri-msc-in-projects-management-lssgb-lssbb-iosh-34a4712a",
+  "linkedin_url": "https://www.linkedin.com/in/nayif-abdulghani-al-kathiri-msc-in-projects-management-lssgb-lssbb-iosh-34a4712a",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-14",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Nayif",
+  "display_name": "Nayif Abdulghani",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:nayif-abdulghani-al-kathiri-msc-in-projects-management-lssgb-lssbb-iosh-34a4712a",
+  "lead_id": "ld_b19bc86c5cab",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 107,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "14th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Oman",
+  "country_iso2": "OM",
+  "full_name": "Maimunah Al Shebani, MBA",
+  "linkedin_slug": "maimunahshebani",
+  "linkedin_url": "https://www.linkedin.com/in/maimunahshebani",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-14",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Maimunah",
+  "display_name": "Maimunah Al Shebani, MBA",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:maimunahshebani",
+  "lead_id": "ld_e6fc7827204b",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 108,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "14th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Oman",
+  "country_iso2": "OM",
+  "full_name": "Yaqoob Al-Hattali",
+  "linkedin_slug": "yaqoob-al-hattali-7b08a896",
+  "linkedin_url": "https://www.linkedin.com/in/yaqoob-al-hattali-7b08a896",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-14",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Yaqoob",
+  "display_name": "Yaqoob Al-Hattali",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:yaqoob-al-hattali-7b08a896",
+  "lead_id": "ld_f80eef558c0f",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 109,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "14th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Oman",
+  "country_iso2": "OM",
+  "full_name": "Badar Hamood Saud Al-said",
+  "linkedin_slug": "badar-hamood-saud-al-said-9125ba39",
+  "linkedin_url": "https://www.linkedin.com/in/badar-hamood-saud-al-said-9125ba39",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-14",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Badar",
+  "display_name": "Badar Hamood Saud Al-said",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:badar-hamood-saud-al-said-9125ba39",
+  "lead_id": "ld_89c5efcd3360",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 110,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "14th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Saudi Arabia",
+  "country_iso2": "SA",
+  "full_name": "Abdulaziz Aljabri",
+  "linkedin_slug": "abdulaziz-aljabri-2373421b9",
+  "linkedin_url": "https://www.linkedin.com/in/abdulaziz-aljabri-2373421b9",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message Sent",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-14",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Abdulaziz",
+  "display_name": "Abdulaziz Aljabri",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "li:abdulaziz-aljabri-2373421b9",
+  "lead_id": "ld_065d5ecb2b14",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 111,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "14th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Saudi Arabia",
+  "country_iso2": "SA",
+  "full_name": "Talha Hameed",
+  "linkedin_slug": "talha-hameed",
+  "linkedin_url": "https://www.linkedin.com/in/talha-hameed",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message Sent",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-14",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Talha",
+  "display_name": "Talha Hameed",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "li:talha-hameed",
+  "lead_id": "ld_5210f3bd5b35",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 112,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "14th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Oman",
+  "country_iso2": "OM",
+  "full_name": "Sunil Bhat",
+  "linkedin_slug": "sunil-bhat-7b9bbb14",
+  "linkedin_url": "https://www.linkedin.com/in/sunil-bhat-7b9bbb14",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-14",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Sunil",
+  "display_name": "Sunil Bhat",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:sunil-bhat-7b9bbb14",
+  "lead_id": "ld_600109fd55c8",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 113,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "14th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Oman",
+  "country_iso2": "OM",
+  "full_name": "Said Ibrahim Dad Al Bulushi",
+  "linkedin_slug": "said-ibrahim-dad-al-bulushi-3780ab19b",
+  "linkedin_url": "https://www.linkedin.com/in/said-ibrahim-dad-al-bulushi-3780ab19b",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-14",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Said",
+  "display_name": "Said Ibrahim Dad Al Bulushi",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:said-ibrahim-dad-al-bulushi-3780ab19b",
+  "lead_id": "ld_0e0123e4fb14",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 114,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "14th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Saudi Arabia",
+  "country_iso2": "SA",
+  "full_name": "Imran Ahmad",
+  "linkedin_slug": "emran-ahmad2530",
+  "linkedin_url": "https://www.linkedin.com/in/emran-ahmad2530",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message Sent",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-14",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Imran",
+  "display_name": "Imran Ahmad",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "li:emran-ahmad2530",
+  "lead_id": "ld_ba94cd91528e",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 115,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "14th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Oman",
+  "country_iso2": "OM",
+  "full_name": "Pradeesh PS",
+  "linkedin_slug": "pradeesh-ps-1977a58",
+  "linkedin_url": "https://www.linkedin.com/in/pradeesh-ps-1977a58",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-14",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Pradeesh",
+  "display_name": "Pradeesh PS",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:pradeesh-ps-1977a58",
+  "lead_id": "ld_18a513d1f646",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 116,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "14th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Oman",
+  "country_iso2": "OM",
+  "full_name": "MOHAMMAD AZMAT",
+  "linkedin_slug": "mohammadazmat1",
+  "linkedin_url": "https://www.linkedin.com/in/mohammadazmat1",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-14",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "MOHAMMAD",
+  "display_name": "MOHAMMAD AZMAT",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:mohammadazmat1",
+  "lead_id": "ld_254a54e11390",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 117,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "14th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Singapore",
+  "country_iso2": "SG",
+  "full_name": "Nicholas Fang",
+  "linkedin_slug": "nicholas-fang-67097a6a",
+  "linkedin_url": "https://www.linkedin.com/in/nicholas-fang-67097a6a",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-14",
+    "date_source": "section_banner"
+   }
+  },
+  "company_name": "Black Dot Pte Ltd",
+  "first_name_guess": "Nicholas",
+  "display_name": "Nicholas Fang",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:nicholas-fang-67097a6a",
+  "lead_id": "ld_2995c86c7613",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 118,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "14th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Singapore",
+  "country_iso2": "SG",
+  "full_name": "Yuji Kita",
+  "linkedin_slug": "yuji-kita-ba8859276",
+  "linkedin_url": "https://www.linkedin.com/in/yuji-kita-ba8859276",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-14",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Yuji",
+  "display_name": "Yuji Kita",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:yuji-kita-ba8859276",
+  "lead_id": "ld_cd864f66f47c",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 119,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "14th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Singapore",
+  "country_iso2": "SG",
+  "full_name": "CY Choy",
+  "linkedin_slug": "ccychoy",
+  "linkedin_url": "https://www.linkedin.com/in/ccychoy",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-14",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "CY",
+  "display_name": "CY Choy",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:ccychoy",
+  "lead_id": "ld_6596bd54d6b4",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 120,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "14th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Saudi Arabia",
+  "country_iso2": "SA",
+  "full_name": "MOHAMMEDNOOR KHALIFAH",
+  "linkedin_slug": "mohammednoor-khalifah-221808211",
+  "linkedin_url": "https://www.linkedin.com/in/mohammednoor-khalifah-221808211",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message Sent",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-14",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "MOHAMMEDNOOR",
+  "display_name": "MOHAMMEDNOOR KHALIFAH",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "li:mohammednoor-khalifah-221808211",
+  "lead_id": "ld_30d87ef67760",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 121,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "14th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Croatia",
+  "country_iso2": "HR",
+  "full_name": "Mihael Ćuže",
+  "linkedin_slug": "mihael-%c4%87u%c5%bee-312714238",
+  "linkedin_url": "https://www.linkedin.com/in/mihael-%c4%87u%c5%bee-312714238",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message Sent",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-14",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Mihael",
+  "display_name": "Mihael Ćuže",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "li:mihael-%c4%87u%c5%bee-312714238",
+  "lead_id": "ld_ab5fcfe5a65c",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 122,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "14th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Singapore",
+  "country_iso2": "SG",
+  "full_name": "Moses Wong",
+  "linkedin_slug": "moses-wong-b80b7818",
+  "linkedin_url": "https://www.linkedin.com/in/moses-wong-b80b7818",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-15",
+    "date_source": "section_banner"
+   }
+  },
+  "company_name": "Kasturi Technology Pte Ltd (An Activeo Company)",
+  "first_name_guess": "Moses",
+  "display_name": "Moses Wong",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:moses-wong-b80b7818",
+  "lead_id": "ld_21ce7d0a44e9",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 124,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "15th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Singapore",
+  "country_iso2": "SG",
+  "full_name": "Thomas Ong",
+  "linkedin_slug": "thomas-ong-73264969",
+  "linkedin_url": "https://www.linkedin.com/in/thomas-ong-73264969",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-15",
+    "date_source": "section_banner"
+   }
+  },
+  "company_name": "Shuga",
+  "first_name_guess": "Thomas",
+  "display_name": "Thomas Ong",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:thomas-ong-73264969",
+  "lead_id": "ld_260808f44c47",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 125,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "15th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Singapore",
+  "country_iso2": "SG",
+  "full_name": "Sudha Thiagarajan",
+  "linkedin_slug": "sudha-thiagarajan-a824261ba",
+  "linkedin_url": "https://www.linkedin.com/in/sudha-thiagarajan-a824261ba",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-15",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Sudha",
+  "display_name": "Sudha Thiagarajan",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:sudha-thiagarajan-a824261ba",
+  "lead_id": "ld_18d84c80da7b",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 126,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "15th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Kuwait",
+  "country_iso2": "KW",
+  "full_name": "Amr Kourayem ,CMA",
+  "linkedin_slug": "amr-kourayem-cma-15830490",
+  "linkedin_url": "https://www.linkedin.com/in/amr-kourayem-cma-15830490",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-15",
+    "date_source": "section_banner"
+   }
+  },
+  "company_name": "Elegir Trading Co.",
+  "first_name_guess": "Amr",
+  "display_name": "Amr Kourayem ,CMA",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:amr-kourayem-cma-15830490",
+  "lead_id": "ld_d67313d3c9b5",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 127,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "15th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Kuwait",
+  "country_iso2": "KW",
+  "full_name": "Ahmed Almazeedi",
+  "linkedin_slug": "ahmedalmazeedi",
+  "linkedin_url": "https://www.linkedin.com/in/ahmedalmazeedi",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-15",
+    "date_source": "section_banner"
+   }
+  },
+  "company_name": "Pencilvent",
+  "first_name_guess": "Ahmed",
+  "display_name": "Ahmed Almazeedi",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:ahmedalmazeedi",
+  "lead_id": "ld_b39ea49c9b71",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 128,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "15th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Kuwait",
+  "country_iso2": "KW",
+  "full_name": "Shlash Haif Al-Hajraf",
+  "linkedin_slug": "shlash-haif-al-hajraf-440a8735",
+  "linkedin_url": "https://www.linkedin.com/in/shlash-haif-al-hajraf-440a8735",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-15",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Shlash",
+  "display_name": "Shlash Haif Al-Hajraf",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:shlash-haif-al-hajraf-440a8735",
+  "lead_id": "ld_4532b99871f0",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 129,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "15th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Kuwait",
+  "country_iso2": "KW",
+  "full_name": "Fahad Al Roomi",
+  "linkedin_slug": "fahad-al-roomi-67bb4830",
+  "linkedin_url": "https://www.linkedin.com/in/fahad-al-roomi-67bb4830",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-15",
+    "date_source": "section_banner"
+   }
+  },
+  "company_name": "Alzubda | الزبدة",
+  "first_name_guess": "Fahad",
+  "display_name": "Fahad Al Roomi",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:fahad-al-roomi-67bb4830",
+  "lead_id": "ld_edda5c735f7c",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 130,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "15th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Kuwait",
+  "country_iso2": "KW",
+  "full_name": "Nasser Alhassawi",
+  "linkedin_slug": "nasser-alhassawi-9a3b06161",
+  "linkedin_url": "https://www.linkedin.com/in/nasser-alhassawi-9a3b06161",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-15",
+    "date_source": "section_banner"
+   }
+  },
+  "company_name": "Raybal Group",
+  "first_name_guess": "Nasser",
+  "display_name": "Nasser Alhassawi",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:nasser-alhassawi-9a3b06161",
+  "lead_id": "ld_4742fa42477c",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 131,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "15th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Kuwait",
+  "country_iso2": "KW",
+  "full_name": "Hassan Fayyad A.",
+  "linkedin_slug": "hassanalmosawi",
+  "linkedin_url": "https://www.linkedin.com/in/hassanalmosawi",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message Sent",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-15",
+    "date_source": "section_banner"
+   }
+  },
+  "company_name": "Tech Lumen Company",
+  "first_name_guess": "Hassan",
+  "display_name": "Hassan Fayyad A.",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "li:hassanalmosawi",
+  "lead_id": "ld_cf08a809e86b",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 132,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "15th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Kuwait",
+  "country_iso2": "KW",
+  "full_name": "Tariq AlAli",
+  "linkedin_slug": "tariqalali",
+  "linkedin_url": "https://www.linkedin.com/in/tariqalali",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-15",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Tariq",
+  "display_name": "Tariq AlAli",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:tariqalali",
+  "lead_id": "ld_016ec01135aa",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 133,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "15th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Kuwait",
+  "country_iso2": "KW",
+  "full_name": "Fawaz Buqammaz",
+  "linkedin_slug": "fawaz-buqammaz",
+  "linkedin_url": "https://www.linkedin.com/in/fawaz-buqammaz",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-15",
+    "date_source": "section_banner"
+   }
+  },
+  "company_name": "Soor",
+  "first_name_guess": "Fawaz",
+  "display_name": "Fawaz Buqammaz",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:fawaz-buqammaz",
+  "lead_id": "ld_5bfd09aaf8df",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 134,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "15th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Kuwait",
+  "country_iso2": "KW",
+  "full_name": "Jenan Meelad",
+  "linkedin_slug": "jenan-meelad-96745b199",
+  "linkedin_url": "https://www.linkedin.com/in/jenan-meelad-96745b199",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Request Accepted",
+    "status_confidence": "high",
+    "status": "connected",
+    "date_contacted": "2026-09-15",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Jenan",
+  "display_name": "Jenan Meelad",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "connected",
+  "lead_key": "li:jenan-meelad-96745b199",
+  "lead_id": "ld_ec76b7303af1",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 135,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "15th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Kuwait",
+  "country_iso2": "KW",
+  "full_name": "Abdullah Al-Zanki",
+  "linkedin_slug": "abdullah-al-zanki-36707b34",
+  "linkedin_url": "https://www.linkedin.com/in/abdullah-al-zanki-36707b34",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-15",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Abdullah",
+  "display_name": "Abdullah Al-Zanki",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:abdullah-al-zanki-36707b34",
+  "lead_id": "ld_562f7fb2b482",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 136,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "15th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Kuwait",
+  "country_iso2": "KW",
+  "full_name": "Ayman Al Ahnomi",
+  "linkedin_slug": "alahnomi",
+  "linkedin_url": "https://www.linkedin.com/in/alahnomi",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-15",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Ayman",
+  "display_name": "Ayman Al Ahnomi",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:alahnomi",
+  "lead_id": "ld_1e70f09cae32",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 137,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "15th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Kuwait",
+  "country_iso2": "KW",
+  "full_name": "Taha Bin Yousaf",
+  "linkedin_slug": "taha-bin-yousaf-418ba324b",
+  "linkedin_url": "https://www.linkedin.com/in/taha-bin-yousaf-418ba324b",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-15",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Taha",
+  "display_name": "Taha Bin Yousaf",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:taha-bin-yousaf-418ba324b",
+  "lead_id": "ld_06e3ab85905b",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 138,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "15th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Kuwait",
+  "country_iso2": "KW",
+  "full_name": "Bashayer Al Zayed",
+  "linkedin_slug": "bashayeralzayed",
+  "linkedin_url": "https://www.linkedin.com/in/bashayeralzayed",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-16",
+    "date_source": "section_banner"
+   }
+  },
+  "company_name": "The Leona Co",
+  "first_name_guess": "Bashayer",
+  "display_name": "Bashayer Al Zayed",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:bashayeralzayed",
+  "lead_id": "ld_fe55a71afa10",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 140,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "16th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Kuwait",
+  "country_iso2": "KW",
+  "full_name": "Abdu Tayyib",
+  "linkedin_slug": "abdutayyib",
+  "linkedin_url": "https://www.linkedin.com/in/abdutayyib",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message Sent",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-16",
+    "date_source": "section_banner"
+   }
+  },
+  "company_name": "XOTI",
+  "first_name_guess": "Abdu",
+  "display_name": "Abdu Tayyib",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "li:abdutayyib",
+  "lead_id": "ld_e0c414153205",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 141,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "16th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Kuwait",
+  "country_iso2": "KW",
+  "full_name": "Abdulrahman Rahmani",
+  "linkedin_slug": "abdulrahman-rahmani-0100835",
+  "linkedin_url": "https://www.linkedin.com/in/abdulrahman-rahmani-0100835",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-16",
+    "date_source": "section_banner"
+   }
+  },
+  "company_name": "APEX United General Trading Co.",
+  "first_name_guess": "Abdulrahman",
+  "display_name": "Abdulrahman Rahmani",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:abdulrahman-rahmani-0100835",
+  "lead_id": "ld_5e2e7693598b",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 142,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "16th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Kuwait",
+  "country_iso2": "KW",
+  "full_name": "Amr khaled",
+  "linkedin_slug": "amr-khaled",
+  "linkedin_url": "https://www.linkedin.com/in/amr-khaled",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-16",
+    "date_source": "section_banner"
+   }
+  },
+  "company_name": "Gavan Tech",
+  "first_name_guess": "Amr",
+  "display_name": "Amr khaled",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:amr-khaled",
+  "lead_id": "ld_9621e5cf70cc",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 143,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "16th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Kuwait",
+  "country_iso2": "KW",
+  "full_name": "Abdulaziz Y. Al-Dhubaib",
+  "linkedin_slug": "abdulaziz-y-al-dhubaib-0a8b7b17",
+  "linkedin_url": "https://www.linkedin.com/in/abdulaziz-y-al-dhubaib-0a8b7b17",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-16",
+    "date_source": "section_banner"
+   }
+  },
+  "company_name": "nizek",
+  "first_name_guess": "Abdulaziz",
+  "display_name": "Abdulaziz Y. Al-Dhubaib",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:abdulaziz-y-al-dhubaib-0a8b7b17",
+  "lead_id": "ld_b3cfbda0b96b",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 144,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "16th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Kuwait",
+  "country_iso2": "KW",
+  "full_name": "Ibrahim Al-Khaldey",
+  "linkedin_slug": "ibrahimalkhaldi",
+  "linkedin_url": "https://www.linkedin.com/in/ibrahimalkhaldi",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-16",
+    "date_source": "section_banner"
+   }
+  },
+  "company_name": "Sagest Tech",
+  "first_name_guess": "Ibrahim",
+  "display_name": "Ibrahim Al-Khaldey",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:ibrahimalkhaldi",
+  "lead_id": "ld_5891e02ebe3e",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 145,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "16th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Kuwait",
+  "country_iso2": "KW",
+  "full_name": "Khaled Jamil",
+  "linkedin_slug": "khaled-jamil-44727a43",
+  "linkedin_url": "https://www.linkedin.com/in/khaled-jamil-44727a43",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-16",
+    "date_source": "section_banner"
+   }
+  },
+  "company_name": "Code Inc.",
+  "first_name_guess": "Khaled",
+  "display_name": "Khaled Jamil",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:khaled-jamil-44727a43",
+  "lead_id": "ld_ec937e006314",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 146,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "16th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Kuwait",
+  "country_iso2": "KW",
+  "full_name": "Humoud Almunawer",
+  "linkedin_slug": "humoud-almunawer",
+  "linkedin_url": "https://www.linkedin.com/in/humoud-almunawer",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-16",
+    "date_source": "section_banner"
+   }
+  },
+  "company_name": "Ventram Tech",
+  "first_name_guess": "Humoud",
+  "display_name": "Humoud Almunawer",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:humoud-almunawer",
+  "lead_id": "ld_143dab8bcb35",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 147,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "16th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Kuwait",
+  "country_iso2": "KW",
+  "full_name": "Muslim Galiakot",
+  "linkedin_slug": "muslim-galiakot",
+  "linkedin_url": "https://www.linkedin.com/in/muslim-galiakot",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-16",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Muslim",
+  "display_name": "Muslim Galiakot",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:muslim-galiakot",
+  "lead_id": "ld_4920585c7727",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 148,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "16th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Kuwait",
+  "country_iso2": "KW",
+  "full_name": "Karan Joshi",
+  "linkedin_slug": "karan-joshi-33020319",
+  "linkedin_url": "https://www.linkedin.com/in/karan-joshi-33020319",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-16",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Karan",
+  "display_name": "Karan Joshi",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:karan-joshi-33020319",
+  "lead_id": "ld_9ba952fafb80",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 149,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "16th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Kuwait",
+  "country_iso2": "KW",
+  "full_name": "Haytham Mubarak AlHindal",
+  "linkedin_slug": "hmalhindal",
+  "linkedin_url": "https://www.linkedin.com/in/hmalhindal",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-16",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Haytham",
+  "display_name": "Haytham Mubarak AlHindal",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:hmalhindal",
+  "lead_id": "ld_f535e9eae596",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 150,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "16th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Kuwait",
+  "country_iso2": "KW",
+  "full_name": "Abdullah Alshalabi",
+  "linkedin_slug": "abdullahalshalabi",
+  "linkedin_url": "https://www.linkedin.com/in/abdullahalshalabi",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-16",
+    "date_source": "section_banner"
+   }
+  },
+  "company_name": "V-Thru",
+  "first_name_guess": "Abdullah",
+  "display_name": "Abdullah Alshalabi",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:abdullahalshalabi",
+  "lead_id": "ld_785464f60538",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 151,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "16th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Kuwait",
+  "country_iso2": "KW",
+  "full_name": "Ahmed Jaafar",
+  "linkedin_slug": "ahmed-jaafar-a7b1a8b0",
+  "linkedin_url": "https://www.linkedin.com/in/ahmed-jaafar-a7b1a8b0",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-16",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Ahmed",
+  "display_name": "Ahmed Jaafar",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:ahmed-jaafar-a7b1a8b0",
+  "lead_id": "ld_0e6e5b1a9934",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 152,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "16th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Kuwait",
+  "country_iso2": "KW",
+  "full_name": "Omar Almadani",
+  "linkedin_slug": "oalmadani",
+  "linkedin_url": "https://www.linkedin.com/in/oalmadani",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-16",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Omar",
+  "display_name": "Omar Almadani",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:oalmadani",
+  "lead_id": "ld_8294948680ec",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 153,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "16th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Kuwait",
+  "country_iso2": "KW",
+  "full_name": "Hagop Moumojian",
+  "linkedin_slug": "hagopmoumojian",
+  "linkedin_url": "https://www.linkedin.com/in/hagopmoumojian",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-16",
+    "date_source": "section_banner"
+   }
+  },
+  "company_name": "Silent Vox Productions",
+  "first_name_guess": "Hagop",
+  "display_name": "Hagop Moumojian",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:hagopmoumojian",
+  "lead_id": "ld_82289a522fd5",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 154,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "16th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Kuwait",
+  "country_iso2": "KW",
+  "full_name": "Abdullah Al Khabbaz",
+  "linkedin_slug": "abdullah-al-khabbaz-a95a3b3b",
+  "linkedin_url": "https://www.linkedin.com/in/abdullah-al-khabbaz-a95a3b3b",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-16",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Abdullah",
+  "display_name": "Abdullah Al Khabbaz",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:abdullah-al-khabbaz-a95a3b3b",
+  "lead_id": "ld_7cee95cc7c70",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 155,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "16th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "Kuwait",
+  "country_iso2": "KW",
+  "full_name": "Wael Al-Ahmady",
+  "linkedin_slug": "waelhimself",
+  "linkedin_url": "https://www.linkedin.com/in/waelhimself",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-16",
+    "date_source": "section_banner"
+   }
+  },
+  "company_name": "Takhaial",
+  "first_name_guess": "Wael",
+  "display_name": "Wael Al-Ahmady",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:waelhimself",
+  "lead_id": "ld_480dd92d7354",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 156,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "16th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "full_name": "Shankar Subramoniam",
+  "linkedin_slug": "shankarsubramoniam",
+  "linkedin_url": "https://www.linkedin.com/in/shankarsubramoniam",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-16",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Shankar",
+  "display_name": "Shankar Subramoniam",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:shankarsubramoniam",
+  "lead_id": "ld_87e09f92d7c3",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 157,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "16th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "full_name": "Igor Krezić",
+  "linkedin_slug": "igor-krezic",
+  "linkedin_url": "https://www.linkedin.com/in/igor-krezic",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-16",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Igor",
+  "display_name": "Igor Krezić",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:igor-krezic",
+  "lead_id": "ld_5f96b4a05af8",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 158,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "16th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "full_name": "mohammad osama",
+  "linkedin_slug": "mohammad-osama-562098170",
+  "linkedin_url": "https://www.linkedin.com/in/mohammad-osama-562098170",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-16",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "mohammad",
+  "display_name": "mohammad osama",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:mohammad-osama-562098170",
+  "lead_id": "ld_cd7eded03e52",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 159,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "16th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "full_name": "Yazeed Al-Farraj",
+  "linkedin_slug": "yazeed-al-farraj-64285563",
+  "linkedin_url": "https://www.linkedin.com/in/yazeed-al-farraj-64285563",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-16",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Yazeed",
+  "display_name": "Yazeed Al-Farraj",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:yazeed-al-farraj-64285563",
+  "lead_id": "ld_beac6cd4925e",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 160,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "16th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "full_name": "Osman Masud",
+  "linkedin_slug": "osmanmasud",
+  "linkedin_url": "https://www.linkedin.com/in/osmanmasud",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-16",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Osman",
+  "display_name": "Osman Masud",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:osmanmasud",
+  "lead_id": "ld_01f58f602a38",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 161,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "16th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "full_name": "Ashwin Ramesh",
+  "linkedin_slug": "ashwinrameshpolisync",
+  "linkedin_url": "https://www.linkedin.com/in/ashwinrameshpolisync",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-16",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Ashwin",
+  "display_name": "Ashwin Ramesh",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:ashwinrameshpolisync",
+  "lead_id": "ld_ed4e150ddc65",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 162,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "16th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "full_name": "Guy Shtaigman",
+  "linkedin_slug": "guy-shtaigman-49a20b67",
+  "linkedin_url": "https://www.linkedin.com/in/guy-shtaigman-49a20b67",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-16",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Guy",
+  "display_name": "Guy Shtaigman",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:guy-shtaigman-49a20b67",
+  "lead_id": "ld_c391afd5da3f",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 163,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "16th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "full_name": "Amir Akbari Rad",
+  "linkedin_slug": "amirakbarirad",
+  "linkedin_url": "https://www.linkedin.com/in/amirakbarirad",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-16",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Amir",
+  "display_name": "Amir Akbari Rad",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:amirakbarirad",
+  "lead_id": "ld_bc6738f88afb",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 164,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "16th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "full_name": "Bahurudeen Ali Ahamed",
+  "linkedin_slug": "hbahurudeen",
+  "linkedin_url": "https://www.linkedin.com/in/hbahurudeen",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-17",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Bahurudeen",
+  "display_name": "Bahurudeen Ali Ahamed",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:hbahurudeen",
+  "lead_id": "ld_77c51b937d3c",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 166,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "17th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "full_name": "Devendra Patel",
+  "linkedin_slug": "devendra-patel-it",
+  "linkedin_url": "https://www.linkedin.com/in/devendra-patel-it",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-17",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Devendra",
+  "display_name": "Devendra Patel",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:devendra-patel-it",
+  "lead_id": "ld_f5805a23cd81",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 167,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "17th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "full_name": "Hannan Nozari",
+  "linkedin_slug": "hannan-nozari",
+  "linkedin_url": "https://www.linkedin.com/in/hannan-nozari",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-17",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Hannan",
+  "display_name": "Hannan Nozari",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:hannan-nozari",
+  "lead_id": "ld_22a6e5aa1f7e",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 168,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "17th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "full_name": "Muhammad Faraz",
+  "linkedin_slug": "muhammad-faraz-3111bb22a",
+  "linkedin_url": "https://www.linkedin.com/in/muhammad-faraz-3111bb22a",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-17",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Muhammad",
+  "display_name": "Muhammad Faraz",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:muhammad-faraz-3111bb22a",
+  "lead_id": "ld_a3b4b5b92917",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 169,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "17th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "full_name": "Mohamad AlGhabra",
+  "linkedin_slug": "mohamad-alghabra",
+  "linkedin_url": "https://www.linkedin.com/in/mohamad-alghabra",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-17",
+    "date_source": "section_banner"
+   }
+  },
+  "company_name": "BizCentric ERP",
+  "first_name_guess": "Mohamad",
+  "display_name": "Mohamad AlGhabra",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:mohamad-alghabra",
+  "lead_id": "ld_194088c8e0b5",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 170,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "17th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "full_name": "Huzaifa Rasheed",
+  "linkedin_slug": "huzaifa-rasheed-tech",
+  "linkedin_url": "https://www.linkedin.com/in/huzaifa-rasheed-tech",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-17",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Huzaifa",
+  "display_name": "Huzaifa Rasheed",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:huzaifa-rasheed-tech",
+  "lead_id": "ld_c8313294dd92",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 171,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "17th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "full_name": "Balaji Gunasekaran",
+  "linkedin_slug": "balajig1",
+  "linkedin_url": "https://www.linkedin.com/in/balajig1",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-17",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Balaji",
+  "display_name": "Balaji Gunasekaran",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:balajig1",
+  "lead_id": "ld_23cf81d6daec",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 172,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "17th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "full_name": "Chandrakaant Singh",
+  "linkedin_slug": "chandrakantr62",
+  "linkedin_url": "https://www.linkedin.com/in/chandrakantr62",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-17",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Chandrakaant",
+  "display_name": "Chandrakaant Singh",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:chandrakantr62",
+  "lead_id": "ld_84a5bdebe545",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 173,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "17th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "full_name": "Sijeena M",
+  "linkedin_slug": "sijeena-m-a1a540202",
+  "linkedin_url": "https://www.linkedin.com/in/sijeena-m-a1a540202",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-17",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Sijeena",
+  "display_name": "Sijeena M",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:sijeena-m-a1a540202",
+  "lead_id": "ld_d17580b82ab6",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 174,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "17th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "full_name": "Hassan Emam",
+  "linkedin_slug": "hassan-emam-b2b53a32a",
+  "linkedin_url": "https://www.linkedin.com/in/hassan-emam-b2b53a32a",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-17",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Hassan",
+  "display_name": "Hassan Emam",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:hassan-emam-b2b53a32a",
+  "lead_id": "ld_947e3b18e3eb",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 175,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "17th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "full_name": "Hassan Khan",
+  "linkedin_slug": "hassan-khan-ai",
+  "linkedin_url": "https://www.linkedin.com/in/hassan-khan-ai",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-17",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Hassan",
+  "display_name": "Hassan Khan",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:hassan-khan-ai",
+  "lead_id": "ld_77b58dd35553",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 176,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "17th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "full_name": "Omran Al-Assad",
+  "linkedin_slug": "omran-alassad",
+  "linkedin_url": "https://www.linkedin.com/in/omran-alassad",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-17",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Omran",
+  "display_name": "Omran Al-Assad",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:omran-alassad",
+  "lead_id": "ld_bb9d3ad78cc1",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 177,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "17th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "full_name": "mohamad alhaskeh",
+  "linkedin_slug": "mohamad-haskeh",
+  "linkedin_url": "https://www.linkedin.com/in/mohamad-haskeh",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-17",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "mohamad",
+  "display_name": "mohamad alhaskeh",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:mohamad-haskeh",
+  "lead_id": "ld_e9dc023c7df9",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 178,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "17th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "full_name": "Tarek Mohamed Ali",
+  "linkedin_slug": "tarekmali",
+  "linkedin_url": "https://www.linkedin.com/in/tarekmali",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-17",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Tarek",
+  "display_name": "Tarek Mohamed Ali",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:tarekmali",
+  "lead_id": "ld_de1bb732d089",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 179,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "17th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "full_name": "Shakz Saha",
+  "linkedin_slug": "shakz-saha-048ba71a0",
+  "linkedin_url": "https://www.linkedin.com/in/shakz-saha-048ba71a0",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-18",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Shakz",
+  "display_name": "Shakz Saha",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:shakz-saha-048ba71a0",
+  "lead_id": "ld_714c8ae494a5",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 181,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "18th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "owner": "Hamza",
+  "linkedin_account": "Hamza",
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "full_name": "Mukesh Bathija",
+  "linkedin_slug": "mukesh-bathija",
+  "linkedin_url": "https://www.linkedin.com/in/mukesh-bathija",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-09-18",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Mukesh",
+  "display_name": "Mukesh Bathija",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:mukesh-bathija",
+  "lead_id": "ld_3ece5c5a97e2",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.hamza_linkedin",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Hamza LinkedIn",
+   "source_row": 182,
+   "source_list": "Shagufta workbook / Hamza LinkedIn",
+   "batch_label": "18th September 2026"
+  },
+  "tags": []
+ }
+]

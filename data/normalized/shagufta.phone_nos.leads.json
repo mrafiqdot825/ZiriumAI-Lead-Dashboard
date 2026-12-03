@@ -1,0 +1,846 @@
+[
+ {
+  "full_name": "Jachin R.",
+  "phones": [
+   {
+    "e164": null,
+    "raw": "07405540350 (Mobile)",
+    "label": "mobile",
+    "region": null,
+    "is_whatsapp": false,
+    "normalization": "unresolved",
+    "national_digits": "07405540350"
+   }
+  ],
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged"
+   },
+   "phone": {
+    "status_raw": "Not followed up yet",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Jachin",
+  "display_name": "Jachin R.",
+  "lead_type": "person",
+  "contact_points": [
+   "phone"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "weak:8dd051583e",
+  "lead_id": "ld_48920c287819",
+  "flags": [
+   "phone_country_unknown"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.phone_nos",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Phone Nos",
+   "source_row": 3,
+   "source_list": "Shagufta workbook / Phone Nos",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Wes Tatters",
+  "phones": [
+   {
+    "e164": null,
+    "raw": "Phone:478040904",
+    "label": null,
+    "region": null,
+    "is_whatsapp": false,
+    "normalization": "unresolved",
+    "national_digits": "478040904"
+   }
+  ],
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged"
+   },
+   "phone": {
+    "status_raw": "Not followed up yet",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Wes",
+  "display_name": "Wes Tatters",
+  "lead_type": "person",
+  "contact_points": [
+   "phone"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "weak:e8c5020be8",
+  "lead_id": "ld_647005d79979",
+  "flags": [
+   "phone_country_unknown"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.phone_nos",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Phone Nos",
+   "source_row": 4,
+   "source_list": "Shagufta workbook / Phone Nos",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Pablo Barbón Rodríguez",
+  "phones": [
+   {
+    "e164": null,
+    "raw": "610238897 (Mobile)",
+    "label": "mobile",
+    "region": null,
+    "is_whatsapp": false,
+    "normalization": "unresolved",
+    "national_digits": "610238897"
+   }
+  ],
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged"
+   },
+   "phone": {
+    "status_raw": "Not followed up yet",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Pablo",
+  "display_name": "Pablo Barbón Rodríguez",
+  "lead_type": "person",
+  "contact_points": [
+   "phone"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "weak:2b725ff7e2",
+  "lead_id": "ld_b12cc2d9451a",
+  "flags": [
+   "phone_country_unknown"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.phone_nos",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Phone Nos",
+   "source_row": 5,
+   "source_list": "Shagufta workbook / Phone Nos",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Muhammad ZK Alizai",
+  "phones": [
+   {
+    "e164": "+971585725009",
+    "raw": "971 58 572 5009 (Mobile)",
+    "label": "mobile",
+    "region": "AE",
+    "is_whatsapp": false,
+    "normalization": "assumed_plus_prefix"
+   }
+  ],
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged"
+   },
+   "phone": {
+    "status_raw": "Not followed up yet",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Muhammad",
+  "phone_e164": "+971585725009",
+  "display_name": "Muhammad ZK Alizai",
+  "lead_type": "person",
+  "contact_points": [
+   "phone"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "ph:+971585725009",
+  "lead_id": "ld_2dbda90e4e68",
+  "flags": [
+   "phone_assumed_plus_prefix"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.phone_nos",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Phone Nos",
+   "source_row": 6,
+   "source_list": "Shagufta workbook / Phone Nos",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Assad Kazkaz",
+  "phones": [
+   {
+    "e164": "+971559967757",
+    "raw": "00971559967757 (Home)",
+    "label": "home",
+    "region": "AE",
+    "is_whatsapp": false,
+    "normalization": "as_given"
+   }
+  ],
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged"
+   },
+   "phone": {
+    "status_raw": "Not followed up yet",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Assad",
+  "phone_e164": "+971559967757",
+  "display_name": "Assad Kazkaz",
+  "lead_type": "person",
+  "contact_points": [
+   "phone"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "ph:+971559967757",
+  "lead_id": "ld_39bddb5be542",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.phone_nos",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Phone Nos",
+   "source_row": 7,
+   "source_list": "Shagufta workbook / Phone Nos",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Shankar Subramoniam",
+  "phones": [
+   {
+    "e164": null,
+    "raw": "050 7802631 (Work)",
+    "label": "work",
+    "region": null,
+    "is_whatsapp": false,
+    "normalization": "unresolved",
+    "national_digits": "0507802631"
+   }
+  ],
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged"
+   },
+   "phone": {
+    "status_raw": "Not followed up yet",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Shankar",
+  "display_name": "Shankar Subramoniam",
+  "lead_type": "person",
+  "contact_points": [
+   "phone"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "weak:9187c61d09",
+  "lead_id": "ld_23bee788def9",
+  "flags": [
+   "phone_country_unknown"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.phone_nos",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Phone Nos",
+   "source_row": 8,
+   "source_list": "Shagufta workbook / Phone Nos",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Abhishek Shah",
+  "phones": [
+   {
+    "e164": null,
+    "raw": "9898095767 (Mobile)",
+    "label": "mobile",
+    "region": null,
+    "is_whatsapp": false,
+    "normalization": "unresolved",
+    "national_digits": "9898095767"
+   }
+  ],
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged"
+   },
+   "phone": {
+    "status_raw": "Not followed up yet",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Abhishek",
+  "display_name": "Abhishek Shah",
+  "lead_type": "person",
+  "contact_points": [
+   "phone"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "weak:b9c3bc5478",
+  "lead_id": "ld_050f9bf1ecf9",
+  "flags": [
+   "phone_country_unknown"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.phone_nos",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Phone Nos",
+   "source_row": 9,
+   "source_list": "Shagufta workbook / Phone Nos",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Sathish Subramanian",
+  "phones": [
+   {
+    "e164": "+61467027275",
+    "raw": "61467027275 (Mobile)",
+    "label": "mobile",
+    "region": "AU",
+    "is_whatsapp": false,
+    "normalization": "assumed_plus_prefix"
+   }
+  ],
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged"
+   },
+   "phone": {
+    "status_raw": "Not followed up yet",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Sathish",
+  "phone_e164": "+61467027275",
+  "display_name": "Sathish Subramanian",
+  "lead_type": "person",
+  "contact_points": [
+   "phone"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "ph:+61467027275",
+  "lead_id": "ld_5dbbc0dfbc5f",
+  "flags": [
+   "phone_assumed_plus_prefix"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.phone_nos",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Phone Nos",
+   "source_row": 10,
+   "source_list": "Shagufta workbook / Phone Nos",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Jeevan Aryal",
+  "phones": [
+   {
+    "e164": "+61424579678",
+    "raw": "61424579678 (Mobile)",
+    "label": "mobile",
+    "region": "AU",
+    "is_whatsapp": false,
+    "normalization": "assumed_plus_prefix"
+   }
+  ],
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged"
+   },
+   "phone": {
+    "status_raw": "Not followed up yet",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Jeevan",
+  "phone_e164": "+61424579678",
+  "display_name": "Jeevan Aryal",
+  "lead_type": "person",
+  "contact_points": [
+   "phone"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "ph:+61424579678",
+  "lead_id": "ld_aecf73390ab2",
+  "flags": [
+   "phone_assumed_plus_prefix"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.phone_nos",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Phone Nos",
+   "source_row": 11,
+   "source_list": "Shagufta workbook / Phone Nos",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Aliasgar Rassiwala",
+  "phones": [
+   {
+    "e164": "+61297480795",
+    "raw": "61 2 9748 0795 (Work)",
+    "label": "work",
+    "region": "AU",
+    "is_whatsapp": false,
+    "normalization": "assumed_plus_prefix"
+   }
+  ],
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged"
+   },
+   "phone": {
+    "status_raw": "Not followed up yet",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Aliasgar",
+  "phone_e164": "+61297480795",
+  "display_name": "Aliasgar Rassiwala",
+  "lead_type": "person",
+  "contact_points": [
+   "phone"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "ph:+61297480795",
+  "lead_id": "ld_e75e64e5c7ba",
+  "flags": [
+   "phone_assumed_plus_prefix"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.phone_nos",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Phone Nos",
+   "source_row": 12,
+   "source_list": "Shagufta workbook / Phone Nos",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Thomas Cao",
+  "phones": [
+   {
+    "e164": "+84935981112",
+    "raw": "840935981112 (Mobile)",
+    "label": "mobile",
+    "region": "VN",
+    "is_whatsapp": false,
+    "normalization": "assumed_plus_prefix"
+   }
+  ],
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged"
+   },
+   "phone": {
+    "status_raw": "Not followed up yet",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Thomas",
+  "phone_e164": "+84935981112",
+  "display_name": "Thomas Cao",
+  "lead_type": "person",
+  "contact_points": [
+   "phone"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "ph:+84935981112",
+  "lead_id": "ld_f313396327bc",
+  "flags": [
+   "phone_assumed_plus_prefix"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.phone_nos",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Phone Nos",
+   "source_row": 13,
+   "source_list": "Shagufta workbook / Phone Nos",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Laz Angelovski",
+  "phones": [
+   {
+    "e164": null,
+    "raw": "61800322454 (Mobile)",
+    "label": "mobile",
+    "region": null,
+    "is_whatsapp": false,
+    "normalization": "unresolved",
+    "national_digits": "61800322454"
+   }
+  ],
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged"
+   },
+   "phone": {
+    "status_raw": "Not followed up yet",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Laz",
+  "display_name": "Laz Angelovski",
+  "lead_type": "person",
+  "contact_points": [
+   "phone"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "weak:110344429c",
+  "lead_id": "ld_71b6ad84b7c0",
+  "flags": [
+   "phone_country_unknown"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.phone_nos",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Phone Nos",
+   "source_row": 14,
+   "source_list": "Shagufta workbook / Phone Nos",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Flurin Isler",
+  "phones": [
+   {
+    "e164": "+41565667060",
+    "raw": "41 56 566 70 60 (Work)",
+    "label": "work",
+    "region": "CH",
+    "is_whatsapp": false,
+    "normalization": "assumed_plus_prefix"
+   }
+  ],
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged"
+   },
+   "phone": {
+    "status_raw": "Not followed up yet",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Flurin",
+  "phone_e164": "+41565667060",
+  "display_name": "Flurin Isler",
+  "lead_type": "person",
+  "contact_points": [
+   "phone"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "ph:+41565667060",
+  "lead_id": "ld_eb26964c9565",
+  "flags": [
+   "phone_assumed_plus_prefix"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.phone_nos",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Phone Nos",
+   "source_row": 15,
+   "source_list": "Shagufta workbook / Phone Nos",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Frank Josué Vigil Vega",
+  "phones": [
+   {
+    "e164": "+34614020961",
+    "raw": "34614020961 (Home)",
+    "label": "home",
+    "region": "ES",
+    "is_whatsapp": false,
+    "normalization": "assumed_plus_prefix"
+   }
+  ],
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged"
+   },
+   "phone": {
+    "status_raw": "Not followed up yet",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Frank",
+  "phone_e164": "+34614020961",
+  "display_name": "Frank Josué Vigil Vega",
+  "lead_type": "person",
+  "contact_points": [
+   "phone"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "ph:+34614020961",
+  "lead_id": "ld_0e3f3cfd6704",
+  "flags": [
+   "phone_assumed_plus_prefix"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.phone_nos",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Phone Nos",
+   "source_row": 16,
+   "source_list": "Shagufta workbook / Phone Nos",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Hasnain Haider",
+  "phones": [
+   {
+    "e164": null,
+    "raw": "6151668936 (Work)",
+    "label": "work",
+    "region": null,
+    "is_whatsapp": false,
+    "normalization": "unresolved",
+    "national_digits": "6151668936"
+   }
+  ],
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged"
+   },
+   "phone": {
+    "status_raw": "Not followed up yet",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Hasnain",
+  "display_name": "Hasnain Haider",
+  "lead_type": "person",
+  "contact_points": [
+   "phone"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "weak:d9975a4560",
+  "lead_id": "ld_8ef195e7a364",
+  "flags": [
+   "phone_country_unknown"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.phone_nos",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Phone Nos",
+   "source_row": 17,
+   "source_list": "Shagufta workbook / Phone Nos",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Dainu Devis",
+  "phones": [
+   {
+    "e164": "+61468487373",
+    "raw": "61468487373 (Work)",
+    "label": "work",
+    "region": "AU",
+    "is_whatsapp": false,
+    "normalization": "assumed_plus_prefix"
+   }
+  ],
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged"
+   },
+   "phone": {
+    "status_raw": "Not followed up yet",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Dainu",
+  "phone_e164": "+61468487373",
+  "display_name": "Dainu Devis",
+  "lead_type": "person",
+  "contact_points": [
+   "phone"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "ph:+61468487373",
+  "lead_id": "ld_1da89708a0b4",
+  "flags": [
+   "phone_assumed_plus_prefix"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.phone_nos",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Phone Nos",
+   "source_row": 18,
+   "source_list": "Shagufta workbook / Phone Nos",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Mirza Hassan",
+  "phones": [
+   {
+    "e164": "+61410846786",
+    "raw": "61410846786 (Mobile)",
+    "label": "mobile",
+    "region": "AU",
+    "is_whatsapp": false,
+    "normalization": "assumed_plus_prefix"
+   }
+  ],
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged"
+   },
+   "phone": {
+    "status_raw": "Not followed up yet",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Mirza",
+  "phone_e164": "+61410846786",
+  "display_name": "Mirza Hassan",
+  "lead_type": "person",
+  "contact_points": [
+   "phone"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "ph:+61410846786",
+  "lead_id": "ld_b8960846a94c",
+  "flags": [
+   "phone_assumed_plus_prefix"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.phone_nos",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Phone Nos",
+   "source_row": 19,
+   "source_list": "Shagufta workbook / Phone Nos",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Imran Mirza",
+  "phones": [
+   {
+    "e164": "+61418241710",
+    "raw": "61418241710 (Mobile)",
+    "label": "mobile",
+    "region": "AU",
+    "is_whatsapp": false,
+    "normalization": "assumed_plus_prefix"
+   }
+  ],
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged"
+   },
+   "phone": {
+    "status_raw": "Not followed up yet",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Imran",
+  "phone_e164": "+61418241710",
+  "display_name": "Imran Mirza",
+  "lead_type": "person",
+  "contact_points": [
+   "phone"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "ph:+61418241710",
+  "lead_id": "ld_e97448b6e2a3",
+  "flags": [
+   "phone_assumed_plus_prefix"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.phone_nos",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Phone Nos",
+   "source_row": 20,
+   "source_list": "Shagufta workbook / Phone Nos",
+   "batch_label": null
+  },
+  "tags": []
+ }
+]

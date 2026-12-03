@@ -1,0 +1,90 @@
+{
+ "source_file": "LinkedIn_Meetings_TrackRecord_.xlsx",
+ "sheet": "Haseeb LinkedIn ",
+ "md5": "fcf46f1c64a2d14e5b62419dfb299514",
+ "row_count_nonblank": 11,
+ "max_row": 11,
+ "note": "cells keyed by Excel column letter; blank cells omitted; 'row' is the Excel row number",
+ "formulas": {},
+ "hyperlink_targets": {},
+ "rows": [
+  {
+   "row": 1,
+   "cells": {
+    "A": "#",
+    "B": "Lead's Name",
+    "C": "Status",
+    "D": "Comments"
+   }
+  },
+  {
+   "row": 2,
+   "cells": {
+    "A": 1.0,
+    "B": "Michel Kim gpu",
+    "C": "Meeting Done",
+    "D": "Proposal sent discussion goin on "
+   }
+  },
+  {
+   "row": 3,
+   "cells": {
+    "A": 2.0,
+    "B": "Marline Holistiq",
+    "C": "Meeting Done",
+    "D": "proposal for referal platform shared she will respond till friday "
+   }
+  },
+  {
+   "row": 4,
+   "cells": {
+    "A": 3.0,
+    "B": "Adumu onionting",
+    "C": "Meeting Pending",
+    "D": "proposal before meeting shared "
+   }
+  },
+  {
+   "row": 5,
+   "cells": {
+    "A": 4.0
+   }
+  },
+  {
+   "row": 6,
+   "cells": {
+    "A": 5.0
+   }
+  },
+  {
+   "row": 7,
+   "cells": {
+    "A": 6.0
+   }
+  },
+  {
+   "row": 8,
+   "cells": {
+    "A": 7.0
+   }
+  },
+  {
+   "row": 9,
+   "cells": {
+    "A": 8.0
+   }
+  },
+  {
+   "row": 10,
+   "cells": {
+    "A": 9.0
+   }
+  },
+  {
+   "row": 11,
+   "cells": {
+    "A": 10.0
+   }
+  }
+ ]
+}

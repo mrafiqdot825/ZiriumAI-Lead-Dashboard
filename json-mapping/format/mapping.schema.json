@@ -1,0 +1,172 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://zirium.local/schema/mapping.schema.json",
+  "title": "Source mapping file",
+  "description": "One file per (workbook sheet | CSV layout). Declares how every source column becomes a lead field, so nothing is silently dropped.",
+  "type": "object",
+  "required": [
+    "mapping_id",
+    "version",
+    "kind",
+    "match",
+    "layout",
+    "columns",
+    "ignore_columns"
+  ],
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "mapping_id": {
+      "type": "string",
+      "pattern": "^[a-z0-9_]+\\.[a-z0-9_]+$"
+    },
+    "version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "kind": {
+      "enum": [
+        "leads",
+        "activity_report",
+        "settings_kv"
+      ]
+    },
+    "description": {
+      "type": "string"
+    },
+    "match": {
+      "type": "object",
+      "required": [
+        "sheet_name",
+        "header_fingerprint"
+      ],
+      "properties": {
+        "file_name_regex": {
+          "type": "string"
+        },
+        "sheet_name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "header_fingerprint": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "min_fingerprint_ratio": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
+      }
+    },
+    "layout": {
+      "type": "object",
+      "required": [
+        "headerless"
+      ],
+      "properties": {
+        "headerless": {
+          "type": "boolean"
+        },
+        "header_row": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "first_data_row": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "section_markers": {
+          "type": "object"
+        }
+      }
+    },
+    "header_renames": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "defaults": {
+      "type": "object"
+    },
+    "columns": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "source",
+          "to"
+        ],
+        "properties": {
+          "source": {
+            "type": "string"
+          },
+          "to": {
+            "type": "string"
+          },
+          "transforms": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z_0-9]+(:[a-z_0-9]+)?$"
+            }
+          },
+          "use_hyperlink": {
+            "type": "boolean"
+          },
+          "value_rules": {
+            "type": "array"
+          },
+          "note": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "ignore_columns": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "source",
+          "reason"
+        ]
+      }
+    },
+    "row_rules": {
+      "type": "array"
+    },
+    "assumptions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "text",
+          "needs_confirmation"
+        ]
+      }
+    },
+    "known_issues": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "expected": {
+      "type": "object"
+    }
+  }
+}

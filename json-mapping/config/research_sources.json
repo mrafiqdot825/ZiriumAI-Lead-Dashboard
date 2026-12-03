@@ -1,0 +1,221 @@
+{
+  "_about": "Pages actually read during research (Nov 2026). 'finding' is a paraphrase of what the page said, not a quote.",
+  "sources": [
+    {
+      "id": "R01",
+      "title": "HubSpot - understand the import tool",
+      "url": "https://knowledge.hubspot.com/import-and-export/understand-the-import-tool",
+      "finding": "Map file columns to properties; preview of first 3 rows; unique identifiers (email, domain, Record ID) prevent duplicates."
+    },
+    {
+      "id": "R02",
+      "title": "HubSpot - imports API",
+      "url": "https://developers.hubspot.com/docs/api/crm/imports",
+      "finding": "columnMappings array; default operation UPSERT; dateFormat options MONTH_DAY_YEAR / DAY_MONTH_YEAR / YEAR_MONTH_DAY."
+    },
+    {
+      "id": "R03",
+      "title": "HubSpot - lifecycle stages and lead status",
+      "url": "https://knowledge.hubspot.com/records/use-lifecycle-stages",
+      "finding": "Default Lead Status: New, Open, In Progress, Open Deal, Unqualified, Attempted to Contact, Connected, Bad Timing."
+    },
+    {
+      "id": "R04",
+      "title": "Salesforce Trailhead - Data Import Wizard",
+      "url": "https://trailhead.salesforce.com/content/learn/projects/import-and-export-with-data-management-tools/use-the-data-import-wizard",
+      "finding": "Match Lead by Email; assign lead source; map columns such as Owner -> Lead Owner, Address Line 1 -> Street."
+    },
+    {
+      "id": "R05",
+      "title": "Salesforce Trailhead - import data module",
+      "url": "https://trailhead.salesforce.com/content/learn/modules/lex_implementation_data_management/lex_implementation_data_import",
+      "finding": "Wizard auto-maps what it can; unmapped fields are not imported; review the mapped/unmapped list."
+    },
+    {
+      "id": "R06",
+      "title": "Salesforce Trailhead - configure, map and submit import",
+      "url": "https://trailhead.salesforce.com/content/learn/modules/data-import/configure-map-and-submit-your-import",
+      "finding": "Mapping suggestions carry High / Medium / Low confidence; a mapping can be saved and reused."
+    },
+    {
+      "id": "R07",
+      "title": "Salesforce Lead Status object",
+      "url": "https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_leadstatus.htm",
+      "finding": "Lead status is a picklist (e.g. Open, Qualified, Converted) with IsConverted / IsDefault / SortOrder."
+    },
+    {
+      "id": "R08",
+      "title": "Pipedrive - import from spreadsheet",
+      "url": "https://support.pipedrive.com/en/article/importing-data-into-pipedrive-with-spreadsheets",
+      "finding": "One tab per import; header row required; preview step; import history shows added/updated/merged/skipped; imports can be reverted."
+    },
+    {
+      "id": "R09",
+      "title": "Pipedrive - import fields",
+      "url": "https://support.pipedrive.com/en/article/import-fields",
+      "finding": "Default / system / custom fields; create a custom field first when data has no matching field."
+    },
+    {
+      "id": "R10",
+      "title": "Zoho CRM - import data into a module",
+      "url": "https://help.zoho.com/portal/en/kb/crm/data-administration/import-data/articles/import-data-into-a-crm-module",
+      "finding": "CSV/XLS/XLSX/VCF; remove unwanted columns; Apply Auto Mapping; first rows shown as sample while mapping."
+    },
+    {
+      "id": "R11",
+      "title": "Zoho CRM - import FAQ",
+      "url": "https://help.zoho.com/portal/en/kb/crm-v2/faqs/data-administration/import/articles/crm-v2-exist-faqs-import",
+      "finding": "Import fails when a dropdown value is missing in CRM or date format is not mapped; Last Name is required for Leads/Contacts."
+    },
+    {
+      "id": "R12",
+      "title": "Apollo - import a CSV of contacts",
+      "url": "https://knowledge.apollo.io/hc/en-us/articles/4409161532045-Upload-a-CSV-of-Contacts-to-Apollo",
+      "finding": "Map CSV headers to Apollo fields; multi-value cells separated by semicolon; keep files under 10,000 rows."
+    },
+    {
+      "id": "R13",
+      "title": "Apollo - CSV enrichment",
+      "url": "https://knowledge.apollo.io/hc/en-us/articles/4409226361229-Use-CSV-Enrichment",
+      "finding": "Minimum column groups: First Name + Last Name + Company URL/Name; accounts: Account Website / Account LinkedIn URL / Account Domain."
+    },
+    {
+      "id": "R14",
+      "title": "lemlist - import leads from CSV",
+      "url": "https://help.lemlist.com/en/articles/4515109-how-to-import-leads-from-a-csv-file",
+      "finding": "Default variables: email, firstName, lastName, companyName, companyDomain, linkedinUrl, phone, picture, icebreaker; row 1 must be headers."
+    },
+    {
+      "id": "R15",
+      "title": "lemlist - choose the right CSV import type",
+      "url": "https://help.lemlist.com/en/articles/7219824-choose-the-right-csv-import-type",
+      "finding": "Each CSV column is assigned a default type or a custom variable."
+    },
+    {
+      "id": "R16",
+      "title": "Instantly - upload leads with a CSV",
+      "url": "https://help.instantly.ai/en/articles/9214308-upload-leads-with-a-csv-file",
+      "finding": "No duplicate column names, max 20 characters per column name, UTF-8 encoding."
+    },
+    {
+      "id": "R17",
+      "title": "Instantly - how to upload leads with a CSV",
+      "url": "https://help.instantly.ai/en/articles/6254215-how-to-upload-leads-with-a-csv-file",
+      "finding": "Email column required; header names should start with capital letters; optional duplicate check across all lists."
+    },
+    {
+      "id": "R18",
+      "title": "Close - importing leads from file",
+      "url": "https://help.close.com/docs/importing-leads-from-file",
+      "finding": "Header row used to guess field assignment; semicolon separates multiple emails/phones; dates like 2024-02-05; import can be reverted."
+    },
+    {
+      "id": "R19",
+      "title": "Salesflow - CSV import template",
+      "url": "https://salesflow.io/blog/seamless-data-migration-csv-contact-integration-salesflow",
+      "finding": "Template headers: First Name, Last Name, LinkedIn URL, Company, Job Title, Email, Phone; standard profile URLs only (no Sales Navigator URLs)."
+    },
+    {
+      "id": "R20",
+      "title": "PhantomBuster - Sales Navigator export columns",
+      "url": "https://phantombuster.com/blog/?p=8444",
+      "finding": "Default export columns: Full Name, First Name, Last Name, Job Title, Company Name, Location, LinkedIn Profile URL, Source; dedupe by profile URL."
+    },
+    {
+      "id": "R21",
+      "title": "PhantomBuster - LinkedIn Profile Scraper",
+      "url": "https://support.phantombuster.com/hc/en-us/articles/26971030050834-How-to-Use-the-LinkedIn-Profile-Scraper",
+      "finding": "Profile output includes identity, job/company, education, location and optional professional email."
+    },
+    {
+      "id": "R22",
+      "title": "Outscraper - Google Maps data dictionary",
+      "url": "https://outscraper.com/google-maps-scraper-v2/",
+      "finding": "Google Maps export column dictionary (name, subtypes, rating, reviews, ...)."
+    },
+    {
+      "id": "R23",
+      "title": "Reply.io - contact deduplication",
+      "url": "https://how.reply.io/behavior/contact-deduplication.md",
+      "finding": "LinkedIn URLs normalized to https://www.linkedin.com/in/username; trailing slash, query string, http/https and www ignored when matching."
+    },
+    {
+      "id": "R24",
+      "title": "Recruitly - deduping records at scale",
+      "url": "https://recruitly.io/resources/how-we-dedupe-candidate-records-at-scale",
+      "finding": "Auto-merge only when at least one strong signal agrees and no strong signal disagrees (LinkedIn vanity, phone, verified email)."
+    },
+    {
+      "id": "R25",
+      "title": "Stacksync - duplicate records best practices",
+      "url": "https://www.stacksync.com/blog/eliminating-duplicate-records-when-you-sync-crm-systems-best-practices-for-clean-data.md",
+      "finding": "Matching hierarchy: external ID, then lowercased email, then phone (E.164) + last name + zip."
+    },
+    {
+      "id": "R26",
+      "title": "E.164 phone format",
+      "url": "https://sent.dm/resources/e164-phone-format",
+      "finding": "Max 15 digits, leading +, structural regex ^\\+[1-9]\\d{1,14}$; libphonenumber for country-aware validation (secondary source)."
+    },
+    {
+      "id": "R27",
+      "title": "ISO 3166 country codes",
+      "url": "https://help.iso.org/en/articles/376285-iso-3166-international-standard-for-country-codes-and-subdivisions",
+      "finding": "ISO 3166-1 alpha-2 two-letter codes (249 current). EU institutions use EL for Greece and UK for the United Kingdom, ISO uses GR and GB."
+    },
+    {
+      "id": "R28",
+      "title": "Import wizard UX - four explicit steps",
+      "url": "https://dev.to/manukminasyan/how-i-rebuilt-csv-imports-to-handle-10000-messy-rows-without-breaking-26ng",
+      "finding": "Upload -> Map columns -> Review values -> Preview and import; warn when no matchable field (ID/email/domain) is mapped."
+    },
+    {
+      "id": "R29",
+      "title": "CSVBox - AI column mapping layers",
+      "url": "https://csvbox.io/resources/ai-column-mapping",
+      "finding": "Matching cascade: exact -> normalized -> fuzzy string distance -> semantic."
+    },
+    {
+      "id": "R30",
+      "title": "Dromo - data mapping best practices",
+      "url": "https://dromo.io/blog/data-mapping-best-practices-csv-imports",
+      "finding": "Use fuzzy matching and synonyms rather than exact header comparison; map enum values too."
+    },
+    {
+      "id": "R31",
+      "title": "DataPorter - auto-map heuristics",
+      "url": "https://seryllns.github.io/data_porter/MAPPING",
+      "finding": "Order: user mapping, code mapping, auto-map (exact name, then synonym table); synonym examples such as 'E-mail Address' -> email."
+    },
+    {
+      "id": "R32",
+      "title": "Lead Hero - upload leads by CSV",
+      "url": "https://intercom.help/lead-hero/en/articles/16197417-upload-leads-by-csv",
+      "finding": "Header matching ignores spaces, capitals and punctuation; 'Ignore column' discards data; phone column decides if a lead can be called."
+    },
+    {
+      "id": "R33",
+      "title": "Microsoft Dynamics 365 - import data",
+      "url": "https://learn.microsoft.com/en-us/dynamics365/marketing/import-data",
+      "finding": "Unmapped columns are not imported (or choose Ignore); picklist source values can be mapped to target values."
+    },
+    {
+      "id": "R34",
+      "title": "JSON Schema 2020-12 - object",
+      "url": "https://json-schema.org/understanding-json-schema/reference/object",
+      "finding": "properties / required / additionalProperties / unevaluatedProperties semantics."
+    },
+    {
+      "id": "R35",
+      "title": "mfyz - designing scalable CSV importers",
+      "url": "https://mfyz.com/designing-scalable-csv-importers-what-a-good-importer-should-do/",
+      "finding": "Preview as a real workspace with row statuses; reuse mapping when people add more files."
+    },
+    {
+      "id": "R36",
+      "title": "SaaS import and mapping UX patterns",
+      "url": "https://www.saasui.design/blog/saas-data-import-mapping-ux-patterns",
+      "finding": "Anti-patterns: no auto-matching, unmatched columns vanishing silently, a mapping step that forgets everything."
+    }
+  ]
+}

@@ -1,0 +1,815 @@
+{
+ "source_file": "Shaguftaaaaaaaaa_2.xlsx",
+ "sheet": "New Emails",
+ "md5": "a4fb61226a79a1b898bd2b8e439ba4f0",
+ "row_count_nonblank": 70,
+ "max_row": 70,
+ "note": "cells keyed by Excel column letter; blank cells omitted; 'row' is the Excel row number",
+ "formulas": {},
+ "hyperlink_targets": {
+  "B3": "https://www.linkedin.com/in/jeffreyheenan-jalil/",
+  "C3": "https://www.linkedin.com/in/jeffreyheenan-jalil/",
+  "D3": "mailto:jeff.heenan-jalil@hotmail.com",
+  "B4": "https://www.linkedin.com/",
+  "C4": "https://www.linkedin.com/in/aimal-marjan/",
+  "D4": "mailto:aimalafg@hotmail.com",
+  "B5": "https://www.linkedin.com/in/ACoAAC9iR84BaaLP3W1_LKKYiYOWKx_JNi2jgQw",
+  "C5": "https://www.linkedin.com/in/rahul-sharma-1522981a2/",
+  "D5": "mailto:rahul.sharma@co-xistent.com",
+  "B6": "https://www.linkedin.com/in/alontalmor/",
+  "C6": "https://www.linkedin.com/in/alontalmor/",
+  "D6": "mailto:salont@gmail.com",
+  "B7": "https://www.linkedin.com/in/thecodevceo/",
+  "C7": "https://www.linkedin.com/in/thecodevceo/",
+  "D7": "mailto:rizwan@thecodev.co.uk",
+  "B8": "https://www.linkedin.com/in/sheida-samiei/",
+  "C8": "https://www.linkedin.com/in/sheida-samiei/",
+  "D8": "mailto:sheidasamiei@yahoo.com",
+  "C10": "https://www.linkedin.com/in/jeffmacmillan1/",
+  "D10": "mailto:jmacmillan48@gmail.com",
+  "B11": "https://www.linkedin.com/in/marcdbaumgartner/",
+  "C11": "https://www.linkedin.com/in/marcdbaumgartner/",
+  "D11": "mailto:marc@pangeagroup.com",
+  "B12": "https://www.linkedin.com/in/nongyu/",
+  "C12": "https://www.linkedin.com/in/nongyu/",
+  "D12": "mailto:yu.nong@kraftgeneai.com",
+  "B13": "https://www.linkedin.com/in/ACoAAB0JzDABbOYGZxtNA226ATmfvidWDPS7PfM",
+  "C13": "https://www.linkedin.com/in/letisha-swamy-7a81a5117/",
+  "D13": "mailto:letishaswamy@hotmail.com",
+  "B14": "https://www.linkedin.com/in/rosanna-quigley/",
+  "C14": "https://www.linkedin.com/in/rosanna-quigley/",
+  "D14": "mailto:rquigley93@gmail.com",
+  "B16": "https://www.linkedin.com/in/kirsty-zollinger-9aa1941a/",
+  "C16": "https://www.linkedin.com/in/kirsty-zollinger-9aa1941a/",
+  "D16": "mailto:kirsty.zollinger@ajbell.co.uk",
+  "B17": "https://www.linkedin.com/in/ACoAAAe-ICwBalR4PxpmYDpYveI0Vq4HsWrBL2I",
+  "C17": "https://www.linkedin.com/in/emma-murray-jones-b5060537/",
+  "D17": "mailto:mjemma@hotmail.co.uk",
+  "C18": "https://www.linkedin.com/in/traze-jordan/",
+  "D18": "mailto:chatter@hummingbirdevents.co.uk",
+  "C19": "https://www.linkedin.com/in/areej-alhashim-0b57a415a/",
+  "D19": "mailto:alhashimareej@gmail.com",
+  "C21": "https://www.linkedin.com/in/muhamadfaizan/",
+  "D21": "mailto:m.faizan.rahila@gmail.com",
+  "B22": "https://www.linkedin.com/in/jessicachiha/",
+  "C22": "https://www.linkedin.com/in/jessicachiha/",
+  "D22": "mailto:jessica@thelittlehomie.com",
+  "C23": "https://www.linkedin.com/in/mohammad-dabeek-5b8266a7/",
+  "D23": "mailto:moh12021@outlook.com",
+  "B25": "https://www.linkedin.com/in/ezeddin/",
+  "C25": "https://www.linkedin.com/in/ezeddin/",
+  "D25": "mailto:e@ezeddin.com",
+  "B26": "https://www.linkedin.com/in/carly-bonnick-469a8b135/",
+  "C26": "https://www.linkedin.com/in/carly-bonnick-469a8b135/",
+  "D26": "mailto:carlylive1888@gmail.com",
+  "C27": "https://www.linkedin.com/in/zack-zakariah-377891142/",
+  "D27": "mailto:zack_zakariah@hotmail.sg",
+  "B29": "https://www.linkedin.com/in/nurudeenabdulazeez/",
+  "C29": "https://www.linkedin.com/in/nurudeenabdulazeez/",
+  "D29": "mailto:thetechdeen@gmail.com",
+  "B30": "https://www.linkedin.com/in/ronen-solomon-42107b9/",
+  "C30": "https://www.linkedin.com/in/ronen-solomon-42107b9/",
+  "D30": "mailto:ronens@altshare.com",
+  "C32": "https://www.linkedin.com/in/becky-bendayan-65638b156/",
+  "D32": "mailto:beckybendayan@yahoo.com",
+  "B33": "https://www.linkedin.com/in/tianshu-zhai-02aa51b6/",
+  "C33": "https://www.linkedin.com/in/tianshu-zhai-02aa51b6/",
+  "D33": "mailto:zhaitianshu19950620@hotmail.com",
+  "B34": "https://www.linkedin.com/in/masoud-jamali-a36a9056/",
+  "C34": "https://www.linkedin.com/in/masoud-jamali-a36a9056/",
+  "D34": "mailto:momasoud@yahoo.com",
+  "C35": "https://www.linkedin.com/in/sheheryar-iqbal-17902b113/",
+  "D35": "mailto:sheheryar15@gmail.com",
+  "B36": "https://www.linkedin.com/in/yaseen-deen-52249219b/",
+  "C36": "https://www.linkedin.com/in/yaseen-deen-52249219b/",
+  "D36": "mailto:yaseendeen0@gmail.com",
+  "B38": "https://www.linkedin.com/in/vladimir-shcherbukhin/",
+  "C38": "https://www.linkedin.com/in/vladimir-shcherbukhin/",
+  "D38": "mailto:vlad@ceotech.ca",
+  "B39": "https://www.linkedin.com/in/arinsime/",
+  "C39": "https://www.linkedin.com/in/arinsime/",
+  "D39": "mailto:arin@webrtc.ventures",
+  "C40": "https://www.linkedin.com/in/harisbetterai/",
+  "D40": "mailto:harishassan6@gmail.com",
+  "B41": "https://www.linkedin.com/in/april-booij/",
+  "C41": "https://www.linkedin.com/in/april-booij/",
+  "D41": "mailto:april.booij@gmail.com",
+  "B42": "https://www.linkedin.com/in/tim-hancock-bb42354a/",
+  "C42": "https://www.linkedin.com/in/tim-hancock-bb42354a/",
+  "D42": "mailto:tim.h@asnevents.net.au",
+  "B43": "https://www.linkedin.com/in/robert-agarand-a6150143b/",
+  "C43": "https://www.linkedin.com/in/robert-agarand-a6150143b/",
+  "D43": "mailto:robertagarand@castplan.ai",
+  "B44": "https://www.linkedin.com/in/oytunkaplan/",
+  "C44": "https://www.linkedin.com/in/oytunkaplan/",
+  "D44": "mailto:oytunkaplan@hotmail.com",
+  "C45": "https://www.linkedin.com/in/tokyo-design-studio-213587226/",
+  "D45": "mailto:tokyodesignstudio.x@gmail.com",
+  "C46": "https://www.linkedin.com/in/karim-vissangy-17aa893a/",
+  "D46": "mailto:karim.vissangy@gmail.com",
+  "B47": "https://www.linkedin.com/in/eric-decanini/",
+  "C47": "https://www.linkedin.com/in/eric-decanini/",
+  "D47": "mailto:eddecanini@gmail.com",
+  "C49": "https://www.linkedin.com/in/robin-biskupic/",
+  "D49": "mailto:robin.biskupic@gmail.com",
+  "C50": "https://www.linkedin.com/in/tariq-tayliakh/",
+  "D50": "mailto:tarekadv7@gmail.com",
+  "B51": "https://www.linkedin.com/in/ryanzarb/",
+  "C51": "https://www.linkedin.com/in/ryanzarb/",
+  "D51": "mailto:rzarb@zarbtech.com.au",
+  "B52": "https://www.linkedin.com/in/matthew-cowley-5730b859/",
+  "C52": "https://www.linkedin.com/in/matthew-cowley-5730b859/",
+  "D52": "mailto:matthewcowley1@gmail.com",
+  "B53": "https://www.linkedin.com/in/nigel-fellowes-freeman-86910939/",
+  "C53": "https://www.linkedin.com/in/nigel-fellowes-freeman-86910939/",
+  "D53": "mailto:nigel@kanopicover.com",
+  "B54": "https://www.linkedin.com/in/martinsmora/",
+  "C54": "https://www.linkedin.com/in/martinsmora/",
+  "D54": "mailto:martinsmora@hotmail.com",
+  "C55": "https://www.linkedin.com/in/arshitadewan/",
+  "D55": "mailto:arshitad709@gmail.com",
+  "C57": "https://www.linkedin.com/in/matthew-congreve-18b332123/",
+  "D57": "mailto:mattwcon@gmail.com",
+  "B58": "https://www.linkedin.com/in/barriehadfield/",
+  "C58": "https://www.linkedin.com/in/barriehadfield/",
+  "D58": "mailto:barrie@mindset.ai",
+  "B59": "https://www.linkedin.com/in/riadanas/",
+  "C59": "https://www.linkedin.com/in/riadanas/overlay/contact-info/",
+  "D59": "mailto:r.riadanas@gmail.com",
+  "B60": "https://www.linkedin.com/in/hassanabid1/",
+  "C60": "https://www.linkedin.com/in/hassanabid1/",
+  "D60": "mailto:hassan.abid0@gmail.com",
+  "B61": "https://www.linkedin.com/in/raza-ali-285847191/",
+  "C61": "https://www.linkedin.com/in/raza-ali-285847191/",
+  "D61": "mailto:razaaa1994@gmail.com",
+  "B62": "https://www.linkedin.com/in/amram-bengio/",
+  "C62": "https://www.linkedin.com/in/amram-bengio/",
+  "D62": "mailto:eabengio@wootznano.com",
+  "B63": "https://www.linkedin.com/in/william-miller-motormouth/",
+  "C63": "https://www.linkedin.com/in/william-miller-motormouth/",
+  "D63": "mailto:bill@millermailbox.com",
+  "B64": "https://www.linkedin.com/in/thedenver/",
+  "C64": "https://www.linkedin.com/in/thedenver/",
+  "D64": "mailto:denvernaidoo@gmail.com"
+ },
+ "rows": [
+  {
+   "row": 1,
+   "cells": {
+    "A": "#",
+    "B": "Lead's Name",
+    "C": "LinkedIn Profile Link",
+    "D": "Email",
+    "E": "Phone No",
+    "F": "LinkedIn Message Status",
+    "G": "Email Status"
+   }
+  },
+  {
+   "row": 2,
+   "cells": {
+    "A": "                                                                                                                         17th October 2026"
+   }
+  },
+  {
+   "row": 3,
+   "cells": {
+    "A": 1.0,
+    "B": "Jeff Heenan-Jalil",
+    "C": "linkedin.com/in/jeffreyheenan-jalil",
+    "D": "jeff.heenan-jalil@hotmail.com",
+    "E": "03334042515 (Work)",
+    "F": "Message Not Seen"
+   }
+  },
+  {
+   "row": 4,
+   "cells": {
+    "A": 2.0,
+    "B": "Aimal Marjan",
+    "C": "linkedin.com/in/aimal-marjan",
+    "D": "aimalafg@hotmail.com",
+    "E": "447485503720 (Home)",
+    "F": "Message left on Seen "
+   }
+  },
+  {
+   "row": 5,
+   "cells": {
+    "A": 3.0,
+    "B": "Rahul Sharma",
+    "C": "linkedin.com/in/rahul-sharma-1522981a2",
+    "D": "rahul.sharma@co-xistent.com",
+    "F": "Message left on Seen "
+   }
+  },
+  {
+   "row": 6,
+   "cells": {
+    "A": 4.0,
+    "B": "Alon Talmor",
+    "C": "linkedin.com/in/alontalmor",
+    "D": "salont@gmail.com",
+    "F": "Message Not Seen"
+   }
+  },
+  {
+   "row": 7,
+   "cells": {
+    "A": 5.0,
+    "B": "Rizwan Ahmed",
+    "C": "linkedin.com/in/thecodevceo",
+    "D": "rizwan@thecodev.co.uk",
+    "F": "Message Not Seen"
+   }
+  },
+  {
+   "row": 8,
+   "cells": {
+    "A": 6.0,
+    "B": "Sheida Samiei",
+    "C": "linkedin.com/in/sheida-samiei",
+    "D": "sheidasamiei@yahoo.com",
+    "F": "Message Not Seen"
+   }
+  },
+  {
+   "row": 9,
+   "cells": {
+    "A": "                                                                                                                        19th October 2026 "
+   }
+  },
+  {
+   "row": 10,
+   "cells": {
+    "A": 7.0,
+    "B": "Jeff MacMillan",
+    "C": "linkedin.com/in/jeffmacmillan1",
+    "D": "jmacmillan48@gmail.com",
+    "F": "Message Not Seen"
+   }
+  },
+  {
+   "row": 11,
+   "cells": {
+    "A": 8.0,
+    "B": "Marc Baumgartner",
+    "C": "linkedin.com/in/marcdbaumgartner",
+    "D": "marc@pangeagroup.com",
+    "F": "Message left on Seen "
+   }
+  },
+  {
+   "row": 12,
+   "cells": {
+    "A": 9.0,
+    "B": "Yu (John) Nong",
+    "C": "linkedin.com/in/nongyu",
+    "D": "yu.nong@kraftgeneai.com",
+    "F": "Message Not Seen"
+   }
+  },
+  {
+   "row": 13,
+   "cells": {
+    "A": 10.0,
+    "B": "Letisha Swamy",
+    "C": "linkedin.com/in/letisha-swamy-7a81a5117",
+    "D": "letishaswamy@hotmail.com",
+    "F": "Message left on Seen "
+   }
+  },
+  {
+   "row": 14,
+   "cells": {
+    "A": 11.0,
+    "B": "Rosanna Daly",
+    "C": "https://www.linkedin.com/in/rosanna-quigley/",
+    "D": "rquigley93@gmail.com",
+    "F": "Message Not Seen"
+   }
+  },
+  {
+   "row": 15,
+   "cells": {
+    "A": "                                                                                                                        20th October 2026"
+   }
+  },
+  {
+   "row": 16,
+   "cells": {
+    "A": 12.0,
+    "B": "Kirsty Zollinger",
+    "C": "linkedin.com/in/kirsty-zollinger-9aa1941a",
+    "D": "kirsty.zollinger@ajbell.co.uk",
+    "E": "01618762818 (Work)",
+    "F": "Message Not Seen"
+   }
+  },
+  {
+   "row": 17,
+   "cells": {
+    "A": 13.0,
+    "B": "Emma Murray-Jones",
+    "C": "linkedin.com/in/emma-murray-jones-b5060537",
+    "D": "mjemma@hotmail.co.uk",
+    "F": "Message Not Seen"
+   }
+  },
+  {
+   "row": 18,
+   "cells": {
+    "A": 14.0,
+    "B": "Thérèsa Jordan",
+    "C": "linkedin.com/in/traze-jordan",
+    "D": "chatter@hummingbirdevents.co.uk",
+    "F": "Message left on Seen "
+   }
+  },
+  {
+   "row": 19,
+   "cells": {
+    "A": 15.0,
+    "B": "Areej Alhashim",
+    "C": "linkedin.com/in/areej-alhashim-0b57a415a",
+    "D": "alhashimareej@gmail.com",
+    "E": "0567771119 (Work)",
+    "F": "Message left on Seen "
+   }
+  },
+  {
+   "row": 20,
+   "cells": {
+    "A": "                                                                                                                        21st October 2026"
+   }
+  },
+  {
+   "row": 21,
+   "cells": {
+    "A": 16.0,
+    "B": "Muhammad Faizan",
+    "C": "linkedin.com/in/muhamadfaizan",
+    "D": "m.faizan.rahila@gmail.com",
+    "F": "Message Not Seen"
+   }
+  },
+  {
+   "row": 22,
+   "cells": {
+    "A": 17.0,
+    "B": "Jessica Chiha",
+    "C": "https://www.linkedin.com/in/jessicachiha/",
+    "D": "jessica@thelittlehomie.com",
+    "F": "Message left on Seen "
+   }
+  },
+  {
+   "row": 23,
+   "cells": {
+    "A": 18.0,
+    "B": "Mohammad Dabeek",
+    "C": "https://www.linkedin.com/in/mohammad-dabeek-5b8266a7/",
+    "D": "moh12021@outlook.com",
+    "E": "0581358600 (Home)",
+    "F": "Message left on Seen "
+   }
+  },
+  {
+   "row": 24,
+   "cells": {
+    "A": "                                                                                                                        22nd October 2026"
+   }
+  },
+  {
+   "row": 25,
+   "cells": {
+    "A": 19.0,
+    "B": "Ezeddin Al Hakim",
+    "C": "https://www.linkedin.com/in/ezeddin/",
+    "D": "e@ezeddin.com",
+    "F": "Message Not Seen"
+   }
+  },
+  {
+   "row": 26,
+   "cells": {
+    "A": 20.0,
+    "B": "Carly Bonnick",
+    "C": "https://www.linkedin.com/in/carly-bonnick-469a8b135/",
+    "D": "carlylive1888@gmail.com",
+    "F": "Message left on Seen "
+   }
+  },
+  {
+   "row": 27,
+   "cells": {
+    "A": 21.0,
+    "B": "Zack Zakariah",
+    "C": "https://www.linkedin.com/in/zack-zakariah-377891142/",
+    "D": "zack_zakariah@hotmail.sg",
+    "F": "Replied",
+    "H": "Not looking for what Offered at the momemt see linkedIn chat before drafting email"
+   }
+  },
+  {
+   "row": 28,
+   "cells": {
+    "A": "                                                                                                                        23rd October 2026"
+   }
+  },
+  {
+   "row": 29,
+   "cells": {
+    "A": 22.0,
+    "B": "Nurudeen (Olanrewaju) Abdulazeez",
+    "C": "https://www.linkedin.com/in/nurudeenabdulazeez/",
+    "D": "thetechdeen@gmail.com",
+    "F": "Message left on Seen "
+   }
+  },
+  {
+   "row": 30,
+   "cells": {
+    "A": 23.0,
+    "B": "Ronen Solomon",
+    "C": "https://www.linkedin.com/in/ronen-solomon-42107b9/",
+    "D": "ronens@altshare.com",
+    "E": "972526006661 (Mobile)",
+    "F": "Message left on Seen "
+   }
+  },
+  {
+   "row": 31,
+   "cells": {
+    "A": "                                                                                                                        24th October 2026"
+   }
+  },
+  {
+   "row": 32,
+   "cells": {
+    "A": 24.0,
+    "B": "Becky Bendayan",
+    "C": "https://www.linkedin.com/in/becky-bendayan-65638b156/",
+    "D": "beckybendayan@yahoo.com",
+    "F": "Message Not Seen"
+   }
+  },
+  {
+   "row": 33,
+   "cells": {
+    "A": 25.0,
+    "B": "Tianshu (Sean) Zhai",
+    "C": "https://www.linkedin.com/in/tianshu-zhai-02aa51b6/",
+    "D": "zhaitianshu19950620@hotmail.com",
+    "F": "Message Not Seen"
+   }
+  },
+  {
+   "row": 34,
+   "cells": {
+    "A": 26.0,
+    "B": "Masoud Jamali",
+    "C": "https://www.linkedin.com/in/masoud-jamali-a36a9056/",
+    "D": "momasoud@yahoo.com",
+    "F": "Message left on Seen "
+   }
+  },
+  {
+   "row": 35,
+   "cells": {
+    "A": 27.0,
+    "B": "Sheheryar Iqbal",
+    "C": "https://www.linkedin.com/in/sheheryar-iqbal-17902b113/",
+    "D": "sheheryar15@gmail.com",
+    "F": "Message left on Seen "
+   }
+  },
+  {
+   "row": 36,
+   "cells": {
+    "A": 28.0,
+    "B": "Yaseen Deen",
+    "C": "https://www.linkedin.com/in/yaseen-deen-52249219b/",
+    "D": "yaseendeen0@gmail.com",
+    "F": "Message left on Seen "
+   }
+  },
+  {
+   "row": 37,
+   "cells": {
+    "A": "                                                                                                                        25th October 2026"
+   }
+  },
+  {
+   "row": 38,
+   "cells": {
+    "A": 29.0,
+    "B": "Vladimir Shcherbukhin",
+    "C": "https://www.linkedin.com/in/vladimir-shcherbukhin/",
+    "D": "vlad@ceotech.ca",
+    "E": "16472507360 (Work)",
+    "F": "Message Not Seen"
+   }
+  },
+  {
+   "row": 39,
+   "cells": {
+    "A": 30.0,
+    "B": "Arin Sime",
+    "C": "https://www.linkedin.com/in/arinsime/",
+    "D": "arin@webrtc.ventures",
+    "E": "434-234-4151 (Work)",
+    "F": "Message Not Seen"
+   }
+  },
+  {
+   "row": 40,
+   "cells": {
+    "A": 31.0,
+    "B": "Haris Hassan",
+    "C": "https://www.linkedin.com/in/harisbetterai/",
+    "D": "harishassan6@gmail.com",
+    "F": "Message Not Seen"
+   }
+  },
+  {
+   "row": 41,
+   "cells": {
+    "A": 32.0,
+    "B": "April Booij",
+    "C": "https://www.linkedin.com/in/april-booij/",
+    "D": "april.booij@gmail.com",
+    "E": "0429596940 (Work)",
+    "F": "Message Not Seen"
+   }
+  },
+  {
+   "row": 42,
+   "cells": {
+    "A": 33.0,
+    "B": "Tim Hancock",
+    "C": "linkedin.com/in/tim-hancock-bb42354a",
+    "D": "tim.h@asnevents.net.au",
+    "E": "61449022403 (Mobile)",
+    "F": "Message left on Seen "
+   }
+  },
+  {
+   "row": 43,
+   "cells": {
+    "A": 34.0,
+    "B": "Robert Agarand",
+    "C": "linkedin.com/in/robert-agarand-a6150143b",
+    "D": "robertagarand@castplan.ai",
+    "F": "Message left on Seen "
+   }
+  },
+  {
+   "row": 44,
+   "cells": {
+    "A": 35.0,
+    "B": "Oytun Kaplan",
+    "C": "https://www.linkedin.com/in/oytunkaplan/",
+    "D": "oytunkaplan@hotmail.com",
+    "E": "949-545-3555 (Mobile)",
+    "F": "Message Not Seen"
+   }
+  },
+  {
+   "row": 45,
+   "cells": {
+    "A": 36.0,
+    "B": "Tokyo Design Studio",
+    "C": "linkedin.com/in/tokyo-design-studio-213587226",
+    "D": "tokyodesignstudio.x@gmail.com",
+    "F": "Message left on Seen "
+   }
+  },
+  {
+   "row": 46,
+   "cells": {
+    "A": 37.0,
+    "B": "Karim Vissangy",
+    "C": "linkedin.com/in/karim-vissangy-17aa893a",
+    "D": "karim.vissangy@gmail.com",
+    "F": "Message left on Seen "
+   }
+  },
+  {
+   "row": 47,
+   "cells": {
+    "A": 38.0,
+    "B": "Eric Decanini",
+    "C": "https://www.linkedin.com/in/eric-decanini/",
+    "D": "eddecanini@gmail.com",
+    "F": "Message Not Seen"
+   }
+  },
+  {
+   "row": 48,
+   "cells": {
+    "A": "                                                                                                                        26th October 2026"
+   }
+  },
+  {
+   "row": 49,
+   "cells": {
+    "A": 39.0,
+    "B": "Robin Biskupic",
+    "C": "linkedin.com/in/robin-biskupic",
+    "D": "robin.biskupic@gmail.com",
+    "F": "Message left on Seen "
+   }
+  },
+  {
+   "row": 50,
+   "cells": {
+    "A": 40.0,
+    "B": "Tariq Tayliakh",
+    "C": "linkedin.com/in/tariq-tayliakh",
+    "D": "tarekadv7@gmail.com",
+    "E": "0541734323 (Mobile)",
+    "F": "Replied",
+    "H": "They handle all tech & development work in house so offer something other than that in email"
+   }
+  },
+  {
+   "row": 51,
+   "cells": {
+    "A": 41.0,
+    "B": "Ryan Zarb",
+    "C": "linkedin.com/in/ryanzarb",
+    "D": "rzarb@zarbtech.com.au",
+    "E": "0432575448 (Mobile)",
+    "F": "Message left on Seen "
+   }
+  },
+  {
+   "row": 52,
+   "cells": {
+    "A": 42.0,
+    "B": "Matthew Cowley",
+    "C": "https://www.linkedin.com/in/matthew-cowley-5730b859/",
+    "D": "matthewcowley1@gmail.com",
+    "F": "Message left on Seen "
+   }
+  },
+  {
+   "row": 53,
+   "cells": {
+    "A": 43.0,
+    "B": "Nigel Fellowes-Freeman",
+    "C": "linkedin.com/in/nigel-fellowes-freeman-86910939",
+    "D": "nigel@kanopicover.com",
+    "F": "Message left on Seen "
+   }
+  },
+  {
+   "row": 54,
+   "cells": {
+    "A": 44.0,
+    "B": "Martin Mora",
+    "C": "https://www.linkedin.com/in/martinsmora/",
+    "D": "martinsmora@hotmail.com",
+    "F": "Message Not Seen"
+   }
+  },
+  {
+   "row": 55,
+   "cells": {
+    "A": 45.0,
+    "B": "Arshita Dewan",
+    "C": "linkedin.com/in/arshitadewan",
+    "D": "arshitad709@gmail.com",
+    "F": "Message Not Seen"
+   }
+  },
+  {
+   "row": 56,
+   "cells": {
+    "A": "                                                                                                                        27th October 2026"
+   }
+  },
+  {
+   "row": 57,
+   "cells": {
+    "A": 46.0,
+    "B": "Matthew Congreve",
+    "C": "https://www.linkedin.com/in/matthew-congreve-18b332123/",
+    "D": "mattwcon@gmail.com",
+    "F": "Message left on Seen "
+   }
+  },
+  {
+   "row": 58,
+   "cells": {
+    "A": 47.0,
+    "B": "Barrie Hadfield",
+    "C": "https://www.linkedin.com/in/barriehadfield/",
+    "D": "barrie@mindset.ai",
+    "F": "Message Not Seen"
+   }
+  },
+  {
+   "row": 59,
+   "cells": {
+    "A": 48.0,
+    "B": "Anas Riad",
+    "C": "https://www.linkedin.com/in/riadanas/overlay/contact-info/",
+    "D": "r.riadanas@gmail.com",
+    "E": "44 7570 162 473 (Mobile)",
+    "F": "Message Not Seen"
+   }
+  },
+  {
+   "row": 60,
+   "cells": {
+    "A": 49.0,
+    "B": "Hassan Abid",
+    "C": "https://www.linkedin.com/in/hassanabid1/",
+    "D": "hassan.abid0@gmail.com",
+    "F": "Replied",
+    "H": "He replied on our services message that He'll come back to you in case if he need anything that we are offering"
+   }
+  },
+  {
+   "row": 61,
+   "cells": {
+    "A": 50.0,
+    "B": "Raza Ali",
+    "C": "https://www.linkedin.com/in/raza-ali-285847191/",
+    "D": "razaaa1994@gmail.com",
+    "E": "923008161921 (Mobile)",
+    "F": "Message left on Seen "
+   }
+  },
+  {
+   "row": 62,
+   "cells": {
+    "A": 51.0,
+    "B": "Amram Bengio",
+    "C": "https://www.linkedin.com/in/amram-bengio/",
+    "D": "eabengio@wootznano.com",
+    "E": "1 832 860 3071 (Mobile)",
+    "F": "Message Not Seen"
+   }
+  },
+  {
+   "row": 63,
+   "cells": {
+    "A": 52.0,
+    "B": "Bill Miller",
+    "C": "https://www.linkedin.com/in/william-miller-motormouth/",
+    "D": "bill@millermailbox.com",
+    "F": "Message Not Seen"
+   }
+  },
+  {
+   "row": 64,
+   "cells": {
+    "A": 53.0,
+    "B": "Denver Naidoo",
+    "C": "https://www.linkedin.com/in/thedenver/",
+    "D": "denvernaidoo@gmail.com",
+    "E": "16282784141 (Work)",
+    "F": "Message left on Seen "
+   }
+  },
+  {
+   "row": 65,
+   "cells": {
+    "A": "                                                                                                                        28th October 2026"
+   }
+  },
+  {
+   "row": 66,
+   "cells": {
+    "A": 1.0
+   }
+  },
+  {
+   "row": 67,
+   "cells": {
+    "A": 2.0
+   }
+  },
+  {
+   "row": 68,
+   "cells": {
+    "A": 3.0
+   }
+  },
+  {
+   "row": 69,
+   "cells": {
+    "A": 4.0
+   }
+  },
+  {
+   "row": 70,
+   "cells": {
+    "A": 5.0
+   }
+  }
+ ]
+}

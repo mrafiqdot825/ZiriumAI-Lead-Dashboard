@@ -1,0 +1,2325 @@
+[
+ {
+  "tags": [
+   "recruitment_agency"
+  ],
+  "country_raw": "UK",
+  "country_iso2": "GB",
+  "full_name": "Steve Di Piazza",
+  "linkedin_slug": "steve-di-piazza-0bb55b6b",
+  "linkedin_url": "https://www.linkedin.com/in/steve-di-piazza-0bb55b6b",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-10-01",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Email not Found",
+    "status_confidence": "high",
+    "status": "unreachable"
+   }
+  },
+  "first_name_guess": "Steve",
+  "display_name": "Steve Di Piazza",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:steve-di-piazza-0bb55b6b",
+  "lead_id": "ld_92418d012b63",
+  "flags": [
+   "email_not_found"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.recruitment_agencies",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Recruitment Agencies",
+   "source_row": 3,
+   "source_list": "Shagufta workbook / Recruitment Agencies",
+   "batch_label": "Thursday, 1st October 2026"
+  }
+ },
+ {
+  "tags": [
+   "recruitment_agency"
+  ],
+  "country_raw": "UK",
+  "country_iso2": "GB",
+  "full_name": "Danny Ahern",
+  "linkedin_slug": "daniela81",
+  "linkedin_url": "https://www.linkedin.com/in/daniela81",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-10-01",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Email not Found",
+    "status_confidence": "high",
+    "status": "unreachable"
+   }
+  },
+  "first_name_guess": "Danny",
+  "display_name": "Danny Ahern",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:daniela81",
+  "lead_id": "ld_9ee3c33a9ed3",
+  "flags": [
+   "email_not_found"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.recruitment_agencies",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Recruitment Agencies",
+   "source_row": 4,
+   "source_list": "Shagufta workbook / Recruitment Agencies",
+   "batch_label": "Thursday, 1st October 2026"
+  }
+ },
+ {
+  "tags": [
+   "recruitment_agency"
+  ],
+  "country_raw": "UK",
+  "country_iso2": "GB",
+  "full_name": "Sean Liberty",
+  "linkedin_slug": "sean-liberty-b7679a422",
+  "linkedin_url": "https://www.linkedin.com/in/sean-liberty-b7679a422",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-10-01",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Email not Found",
+    "status_confidence": "high",
+    "status": "unreachable"
+   }
+  },
+  "first_name_guess": "Sean",
+  "display_name": "Sean Liberty",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:sean-liberty-b7679a422",
+  "lead_id": "ld_b9d61000a448",
+  "flags": [
+   "email_not_found"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.recruitment_agencies",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Recruitment Agencies",
+   "source_row": 5,
+   "source_list": "Shagufta workbook / Recruitment Agencies",
+   "batch_label": "Thursday, 1st October 2026"
+  }
+ },
+ {
+  "tags": [
+   "recruitment_agency"
+  ],
+  "country_raw": "UK",
+  "country_iso2": "GB",
+  "full_name": "Anastasiia Vorozheikina",
+  "linkedin_slug": "anastasiia-vorozheikina",
+  "linkedin_url": "https://www.linkedin.com/in/anastasiia-vorozheikina",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message Sent",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-10-01",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Email not Found",
+    "status_confidence": "high",
+    "status": "unreachable"
+   }
+  },
+  "first_name_guess": "Anastasiia",
+  "display_name": "Anastasiia Vorozheikina",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "li:anastasiia-vorozheikina",
+  "lead_id": "ld_d711cb9a19bf",
+  "flags": [
+   "email_not_found"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.recruitment_agencies",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Recruitment Agencies",
+   "source_row": 6,
+   "source_list": "Shagufta workbook / Recruitment Agencies",
+   "batch_label": "Thursday, 1st October 2026"
+  }
+ },
+ {
+  "tags": [
+   "recruitment_agency"
+  ],
+  "country_raw": "UK",
+  "country_iso2": "GB",
+  "full_name": "Mumtaz Agencies",
+  "linkedin_slug": "mumtaz-agencies-78328a291",
+  "linkedin_url": "https://www.linkedin.com/in/mumtaz-agencies-78328a291",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-10-01",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Email not Found",
+    "status_confidence": "high",
+    "status": "unreachable"
+   }
+  },
+  "first_name_guess": "Mumtaz",
+  "display_name": "Mumtaz Agencies",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:mumtaz-agencies-78328a291",
+  "lead_id": "ld_6ef60fa63402",
+  "flags": [
+   "email_not_found"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.recruitment_agencies",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Recruitment Agencies",
+   "source_row": 7,
+   "source_list": "Shagufta workbook / Recruitment Agencies",
+   "batch_label": "Thursday, 1st October 2026"
+  }
+ },
+ {
+  "tags": [
+   "recruitment_agency"
+  ],
+  "country_raw": "UK",
+  "country_iso2": "GB",
+  "full_name": "Andrei Neamtu",
+  "linkedin_slug": "andrei-neamtu-brothers-agency",
+  "linkedin_url": "https://www.linkedin.com/in/andrei-neamtu-brothers-agency",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-10-01",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Email not Found",
+    "status_confidence": "high",
+    "status": "unreachable"
+   }
+  },
+  "first_name_guess": "Andrei",
+  "display_name": "Andrei Neamtu",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:andrei-neamtu-brothers-agency",
+  "lead_id": "ld_1bd657276fb0",
+  "flags": [
+   "email_not_found"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.recruitment_agencies",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Recruitment Agencies",
+   "source_row": 8,
+   "source_list": "Shagufta workbook / Recruitment Agencies",
+   "batch_label": "Thursday, 1st October 2026"
+  }
+ },
+ {
+  "tags": [
+   "recruitment_agency"
+  ],
+  "country_raw": "UK",
+  "country_iso2": "GB",
+  "full_name": "Steve Parmar-Greaves",
+  "linkedin_slug": "steveparmar",
+  "linkedin_url": "https://www.linkedin.com/in/steveparmar",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message Sent",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-10-01",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Email not Found",
+    "status_confidence": "high",
+    "status": "unreachable"
+   }
+  },
+  "first_name_guess": "Steve",
+  "display_name": "Steve Parmar-Greaves",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "li:steveparmar",
+  "lead_id": "ld_0b4037ee8075",
+  "flags": [
+   "email_not_found"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.recruitment_agencies",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Recruitment Agencies",
+   "source_row": 9,
+   "source_list": "Shagufta workbook / Recruitment Agencies",
+   "batch_label": "Thursday, 1st October 2026"
+  }
+ },
+ {
+  "tags": [
+   "recruitment_agency"
+  ],
+  "country_raw": "UK",
+  "country_iso2": "GB",
+  "full_name": "Kerry Bonfiglio-Bains",
+  "linkedin_slug": "kerrybonfigliobains",
+  "linkedin_url": "https://www.linkedin.com/in/kerrybonfigliobains",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-10-01",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Email not Found",
+    "status_confidence": "high",
+    "status": "unreachable"
+   }
+  },
+  "first_name_guess": "Kerry",
+  "display_name": "Kerry Bonfiglio-Bains",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:kerrybonfigliobains",
+  "lead_id": "ld_1243be896a9e",
+  "flags": [
+   "email_not_found"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.recruitment_agencies",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Recruitment Agencies",
+   "source_row": 10,
+   "source_list": "Shagufta workbook / Recruitment Agencies",
+   "batch_label": "Thursday, 1st October 2026"
+  }
+ },
+ {
+  "tags": [
+   "recruitment_agency"
+  ],
+  "country_raw": "UK",
+  "country_iso2": "GB",
+  "full_name": "Alex M",
+  "linkedin_slug": "thestaffingagency",
+  "linkedin_url": "https://www.linkedin.com/in/thestaffingagency",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-10-01",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Email not Found",
+    "status_confidence": "high",
+    "status": "unreachable"
+   }
+  },
+  "first_name_guess": "Alex",
+  "display_name": "Alex M",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:thestaffingagency",
+  "lead_id": "ld_a804a713b926",
+  "flags": [
+   "email_not_found"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.recruitment_agencies",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Recruitment Agencies",
+   "source_row": 11,
+   "source_list": "Shagufta workbook / Recruitment Agencies",
+   "batch_label": "Thursday, 1st October 2026"
+  }
+ },
+ {
+  "tags": [
+   "recruitment_agency"
+  ],
+  "country_raw": "UK",
+  "country_iso2": "GB",
+  "full_name": "Georgia C.",
+  "linkedin_slug": "georgia-copestick",
+  "linkedin_url": "https://www.linkedin.com/in/georgia-copestick",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-10-01",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Email not Found",
+    "status_confidence": "high",
+    "status": "unreachable"
+   }
+  },
+  "first_name_guess": "Georgia",
+  "display_name": "Georgia C.",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:georgia-copestick",
+  "lead_id": "ld_13f0aa640081",
+  "flags": [
+   "email_not_found"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.recruitment_agencies",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Recruitment Agencies",
+   "source_row": 12,
+   "source_list": "Shagufta workbook / Recruitment Agencies",
+   "batch_label": "Thursday, 1st October 2026"
+  }
+ },
+ {
+  "tags": [
+   "recruitment_agency"
+  ],
+  "country_raw": "UK",
+  "country_iso2": "GB",
+  "full_name": "Ellie Batchelor",
+  "linkedin_slug": "ellie-batchelor-24445811a",
+  "linkedin_url": "https://www.linkedin.com/in/ellie-batchelor-24445811a",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message Sent",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-10-01",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Email not Found",
+    "status_confidence": "high",
+    "status": "unreachable"
+   }
+  },
+  "first_name_guess": "Ellie",
+  "display_name": "Ellie Batchelor",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "li:ellie-batchelor-24445811a",
+  "lead_id": "ld_f59ddbaeb568",
+  "flags": [
+   "email_not_found"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.recruitment_agencies",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Recruitment Agencies",
+   "source_row": 13,
+   "source_list": "Shagufta workbook / Recruitment Agencies",
+   "batch_label": "Thursday, 1st October 2026"
+  }
+ },
+ {
+  "tags": [
+   "recruitment_agency"
+  ],
+  "country_raw": "UK",
+  "country_iso2": "GB",
+  "full_name": "Kalvir Uppal",
+  "linkedin_slug": "kalvir-uppal",
+  "linkedin_url": "https://www.linkedin.com/in/kalvir-uppal",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-10-01",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Email not Found",
+    "status_confidence": "high",
+    "status": "unreachable"
+   }
+  },
+  "first_name_guess": "Kalvir",
+  "display_name": "Kalvir Uppal",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:kalvir-uppal",
+  "lead_id": "ld_93469f67f12f",
+  "flags": [
+   "email_not_found"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.recruitment_agencies",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Recruitment Agencies",
+   "source_row": 14,
+   "source_list": "Shagufta workbook / Recruitment Agencies",
+   "batch_label": "Thursday, 1st October 2026"
+  }
+ },
+ {
+  "tags": [
+   "recruitment_agency"
+  ],
+  "country_raw": "UK",
+  "country_iso2": "GB",
+  "full_name": "Nique Neighbour",
+  "linkedin_slug": "niqueneighbour",
+  "linkedin_url": "https://www.linkedin.com/in/niqueneighbour",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-10-02",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Email not Found",
+    "status_confidence": "high",
+    "status": "unreachable"
+   }
+  },
+  "first_name_guess": "Nique",
+  "display_name": "Nique Neighbour",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:niqueneighbour",
+  "lead_id": "ld_c431dfce8c11",
+  "flags": [
+   "email_not_found"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.recruitment_agencies",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Recruitment Agencies",
+   "source_row": 16,
+   "source_list": "Shagufta workbook / Recruitment Agencies",
+   "batch_label": "Friday, 2nd October 2026"
+  }
+ },
+ {
+  "tags": [
+   "recruitment_agency"
+  ],
+  "country_raw": "UK",
+  "country_iso2": "GB",
+  "full_name": "Lisa Aitchison",
+  "linkedin_slug": "lisaprofessional",
+  "linkedin_url": "https://www.linkedin.com/in/lisaprofessional",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message Sent",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-10-02",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Email Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "emails": [
+   "lisamarieaitchison82@yahoo.com"
+  ],
+  "email": "lisamarieaitchison82@yahoo.com",
+  "first_name_guess": "Lisa",
+  "display_name": "Lisa Aitchison",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "li:lisaprofessional",
+  "lead_id": "ld_4d456f3e21dc",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.recruitment_agencies",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Recruitment Agencies",
+   "source_row": 17,
+   "source_list": "Shagufta workbook / Recruitment Agencies",
+   "batch_label": "Friday, 2nd October 2026"
+  }
+ },
+ {
+  "tags": [
+   "recruitment_agency"
+  ],
+  "country_raw": "UK",
+  "country_iso2": "GB",
+  "full_name": "Waleed Mohammed",
+  "linkedin_slug": "wmohammed86",
+  "linkedin_url": "https://www.linkedin.com/in/wmohammed86",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-10-02",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Email not Found",
+    "status_confidence": "high",
+    "status": "unreachable"
+   }
+  },
+  "first_name_guess": "Waleed",
+  "display_name": "Waleed Mohammed",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:wmohammed86",
+  "lead_id": "ld_790bc015ce6f",
+  "flags": [
+   "email_not_found"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.recruitment_agencies",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Recruitment Agencies",
+   "source_row": 18,
+   "source_list": "Shagufta workbook / Recruitment Agencies",
+   "batch_label": "Friday, 2nd October 2026"
+  }
+ },
+ {
+  "tags": [
+   "recruitment_agency"
+  ],
+  "country_raw": "UK",
+  "country_iso2": "GB",
+  "full_name": "Samantha H.",
+  "linkedin_slug": "samanthahunter1",
+  "linkedin_url": "https://www.linkedin.com/in/samanthahunter1",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-10-02",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Email not Found",
+    "status_confidence": "high",
+    "status": "unreachable"
+   }
+  },
+  "first_name_guess": "Samantha",
+  "display_name": "Samantha H.",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:samanthahunter1",
+  "lead_id": "ld_b678093d944f",
+  "flags": [
+   "email_not_found"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.recruitment_agencies",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Recruitment Agencies",
+   "source_row": 19,
+   "source_list": "Shagufta workbook / Recruitment Agencies",
+   "batch_label": "Friday, 2nd October 2026"
+  }
+ },
+ {
+  "tags": [
+   "recruitment_agency"
+  ],
+  "country_raw": "UK",
+  "country_iso2": "GB",
+  "full_name": "Vikki Yarwood MIRP",
+  "linkedin_slug": "vikkiyarwood",
+  "linkedin_url": "https://www.linkedin.com/in/vikkiyarwood",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-10-02",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Company email",
+    "status_confidence": "medium",
+    "status": "new"
+   }
+  },
+  "emails": [
+   "info@cv-recruitment.co.uk"
+  ],
+  "email": "info@cv-recruitment.co.uk",
+  "first_name_guess": "Vikki",
+  "display_name": "Vikki Yarwood MIRP",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:vikkiyarwood",
+  "lead_id": "ld_ff8a09884461",
+  "flags": [
+   "email_is_company_mailbox",
+   "email_generic"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.recruitment_agencies",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Recruitment Agencies",
+   "source_row": 20,
+   "source_list": "Shagufta workbook / Recruitment Agencies",
+   "batch_label": "Friday, 2nd October 2026"
+  }
+ },
+ {
+  "tags": [
+   "recruitment_agency"
+  ],
+  "country_raw": "UK",
+  "country_iso2": "GB",
+  "full_name": "Roseanne S.",
+  "linkedin_slug": "roseannestockton",
+  "linkedin_url": "https://www.linkedin.com/in/roseannestockton",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-10-02",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Email not Found",
+    "status_confidence": "high",
+    "status": "unreachable"
+   }
+  },
+  "first_name_guess": "Roseanne",
+  "display_name": "Roseanne S.",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:roseannestockton",
+  "lead_id": "ld_84973d63362c",
+  "flags": [
+   "email_not_found"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.recruitment_agencies",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Recruitment Agencies",
+   "source_row": 21,
+   "source_list": "Shagufta workbook / Recruitment Agencies",
+   "batch_label": "Friday, 2nd October 2026"
+  }
+ },
+ {
+  "tags": [
+   "recruitment_agency"
+  ],
+  "country_raw": "UK",
+  "country_iso2": "GB",
+  "full_name": "Neeta Evans",
+  "linkedin_slug": "neetaevans",
+  "linkedin_url": "https://www.linkedin.com/in/neetaevans",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-10-02",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Email not Found",
+    "status_confidence": "high",
+    "status": "unreachable"
+   }
+  },
+  "first_name_guess": "Neeta",
+  "display_name": "Neeta Evans",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:neetaevans",
+  "lead_id": "ld_b1a1a2ef621c",
+  "flags": [
+   "email_not_found"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.recruitment_agencies",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Recruitment Agencies",
+   "source_row": 22,
+   "source_list": "Shagufta workbook / Recruitment Agencies",
+   "batch_label": "Friday, 2nd October 2026"
+  }
+ },
+ {
+  "tags": [
+   "recruitment_agency"
+  ],
+  "country_raw": "UK",
+  "country_iso2": "GB",
+  "full_name": "Stuart Beech",
+  "linkedin_slug": "stuart-beech-0b224439a",
+  "linkedin_url": "https://www.linkedin.com/in/stuart-beech-0b224439a",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-10-02",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Email not Found",
+    "status_confidence": "high",
+    "status": "unreachable"
+   }
+  },
+  "first_name_guess": "Stuart",
+  "display_name": "Stuart Beech",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:stuart-beech-0b224439a",
+  "lead_id": "ld_437c824570bf",
+  "flags": [
+   "email_not_found"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.recruitment_agencies",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Recruitment Agencies",
+   "source_row": 23,
+   "source_list": "Shagufta workbook / Recruitment Agencies",
+   "batch_label": "Friday, 2nd October 2026"
+  }
+ },
+ {
+  "tags": [
+   "recruitment_agency"
+  ],
+  "country_raw": "UK",
+  "country_iso2": "GB",
+  "full_name": "Supreet Vohra",
+  "linkedin_slug": "supreet-vohra-b89871174",
+  "linkedin_url": "https://www.linkedin.com/in/supreet-vohra-b89871174",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-10-02",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Email not Found",
+    "status_confidence": "high",
+    "status": "unreachable"
+   }
+  },
+  "first_name_guess": "Supreet",
+  "display_name": "Supreet Vohra",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:supreet-vohra-b89871174",
+  "lead_id": "ld_80efff511b2e",
+  "flags": [
+   "email_not_found"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.recruitment_agencies",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Recruitment Agencies",
+   "source_row": 24,
+   "source_list": "Shagufta workbook / Recruitment Agencies",
+   "batch_label": "Friday, 2nd October 2026"
+  }
+ },
+ {
+  "tags": [
+   "recruitment_agency"
+  ],
+  "country_raw": "UK",
+  "country_iso2": "GB",
+  "full_name": "Paulina Baczkowska",
+  "linkedin_slug": "paulina-baczkowska-1a378b266",
+  "linkedin_url": "https://www.linkedin.com/in/paulina-baczkowska-1a378b266",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-10-02",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Email not Found",
+    "status_confidence": "high",
+    "status": "unreachable"
+   }
+  },
+  "first_name_guess": "Paulina",
+  "display_name": "Paulina Baczkowska",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:paulina-baczkowska-1a378b266",
+  "lead_id": "ld_378bf5082441",
+  "flags": [
+   "email_not_found"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.recruitment_agencies",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Recruitment Agencies",
+   "source_row": 25,
+   "source_list": "Shagufta workbook / Recruitment Agencies",
+   "batch_label": "Friday, 2nd October 2026"
+  }
+ },
+ {
+  "tags": [
+   "recruitment_agency"
+  ],
+  "country_raw": "UK",
+  "country_iso2": "GB",
+  "full_name": "Alison Fairs",
+  "linkedin_slug": "alison-fairs",
+  "linkedin_url": "https://www.linkedin.com/in/alison-fairs",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-10-02",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Email not Found",
+    "status_confidence": "high",
+    "status": "unreachable"
+   }
+  },
+  "first_name_guess": "Alison",
+  "display_name": "Alison Fairs",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:alison-fairs",
+  "lead_id": "ld_9cb9c72a4425",
+  "flags": [
+   "email_not_found"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.recruitment_agencies",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Recruitment Agencies",
+   "source_row": 26,
+   "source_list": "Shagufta workbook / Recruitment Agencies",
+   "batch_label": "Friday, 2nd October 2026"
+  }
+ },
+ {
+  "tags": [
+   "recruitment_agency"
+  ],
+  "country_raw": "UK",
+  "country_iso2": "GB",
+  "full_name": "Taj Rai",
+  "linkedin_slug": "tajrai",
+  "linkedin_url": "https://www.linkedin.com/in/tajrai",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-10-02",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Email not Found",
+    "status_confidence": "high",
+    "status": "unreachable"
+   }
+  },
+  "first_name_guess": "Taj",
+  "display_name": "Taj Rai",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:tajrai",
+  "lead_id": "ld_c94835a9dc27",
+  "flags": [
+   "email_not_found"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.recruitment_agencies",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Recruitment Agencies",
+   "source_row": 27,
+   "source_list": "Shagufta workbook / Recruitment Agencies",
+   "batch_label": "Friday, 2nd October 2026"
+  }
+ },
+ {
+  "tags": [
+   "recruitment_agency"
+  ],
+  "country_raw": "UK",
+  "country_iso2": "GB",
+  "full_name": "Sharmila Banerjee",
+  "linkedin_slug": "sharmila1banerjee",
+  "linkedin_url": "https://www.linkedin.com/in/sharmila1banerjee",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message Sent",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-10-02",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Email Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "emails": [
+   "sharmila.1.banerjee@gmail.com"
+  ],
+  "email": "sharmila.1.banerjee@gmail.com",
+  "first_name_guess": "Sharmila",
+  "display_name": "Sharmila Banerjee",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "li:sharmila1banerjee",
+  "lead_id": "ld_a38597646019",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.recruitment_agencies",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Recruitment Agencies",
+   "source_row": 28,
+   "source_list": "Shagufta workbook / Recruitment Agencies",
+   "batch_label": "Friday, 2nd October 2026"
+  }
+ },
+ {
+  "tags": [
+   "recruitment_agency"
+  ],
+  "country_raw": "UK",
+  "country_iso2": "GB",
+  "full_name": "Jack Kovacs",
+  "linkedin_slug": "jack-kovacs-48b5a9136",
+  "linkedin_url": "https://www.linkedin.com/in/jack-kovacs-48b5a9136",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message Sent",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-10-02",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Email Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "emails": [
+   "jackkovacs@hotmail.co.uk"
+  ],
+  "email": "jackkovacs@hotmail.co.uk",
+  "first_name_guess": "Jack",
+  "display_name": "Jack Kovacs",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "li:jack-kovacs-48b5a9136",
+  "lead_id": "ld_65274847bba7",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.recruitment_agencies",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Recruitment Agencies",
+   "source_row": 29,
+   "source_list": "Shagufta workbook / Recruitment Agencies",
+   "batch_label": "Friday, 2nd October 2026"
+  }
+ },
+ {
+  "tags": [
+   "recruitment_agency"
+  ],
+  "country_raw": "UK",
+  "country_iso2": "GB",
+  "full_name": "Viacheslav Humeniuk",
+  "linkedin_slug": "viacheslav-humeniuk-051519381",
+  "linkedin_url": "https://www.linkedin.com/in/viacheslav-humeniuk-051519381",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message Sent",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-10-02",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Email Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "emails": [
+   "viacheslav.humen@gmail.com"
+  ],
+  "email": "viacheslav.humen@gmail.com",
+  "first_name_guess": "Viacheslav",
+  "display_name": "Viacheslav Humeniuk",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "li:viacheslav-humeniuk-051519381",
+  "lead_id": "ld_cd6aabef0169",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.recruitment_agencies",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Recruitment Agencies",
+   "source_row": 30,
+   "source_list": "Shagufta workbook / Recruitment Agencies",
+   "batch_label": "Friday, 2nd October 2026"
+  }
+ },
+ {
+  "tags": [
+   "recruitment_agency"
+  ],
+  "country_raw": "UK",
+  "country_iso2": "GB",
+  "full_name": "Astuti Jaiswal - Chartered MCIPD",
+  "linkedin_slug": "astutijaiswal",
+  "linkedin_url": "https://www.linkedin.com/in/astutijaiswal",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-10-03",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Email Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "emails": [
+   "a.jaiswal@inspiringminds.net"
+  ],
+  "email": "a.jaiswal@inspiringminds.net",
+  "first_name_guess": "Astuti",
+  "display_name": "Astuti Jaiswal - Chartered MCIPD",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:astutijaiswal",
+  "lead_id": "ld_271ccf6d79a9",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.recruitment_agencies",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Recruitment Agencies",
+   "source_row": 32,
+   "source_list": "Shagufta workbook / Recruitment Agencies",
+   "batch_label": "Saturday, 3rd October 2026"
+  }
+ },
+ {
+  "tags": [
+   "recruitment_agency"
+  ],
+  "country_raw": "UK",
+  "country_iso2": "GB",
+  "full_name": "Tom W.",
+  "linkedin_slug": "thomasw1",
+  "linkedin_url": "https://www.linkedin.com/in/thomasw1",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-10-03",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Email not Found",
+    "status_confidence": "high",
+    "status": "unreachable"
+   }
+  },
+  "first_name_guess": "Tom",
+  "display_name": "Tom W.",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:thomasw1",
+  "lead_id": "ld_7c187cda53b2",
+  "flags": [
+   "email_not_found"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.recruitment_agencies",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Recruitment Agencies",
+   "source_row": 33,
+   "source_list": "Shagufta workbook / Recruitment Agencies",
+   "batch_label": "Saturday, 3rd October 2026"
+  }
+ },
+ {
+  "tags": [
+   "recruitment_agency"
+  ],
+  "country_raw": "UK",
+  "country_iso2": "GB",
+  "full_name": "Scott Neto",
+  "linkedin_slug": "scott-neto-b332a51",
+  "linkedin_url": "https://www.linkedin.com/in/scott-neto-b332a51",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-10-03",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Email not Found",
+    "status_confidence": "high",
+    "status": "unreachable"
+   }
+  },
+  "first_name_guess": "Scott",
+  "display_name": "Scott Neto",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:scott-neto-b332a51",
+  "lead_id": "ld_698d1a36c782",
+  "flags": [
+   "email_not_found"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.recruitment_agencies",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Recruitment Agencies",
+   "source_row": 34,
+   "source_list": "Shagufta workbook / Recruitment Agencies",
+   "batch_label": "Saturday, 3rd October 2026"
+  }
+ },
+ {
+  "tags": [
+   "recruitment_agency"
+  ],
+  "country_raw": "UK",
+  "country_iso2": "GB",
+  "full_name": "Frankie Maxwell",
+  "linkedin_slug": "frankie-maxwell-5a32094b",
+  "linkedin_url": "https://www.linkedin.com/in/frankie-maxwell-5a32094b",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-10-03",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Email not Found",
+    "status_confidence": "high",
+    "status": "unreachable"
+   }
+  },
+  "first_name_guess": "Frankie",
+  "display_name": "Frankie Maxwell",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:frankie-maxwell-5a32094b",
+  "lead_id": "ld_2dfe4e75540b",
+  "flags": [
+   "email_not_found"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.recruitment_agencies",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Recruitment Agencies",
+   "source_row": 35,
+   "source_list": "Shagufta workbook / Recruitment Agencies",
+   "batch_label": "Saturday, 3rd October 2026"
+  }
+ },
+ {
+  "tags": [
+   "recruitment_agency"
+  ],
+  "country_raw": "UK",
+  "country_iso2": "GB",
+  "full_name": "James Cooper",
+  "linkedin_slug": "james-cooper-uk",
+  "linkedin_url": "https://www.linkedin.com/in/james-cooper-uk",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-10-03",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Email not Found",
+    "status_confidence": "high",
+    "status": "unreachable"
+   }
+  },
+  "first_name_guess": "James",
+  "display_name": "James Cooper",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:james-cooper-uk",
+  "lead_id": "ld_d6479bfa32b2",
+  "flags": [
+   "email_not_found"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.recruitment_agencies",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Recruitment Agencies",
+   "source_row": 36,
+   "source_list": "Shagufta workbook / Recruitment Agencies",
+   "batch_label": "Saturday, 3rd October 2026"
+  }
+ },
+ {
+  "tags": [
+   "recruitment_agency"
+  ],
+  "country_raw": "UK",
+  "country_iso2": "GB",
+  "full_name": "Rhiannon M.",
+  "linkedin_slug": "rhiannon-m-700736127",
+  "linkedin_url": "https://www.linkedin.com/in/rhiannon-m-700736127",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-10-03",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Email not Found",
+    "status_confidence": "high",
+    "status": "unreachable"
+   }
+  },
+  "first_name_guess": "Rhiannon",
+  "display_name": "Rhiannon M.",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:rhiannon-m-700736127",
+  "lead_id": "ld_5d957fc44a55",
+  "flags": [
+   "email_not_found"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.recruitment_agencies",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Recruitment Agencies",
+   "source_row": 37,
+   "source_list": "Shagufta workbook / Recruitment Agencies",
+   "batch_label": "Saturday, 3rd October 2026"
+  }
+ },
+ {
+  "tags": [
+   "recruitment_agency"
+  ],
+  "country_raw": "UK",
+  "country_iso2": "GB",
+  "full_name": "Steve Forwell",
+  "linkedin_slug": "steveforwell",
+  "linkedin_url": "https://www.linkedin.com/in/steveforwell",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-10-03",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Email not Found",
+    "status_confidence": "high",
+    "status": "unreachable"
+   }
+  },
+  "first_name_guess": "Steve",
+  "display_name": "Steve Forwell",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:steveforwell",
+  "lead_id": "ld_3feed39767a9",
+  "flags": [
+   "email_not_found"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.recruitment_agencies",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Recruitment Agencies",
+   "source_row": 38,
+   "source_list": "Shagufta workbook / Recruitment Agencies",
+   "batch_label": "Saturday, 3rd October 2026"
+  }
+ },
+ {
+  "tags": [
+   "recruitment_agency"
+  ],
+  "country_raw": "UK",
+  "country_iso2": "GB",
+  "full_name": "Ahuva Greenspoon",
+  "linkedin_slug": "ahuva-greenspoon-2169192a5",
+  "linkedin_url": "https://www.linkedin.com/in/ahuva-greenspoon-2169192a5",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-10-03",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Email not Found",
+    "status_confidence": "high",
+    "status": "unreachable"
+   }
+  },
+  "first_name_guess": "Ahuva",
+  "display_name": "Ahuva Greenspoon",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:ahuva-greenspoon-2169192a5",
+  "lead_id": "ld_33a342bbdab0",
+  "flags": [
+   "email_not_found"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.recruitment_agencies",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Recruitment Agencies",
+   "source_row": 39,
+   "source_list": "Shagufta workbook / Recruitment Agencies",
+   "batch_label": "Saturday, 3rd October 2026"
+  }
+ },
+ {
+  "tags": [
+   "recruitment_agency"
+  ],
+  "country_raw": "UK",
+  "country_iso2": "GB",
+  "full_name": "Gurpal Matharu",
+  "linkedin_slug": "gurpal-matharu-19208062",
+  "linkedin_url": "https://www.linkedin.com/in/gurpal-matharu-19208062",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-10-03",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Email not Found",
+    "status_confidence": "high",
+    "status": "unreachable"
+   }
+  },
+  "first_name_guess": "Gurpal",
+  "display_name": "Gurpal Matharu",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:gurpal-matharu-19208062",
+  "lead_id": "ld_0b10dee2336a",
+  "flags": [
+   "email_not_found"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.recruitment_agencies",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Recruitment Agencies",
+   "source_row": 40,
+   "source_list": "Shagufta workbook / Recruitment Agencies",
+   "batch_label": "Saturday, 3rd October 2026"
+  }
+ },
+ {
+  "tags": [
+   "recruitment_agency"
+  ],
+  "country_raw": "UK",
+  "country_iso2": "GB",
+  "full_name": "Steve Burgess",
+  "linkedin_slug": "steve-burgess-582461175",
+  "linkedin_url": "https://www.linkedin.com/in/steve-burgess-582461175",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-10-03",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Email not Found",
+    "status_confidence": "high",
+    "status": "unreachable"
+   }
+  },
+  "first_name_guess": "Steve",
+  "display_name": "Steve Burgess",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:steve-burgess-582461175",
+  "lead_id": "ld_3b05b2deda2b",
+  "flags": [
+   "email_not_found"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.recruitment_agencies",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Recruitment Agencies",
+   "source_row": 41,
+   "source_list": "Shagufta workbook / Recruitment Agencies",
+   "batch_label": "Saturday, 3rd October 2026"
+  }
+ },
+ {
+  "tags": [
+   "recruitment_agency"
+  ],
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "full_name": "Abdullah Atif",
+  "linkedin_slug": "abdullahrecruitmentgroup",
+  "linkedin_url": "https://www.linkedin.com/in/abdullahrecruitmentgroup",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-10-03",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Email not Found",
+    "status_confidence": "high",
+    "status": "unreachable"
+   }
+  },
+  "first_name_guess": "Abdullah",
+  "display_name": "Abdullah Atif",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:abdullahrecruitmentgroup",
+  "lead_id": "ld_dcecfc8ad208",
+  "flags": [
+   "email_not_found"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.recruitment_agencies",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Recruitment Agencies",
+   "source_row": 42,
+   "source_list": "Shagufta workbook / Recruitment Agencies",
+   "batch_label": "Saturday, 3rd October 2026"
+  }
+ },
+ {
+  "tags": [
+   "recruitment_agency"
+  ],
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "full_name": "Omeir Jafri",
+  "linkedin_slug": "omeir-jafri-939885169",
+  "linkedin_url": "https://www.linkedin.com/in/omeir-jafri-939885169",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-10-03",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Email not Found",
+    "status_confidence": "high",
+    "status": "unreachable"
+   }
+  },
+  "first_name_guess": "Omeir",
+  "display_name": "Omeir Jafri",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:omeir-jafri-939885169",
+  "lead_id": "ld_841f00e37c4a",
+  "flags": [
+   "email_not_found"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.recruitment_agencies",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Recruitment Agencies",
+   "source_row": 43,
+   "source_list": "Shagufta workbook / Recruitment Agencies",
+   "batch_label": "Saturday, 3rd October 2026"
+  }
+ },
+ {
+  "tags": [
+   "recruitment_agency"
+  ],
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "full_name": "Lijy T M",
+  "linkedin_slug": "lijy-t-m-b63437b1",
+  "linkedin_url": "https://www.linkedin.com/in/lijy-t-m-b63437b1",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-10-03",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Email not Found",
+    "status_confidence": "high",
+    "status": "unreachable"
+   }
+  },
+  "first_name_guess": "Lijy",
+  "display_name": "Lijy T M",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:lijy-t-m-b63437b1",
+  "lead_id": "ld_d8c81f6a509e",
+  "flags": [
+   "email_not_found"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.recruitment_agencies",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Recruitment Agencies",
+   "source_row": 44,
+   "source_list": "Shagufta workbook / Recruitment Agencies",
+   "batch_label": "Saturday, 3rd October 2026"
+  }
+ },
+ {
+  "tags": [
+   "recruitment_agency"
+  ],
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "full_name": "IJAZ AHMAD",
+  "linkedin_slug": "ijaz-ahmad-5302b5230",
+  "linkedin_url": "https://www.linkedin.com/in/ijaz-ahmad-5302b5230",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Replied",
+    "status_confidence": "high",
+    "status": "replied",
+    "date_contacted": "2026-10-03",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Email Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "emails": [
+   "beaconbright.manpower@gmail.com"
+  ],
+  "email": "beaconbright.manpower@gmail.com",
+  "first_name_guess": "IJAZ",
+  "display_name": "IJAZ AHMAD",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "replied",
+  "lead_key": "li:ijaz-ahmad-5302b5230",
+  "lead_id": "ld_408b6c0331ee",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.recruitment_agencies",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Recruitment Agencies",
+   "source_row": 45,
+   "source_list": "Shagufta workbook / Recruitment Agencies",
+   "batch_label": "Saturday, 3rd October 2026"
+  }
+ },
+ {
+  "tags": [
+   "recruitment_agency"
+  ],
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "full_name": "Gibran Ali",
+  "linkedin_slug": "gibran-ali-8506251a6",
+  "linkedin_url": "https://www.linkedin.com/in/gibran-ali-8506251a6",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message Sent",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-10-03",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Email Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "emails": [
+   "itsgibran36@gmail.com"
+  ],
+  "email": "itsgibran36@gmail.com",
+  "first_name_guess": "Gibran",
+  "display_name": "Gibran Ali",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "li:gibran-ali-8506251a6",
+  "lead_id": "ld_6a7d767fa483",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.recruitment_agencies",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Recruitment Agencies",
+   "source_row": 46,
+   "source_list": "Shagufta workbook / Recruitment Agencies",
+   "batch_label": "Saturday, 3rd October 2026"
+  }
+ },
+ {
+  "tags": [
+   "recruitment_agency"
+  ],
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "full_name": "Angelica M.",
+  "linkedin_slug": "angelica-m-133772249",
+  "linkedin_url": "https://www.linkedin.com/in/angelica-m-133772249",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message Sent",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-10-03",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Email not Found",
+    "status_confidence": "high",
+    "status": "unreachable"
+   }
+  },
+  "first_name_guess": "Angelica",
+  "display_name": "Angelica M.",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "li:angelica-m-133772249",
+  "lead_id": "ld_36a544a517fa",
+  "flags": [
+   "email_not_found"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.recruitment_agencies",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Recruitment Agencies",
+   "source_row": 47,
+   "source_list": "Shagufta workbook / Recruitment Agencies",
+   "batch_label": "Saturday, 3rd October 2026"
+  }
+ },
+ {
+  "tags": [
+   "recruitment_agency"
+  ],
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "full_name": "Farukh Ameer",
+  "linkedin_slug": "farukh-ameer-7a2185110",
+  "linkedin_url": "https://www.linkedin.com/in/farukh-ameer-7a2185110",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-10-03",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Email not Found",
+    "status_confidence": "high",
+    "status": "unreachable"
+   }
+  },
+  "first_name_guess": "Farukh",
+  "display_name": "Farukh Ameer",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:farukh-ameer-7a2185110",
+  "lead_id": "ld_c86b6b93133a",
+  "flags": [
+   "email_not_found"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.recruitment_agencies",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Recruitment Agencies",
+   "source_row": 48,
+   "source_list": "Shagufta workbook / Recruitment Agencies",
+   "batch_label": "Saturday, 3rd October 2026"
+  }
+ },
+ {
+  "tags": [
+   "recruitment_agency"
+  ],
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "full_name": "Betty Naggita",
+  "linkedin_slug": "betty-naggita-51ba453b9",
+  "linkedin_url": "https://www.linkedin.com/in/betty-naggita-51ba453b9",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-10-03",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Email not Found",
+    "status_confidence": "high",
+    "status": "unreachable"
+   }
+  },
+  "first_name_guess": "Betty",
+  "display_name": "Betty Naggita",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:betty-naggita-51ba453b9",
+  "lead_id": "ld_8f5b3d46d0d5",
+  "flags": [
+   "email_not_found"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.recruitment_agencies",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Recruitment Agencies",
+   "source_row": 49,
+   "source_list": "Shagufta workbook / Recruitment Agencies",
+   "batch_label": "Saturday, 3rd October 2026"
+  }
+ },
+ {
+  "tags": [
+   "recruitment_agency"
+  ],
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "full_name": "Firoz Khan",
+  "linkedin_slug": "firoz-khan-725116108",
+  "linkedin_url": "https://www.linkedin.com/in/firoz-khan-725116108",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message Sent",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-10-03",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Email not Found",
+    "status_confidence": "high",
+    "status": "unreachable"
+   }
+  },
+  "emails": [
+   "firoz.khan9604@gmail.com"
+  ],
+  "email": "firoz.khan9604@gmail.com",
+  "first_name_guess": "Firoz",
+  "display_name": "Firoz Khan",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "li:firoz-khan-725116108",
+  "lead_id": "ld_8ed79eec2bf9",
+  "flags": [
+   "email_not_found"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.recruitment_agencies",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Recruitment Agencies",
+   "source_row": 50,
+   "source_list": "Shagufta workbook / Recruitment Agencies",
+   "batch_label": "Saturday, 3rd October 2026"
+  }
+ },
+ {
+  "tags": [
+   "recruitment_agency"
+  ],
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "full_name": "Viviane Montagner Melatti",
+  "linkedin_slug": "vivianemelatti",
+  "linkedin_url": "https://www.linkedin.com/in/vivianemelatti",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-10-03",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Email not Found",
+    "status_confidence": "high",
+    "status": "unreachable"
+   }
+  },
+  "first_name_guess": "Viviane",
+  "display_name": "Viviane Montagner Melatti",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:vivianemelatti",
+  "lead_id": "ld_97e7cbf6632e",
+  "flags": [
+   "email_not_found"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.recruitment_agencies",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Recruitment Agencies",
+   "source_row": 51,
+   "source_list": "Shagufta workbook / Recruitment Agencies",
+   "batch_label": "Saturday, 3rd October 2026"
+  }
+ },
+ {
+  "tags": [
+   "recruitment_agency"
+  ],
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "full_name": "Stella Stancy",
+  "linkedin_slug": "stella-stancy-679428332",
+  "linkedin_url": "https://www.linkedin.com/in/stella-stancy-679428332",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-10-03",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Email not Found",
+    "status_confidence": "high",
+    "status": "unreachable"
+   }
+  },
+  "first_name_guess": "Stella",
+  "display_name": "Stella Stancy",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:stella-stancy-679428332",
+  "lead_id": "ld_ef281f810f2a",
+  "flags": [
+   "email_not_found"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.recruitment_agencies",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Recruitment Agencies",
+   "source_row": 52,
+   "source_list": "Shagufta workbook / Recruitment Agencies",
+   "batch_label": "Saturday, 3rd October 2026"
+  }
+ },
+ {
+  "tags": [
+   "recruitment_agency"
+  ],
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "full_name": "Neha, Senior Technical Recruiter",
+  "linkedin_slug": "neha-senior-technical-recruiter-7a505714",
+  "linkedin_url": "https://www.linkedin.com/in/neha-senior-technical-recruiter-7a505714",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-10-03",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Email not Found",
+    "status_confidence": "high",
+    "status": "unreachable"
+   }
+  },
+  "first_name_guess": "Neha",
+  "display_name": "Neha, Senior Technical Recruiter",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:neha-senior-technical-recruiter-7a505714",
+  "lead_id": "ld_1522299f9026",
+  "flags": [
+   "email_not_found"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.recruitment_agencies",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Recruitment Agencies",
+   "source_row": 53,
+   "source_list": "Shagufta workbook / Recruitment Agencies",
+   "batch_label": "Saturday, 3rd October 2026"
+  }
+ },
+ {
+  "tags": [
+   "recruitment_agency"
+  ],
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "full_name": "Ava Green",
+  "linkedin_slug": "ava-green-727286393",
+  "linkedin_url": "https://www.linkedin.com/in/ava-green-727286393",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-10-03",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Email not Found",
+    "status_confidence": "high",
+    "status": "unreachable"
+   }
+  },
+  "first_name_guess": "Ava",
+  "display_name": "Ava Green",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:ava-green-727286393",
+  "lead_id": "ld_1cf2a386db8c",
+  "flags": [
+   "email_not_found"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.recruitment_agencies",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Recruitment Agencies",
+   "source_row": 54,
+   "source_list": "Shagufta workbook / Recruitment Agencies",
+   "batch_label": "Saturday, 3rd October 2026"
+  }
+ },
+ {
+  "tags": [
+   "recruitment_agency"
+  ],
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "full_name": "Krishnan L.",
+  "linkedin_slug": "krishnan-l-90918196",
+  "linkedin_url": "https://www.linkedin.com/in/krishnan-l-90918196",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message Sent",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-10-03",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Email Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "emails": [
+   "krishnanlb.1976@gmail.com"
+  ],
+  "email": "krishnanlb.1976@gmail.com",
+  "first_name_guess": "Krishnan",
+  "display_name": "Krishnan L.",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "li:krishnan-l-90918196",
+  "lead_id": "ld_5f1072852407",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.recruitment_agencies",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Recruitment Agencies",
+   "source_row": 55,
+   "source_list": "Shagufta workbook / Recruitment Agencies",
+   "batch_label": "Saturday, 3rd October 2026"
+  }
+ },
+ {
+  "tags": [
+   "recruitment_agency"
+  ],
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "full_name": "Michael Gloria",
+  "linkedin_slug": "mdg24",
+  "linkedin_url": "https://www.linkedin.com/in/mdg24",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection Request",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-10-03",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Email not Found",
+    "status_confidence": "high",
+    "status": "unreachable"
+   }
+  },
+  "first_name_guess": "Michael",
+  "display_name": "Michael Gloria",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:mdg24",
+  "lead_id": "ld_9d2007a597ff",
+  "flags": [
+   "email_not_found"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.recruitment_agencies",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Recruitment Agencies",
+   "source_row": 56,
+   "source_list": "Shagufta workbook / Recruitment Agencies",
+   "batch_label": "Saturday, 3rd October 2026"
+  }
+ }
+]

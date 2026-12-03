@@ -1,0 +1,880 @@
+[
+ {
+  "tags": [
+   "edtech",
+   "parked"
+  ],
+  "country_raw": "Australia",
+  "country_iso2": "AU",
+  "company_name": "Rise Bright",
+  "followers": 23,
+  "about": "AI adaptive learning for neurodiverse children",
+  "extra": {
+   "why_parked": "Very early (23 followers); niche (neurodiverse children) - low budget likely",
+   "original_prospect_fit": "High"
+  },
+  "company_linkedin_url": "https://www.linkedin.com/company/rise-bright",
+  "website_domain": "risebright.com.au",
+  "website": "https://risebright.com.au",
+  "display_name": "Rise Bright",
+  "lead_type": "business",
+  "contact_points": [],
+  "overall_status": null,
+  "lead_key": "weak:dc9dfd227f",
+  "lead_id": "ld_06a45b440264",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "edtech.parked",
+   "source_file": "24d147a0-edtech_outreach_list_v2.xlsx",
+   "source_sheet": "Parked",
+   "source_row": 2,
+   "source_list": "EdTech outreach v2 / Parked",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "edtech",
+   "parked"
+  ],
+  "country_raw": "Ireland",
+  "country_iso2": "IE",
+  "company_name": "NeuroBridgeEDU",
+  "followers": 47,
+  "about": "AI accessibility and personalized learning for diverse learners",
+  "extra": {
+   "why_parked": "Small, grant-style higher-ed accessibility project; unclear budget",
+   "original_prospect_fit": "High"
+  },
+  "company_linkedin_url": "https://www.linkedin.com/company/neurobridgeedu",
+  "website_domain": "neurobridgeedu.eu",
+  "website": "https://neurobridgeedu.eu",
+  "display_name": "NeuroBridgeEDU",
+  "lead_type": "business",
+  "contact_points": [],
+  "overall_status": null,
+  "lead_key": "weak:3e5fd66dcf",
+  "lead_id": "ld_0adeb1401df2",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "edtech.parked",
+   "source_file": "24d147a0-edtech_outreach_list_v2.xlsx",
+   "source_sheet": "Parked",
+   "source_row": 3,
+   "source_list": "EdTech outreach v2 / Parked",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "edtech",
+   "parked"
+  ],
+  "country_raw": "UK",
+  "country_iso2": "GB",
+  "company_name": "Edju Cat",
+  "followers": 5,
+  "about": "Gamified children's learning universe with stories, quizzes and minigames",
+  "extra": {
+   "why_parked": "Very early (5 followers) - pre-revenue likely",
+   "original_prospect_fit": "High"
+  },
+  "company_linkedin_url": "https://www.linkedin.com/company/edjucat",
+  "website_domain": "edjucat.com",
+  "website": "https://www.edjucat.com",
+  "display_name": "Edju Cat",
+  "lead_type": "business",
+  "contact_points": [],
+  "overall_status": null,
+  "lead_key": "weak:41442073c3",
+  "lead_id": "ld_b204d5d440c6",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "edtech.parked",
+   "source_file": "24d147a0-edtech_outreach_list_v2.xlsx",
+   "source_sheet": "Parked",
+   "source_row": 4,
+   "source_list": "EdTech outreach v2 / Parked",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "edtech",
+   "parked"
+  ],
+  "country_raw": "Netherlands",
+  "country_iso2": "NL",
+  "company_name": "Adepta.pro",
+  "followers": 2,
+  "about": "AI-enhanced adaptive microlearning with gamification",
+  "extra": {
+   "why_parked": "Very early (2 followers) - pre-revenue likely",
+   "original_prospect_fit": "High"
+  },
+  "company_linkedin_url": "https://www.linkedin.com/company/adepta-pro",
+  "website_domain": "adepta.pro",
+  "website": "https://adepta.pro",
+  "display_name": "Adepta.pro",
+  "lead_type": "business",
+  "contact_points": [],
+  "overall_status": null,
+  "lead_key": "weak:62155d911b",
+  "lead_id": "ld_9a4151cfddf8",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "edtech.parked",
+   "source_file": "24d147a0-edtech_outreach_list_v2.xlsx",
+   "source_sheet": "Parked",
+   "source_row": 5,
+   "source_list": "EdTech outreach v2 / Parked",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "edtech",
+   "parked"
+  ],
+  "country_raw": "Australia",
+  "country_iso2": "AU",
+  "company_name": "MindMentors",
+  "followers": 5,
+  "about": "AI-powered adaptive learning and exam preparation",
+  "extra": {
+   "why_parked": "Very early (5 followers) - pre-revenue likely",
+   "original_prospect_fit": "High"
+  },
+  "company_linkedin_url": "https://www.linkedin.com/company/mindmentors01",
+  "website_domain": "mindmentors.net",
+  "website": "http://www.mindmentors.net",
+  "display_name": "MindMentors",
+  "lead_type": "business",
+  "contact_points": [],
+  "overall_status": null,
+  "lead_key": "weak:53d1fd605b",
+  "lead_id": "ld_1ff47499b000",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "edtech.parked",
+   "source_file": "24d147a0-edtech_outreach_list_v2.xlsx",
+   "source_sheet": "Parked",
+   "source_row": 6,
+   "source_list": "EdTech outreach v2 / Parked",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "edtech",
+   "parked"
+  ],
+  "country_raw": "USA",
+  "country_iso2": "US",
+  "company_name": "Voto - AI Education",
+  "followers": 5,
+  "about": "Gamified AI upskilling with quest-based learning paths",
+  "extra": {
+   "why_parked": "Very early (5 followers) - pre-revenue likely",
+   "original_prospect_fit": "High"
+  },
+  "company_linkedin_url": "https://www.linkedin.com/company/voto-ai-education",
+  "website_domain": "try.voto",
+  "website": "https://try.voto",
+  "display_name": "Voto - AI Education",
+  "lead_type": "business",
+  "contact_points": [],
+  "overall_status": null,
+  "lead_key": "weak:6b74dc54a8",
+  "lead_id": "ld_cd0b9f3aa7b6",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "edtech.parked",
+   "source_file": "24d147a0-edtech_outreach_list_v2.xlsx",
+   "source_sheet": "Parked",
+   "source_row": 7,
+   "source_list": "EdTech outreach v2 / Parked",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "edtech",
+   "parked"
+  ],
+  "country_raw": "International / US",
+  "country_iso2": "US",
+  "company_name": "ZykoStudy",
+  "followers": 25,
+  "about": "Gamified learning platform with games and rewards",
+  "extra": {
+   "why_parked": "Very early (25 followers); low confidence in budget",
+   "original_prospect_fit": "High"
+  },
+  "company_linkedin_url": "https://www.linkedin.com/company/zyko-study",
+  "website_domain": "zykostudy.com",
+  "website": "https://zykostudy.com",
+  "display_name": "ZykoStudy",
+  "lead_type": "business",
+  "contact_points": [],
+  "overall_status": null,
+  "lead_key": "weak:fbd1141d26",
+  "lead_id": "ld_e6ee47db1ea2",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "edtech.parked",
+   "source_file": "24d147a0-edtech_outreach_list_v2.xlsx",
+   "source_sheet": "Parked",
+   "source_row": 8,
+   "source_list": "EdTech outreach v2 / Parked",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "edtech",
+   "parked"
+  ],
+  "country_raw": "Egypt",
+  "country_iso2": "EG",
+  "company_name": "X-Change",
+  "followers": 35,
+  "about": "Interactive EdTech combining skill sharing and gamification",
+  "extra": {
+   "why_parked": "Early-stage, no website listed",
+   "original_prospect_fit": "High"
+  },
+  "company_linkedin_url": "https://www.linkedin.com/company/xchange-platform",
+  "display_name": "X-Change",
+  "lead_type": "business",
+  "contact_points": [],
+  "overall_status": null,
+  "lead_key": "weak:6fb0938a49",
+  "lead_id": "ld_520736620986",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "edtech.parked",
+   "source_file": "24d147a0-edtech_outreach_list_v2.xlsx",
+   "source_sheet": "Parked",
+   "source_row": 9,
+   "source_list": "EdTech outreach v2 / Parked",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "edtech",
+   "parked"
+  ],
+  "country_raw": "Australia",
+  "country_iso2": "AU",
+  "company_name": "Tiger Tutor",
+  "followers": 38,
+  "about": "AI curriculum-aligned quizzes and learning insights",
+  "extra": {
+   "why_parked": "Website is a lovable.app placeholder; could not find it online - likely pre-product",
+   "original_prospect_fit": "High"
+  },
+  "company_linkedin_url": "https://www.linkedin.com/company/tigertutor-aus",
+  "website_domain": "ui-page-alchemist.lovable.app",
+  "website": "https://ui-page-alchemist.lovable.app",
+  "display_name": "Tiger Tutor",
+  "lead_type": "business",
+  "contact_points": [],
+  "overall_status": null,
+  "lead_key": "weak:7c077c5403",
+  "lead_id": "ld_176ff362071f",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "edtech.parked",
+   "source_file": "24d147a0-edtech_outreach_list_v2.xlsx",
+   "source_sheet": "Parked",
+   "source_row": 10,
+   "source_list": "EdTech outreach v2 / Parked",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "edtech",
+   "parked"
+  ],
+  "country_raw": "International",
+  "company_name": "Lurniva",
+  "about": "AI learning ecosystem with adaptive assessments and AI tutoring",
+  "extra": {
+   "why_parked": "No follower count or country in original; needs research first",
+   "original_prospect_fit": "High"
+  },
+  "company_linkedin_url": "https://www.linkedin.com/company/lurniva",
+  "website_domain": "lurniva.com",
+  "website": "https://lurniva.com",
+  "display_name": "Lurniva",
+  "lead_type": "business",
+  "contact_points": [],
+  "overall_status": null,
+  "lead_key": "weak:c9300486ac",
+  "lead_id": "ld_eceaa3c90565",
+  "flags": [
+   "country_not_specific"
+  ],
+  "provenance": {
+   "mapping_id": "edtech.parked",
+   "source_file": "24d147a0-edtech_outreach_list_v2.xlsx",
+   "source_sheet": "Parked",
+   "source_row": 11,
+   "source_list": "EdTech outreach v2 / Parked",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "edtech",
+   "parked"
+  ],
+  "country_raw": "International",
+  "company_name": "Studeylearn",
+  "about": "AI-powered personalized study and assessment platform",
+  "extra": {
+   "why_parked": "No follower count or country in original; needs research first",
+   "original_prospect_fit": "High"
+  },
+  "company_linkedin_url": "https://www.linkedin.com/company/studeylearn",
+  "website_domain": "studeylearn.com",
+  "website": "https://studeylearn.com",
+  "display_name": "Studeylearn",
+  "lead_type": "business",
+  "contact_points": [],
+  "overall_status": null,
+  "lead_key": "weak:47cb1a5997",
+  "lead_id": "ld_6b5e6d9dd8bb",
+  "flags": [
+   "country_not_specific"
+  ],
+  "provenance": {
+   "mapping_id": "edtech.parked",
+   "source_file": "24d147a0-edtech_outreach_list_v2.xlsx",
+   "source_sheet": "Parked",
+   "source_row": 12,
+   "source_list": "EdTech outreach v2 / Parked",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "edtech",
+   "parked"
+  ],
+  "country_raw": "International",
+  "company_name": "iBloom Learning",
+  "about": "AI personalized learning, phonics and smart assessments",
+  "extra": {
+   "why_parked": "No follower count or country in original; needs research first",
+   "original_prospect_fit": "High"
+  },
+  "company_linkedin_url": "https://www.linkedin.com/company/ibloom-learning",
+  "website_domain": "ibloom.io",
+  "website": "https://ibloom.io",
+  "display_name": "iBloom Learning",
+  "lead_type": "business",
+  "contact_points": [],
+  "overall_status": null,
+  "lead_key": "weak:a39b13b913",
+  "lead_id": "ld_66eba091f667",
+  "flags": [
+   "country_not_specific"
+  ],
+  "provenance": {
+   "mapping_id": "edtech.parked",
+   "source_file": "24d147a0-edtech_outreach_list_v2.xlsx",
+   "source_sheet": "Parked",
+   "source_row": 13,
+   "source_list": "EdTech outreach v2 / Parked",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "edtech",
+   "parked"
+  ],
+  "country_raw": "International",
+  "company_name": "TeachBetter.ai",
+  "about": "20+ AI tools, STEM simulations and real-time assessments",
+  "extra": {
+   "why_parked": "No follower count, country or website in original; needs research first",
+   "original_prospect_fit": "High"
+  },
+  "company_linkedin_url": "https://www.linkedin.com/company/teachbetterai",
+  "display_name": "TeachBetter.ai",
+  "lead_type": "business",
+  "contact_points": [],
+  "overall_status": null,
+  "lead_key": "weak:5ab459b34c",
+  "lead_id": "ld_85908fc33f8c",
+  "flags": [
+   "country_not_specific"
+  ],
+  "provenance": {
+   "mapping_id": "edtech.parked",
+   "source_file": "24d147a0-edtech_outreach_list_v2.xlsx",
+   "source_sheet": "Parked",
+   "source_row": 14,
+   "source_list": "EdTech outreach v2 / Parked",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "edtech",
+   "parked"
+  ],
+  "country_raw": "India",
+  "country_iso2": "IN",
+  "company_name": "iTeach",
+  "about": "AR and interactive simulations for classroom learning",
+  "extra": {
+   "why_parked": "No follower count or website; AR-heavy, outside ZiriumAI's visible strengths",
+   "original_prospect_fit": "High"
+  },
+  "company_linkedin_url": "https://www.linkedin.com/company/iteach-ind",
+  "display_name": "iTeach",
+  "lead_type": "business",
+  "contact_points": [],
+  "overall_status": null,
+  "lead_key": "weak:22278e4e10",
+  "lead_id": "ld_0cf085515c94",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "edtech.parked",
+   "source_file": "24d147a0-edtech_outreach_list_v2.xlsx",
+   "source_sheet": "Parked",
+   "source_row": 15,
+   "source_list": "EdTech outreach v2 / Parked",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "edtech",
+   "parked"
+  ],
+  "country_raw": "International",
+  "company_name": "ARCSS Edutech",
+  "about": "AI, robotics, AR/VR and smart-kit experiential education",
+  "extra": {
+   "why_parked": "No follower count or website; hardware/kit-heavy",
+   "original_prospect_fit": "High"
+  },
+  "company_linkedin_url": "https://www.linkedin.com/company/arcss-edutech",
+  "display_name": "ARCSS Edutech",
+  "lead_type": "business",
+  "contact_points": [],
+  "overall_status": null,
+  "lead_key": "weak:8918b968c9",
+  "lead_id": "ld_6a72e0606478",
+  "flags": [
+   "country_not_specific"
+  ],
+  "provenance": {
+   "mapping_id": "edtech.parked",
+   "source_file": "24d147a0-edtech_outreach_list_v2.xlsx",
+   "source_sheet": "Parked",
+   "source_row": 16,
+   "source_list": "EdTech outreach v2 / Parked",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "edtech",
+   "parked"
+  ],
+  "country_raw": "International",
+  "company_name": "AR Book",
+  "about": "K-12 platform combining 2D/3D/AR/VR, games and analytics",
+  "extra": {
+   "why_parked": "No follower count or website; AR-heavy, outside ZiriumAI's visible strengths",
+   "original_prospect_fit": "High"
+  },
+  "company_linkedin_url": "https://www.linkedin.com/company/arbookedu",
+  "display_name": "AR Book",
+  "lead_type": "business",
+  "contact_points": [],
+  "overall_status": null,
+  "lead_key": "weak:3562ced3fd",
+  "lead_id": "ld_2cfdfed7f20b",
+  "flags": [
+   "country_not_specific"
+  ],
+  "provenance": {
+   "mapping_id": "edtech.parked",
+   "source_file": "24d147a0-edtech_outreach_list_v2.xlsx",
+   "source_sheet": "Parked",
+   "source_row": 17,
+   "source_list": "EdTech outreach v2 / Parked",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "edtech",
+   "parked"
+  ],
+  "country_raw": "India",
+  "country_iso2": "IN",
+  "company_name": "InteracBook",
+  "followers": 88,
+  "about": "Interactive books, gamified learning and AI-ready content",
+  "extra": {
+   "why_parked": "Content/publishing business with no website listed",
+   "original_prospect_fit": "High"
+  },
+  "company_linkedin_url": "https://www.linkedin.com/company/interacbook",
+  "display_name": "InteracBook",
+  "lead_type": "business",
+  "contact_points": [],
+  "overall_status": null,
+  "lead_key": "weak:2fed2c7006",
+  "lead_id": "ld_569b179e57c2",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "edtech.parked",
+   "source_file": "24d147a0-edtech_outreach_list_v2.xlsx",
+   "source_sheet": "Parked",
+   "source_row": 18,
+   "source_list": "EdTech outreach v2 / Parked",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "edtech",
+   "parked"
+  ],
+  "country_raw": "USA",
+  "country_iso2": "US",
+  "company_name": "Jitsik",
+  "followers": 171,
+  "about": "Mixed-reality driver education and VR simulation",
+  "extra": {
+   "why_parked": "Driver-education VR, not mainstream edtech software",
+   "original_prospect_fit": "High"
+  },
+  "company_linkedin_url": "https://www.linkedin.com/company/jitsik",
+  "website_domain": "jitsik.com",
+  "website": "http://www.jitsik.com",
+  "display_name": "Jitsik",
+  "lead_type": "business",
+  "contact_points": [],
+  "overall_status": null,
+  "lead_key": "weak:0a9c57b5f7",
+  "lead_id": "ld_108f4d878395",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "edtech.parked",
+   "source_file": "24d147a0-edtech_outreach_list_v2.xlsx",
+   "source_sheet": "Parked",
+   "source_row": 19,
+   "source_list": "EdTech outreach v2 / Parked",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "edtech",
+   "parked"
+  ],
+  "country_raw": "Belgium",
+  "country_iso2": "BE",
+  "company_name": "Cello",
+  "followers": 120,
+  "about": "Gamified AI practice for phone confidence in young people",
+  "extra": {
+   "why_parked": "Consumer skills app (phone confidence), off-niche",
+   "original_prospect_fit": "Medium"
+  },
+  "company_linkedin_url": "https://www.linkedin.com/company/cello-app",
+  "website_domain": "celloapp.be",
+  "website": "https://celloapp.be",
+  "display_name": "Cello",
+  "lead_type": "business",
+  "contact_points": [],
+  "overall_status": null,
+  "lead_key": "weak:11f727e915",
+  "lead_id": "ld_0c4892dfae26",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "edtech.parked",
+   "source_file": "24d147a0-edtech_outreach_list_v2.xlsx",
+   "source_sheet": "Parked",
+   "source_row": 20,
+   "source_list": "EdTech outreach v2 / Parked",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "edtech",
+   "parked"
+  ],
+  "country_raw": "International",
+  "company_name": "Great Success",
+  "followers": 794,
+  "about": "Gamified finance and interview preparation",
+  "extra": {
+   "why_parked": "Finance/interview prep, off-niche",
+   "original_prospect_fit": "Medium"
+  },
+  "company_linkedin_url": "https://www.linkedin.com/company/greatsuccesss",
+  "website_domain": "greatsuccess.gg",
+  "website": "https://greatsuccess.gg",
+  "display_name": "Great Success",
+  "lead_type": "business",
+  "contact_points": [],
+  "overall_status": null,
+  "lead_key": "weak:fe995b0a2e",
+  "lead_id": "ld_7b3d147d8ed8",
+  "flags": [
+   "country_not_specific"
+  ],
+  "provenance": {
+   "mapping_id": "edtech.parked",
+   "source_file": "24d147a0-edtech_outreach_list_v2.xlsx",
+   "source_sheet": "Parked",
+   "source_row": 21,
+   "source_list": "EdTech outreach v2 / Parked",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "edtech",
+   "parked"
+  ],
+  "country_raw": "USA",
+  "country_iso2": "US",
+  "company_name": "Intertwined",
+  "followers": 514,
+  "about": "AI-powered financial wellness education with simulation",
+  "extra": {
+   "why_parked": "Financial wellness, off-niche",
+   "original_prospect_fit": "Medium"
+  },
+  "company_linkedin_url": "https://www.linkedin.com/company/intertwined-finance",
+  "website_domain": "intertwinedfinance.com",
+  "website": "http://www.intertwinedfinance.com",
+  "display_name": "Intertwined",
+  "lead_type": "business",
+  "contact_points": [],
+  "overall_status": null,
+  "lead_key": "weak:dcbb264649",
+  "lead_id": "ld_0b67f1622cab",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "edtech.parked",
+   "source_file": "24d147a0-edtech_outreach_list_v2.xlsx",
+   "source_sheet": "Parked",
+   "source_row": 22,
+   "source_list": "EdTech outreach v2 / Parked",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "edtech",
+   "parked"
+  ],
+  "country_raw": "France",
+  "country_iso2": "FR",
+  "company_name": "Flowpeak",
+  "followers": 222,
+  "about": "AI coach for mindset and leadership learning",
+  "extra": {
+   "why_parked": "Leadership/mindset coaching, off-niche",
+   "original_prospect_fit": "Medium"
+  },
+  "company_linkedin_url": "https://www.linkedin.com/company/flowpeakleadership",
+  "website_domain": "flowpeak.xyz",
+  "website": "https://flowpeak.xyz",
+  "display_name": "Flowpeak",
+  "lead_type": "business",
+  "contact_points": [],
+  "overall_status": null,
+  "lead_key": "weak:8430da39aa",
+  "lead_id": "ld_0cbd1c433814",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "edtech.parked",
+   "source_file": "24d147a0-edtech_outreach_list_v2.xlsx",
+   "source_sheet": "Parked",
+   "source_row": 23,
+   "source_list": "EdTech outreach v2 / Parked",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "edtech",
+   "parked"
+  ],
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "company_name": "MySchoolUAE",
+  "followers": 338,
+  "about": "AI-powered school discovery and parent guidance",
+  "extra": {
+   "why_parked": "School-discovery marketplace for parents, not a learning product",
+   "original_prospect_fit": "Medium"
+  },
+  "company_linkedin_url": "https://www.linkedin.com/company/myschooluae",
+  "website_domain": "myschooluae.com",
+  "website": "https://myschooluae.com",
+  "display_name": "MySchoolUAE",
+  "lead_type": "business",
+  "contact_points": [],
+  "overall_status": null,
+  "lead_key": "weak:082849670c",
+  "lead_id": "ld_81bca48157d8",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "edtech.parked",
+   "source_file": "24d147a0-edtech_outreach_list_v2.xlsx",
+   "source_sheet": "Parked",
+   "source_row": 24,
+   "source_list": "EdTech outreach v2 / Parked",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "edtech",
+   "parked"
+  ],
+  "country_raw": "International",
+  "company_name": "DeenRoute",
+  "followers": 14,
+  "about": "Gamified Islamic learning platform",
+  "extra": {
+   "why_parked": "Very early (14 followers) and niche",
+   "original_prospect_fit": "Medium"
+  },
+  "company_linkedin_url": "https://www.linkedin.com/company/deenroute",
+  "display_name": "DeenRoute",
+  "lead_type": "business",
+  "contact_points": [],
+  "overall_status": null,
+  "lead_key": "weak:f12088fbb8",
+  "lead_id": "ld_2d8acff76bf1",
+  "flags": [
+   "country_not_specific"
+  ],
+  "provenance": {
+   "mapping_id": "edtech.parked",
+   "source_file": "24d147a0-edtech_outreach_list_v2.xlsx",
+   "source_sheet": "Parked",
+   "source_row": 25,
+   "source_list": "EdTech outreach v2 / Parked",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "edtech",
+   "parked"
+  ],
+  "country_raw": "UK",
+  "country_iso2": "GB",
+  "company_name": "School AI",
+  "followers": 160,
+  "about": "AI-readiness platform and training for schools",
+  "extra": {
+   "why_parked": "Training/consulting; website in original points to an unrelated domain (fenwickcyril.com) - likely wrong",
+   "original_prospect_fit": "High"
+  },
+  "company_linkedin_url": "https://www.linkedin.com/company/theschoolai",
+  "website_domain": "fenwickcyril.com",
+  "website": "https://www.fenwickcyril.com",
+  "display_name": "School AI",
+  "lead_type": "business",
+  "contact_points": [],
+  "overall_status": null,
+  "lead_key": "weak:2dc73cbcea",
+  "lead_id": "ld_7696a39c40eb",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "edtech.parked",
+   "source_file": "24d147a0-edtech_outreach_list_v2.xlsx",
+   "source_sheet": "Parked",
+   "source_row": 26,
+   "source_list": "EdTech outreach v2 / Parked",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "edtech",
+   "parked"
+  ],
+  "country_raw": "Netherlands",
+  "country_iso2": "NL",
+  "company_name": "Adaptive Learning",
+  "followers": 96,
+  "about": "Adaptive-learning API for personalized education",
+  "extra": {
+   "why_parked": "Technical API company that likely has its own developers",
+   "original_prospect_fit": "High"
+  },
+  "company_linkedin_url": "https://www.linkedin.com/company/adaptivelearning",
+  "website_domain": "adaptivelearning.nl",
+  "website": "http://www.adaptivelearning.nl",
+  "display_name": "Adaptive Learning",
+  "lead_type": "business",
+  "contact_points": [],
+  "overall_status": null,
+  "lead_key": "weak:732d17f8c6",
+  "lead_id": "ld_1737f5f13eb8",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "edtech.parked",
+   "source_file": "24d147a0-edtech_outreach_list_v2.xlsx",
+   "source_sheet": "Parked",
+   "source_row": 27,
+   "source_list": "EdTech outreach v2 / Parked",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "edtech",
+   "parked"
+  ],
+  "country_raw": "Canada",
+  "country_iso2": "CA",
+  "company_name": "Coster Services",
+  "followers": 43,
+  "about": "EdTech market expansion and reading-assessment solutions",
+  "extra": {
+   "why_parked": "Consultancy that helps edtechs expand markets - better as a referral partner than a client",
+   "original_prospect_fit": "Medium"
+  },
+  "company_linkedin_url": "https://www.linkedin.com/company/costerservices",
+  "website_domain": "costerservices.com",
+  "website": "http://www.costerservices.com",
+  "display_name": "Coster Services",
+  "lead_type": "business",
+  "contact_points": [],
+  "overall_status": null,
+  "lead_key": "weak:7999d716b9",
+  "lead_id": "ld_c779253970c2",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "edtech.parked",
+   "source_file": "24d147a0-edtech_outreach_list_v2.xlsx",
+   "source_sheet": "Parked",
+   "source_row": 28,
+   "source_list": "EdTech outreach v2 / Parked",
+   "batch_label": null
+  }
+ }
+]

@@ -1,0 +1,1309 @@
+[
+ {
+  "tags": [
+   "edtech"
+  ],
+  "country_raw": "Ireland",
+  "country_iso2": "IE",
+  "fit_tier_label": "A",
+  "fit_tier": "A",
+  "company_name": "Nurture",
+  "about": "AI EdTech for teacher feedback, assessment and learning",
+  "followers": 872,
+  "extra": {
+   "verified": "Yes - web research",
+   "who_to_message": "CEO David Neville (co-founders Padraic Hogan, Daniel Paul) - confirm on LinkedIn",
+   "opener": "Congrats on the Northern Ireland rollout of Nurture - a big milestone.",
+   "connection_note_draft": "Hi David, Congrats on the Northern Ireland rollout of Nurture - a big milestone. I'm Haseeb from ZiriumAI (custom software & AI). Would love to connect.",
+   "followup_draft": "Thanks for connecting, David! Nurture is scaling across school systems (Northern Ireland rollout, Western Australia pilot), so extra engineering capacity for Microsoft Teams/LMS integrations, reporting and AI features could speed delivery. ZiriumAI is an Islamabad-based team building web, mobile and AI products for startups and product teams. Would you be open to a quick 15-minute chat to see if extra engineering capacity could help?"
+  },
+  "first_name": "David",
+  "suggested_pitch": "Nurture is scaling across school systems (Northern Ireland rollout, Western Australia pilot), so extra engineering capacity for Microsoft Teams/LMS integrations, reporting and AI features could speed delivery.",
+  "company_linkedin_url": "https://www.linkedin.com/company/gonurture",
+  "website_domain": "gonurture.com",
+  "website": "https://gonurture.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not started",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "notes": "Best-evidenced prospect. Press: ~10 staff and EUR 1M raised (older reports, check current); Enterprise Ireland high-potential start-up.",
+  "display_name": "Nurture",
+  "lead_type": "business",
+  "contact_points": [],
+  "overall_status": "new",
+  "lead_key": "weak:3deb9545f5",
+  "lead_id": "ld_132aec1783a0",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "edtech.outreach_list",
+   "source_file": "24d147a0-edtech_outreach_list_v2.xlsx",
+   "source_sheet": "Outreach list",
+   "source_row": 2,
+   "source_list": "EdTech outreach v2",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "edtech"
+  ],
+  "country_raw": "Australia",
+  "country_iso2": "AU",
+  "fit_tier_label": "A",
+  "fit_tier": "A",
+  "company_name": "StudyPulse",
+  "about": "AI study copilot, automated marking and real-time analytics",
+  "followers": 426,
+  "extra": {
+   "verified": "Yes - web research",
+   "who_to_message": "Founder Jesse Gordon - confirm on LinkedIn",
+   "opener": "Taking StudyPulse to 400+ schools while bootstrapped is impressive.",
+   "connection_note_draft": "Hi Jesse, Taking StudyPulse to 400+ schools while bootstrapped is impressive. I'm Haseeb from ZiriumAI (custom software & AI). Would love to connect.",
+   "followup_draft": "Thanks for connecting, Jesse! StudyPulse reached 400+ schools while bootstrapped; flexible, fixed-scope engineering help on features, marking and analytics could let the team ship faster without a hiring round. ZiriumAI is an Islamabad-based team building web, mobile and AI products for startups and product teams. Would you be open to a quick 15-minute chat to see if extra engineering capacity could help?"
+  },
+  "first_name": "Jesse",
+  "suggested_pitch": "StudyPulse reached 400+ schools while bootstrapped; flexible, fixed-scope engineering help on features, marking and analytics could let the team ship faster without a hiring round.",
+  "company_linkedin_url": "https://www.linkedin.com/company/studypulse",
+  "website_domain": "studypulse.education",
+  "website": "https://studypulse.education",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not started",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "notes": "Bootstrapped = price-sensitive: lead with a small fixed-scope pilot. Original sheet lists studypulse.education but press shows studypulse.au - check which is live.",
+  "display_name": "StudyPulse",
+  "lead_type": "business",
+  "contact_points": [],
+  "overall_status": "new",
+  "lead_key": "weak:fb5d40d4b2",
+  "lead_id": "ld_9579bd3249bd",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "edtech.outreach_list",
+   "source_file": "24d147a0-edtech_outreach_list_v2.xlsx",
+   "source_sheet": "Outreach list",
+   "source_row": 3,
+   "source_list": "EdTech outreach v2",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "edtech"
+  ],
+  "country_raw": "Australia",
+  "country_iso2": "AU",
+  "fit_tier_label": "A",
+  "fit_tier": "A",
+  "company_name": "Bloom AI",
+  "about": "AI tutor platform for schools and universities (deployed at UNSW, NYU)",
+  "extra": {
+   "verified": "Yes - web research",
+   "who_to_message": "Founder & CEO Gary Liang - confirm on LinkedIn",
+   "opener": "Bloom AI's deployments at UNSW and NYU caught my eye.",
+   "connection_note_draft": "Hi Gary, Bloom AI's deployments at UNSW and NYU caught my eye. I'm Haseeb from ZiriumAI (custom software & AI). Would love to connect.",
+   "followup_draft": "Thanks for connecting, Gary! Bloom builds a custom AI tutor per institution, so integration and deployment work grows with each customer; we can take on integrations, admin dashboards and onboarding tooling. ZiriumAI is an Islamabad-based team building web, mobile and AI products for startups and product teams. Would you be open to a quick 15-minute chat to see if extra engineering capacity could help?"
+  },
+  "first_name": "Gary",
+  "suggested_pitch": "Bloom builds a custom AI tutor per institution, so integration and deployment work grows with each customer; we can take on integrations, admin dashboards and onboarding tooling.",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not started",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "notes": "Found in research (not in original list). Also does consulting - check team size.",
+  "display_name": "Bloom AI",
+  "lead_type": "business",
+  "contact_points": [],
+  "overall_status": "new",
+  "lead_key": "weak:62482354e2",
+  "lead_id": "ld_3e92c29da58e",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "edtech.outreach_list",
+   "source_file": "24d147a0-edtech_outreach_list_v2.xlsx",
+   "source_sheet": "Outreach list",
+   "source_row": 4,
+   "source_list": "EdTech outreach v2",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "edtech"
+  ],
+  "country_raw": "Australia",
+  "country_iso2": "AU",
+  "fit_tier_label": "A",
+  "fit_tier": "A",
+  "company_name": "Tutero",
+  "about": "Online maths tutoring plus AI co-teacher for maths teachers; expanding to US",
+  "extra": {
+   "verified": "Yes - web research",
+   "who_to_message": "Co-CEO Joey Moshinsky (co-founders Sonny Moshinsky, Richard Mathieson) - confirm",
+   "opener": "Tutero's AI maths co-teacher and US launch look exciting.",
+   "connection_note_draft": "Hi Joey, Tutero's AI maths co-teacher and US launch look exciting. I'm Haseeb from ZiriumAI (custom software & AI). Would love to connect.",
+   "followup_draft": "Thanks for connecting, Joey! Tutero's US launch and AI co-teacher for maths mean more curriculum localisation, integrations and product work; we can add capacity for that. ZiriumAI is an Islamabad-based team building web, mobile and AI products for startups and product teams. Would you be open to a quick 15-minute chat to see if extra engineering capacity could help?"
+  },
+  "first_name": "Joey",
+  "suggested_pitch": "Tutero's US launch and AI co-teacher for maths mean more curriculum localisation, integrations and product work; we can add capacity for that.",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not started",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "notes": "Found in research (not in original list). Source article is older - check current size and funding.",
+  "display_name": "Tutero",
+  "lead_type": "business",
+  "contact_points": [],
+  "overall_status": "new",
+  "lead_key": "weak:2ab5a748c7",
+  "lead_id": "ld_99615b74829d",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "edtech.outreach_list",
+   "source_file": "24d147a0-edtech_outreach_list_v2.xlsx",
+   "source_sheet": "Outreach list",
+   "source_row": 5,
+   "source_list": "EdTech outreach v2",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "edtech"
+  ],
+  "country_raw": "France",
+  "country_iso2": "FR",
+  "fit_tier_label": "A",
+  "fit_tier": "A",
+  "company_name": "Ed.ai",
+  "about": "AI tools for teachers (raised EUR 1.7M, Apr 2025)",
+  "extra": {
+   "verified": "Yes - web research",
+   "who_to_message": "Founders Cedric Bignon, Remi Mazieres, Jonathan Banon - confirm who leads product/tech",
+   "opener": "Congrats on the Ed.ai raise - freeing up teachers' time is a great mission.",
+   "connection_note_draft": "Hi! Congrats on the Ed.ai raise - freeing up teachers' time is a great mission. I'm Haseeb from ZiriumAI (custom software & AI). Would love to connect.",
+   "followup_draft": "Thanks for connecting! Freshly funded teacher-AI startups often need to ship faster than they can hire; we can add engineering capacity on teacher-facing AI features and integrations. ZiriumAI is an Islamabad-based team building web, mobile and AI products for startups and product teams. Would you be open to a quick 15-minute chat to see if extra engineering capacity could help?"
+  },
+  "suggested_pitch": "Freshly funded teacher-AI startups often need to ship faster than they can hire; we can add engineering capacity on teacher-facing AI features and integrations.",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not started",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "notes": "Found in research (not in original list). Raised EUR 1.7M (Apr 2025, per press). One founder is an ML engineer, so lead with overflow capacity.",
+  "display_name": "Ed.ai",
+  "lead_type": "business",
+  "contact_points": [],
+  "overall_status": "new",
+  "lead_key": "weak:0d064f0a78",
+  "lead_id": "ld_9fd73428e71a",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "edtech.outreach_list",
+   "source_file": "24d147a0-edtech_outreach_list_v2.xlsx",
+   "source_sheet": "Outreach list",
+   "source_row": 6,
+   "source_list": "EdTech outreach v2",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "edtech"
+  ],
+  "country_raw": "USA",
+  "country_iso2": "US",
+  "fit_tier_label": "A",
+  "fit_tier": "A",
+  "company_name": "Stellar Learning",
+  "about": "AI-powered gamified learning across school subjects",
+  "followers": 568,
+  "extra": {
+   "verified": "No - from original list",
+   "who_to_message": "Founder/CEO, then Head of Product or CTO",
+   "opener": "Stellar Learning's mix of AI and gamification for K-12 is a great combo.",
+   "connection_note_draft": "Hi! Stellar Learning's mix of AI and gamification for K-12 is a great combo. I'm Haseeb from ZiriumAI (custom software & AI). Would love to connect.",
+   "followup_draft": "Thanks for connecting! Gamified, AI-led K-12 learning needs constant feature and content iteration; we can help build game mechanics, mobile front-ends and AI features. ZiriumAI is an Islamabad-based team building web, mobile and AI products for startups and product teams. Would you be open to a quick 15-minute chat to see if extra engineering capacity could help?"
+  },
+  "suggested_pitch": "Gamified, AI-led K-12 learning needs constant feature and content iteration; we can help build game mechanics, mobile front-ends and AI features.",
+  "company_linkedin_url": "https://www.linkedin.com/company/stlrapp",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not started",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "notes": "Unverified - check site, team size and funding before sending.",
+  "display_name": "Stellar Learning",
+  "lead_type": "business",
+  "contact_points": [],
+  "overall_status": "new",
+  "lead_key": "weak:502bfb0de2",
+  "lead_id": "ld_074377a65f18",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "edtech.outreach_list",
+   "source_file": "24d147a0-edtech_outreach_list_v2.xlsx",
+   "source_sheet": "Outreach list",
+   "source_row": 7,
+   "source_list": "EdTech outreach v2",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "edtech"
+  ],
+  "country_raw": "USA",
+  "country_iso2": "US",
+  "fit_tier_label": "A",
+  "fit_tier": "A",
+  "company_name": "Project Read AI",
+  "about": "AI co-teacher for literacy; listens to students read aloud",
+  "followers": 1036,
+  "extra": {
+   "verified": "No - from original list",
+   "who_to_message": "Founder/CEO, then CTO",
+   "opener": "An AI co-teacher that listens to students read aloud is a smart idea.",
+   "connection_note_draft": "Hi! An AI co-teacher that listens to students read aloud is a smart idea. I'm Haseeb from ZiriumAI (custom software & AI). Would love to connect.",
+   "followup_draft": "Thanks for connecting! Listening to students read aloud means real-time audio, dashboards and school integrations; we can add capacity for web/mobile and reporting. ZiriumAI is an Islamabad-based team building web, mobile and AI products for startups and product teams. Would you be open to a quick 15-minute chat to see if extra engineering capacity could help?"
+  },
+  "suggested_pitch": "Listening to students read aloud means real-time audio, dashboards and school integrations; we can add capacity for web/mobile and reporting.",
+  "company_linkedin_url": "https://www.linkedin.com/company/project-read-ai",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not started",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "notes": "Unverified - check funding and team before sending.",
+  "display_name": "Project Read AI",
+  "lead_type": "business",
+  "contact_points": [],
+  "overall_status": "new",
+  "lead_key": "weak:0a615d13d7",
+  "lead_id": "ld_7c2aaa50f36d",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "edtech.outreach_list",
+   "source_file": "24d147a0-edtech_outreach_list_v2.xlsx",
+   "source_sheet": "Outreach list",
+   "source_row": 8,
+   "source_list": "EdTech outreach v2",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "edtech"
+  ],
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "fit_tier_label": "A",
+  "fit_tier": "A",
+  "company_name": "VIXI AI",
+  "about": "Generative AI for creating Duolingo-like gamified courses",
+  "followers": 1335,
+  "extra": {
+   "verified": "No - from original list",
+   "who_to_message": "Founder/CEO",
+   "opener": "Using GenAI to create Duolingo-style gamified courses is a great idea.",
+   "connection_note_draft": "Hi! Using GenAI to create Duolingo-style gamified courses is a great idea. I'm Haseeb from ZiriumAI (custom software & AI). Would love to connect.",
+   "followup_draft": "Thanks for connecting! A course-generation platform needs polished learner apps, gamification layers and automation around the AI pipeline; we can help build those. ZiriumAI is an Islamabad-based team building web, mobile and AI products for startups and product teams. Would you be open to a quick 15-minute chat to see if extra engineering capacity could help?"
+  },
+  "suggested_pitch": "A course-generation platform needs polished learner apps, gamification layers and automation around the AI pipeline; we can help build those.",
+  "company_linkedin_url": "https://www.linkedin.com/company/vixi-ai",
+  "website_domain": "vixiai.co",
+  "website": "https://vixiai.co",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not started",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "notes": "UAE-based, similar time zone to Pakistan so calls are easier. Unverified.",
+  "display_name": "VIXI AI",
+  "lead_type": "business",
+  "contact_points": [],
+  "overall_status": "new",
+  "lead_key": "weak:173b268253",
+  "lead_id": "ld_1b0491476215",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "edtech.outreach_list",
+   "source_file": "24d147a0-edtech_outreach_list_v2.xlsx",
+   "source_sheet": "Outreach list",
+   "source_row": 9,
+   "source_list": "EdTech outreach v2",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "edtech"
+  ],
+  "country_raw": "France",
+  "country_iso2": "FR",
+  "fit_tier_label": "B",
+  "fit_tier": "B",
+  "company_name": "Raison",
+  "about": "Learner-centric AI for higher education and training",
+  "followers": 1551,
+  "extra": {
+   "verified": "No - from original list",
+   "who_to_message": "Founder/CEO or CTO",
+   "opener": "Raison's learner-centric approach to AI in higher ed stands out.",
+   "connection_note_draft": "Hi! Raison's learner-centric approach to AI in higher ed stands out. I'm Haseeb from ZiriumAI (custom software & AI). Would love to connect.",
+   "followup_draft": "Thanks for connecting! Higher-ed AI products often need LMS/SSO integrations and custom reporting; we can help build and maintain those. ZiriumAI is an Islamabad-based team building web, mobile and AI products for startups and product teams. Would you be open to a quick 15-minute chat to see if extra engineering capacity could help?"
+  },
+  "suggested_pitch": "Higher-ed AI products often need LMS/SSO integrations and custom reporting; we can help build and maintain those.",
+  "company_linkedin_url": "https://www.linkedin.com/company/raisonhq",
+  "website_domain": "raison.is",
+  "website": "https://raison.is",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not started",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "notes": "Largest following on the list, so likely has an in-house team - pitch overflow capacity.",
+  "display_name": "Raison",
+  "lead_type": "business",
+  "contact_points": [],
+  "overall_status": "new",
+  "lead_key": "weak:d63a56a2a6",
+  "lead_id": "ld_1f19e6417d0b",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "edtech.outreach_list",
+   "source_file": "24d147a0-edtech_outreach_list_v2.xlsx",
+   "source_sheet": "Outreach list",
+   "source_row": 10,
+   "source_list": "EdTech outreach v2",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "edtech"
+  ],
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "fit_tier_label": "B",
+  "fit_tier": "B",
+  "company_name": "Lemma Education",
+  "about": "AI math learning with spoken reasoning and digital canvas",
+  "extra": {
+   "verified": "No - from original list",
+   "who_to_message": "Founder/CEO",
+   "opener": "Lemma's spoken-reasoning approach to maths is a fresh take.",
+   "connection_note_draft": "Hi! Lemma's spoken-reasoning approach to maths is a fresh take. I'm Haseeb from ZiriumAI (custom software & AI). Would love to connect.",
+   "followup_draft": "Thanks for connecting! Spoken reasoning plus a digital canvas is demanding to build well on tablets and web; we can add capacity for client apps and real-time features. ZiriumAI is an Islamabad-based team building web, mobile and AI products for startups and product teams. Would you be open to a quick 15-minute chat to see if extra engineering capacity could help?"
+  },
+  "suggested_pitch": "Spoken reasoning plus a digital canvas is demanding to build well on tablets and web; we can add capacity for client apps and real-time features.",
+  "company_linkedin_url": "https://www.linkedin.com/company/lemma-education",
+  "website_domain": "lemmaeducation.com",
+  "website": "https://www.lemmaeducation.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not started",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "notes": "UAE-based. Follower count missing in original - check.",
+  "display_name": "Lemma Education",
+  "lead_type": "business",
+  "contact_points": [],
+  "overall_status": "new",
+  "lead_key": "weak:802c291181",
+  "lead_id": "ld_98f6286b9477",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "edtech.outreach_list",
+   "source_file": "24d147a0-edtech_outreach_list_v2.xlsx",
+   "source_sheet": "Outreach list",
+   "source_row": 11,
+   "source_list": "EdTech outreach v2",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "edtech"
+  ],
+  "country_raw": "UK",
+  "country_iso2": "GB",
+  "fit_tier_label": "B",
+  "fit_tier": "B",
+  "company_name": "Rockett AI",
+  "about": "AI tools/workspace for teachers and schools",
+  "followers": 32,
+  "extra": {
+   "verified": "No - from original list",
+   "who_to_message": "Founder/CEO",
+   "opener": "Rockett AI's workspace for teachers looks like a real time-saver.",
+   "connection_note_draft": "Hi! Rockett AI's workspace for teachers looks like a real time-saver. I'm Haseeb from ZiriumAI (custom software & AI). Would love to connect.",
+   "followup_draft": "Thanks for connecting! A workspace of AI tools for teachers grows through new tools and integrations; we can help ship them faster. ZiriumAI is an Islamabad-based team building web, mobile and AI products for startups and product teams. Would you be open to a quick 15-minute chat to see if extra engineering capacity could help?"
+  },
+  "suggested_pitch": "A workspace of AI tools for teachers grows through new tools and integrations; we can help ship them faster.",
+  "company_linkedin_url": "https://www.linkedin.com/company/rockettai",
+  "website_domain": "rockettai.com",
+  "website": "https://rockettai.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not started",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "notes": "Small following (32) - check funding before investing time.",
+  "display_name": "Rockett AI",
+  "lead_type": "business",
+  "contact_points": [],
+  "overall_status": "new",
+  "lead_key": "weak:20886586ae",
+  "lead_id": "ld_027d5f72225d",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "edtech.outreach_list",
+   "source_file": "24d147a0-edtech_outreach_list_v2.xlsx",
+   "source_sheet": "Outreach list",
+   "source_row": 12,
+   "source_list": "EdTech outreach v2",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "edtech"
+  ],
+  "country_raw": "Germany",
+  "country_iso2": "DE",
+  "fit_tier_label": "B",
+  "fit_tier": "B",
+  "company_name": "Guided",
+  "about": "AI tutor for German schools using adaptive/Socratic learning",
+  "followers": 62,
+  "extra": {
+   "verified": "No - from original list",
+   "who_to_message": "Founder/CEO",
+   "opener": "An adaptive, Socratic AI tutor for German schools is a great niche.",
+   "connection_note_draft": "Hi! An adaptive, Socratic AI tutor for German schools is a great niche. I'm Haseeb from ZiriumAI (custom software & AI). Would love to connect.",
+   "followup_draft": "Thanks for connecting! An adaptive AI tutor for German schools needs localisation, school-system integrations and dashboards; we can help build them. ZiriumAI is an Islamabad-based team building web, mobile and AI products for startups and product teams. Would you be open to a quick 15-minute chat to see if extra engineering capacity could help?"
+  },
+  "suggested_pitch": "An adaptive AI tutor for German schools needs localisation, school-system integrations and dashboards; we can help build them.",
+  "company_linkedin_url": "https://www.linkedin.com/company/guidedai",
+  "website_domain": "askguided.com",
+  "website": "https://www.askguided.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not started",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "notes": "Unverified.",
+  "display_name": "Guided",
+  "lead_type": "business",
+  "contact_points": [],
+  "overall_status": "new",
+  "lead_key": "weak:617eaae900",
+  "lead_id": "ld_09afb3fa1767",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "edtech.outreach_list",
+   "source_file": "24d147a0-edtech_outreach_list_v2.xlsx",
+   "source_sheet": "Outreach list",
+   "source_row": 13,
+   "source_list": "EdTech outreach v2",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "edtech"
+  ],
+  "country_raw": "UK",
+  "country_iso2": "GB",
+  "fit_tier_label": "B",
+  "fit_tier": "B",
+  "company_name": "Knowledgeable AI",
+  "about": "AI platform for student performance and institutional retention insights",
+  "followers": 113,
+  "extra": {
+   "verified": "No - from original list",
+   "who_to_message": "Founder/CEO or CTO",
+   "opener": "Knowledgeable AI's focus on student retention insights is timely.",
+   "connection_note_draft": "Hi! Knowledgeable AI's focus on student retention insights is timely. I'm Haseeb from ZiriumAI (custom software & AI). Would love to connect.",
+   "followup_draft": "Thanks for connecting! Retention and performance analytics rely on data pipelines, dashboards and LMS integrations; we can add capacity there. ZiriumAI is an Islamabad-based team building web, mobile and AI products for startups and product teams. Would you be open to a quick 15-minute chat to see if extra engineering capacity could help?"
+  },
+  "suggested_pitch": "Retention and performance analytics rely on data pipelines, dashboards and LMS integrations; we can add capacity there.",
+  "company_linkedin_url": "https://www.linkedin.com/company/knowledgeableai",
+  "website_domain": "knowledgeableai.uk",
+  "website": "https://knowledgeableai.uk",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not started",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "notes": "Unverified.",
+  "display_name": "Knowledgeable AI",
+  "lead_type": "business",
+  "contact_points": [],
+  "overall_status": "new",
+  "lead_key": "weak:26bd456538",
+  "lead_id": "ld_6bb705475a43",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "edtech.outreach_list",
+   "source_file": "24d147a0-edtech_outreach_list_v2.xlsx",
+   "source_sheet": "Outreach list",
+   "source_row": 14,
+   "source_list": "EdTech outreach v2",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "edtech"
+  ],
+  "country_raw": "UK",
+  "country_iso2": "GB",
+  "fit_tier_label": "B",
+  "fit_tier": "B",
+  "company_name": "Educai",
+  "about": "AI platform for personalized tutoring and learning profiles",
+  "followers": 289,
+  "extra": {
+   "verified": "Partly - web research",
+   "who_to_message": "Founder/CEO (a CTO, Martyn Rushton, appears on a jobs site - confirm he is current)",
+   "opener": "Educai's learning profiles for personalised teaching are a smart idea.",
+   "connection_note_draft": "Hi! Educai's learning profiles for personalised teaching are a smart idea. I'm Haseeb from ZiriumAI (custom software & AI). Would love to connect.",
+   "followup_draft": "Thanks for connecting! With a small in-house team, overflow capacity for new features and mobile apps could help. ZiriumAI is an Islamabad-based team building web, mobile and AI products for startups and product teams. Would you be open to a quick 15-minute chat to see if extra engineering capacity could help?"
+  },
+  "suggested_pitch": "With a small in-house team, overflow capacity for new features and mobile apps could help.",
+  "company_linkedin_url": "https://www.linkedin.com/company/educai",
+  "website_domain": "educai.io",
+  "website": "https://educai.io",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not started",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "notes": "Has in-house developers per a jobs-site profile - lower odds, pitch overflow only.",
+  "display_name": "Educai",
+  "lead_type": "business",
+  "contact_points": [],
+  "overall_status": "new",
+  "lead_key": "weak:d9f7394ad2",
+  "lead_id": "ld_c9f0ea2fef3d",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "edtech.outreach_list",
+   "source_file": "24d147a0-edtech_outreach_list_v2.xlsx",
+   "source_sheet": "Outreach list",
+   "source_row": 15,
+   "source_list": "EdTech outreach v2",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "edtech"
+  ],
+  "country_raw": "Australia",
+  "country_iso2": "AU",
+  "fit_tier_label": "B",
+  "fit_tier": "B",
+  "company_name": "Raena AI",
+  "about": "AI study ecosystem with quizzes, summaries, games and tutor",
+  "followers": 89,
+  "extra": {
+   "verified": "No - from original list",
+   "who_to_message": "Founder/CEO",
+   "opener": "Raena's mix of quizzes, games and an AI tutor is a neat all-in-one.",
+   "connection_note_draft": "Hi! Raena's mix of quizzes, games and an AI tutor is a neat all-in-one. I'm Haseeb from ZiriumAI (custom software & AI). Would love to connect.",
+   "followup_draft": "Thanks for connecting! An all-in-one study app (quizzes, summaries, games, tutor) keeps expanding features; we can help build them faster. ZiriumAI is an Islamabad-based team building web, mobile and AI products for startups and product teams. Would you be open to a quick 15-minute chat to see if extra engineering capacity could help?"
+  },
+  "suggested_pitch": "An all-in-one study app (quizzes, summaries, games, tutor) keeps expanding features; we can help build them faster.",
+  "company_linkedin_url": "https://www.linkedin.com/company/raena-ai",
+  "website_domain": "raena.ai",
+  "website": "https://raena.ai",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not started",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "notes": "Unverified.",
+  "display_name": "Raena AI",
+  "lead_type": "business",
+  "contact_points": [],
+  "overall_status": "new",
+  "lead_key": "weak:7da8869929",
+  "lead_id": "ld_2c769141e0dc",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "edtech.outreach_list",
+   "source_file": "24d147a0-edtech_outreach_list_v2.xlsx",
+   "source_sheet": "Outreach list",
+   "source_row": 16,
+   "source_list": "EdTech outreach v2",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "edtech"
+  ],
+  "country_raw": "Australia",
+  "country_iso2": "AU",
+  "fit_tier_label": "B",
+  "fit_tier": "B",
+  "company_name": "Myscha Software",
+  "about": "Voice-enabled AI study companion integrated with school systems",
+  "followers": 60,
+  "extra": {
+   "verified": "No - from original list",
+   "who_to_message": "Founder/CEO",
+   "opener": "A voice-enabled study companion that plugs into school systems is smart.",
+   "connection_note_draft": "Hi! A voice-enabled study companion that plugs into school systems is smart. I'm Haseeb from ZiriumAI (custom software & AI). Would love to connect.",
+   "followup_draft": "Thanks for connecting! Voice-enabled study companions integrated with school systems involve heavy integration work; we can add capacity. ZiriumAI is an Islamabad-based team building web, mobile and AI products for startups and product teams. Would you be open to a quick 15-minute chat to see if extra engineering capacity could help?"
+  },
+  "suggested_pitch": "Voice-enabled study companions integrated with school systems involve heavy integration work; we can add capacity.",
+  "company_linkedin_url": "https://www.linkedin.com/company/myschasoftware",
+  "website_domain": "myscha.com.au",
+  "website": "https://myscha.com.au",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not started",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "notes": "Unverified.",
+  "display_name": "Myscha Software",
+  "lead_type": "business",
+  "contact_points": [],
+  "overall_status": "new",
+  "lead_key": "weak:3bf3957a47",
+  "lead_id": "ld_4a9d08c9195d",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "edtech.outreach_list",
+   "source_file": "24d147a0-edtech_outreach_list_v2.xlsx",
+   "source_sheet": "Outreach list",
+   "source_row": 17,
+   "source_list": "EdTech outreach v2",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "edtech"
+  ],
+  "country_raw": "South Africa",
+  "country_iso2": "ZA",
+  "fit_tier_label": "B",
+  "fit_tier": "B",
+  "company_name": "Espen AI",
+  "about": "AI academic intelligence for diagnosing learning gaps",
+  "followers": 71,
+  "extra": {
+   "verified": "No - from original list",
+   "who_to_message": "Founder/CEO",
+   "opener": "Espen AI's approach to diagnosing learning gaps is a great use of AI.",
+   "connection_note_draft": "Hi! Espen AI's approach to diagnosing learning gaps is a great use of AI. I'm Haseeb from ZiriumAI (custom software & AI). Would love to connect.",
+   "followup_draft": "Thanks for connecting! Diagnosing learning gaps depends on reliable data pipelines and dashboards; we can help build and scale them. ZiriumAI is an Islamabad-based team building web, mobile and AI products for startups and product teams. Would you be open to a quick 15-minute chat to see if extra engineering capacity could help?"
+  },
+  "suggested_pitch": "Diagnosing learning gaps depends on reliable data pipelines and dashboards; we can help build and scale them.",
+  "company_linkedin_url": "https://www.linkedin.com/company/espenai",
+  "website_domain": "espen.ai",
+  "website": "https://www.espen.ai",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not started",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "notes": "Unverified.",
+  "display_name": "Espen AI",
+  "lead_type": "business",
+  "contact_points": [],
+  "overall_status": "new",
+  "lead_key": "weak:6119f37586",
+  "lead_id": "ld_30091d7e300c",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "edtech.outreach_list",
+   "source_file": "24d147a0-edtech_outreach_list_v2.xlsx",
+   "source_sheet": "Outreach list",
+   "source_row": 18,
+   "source_list": "EdTech outreach v2",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "edtech"
+  ],
+  "country_raw": "UK",
+  "country_iso2": "GB",
+  "fit_tier_label": "B",
+  "fit_tier": "B",
+  "company_name": "Build Education",
+  "about": "Inclusive AI tutors for learning gaps",
+  "followers": 31,
+  "extra": {
+   "verified": "No - from original list",
+   "who_to_message": "Founder/CEO",
+   "opener": "Building inclusive AI tutors to close learning gaps is a great mission.",
+   "connection_note_draft": "Hi! Building inclusive AI tutors to close learning gaps is a great mission. I'm Haseeb from ZiriumAI (custom software & AI). Would love to connect.",
+   "followup_draft": "Thanks for connecting! Inclusive AI tutors need accessible front-ends and robust back-ends; we can add engineering capacity. ZiriumAI is an Islamabad-based team building web, mobile and AI products for startups and product teams. Would you be open to a quick 15-minute chat to see if extra engineering capacity could help?"
+  },
+  "suggested_pitch": "Inclusive AI tutors need accessible front-ends and robust back-ends; we can add engineering capacity.",
+  "company_linkedin_url": "https://www.linkedin.com/company/buildeducation",
+  "website_domain": "buildeducation.ai",
+  "website": "https://buildeducation.ai",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not started",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "notes": "Unverified.",
+  "display_name": "Build Education",
+  "lead_type": "business",
+  "contact_points": [],
+  "overall_status": "new",
+  "lead_key": "weak:263deabf82",
+  "lead_id": "ld_b7026619f54a",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "edtech.outreach_list",
+   "source_file": "24d147a0-edtech_outreach_list_v2.xlsx",
+   "source_sheet": "Outreach list",
+   "source_row": 19,
+   "source_list": "EdTech outreach v2",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "edtech"
+  ],
+  "country_raw": "Australia",
+  "country_iso2": "AU",
+  "fit_tier_label": "B",
+  "fit_tier": "B",
+  "company_name": "Lerny AI",
+  "about": "AI-powered personalized learning platform",
+  "followers": 65,
+  "extra": {
+   "verified": "No - from original list",
+   "who_to_message": "Founder/CEO",
+   "opener": "Lerny AI's personalised learning platform caught my eye.",
+   "connection_note_draft": "Hi! Lerny AI's personalised learning platform caught my eye. I'm Haseeb from ZiriumAI (custom software & AI). Would love to connect.",
+   "followup_draft": "Thanks for connecting! Personalised learning platforms keep needing new features and integrations; we can help ship them. ZiriumAI is an Islamabad-based team building web, mobile and AI products for startups and product teams. Would you be open to a quick 15-minute chat to see if extra engineering capacity could help?"
+  },
+  "suggested_pitch": "Personalised learning platforms keep needing new features and integrations; we can help ship them.",
+  "company_linkedin_url": "https://www.linkedin.com/company/lerny-ai",
+  "website_domain": "lernyai.com",
+  "website": "https://lernyai.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not started",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "notes": "Unverified.",
+  "display_name": "Lerny AI",
+  "lead_type": "business",
+  "contact_points": [],
+  "overall_status": "new",
+  "lead_key": "weak:f36ac83c23",
+  "lead_id": "ld_b1d4e3af2baf",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "edtech.outreach_list",
+   "source_file": "24d147a0-edtech_outreach_list_v2.xlsx",
+   "source_sheet": "Outreach list",
+   "source_row": 20,
+   "source_list": "EdTech outreach v2",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "edtech"
+  ],
+  "country_raw": "UK",
+  "country_iso2": "GB",
+  "fit_tier_label": "B",
+  "fit_tier": "B",
+  "company_name": "MathaMentor",
+  "about": "Adaptive AI math tutoring for GCSE",
+  "followers": 111,
+  "extra": {
+   "verified": "No - from original list",
+   "who_to_message": "Founder/CEO",
+   "opener": "Adaptive AI maths tutoring for GCSE is a great focus.",
+   "connection_note_draft": "Hi! Adaptive AI maths tutoring for GCSE is a great focus. I'm Haseeb from ZiriumAI (custom software & AI). Would love to connect.",
+   "followup_draft": "Thanks for connecting! Adaptive GCSE maths tutoring can grow with mobile apps and richer analytics; we can help build them. ZiriumAI is an Islamabad-based team building web, mobile and AI products for startups and product teams. Would you be open to a quick 15-minute chat to see if extra engineering capacity could help?"
+  },
+  "suggested_pitch": "Adaptive GCSE maths tutoring can grow with mobile apps and richer analytics; we can help build them.",
+  "company_linkedin_url": "https://www.linkedin.com/company/mathamentor",
+  "website_domain": "mathamentor.com",
+  "website": "https://www.mathamentor.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not started",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "notes": "Unverified.",
+  "display_name": "MathaMentor",
+  "lead_type": "business",
+  "contact_points": [],
+  "overall_status": "new",
+  "lead_key": "weak:cb8ba25fe9",
+  "lead_id": "ld_cc4457939821",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "edtech.outreach_list",
+   "source_file": "24d147a0-edtech_outreach_list_v2.xlsx",
+   "source_sheet": "Outreach list",
+   "source_row": 21,
+   "source_list": "EdTech outreach v2",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "edtech"
+  ],
+  "country_raw": "South Africa",
+  "country_iso2": "ZA",
+  "fit_tier_label": "B",
+  "fit_tier": "B",
+  "company_name": "Seseko",
+  "about": "VR/XR, robotics, coding and AI for schools",
+  "followers": 277,
+  "extra": {
+   "verified": "No - from original list",
+   "who_to_message": "Founder/CEO",
+   "opener": "Seseko bringing VR, robotics and AI into South African schools is exciting.",
+   "connection_note_draft": "Hi! Seseko bringing VR, robotics and AI into South African schools is exciting. I'm Haseeb from ZiriumAI (custom software & AI). Would love to connect.",
+   "followup_draft": "Thanks for connecting! School VR/XR, robotics and AI programmes need software and content platforms alongside hardware; we can help build the software side. ZiriumAI is an Islamabad-based team building web, mobile and AI products for startups and product teams. Would you be open to a quick 15-minute chat to see if extra engineering capacity could help?"
+  },
+  "suggested_pitch": "School VR/XR, robotics and AI programmes need software and content platforms alongside hardware; we can help build the software side.",
+  "company_linkedin_url": "https://www.linkedin.com/company/seseko-edtech",
+  "website_domain": "seseko.co.za",
+  "website": "https://www.seseko.co.za",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not started",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "notes": "May be hardware/programme heavy - check they build software before pitching.",
+  "display_name": "Seseko",
+  "lead_type": "business",
+  "contact_points": [],
+  "overall_status": "new",
+  "lead_key": "weak:d34b9b53f8",
+  "lead_id": "ld_42b68164455b",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "edtech.outreach_list",
+   "source_file": "24d147a0-edtech_outreach_list_v2.xlsx",
+   "source_sheet": "Outreach list",
+   "source_row": 22,
+   "source_list": "EdTech outreach v2",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "edtech"
+  ],
+  "country_raw": "Angola",
+  "country_iso2": "AO",
+  "fit_tier_label": "B",
+  "fit_tier": "B",
+  "company_name": "MATHFIXE",
+  "about": "Gamified math learning with games and immersive digital experiences",
+  "followers": 296,
+  "extra": {
+   "verified": "No - from original list",
+   "who_to_message": "Founder/CEO",
+   "opener": "MATHFIXE's gamified approach to maths is a great idea.",
+   "connection_note_draft": "Hi! MATHFIXE's gamified approach to maths is a great idea. I'm Haseeb from ZiriumAI (custom software & AI). Would love to connect.",
+   "followup_draft": "Thanks for connecting! Gamified, immersive maths experiences need game and mobile development; we can help build them. ZiriumAI is an Islamabad-based team building web, mobile and AI products for startups and product teams. Would you be open to a quick 15-minute chat to see if extra engineering capacity could help?"
+  },
+  "suggested_pitch": "Gamified, immersive maths experiences need game and mobile development; we can help build them.",
+  "company_linkedin_url": "https://www.linkedin.com/company/startupmathfixe",
+  "website_domain": "mathfixe.com",
+  "website": "https://www.mathfixe.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not started",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "notes": "Angola-based; budget unclear. Unverified.",
+  "display_name": "MATHFIXE",
+  "lead_type": "business",
+  "contact_points": [],
+  "overall_status": "new",
+  "lead_key": "weak:e190a3bb4a",
+  "lead_id": "ld_9152e72e0ffd",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "edtech.outreach_list",
+   "source_file": "24d147a0-edtech_outreach_list_v2.xlsx",
+   "source_sheet": "Outreach list",
+   "source_row": 23,
+   "source_list": "EdTech outreach v2",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "edtech"
+  ],
+  "country_raw": "Armenia",
+  "country_iso2": "AM",
+  "fit_tier_label": "B",
+  "fit_tier": "B",
+  "company_name": "ProgPath",
+  "about": "Gamified e-learning with AI guidance and projects",
+  "followers": 128,
+  "extra": {
+   "verified": "No - from original list",
+   "who_to_message": "Founder/CEO",
+   "opener": "ProgPath's gamified, AI-guided approach to learning to code is great.",
+   "connection_note_draft": "Hi! ProgPath's gamified, AI-guided approach to learning to code is great. I'm Haseeb from ZiriumAI (custom software & AI). Would love to connect.",
+   "followup_draft": "Thanks for connecting! A gamified coding platform with AI guidance needs web/app development and AI features; we can help. ZiriumAI is an Islamabad-based team building web, mobile and AI products for startups and product teams. Would you be open to a quick 15-minute chat to see if extra engineering capacity could help?"
+  },
+  "suggested_pitch": "A gamified coding platform with AI guidance needs web/app development and AI features; we can help.",
+  "company_linkedin_url": "https://www.linkedin.com/company/progpath",
+  "website_domain": "progpath.am",
+  "website": "https://progpath.am",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not started",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "notes": "Unverified.",
+  "display_name": "ProgPath",
+  "lead_type": "business",
+  "contact_points": [],
+  "overall_status": "new",
+  "lead_key": "weak:192cb28baa",
+  "lead_id": "ld_efbee8aa6553",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "edtech.outreach_list",
+   "source_file": "24d147a0-edtech_outreach_list_v2.xlsx",
+   "source_sheet": "Outreach list",
+   "source_row": 24,
+   "source_list": "EdTech outreach v2",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "edtech"
+  ],
+  "country_raw": "Estonia",
+  "country_iso2": "EE",
+  "fit_tier_label": "B",
+  "fit_tier": "B",
+  "company_name": "Plumiplay Labs",
+  "about": "Interactive and gamified learning experiences",
+  "followers": 179,
+  "extra": {
+   "verified": "No - from original list",
+   "who_to_message": "Founder/CEO",
+   "opener": "Plumiplay's interactive, gamified learning experiences look fun.",
+   "connection_note_draft": "Hi! Plumiplay's interactive, gamified learning experiences look fun. I'm Haseeb from ZiriumAI (custom software & AI). Would love to connect.",
+   "followup_draft": "Thanks for connecting! Interactive, gamified learning needs game and web development capacity; we can help. ZiriumAI is an Islamabad-based team building web, mobile and AI products for startups and product teams. Would you be open to a quick 15-minute chat to see if extra engineering capacity could help?"
+  },
+  "suggested_pitch": "Interactive, gamified learning needs game and web development capacity; we can help.",
+  "company_linkedin_url": "https://www.linkedin.com/company/plumiplay",
+  "website_domain": "plumiplay.com",
+  "website": "https://plumiplay.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not started",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "notes": "Unverified.",
+  "display_name": "Plumiplay Labs",
+  "lead_type": "business",
+  "contact_points": [],
+  "overall_status": "new",
+  "lead_key": "weak:4a5ea00a35",
+  "lead_id": "ld_ac0ae4693fe2",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "edtech.outreach_list",
+   "source_file": "24d147a0-edtech_outreach_list_v2.xlsx",
+   "source_sheet": "Outreach list",
+   "source_row": 25,
+   "source_list": "EdTech outreach v2",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "edtech"
+  ],
+  "country_raw": "UAE",
+  "country_iso2": "AE",
+  "fit_tier_label": "B",
+  "fit_tier": "B",
+  "company_name": "Suited Education",
+  "about": "AI-powered, gamified real-world learning",
+  "followers": 58,
+  "extra": {
+   "verified": "No - from original list",
+   "who_to_message": "Founder/CEO",
+   "opener": "Suited's gamified, real-world approach to learning is a great idea.",
+   "connection_note_draft": "Hi! Suited's gamified, real-world approach to learning is a great idea. I'm Haseeb from ZiriumAI (custom software & AI). Would love to connect.",
+   "followup_draft": "Thanks for connecting! Gamified real-world learning with AI needs apps and AI features built quickly; we can help. ZiriumAI is an Islamabad-based team building web, mobile and AI products for startups and product teams. Would you be open to a quick 15-minute chat to see if extra engineering capacity could help?"
+  },
+  "suggested_pitch": "Gamified real-world learning with AI needs apps and AI features built quickly; we can help.",
+  "company_linkedin_url": "https://www.linkedin.com/company/suited-education",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not started",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "notes": "UAE-based. No website in original - check.",
+  "display_name": "Suited Education",
+  "lead_type": "business",
+  "contact_points": [],
+  "overall_status": "new",
+  "lead_key": "weak:e81b8243d1",
+  "lead_id": "ld_e4946d9ba379",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "edtech.outreach_list",
+   "source_file": "24d147a0-edtech_outreach_list_v2.xlsx",
+   "source_sheet": "Outreach list",
+   "source_row": 26,
+   "source_list": "EdTech outreach v2",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "edtech"
+  ],
+  "country_raw": "Switzerland",
+  "country_iso2": "CH",
+  "fit_tier_label": "B",
+  "fit_tier": "B",
+  "company_name": "Studyflash",
+  "about": "AI study platform: flashcards, summaries, quizzes, AI tutor (500k+ students)",
+  "extra": {
+   "verified": "Yes - web research",
+   "who_to_message": "Founders / Head of Engineering - confirm",
+   "opener": "Studyflash growing to 500k+ students is huge.",
+   "connection_note_draft": "Hi! Studyflash growing to 500k+ students is huge. I'm Haseeb from ZiriumAI (custom software & AI). Would love to connect.",
+   "followup_draft": "Thanks for connecting! Studyflash is scaling to 500k+ students, so overflow capacity for automation, integrations and new features could help. ZiriumAI is an Islamabad-based team building web, mobile and AI products for startups and product teams. Would you be open to a quick 15-minute chat to see if extra engineering capacity could help?"
+  },
+  "suggested_pitch": "Studyflash is scaling to 500k+ students, so overflow capacity for automation, integrations and new features could help.",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not started",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "notes": "Found in research (not in original list). Zurich-based; hiring in-house engineers per its LinkedIn page, so pitch overflow/automation.",
+  "display_name": "Studyflash",
+  "lead_type": "business",
+  "contact_points": [],
+  "overall_status": "new",
+  "lead_key": "weak:59493ee2df",
+  "lead_id": "ld_8f26fb7cad6c",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "edtech.outreach_list",
+   "source_file": "24d147a0-edtech_outreach_list_v2.xlsx",
+   "source_sheet": "Outreach list",
+   "source_row": 27,
+   "source_list": "EdTech outreach v2",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "edtech"
+  ],
+  "country_raw": "Australia",
+  "country_iso2": "AU",
+  "fit_tier_label": "B",
+  "fit_tier": "B",
+  "company_name": "Canopy Study",
+  "about": "AI that converts coursework into quizzes, flashcards and study resources",
+  "extra": {
+   "verified": "Yes - web research",
+   "who_to_message": "CEO Dean Mikan; CTO Ethan Catzel - confirm",
+   "opener": "Canopy Study's AI that turns coursework into study resources is clever.",
+   "connection_note_draft": "Hi! Canopy Study's AI that turns coursework into study resources is clever. I'm Haseeb from ZiriumAI (custom software & AI). Would love to connect.",
+   "followup_draft": "Thanks for connecting! AI that turns coursework into quizzes and flashcards keeps growing in scope; we can add capacity for new features. ZiriumAI is an Islamabad-based team building web, mobile and AI products for startups and product teams. Would you be open to a quick 15-minute chat to see if extra engineering capacity could help?"
+  },
+  "suggested_pitch": "AI that turns coursework into quizzes and flashcards keeps growing in scope; we can add capacity for new features.",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not started",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "notes": "Found in research (not in original list). USD 1.1M seed in Apr 2022 - check it is still active. Has a CTO founder.",
+  "display_name": "Canopy Study",
+  "lead_type": "business",
+  "contact_points": [],
+  "overall_status": "new",
+  "lead_key": "weak:50bc5e6607",
+  "lead_id": "ld_009a84e10d98",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "edtech.outreach_list",
+   "source_file": "24d147a0-edtech_outreach_list_v2.xlsx",
+   "source_sheet": "Outreach list",
+   "source_row": 28,
+   "source_list": "EdTech outreach v2",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "edtech"
+  ],
+  "country_raw": "UK",
+  "country_iso2": "GB",
+  "fit_tier_label": "B",
+  "fit_tier": "B",
+  "company_name": "Plato",
+  "about": "Embedded, governed AI study assistant for universities",
+  "extra": {
+   "verified": "Yes - web research",
+   "who_to_message": "Co-founder Dragos Popa - confirm",
+   "opener": "Plato's governed AI study assistant for universities is a smart concept.",
+   "connection_note_draft": "Hi Dragos, Plato's governed AI study assistant for universities is a smart concept. I'm Haseeb from ZiriumAI (custom software & AI). Would love to connect.",
+   "followup_draft": "Thanks for connecting, Dragos! An embedded, governed AI study assistant for universities needs integrations and security work; we can help. ZiriumAI is an Islamabad-based team building web, mobile and AI products for startups and product teams. Would you be open to a quick 15-minute chat to see if extra engineering capacity could help?"
+  },
+  "first_name": "Dragos",
+  "suggested_pitch": "An embedded, governed AI study assistant for universities needs integrations and security work; we can help.",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not started",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "notes": "Found in research (not in original list). GBP 260k funding per University of Leeds page - small budget, check status.",
+  "display_name": "Plato",
+  "lead_type": "business",
+  "contact_points": [],
+  "overall_status": "new",
+  "lead_key": "weak:a8234c03d8",
+  "lead_id": "ld_2e47d5556c09",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "edtech.outreach_list",
+   "source_file": "24d147a0-edtech_outreach_list_v2.xlsx",
+   "source_sheet": "Outreach list",
+   "source_row": 29,
+   "source_list": "EdTech outreach v2",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "edtech"
+  ],
+  "country_raw": "India",
+  "country_iso2": "IN",
+  "fit_tier_label": "B",
+  "fit_tier": "B",
+  "company_name": "Infusory",
+  "about": "AR/VR learning platform with 3D curriculum content",
+  "extra": {
+   "verified": "No - from original list",
+   "who_to_message": "Founder/CEO",
+   "opener": "Infusory's AR/VR 3D learning content looks engaging.",
+   "connection_note_draft": "Hi! Infusory's AR/VR 3D learning content looks engaging. I'm Haseeb from ZiriumAI (custom software & AI). Would love to connect.",
+   "followup_draft": "Thanks for connecting! AR/VR learning with 3D curriculum content needs app development and content tooling; we can help. ZiriumAI is an Islamabad-based team building web, mobile and AI products for startups and product teams. Would you be open to a quick 15-minute chat to see if extra engineering capacity could help?"
+  },
+  "suggested_pitch": "AR/VR learning with 3D curriculum content needs app development and content tooling; we can help.",
+  "company_linkedin_url": "https://www.linkedin.com/company/infusoryfuture",
+  "website_domain": "infusory.in",
+  "website": "https://infusory.in",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not started",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "notes": "India-based; check whether they outsource. ZiriumAI's AR depth is not shown on your profile - validate before pitching AR.",
+  "display_name": "Infusory",
+  "lead_type": "business",
+  "contact_points": [],
+  "overall_status": "new",
+  "lead_key": "weak:fa8de88218",
+  "lead_id": "ld_6f11f448b6c8",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "edtech.outreach_list",
+   "source_file": "24d147a0-edtech_outreach_list_v2.xlsx",
+   "source_sheet": "Outreach list",
+   "source_row": 30,
+   "source_list": "EdTech outreach v2",
+   "batch_label": null
+  }
+ }
+]

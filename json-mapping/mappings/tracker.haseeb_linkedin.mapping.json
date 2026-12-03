@@ -1,0 +1,72 @@
+{
+  "$schema": "../format/mapping.schema.json",
+  "mapping_id": "tracker.haseeb_linkedin",
+  "version": 1,
+  "kind": "leads",
+  "description": "Meeting tracker for Haseeb (names only, status + comments).",
+  "match": {
+    "file_name_regex": "(?i)trackrecord",
+    "sheet_name": "Haseeb LinkedIn ",
+    "header_fingerprint": [
+      "#",
+      "Lead's Name",
+      "Status",
+      "Comments"
+    ],
+    "min_fingerprint_ratio": 0.7
+  },
+  "layout": {
+    "headerless": false,
+    "header_row": 1,
+    "first_data_row": null,
+    "section_markers": {
+      "enabled": false
+    }
+  },
+  "columns": [
+    {
+      "source": "Lead's Name",
+      "to": "full_name",
+      "transforms": [
+        "text"
+      ]
+    },
+    {
+      "source": "Status",
+      "to": "channels.linkedin.status",
+      "transforms": [
+        "status:linkedin"
+      ]
+    },
+    {
+      "source": "Comments",
+      "to": "notes",
+      "transforms": [
+        "text"
+      ]
+    }
+  ],
+  "ignore_columns": [
+    {
+      "source": "#",
+      "reason": "Row numbers restart inside the sheet (e.g. 1.0 appears again lower down), so they cannot be used as an ID."
+    }
+  ],
+  "defaults": {
+    "fields": {
+      "owner": "Haseeb",
+      "linkedin_account": "Haseeb",
+      "source_list": "Meetings tracker / Haseeb"
+    }
+  },
+  "assumptions": [
+    {
+      "id": "owner_from_sheet_name",
+      "text": "Sheet name suggests the account/owner is Haseeb; not stated inside the sheet.",
+      "needs_confirmation": true
+    }
+  ],
+  "known_issues": [
+    "Names look like 'Name + company' mixed (e.g. 'Marline Holistiq'); split is a human decision."
+  ]
+}

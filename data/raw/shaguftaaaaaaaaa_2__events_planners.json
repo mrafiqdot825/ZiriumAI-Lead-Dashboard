@@ -1,0 +1,181 @@
+{
+ "source_file": "Shaguftaaaaaaaaa_2.xlsx",
+ "sheet": "Events Planners",
+ "md5": "a4fb61226a79a1b898bd2b8e439ba4f0",
+ "row_count_nonblank": 18,
+ "max_row": 20,
+ "note": "cells keyed by Excel column letter; blank cells omitted; 'row' is the Excel row number",
+ "formulas": {},
+ "hyperlink_targets": {
+  "B3": "https://www.linkedin.com/in/letisha-swamy-7a81a5117/",
+  "C3": "https://www.linkedin.com/in/letisha-swamy-7a81a5117/",
+  "B4": "https://www.linkedin.com/in/kirsty-zollinger-9aa1941a/",
+  "C4": "https://www.linkedin.com/in/kirsty-zollinger-9aa1941a/",
+  "G4": "mailto:kirsty.zollinger@ajbell.co.uk",
+  "B5": "https://www.linkedin.com/in/emma-murray-jones-b5060537/",
+  "C5": "https://www.linkedin.com/in/emma-murray-jones-b5060537/",
+  "G5": "mailto:mjemma@hotmail.co.uk",
+  "C6": "https://www.linkedin.com/in/traze-jordan/",
+  "G6": "mailto:chatter@hummingbirdevents.co.uk",
+  "C7": "https://www.linkedin.com/in/areej-alhashim-0b57a415a/?isSelfProfile=false",
+  "G7": "mailto:alhashimareej@gmail.com"
+ },
+ "rows": [
+  {
+   "row": 3,
+   "cells": {
+    "A": 1.0,
+    "B": "Letisha Swamy",
+    "C": "https://www.linkedin.com/in/letisha-swamy-7a81a5117/",
+    "E": "Message Sent",
+    "F": "Email Not Sent"
+   }
+  },
+  {
+   "row": 4,
+   "cells": {
+    "A": 2.0,
+    "B": "Kirsty Zollinger",
+    "C": "https://www.linkedin.com/in/kirsty-zollinger-9aa1941a/",
+    "D": "UK",
+    "E": "Message Sent",
+    "F": "Email Not Sent",
+    "G": "kirsty.zollinger@ajbell.co.uk",
+    "H": "01618762818 (Work)"
+   }
+  },
+  {
+   "row": 5,
+   "cells": {
+    "A": 3.0,
+    "B": "Emma Murray-Jones",
+    "C": "https://www.linkedin.com/in/emma-murray-jones-b5060537/",
+    "D": "UK",
+    "E": "Message Sent",
+    "F": "Email Not Sent",
+    "G": "mjemma@hotmail.co.uk"
+   }
+  },
+  {
+   "row": 6,
+   "cells": {
+    "A": 4.0,
+    "B": "Thérèsa Jordan",
+    "C": "https://www.linkedin.com/in/traze-jordan/",
+    "D": "UK",
+    "E": "Message Sent",
+    "F": "Email Not Sent",
+    "G": "chatter@hummingbirdevents.co.uk"
+   }
+  },
+  {
+   "row": 7,
+   "cells": {
+    "A": 5.0,
+    "B": "Areej Alhashim",
+    "C": "https://www.linkedin.com/in/areej-alhashim-0b57a415a/?isSelfProfile=false",
+    "D": "Saudi Arabia",
+    "E": "Message Sent",
+    "F": "Email Not Sent",
+    "G": "alhashimareej@gmail.com",
+    "H": "0567771119 (Work)"
+   }
+  },
+  {
+   "row": 8,
+   "cells": {
+    "A": 6.0,
+    "E": "Message Sent",
+    "F": "Email Not Sent"
+   }
+  },
+  {
+   "row": 9,
+   "cells": {
+    "A": 7.0,
+    "E": "Message Sent",
+    "F": "Email Not Sent"
+   }
+  },
+  {
+   "row": 10,
+   "cells": {
+    "A": 8.0,
+    "E": "Message Sent",
+    "F": "Email Not Sent"
+   }
+  },
+  {
+   "row": 11,
+   "cells": {
+    "A": 9.0,
+    "E": "Message Sent",
+    "F": "Email Not Sent"
+   }
+  },
+  {
+   "row": 12,
+   "cells": {
+    "A": 10.0,
+    "E": "Message Sent",
+    "F": "Email Not Sent"
+   }
+  },
+  {
+   "row": 13,
+   "cells": {
+    "E": "Message Sent",
+    "F": "Email Not Sent"
+   }
+  },
+  {
+   "row": 14,
+   "cells": {
+    "E": "Message Sent",
+    "F": "Email Not Sent"
+   }
+  },
+  {
+   "row": 15,
+   "cells": {
+    "E": "Message Sent",
+    "F": "Email Not Sent"
+   }
+  },
+  {
+   "row": 16,
+   "cells": {
+    "E": "Message Sent",
+    "F": "Email Not Sent"
+   }
+  },
+  {
+   "row": 17,
+   "cells": {
+    "E": "Message Sent",
+    "F": "Email Not Sent"
+   }
+  },
+  {
+   "row": 18,
+   "cells": {
+    "E": "Message Sent",
+    "F": "Email Not Sent"
+   }
+  },
+  {
+   "row": 19,
+   "cells": {
+    "E": "Message Sent",
+    "F": "Email Not Sent"
+   }
+  },
+  {
+   "row": 20,
+   "cells": {
+    "E": "Message Sent",
+    "F": "Email Not Sent"
+   }
+  }
+ ]
+}

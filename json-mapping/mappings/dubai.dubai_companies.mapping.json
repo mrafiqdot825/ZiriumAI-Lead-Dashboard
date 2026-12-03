@@ -1,0 +1,129 @@
+{
+  "$schema": "../format/mapping.schema.json",
+  "mapping_id": "dubai.dubai_companies",
+  "version": 1,
+  "kind": "leads",
+  "description": "Dubai/UAE companies with CEO contact.",
+  "match": {
+    "file_name_regex": "(?i)dubai_outreach",
+    "sheet_name": "Dubai Companies",
+    "header_fingerprint": [
+      "Company Name",
+      "Company LinkedIn URL",
+      "Region",
+      "CEO / Primary Contact",
+      "Contact LinkedIn",
+      "Website Link",
+      "About",
+      "Phone Number",
+      "CEO / Contact Email",
+      "Not contacted"
+    ],
+    "min_fingerprint_ratio": 0.7
+  },
+  "layout": {
+    "headerless": false,
+    "header_row": 1,
+    "first_data_row": null,
+    "section_markers": {
+      "enabled": false
+    }
+  },
+  "columns": [
+    {
+      "source": "Company Name",
+      "to": "company_name",
+      "transforms": [
+        "text"
+      ]
+    },
+    {
+      "source": "Company LinkedIn URL",
+      "to": "company_linkedin_url",
+      "transforms": [
+        "linkedin_company_url"
+      ]
+    },
+    {
+      "source": "Region",
+      "to": "country_iso2",
+      "transforms": [
+        "country"
+      ]
+    },
+    {
+      "source": "CEO / Primary Contact",
+      "to": "full_name",
+      "transforms": [
+        "name_role"
+      ]
+    },
+    {
+      "source": "Contact LinkedIn",
+      "to": "linkedin_url",
+      "transforms": [
+        "linkedin_url"
+      ]
+    },
+    {
+      "source": "Website Link",
+      "to": "website",
+      "transforms": [
+        "url"
+      ]
+    },
+    {
+      "source": "About",
+      "to": "about",
+      "transforms": [
+        "text"
+      ]
+    },
+    {
+      "source": "Phone Number",
+      "to": "phones",
+      "transforms": [
+        "phone"
+      ]
+    },
+    {
+      "source": "CEO / Contact Email",
+      "to": "email",
+      "transforms": [
+        "email"
+      ]
+    },
+    {
+      "source": "Contact Status",
+      "to": "channels.linkedin.status",
+      "transforms": [
+        "status:linkedin"
+      ]
+    }
+  ],
+  "ignore_columns": [],
+  "header_renames": {
+    "Not contacted": "Contact Status"
+  },
+  "defaults": {
+    "fields": {
+      "source_list": "Dubai outreach"
+    }
+  },
+  "assumptions": [
+    {
+      "id": "header_is_a_value",
+      "text": "The last header is the word 'Not contacted' (a status value, not a column name); renamed to 'Contact Status'.",
+      "needs_confirmation": false
+    },
+    {
+      "id": "status_channel",
+      "text": "Status is assumed to refer to LinkedIn, since the list has LinkedIn URLs and no other channel.",
+      "needs_confirmation": true
+    }
+  ],
+  "known_issues": [
+    "'CEO / Primary Contact' holds 'Name - Title'; title is split off into job_title.",
+    "Region 'California' is a US state: country resolves to US."
+  ]
+}

@@ -1,0 +1,1038 @@
+{
+  "_about": "Header dictionary used by the 'alias' layer of the column-matching cascade. Matching is on a normalized key (lowercase, spaces/punctuation removed) so \"Lead's Name\", \"lead_name\" and \"LEADS NAME\" are equal.",
+  "match_cascade": [
+    {
+      "layer": 1,
+      "name": "saved_mapping",
+      "description": "Header fingerprint matches a saved mapping file -> use it.",
+      "confidence": "high",
+      "research": [
+        "R06",
+        "R35"
+      ]
+    },
+    {
+      "layer": 2,
+      "name": "exact",
+      "description": "Header equals a canonical template label.",
+      "confidence": "high",
+      "research": [
+        "R29"
+      ]
+    },
+    {
+      "layer": 3,
+      "name": "normalized",
+      "description": "Same after lowercase + removing spaces/punctuation.",
+      "confidence": "high",
+      "research": [
+        "R29",
+        "R32"
+      ]
+    },
+    {
+      "layer": 4,
+      "name": "alias",
+      "description": "Header is in this dictionary.",
+      "confidence": "high",
+      "research": [
+        "R30",
+        "R31"
+      ]
+    },
+    {
+      "layer": 5,
+      "name": "content_sniff",
+      "description": "Look at the values: >=80% look like emails / LinkedIn URLs / phone numbers / URLs.",
+      "confidence": "medium"
+    },
+    {
+      "layer": 6,
+      "name": "fuzzy",
+      "description": "difflib ratio >= 0.85 against any alias.",
+      "confidence": "medium",
+      "research": [
+        "R29"
+      ]
+    },
+    {
+      "layer": 7,
+      "name": "manual",
+      "description": "Nothing matched -> user picks a field, 'custom field' (extra.*) or 'ignore'. Never dropped silently.",
+      "confidence": "low",
+      "research": [
+        "R05",
+        "R33",
+        "R36"
+      ]
+    }
+  ],
+  "fuzzy_threshold": 0.85,
+  "content_sniffers": {
+    "email": "^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$",
+    "linkedin_person": "linkedin\\.com/in/",
+    "linkedin_company": "linkedin\\.com/company/",
+    "url": "^(https?://|www\\.)",
+    "phone": "^\\+?[\\d\\s().-]{7,20}$"
+  },
+  "vendor_reference_templates": {
+    "lemlist_default_variables": [
+      "email",
+      "firstName",
+      "lastName",
+      "companyName",
+      "companyDomain",
+      "linkedinUrl",
+      "phone",
+      "picture",
+      "icebreaker"
+    ],
+    "salesflow_template": [
+      "First Name",
+      "Last Name",
+      "LinkedIn URL",
+      "Company",
+      "Job Title",
+      "Email",
+      "Phone"
+    ],
+    "phantombuster_export": [
+      "Full Name",
+      "First Name",
+      "Last Name",
+      "Job Title",
+      "Company Name",
+      "Location",
+      "LinkedIn Profile URL",
+      "Source"
+    ],
+    "apollo_enrichment_minimum": [
+      [
+        "First Name",
+        "Last Name",
+        "Company URL"
+      ],
+      [
+        "First Name",
+        "Last Name",
+        "Company Name"
+      ]
+    ],
+    "apollo_account_enrichment_minimum": [
+      "Account Website",
+      "Account LinkedIn URL",
+      "Account Domain"
+    ],
+    "outscraper_google_maps_seen_columns": [
+      "name",
+      "name_for_emails",
+      "subtypes",
+      "area_service",
+      "rating",
+      "reviews",
+      "owner_title",
+      "owner_link",
+      "location_reviews_link"
+    ]
+  },
+  "fields": {
+    "full_name": {
+      "label": "Full Name",
+      "type": "string",
+      "description": "Person's full name (decision maker / contact).",
+      "aliases": [
+        {
+          "text": "Lead's Name",
+          "normalized": "leadsname",
+          "evidence": "user_file:Shagufta workbook"
+        },
+        {
+          "text": "Lead Name",
+          "normalized": "leadname",
+          "evidence": "common_convention"
+        },
+        {
+          "text": "Name",
+          "normalized": "name",
+          "evidence": "common_convention"
+        },
+        {
+          "text": "Ceo Name",
+          "normalized": "ceoname",
+          "evidence": "user_file:Saudia_Outreach"
+        },
+        {
+          "text": "CEO",
+          "normalized": "ceo",
+          "evidence": "user_file:Austria_Based_Companies"
+        },
+        {
+          "text": "CEO / Primary Contact",
+          "normalized": "ceoprimarycontact",
+          "evidence": "user_file:Dubai_Outreach"
+        },
+        {
+          "text": "Contact Name",
+          "normalized": "contactname",
+          "evidence": "common_convention"
+        },
+        {
+          "text": "Full Name",
+          "normalized": "fullname",
+          "evidence": "research:R20"
+        },
+        {
+          "text": "Prospect Name",
+          "normalized": "prospectname",
+          "evidence": "common_convention"
+        },
+        {
+          "text": "Decision Maker",
+          "normalized": "decisionmaker",
+          "evidence": "common_convention"
+        }
+      ]
+    },
+    "first_name": {
+      "label": "First Name",
+      "type": "string",
+      "description": "Given name (used in message drafts).",
+      "aliases": [
+        {
+          "text": "First Name",
+          "normalized": "firstname",
+          "evidence": "research:R12"
+        },
+        {
+          "text": "firstName",
+          "normalized": "firstname",
+          "evidence": "research:R14"
+        },
+        {
+          "text": "fname",
+          "normalized": "fname",
+          "evidence": "research:R35"
+        },
+        {
+          "text": "First name (edit)",
+          "normalized": "firstnameedit",
+          "evidence": "user_file:edtech_outreach_list_v2"
+        }
+      ]
+    },
+    "last_name": {
+      "label": "Last Name",
+      "type": "string",
+      "description": "Family name.",
+      "aliases": [
+        {
+          "text": "Last Name",
+          "normalized": "lastname",
+          "evidence": "research:R12"
+        },
+        {
+          "text": "lastName",
+          "normalized": "lastname",
+          "evidence": "research:R14"
+        },
+        {
+          "text": "lname",
+          "normalized": "lname",
+          "evidence": "common_convention"
+        }
+      ]
+    },
+    "job_title": {
+      "label": "Job Title",
+      "type": "string",
+      "description": "Role of the contact.",
+      "aliases": [
+        {
+          "text": "Job Title",
+          "normalized": "jobtitle",
+          "evidence": "research:R19"
+        },
+        {
+          "text": "Title",
+          "normalized": "title",
+          "evidence": "research:R12"
+        },
+        {
+          "text": "Position",
+          "normalized": "position",
+          "evidence": "common_convention"
+        },
+        {
+          "text": "Role",
+          "normalized": "role",
+          "evidence": "common_convention"
+        }
+      ]
+    },
+    "company_name": {
+      "label": "Company Name",
+      "type": "string",
+      "description": "Company / business / clinic / restaurant / planner name.",
+      "aliases": [
+        {
+          "text": "Company Name",
+          "normalized": "companyname",
+          "evidence": "research:R20"
+        },
+        {
+          "text": "Company",
+          "normalized": "company",
+          "evidence": "research:R19"
+        },
+        {
+          "text": "companyName",
+          "normalized": "companyname",
+          "evidence": "research:R14"
+        },
+        {
+          "text": "Business",
+          "normalized": "business",
+          "evidence": "user_file:leads_no_website"
+        },
+        {
+          "text": "Business / Planner",
+          "normalized": "businessplanner",
+          "evidence": "user_file:US_Based_EventPlanners"
+        },
+        {
+          "text": "Clinic Name",
+          "normalized": "clinicname",
+          "evidence": "user_file:Shagufta workbook"
+        },
+        {
+          "text": "name",
+          "normalized": "name",
+          "evidence": "user_file:restuarants_in_lahore.csv"
+        },
+        {
+          "text": "Organization",
+          "normalized": "organization",
+          "evidence": "common_convention"
+        },
+        {
+          "text": "Account Name",
+          "normalized": "accountname",
+          "evidence": "research:R04"
+        }
+      ]
+    },
+    "company_linkedin_url": {
+      "label": "Company LinkedIn URL",
+      "type": "url",
+      "description": "LinkedIn company page.",
+      "aliases": [
+        {
+          "text": "Company LinkedIn URL",
+          "normalized": "companylinkedinurl",
+          "evidence": "user_file:Dubai_Outreach"
+        },
+        {
+          "text": "Company's Linkedin",
+          "normalized": "companyslinkedin",
+          "evidence": "user_file:Saudia_Outreach"
+        },
+        {
+          "text": "LinkedIn URL (company)",
+          "normalized": "linkedinurlcompany",
+          "evidence": "user_file:Austria_Based_Companies"
+        },
+        {
+          "text": "LinkedIn page",
+          "normalized": "linkedinpage",
+          "evidence": "user_file:edtech_outreach_list_v2"
+        },
+        {
+          "text": "Account LinkedIn URL",
+          "normalized": "accountlinkedinurl",
+          "evidence": "research:R13"
+        }
+      ]
+    },
+    "linkedin_url": {
+      "label": "LinkedIn URL",
+      "type": "url",
+      "description": "Personal LinkedIn profile (canonical https://www.linkedin.com/in/<slug>).",
+      "aliases": [
+        {
+          "text": "LinkedIn URL",
+          "normalized": "linkedinurl",
+          "evidence": "research:R19"
+        },
+        {
+          "text": "linkedinUrl",
+          "normalized": "linkedinurl",
+          "evidence": "research:R14"
+        },
+        {
+          "text": "LinkedIn Profile URL",
+          "normalized": "linkedinprofileurl",
+          "evidence": "research:R20"
+        },
+        {
+          "text": "Profile Link",
+          "normalized": "profilelink",
+          "evidence": "user_file:Shagufta workbook"
+        },
+        {
+          "text": "LinkedIn Profile Link",
+          "normalized": "linkedinprofilelink",
+          "evidence": "user_file:Shagufta workbook"
+        },
+        {
+          "text": "Contact LinkedIn",
+          "normalized": "contactlinkedin",
+          "evidence": "user_file:Dubai_Outreach"
+        },
+        {
+          "text": "CEO LinkedIn",
+          "normalized": "ceolinkedin",
+          "evidence": "user_file:Austria_Based_Companies"
+        },
+        {
+          "text": "Linkedin",
+          "normalized": "linkedin",
+          "evidence": "user_file:Saudia_Outreach"
+        },
+        {
+          "text": "Profile URL",
+          "normalized": "profileurl",
+          "evidence": "common_convention"
+        }
+      ]
+    },
+    "email": {
+      "label": "Email",
+      "type": "email",
+      "description": "Primary email (lowercase).",
+      "aliases": [
+        {
+          "text": "Email",
+          "normalized": "email",
+          "evidence": "research:R17"
+        },
+        {
+          "text": "Emails",
+          "normalized": "emails",
+          "evidence": "user_file:Shagufta workbook"
+        },
+        {
+          "text": "Email Address",
+          "normalized": "emailaddress",
+          "evidence": "research:R01"
+        },
+        {
+          "text": "E-mail Address",
+          "normalized": "emailaddress",
+          "evidence": "research:R31"
+        },
+        {
+          "text": "email_address",
+          "normalized": "emailaddress",
+          "evidence": "research:R18"
+        },
+        {
+          "text": "CEO / Contact Email",
+          "normalized": "ceocontactemail",
+          "evidence": "user_file:Dubai_Outreach"
+        },
+        {
+          "text": "Work Email",
+          "normalized": "workemail",
+          "evidence": "common_convention"
+        },
+        {
+          "text": "Contact Email",
+          "normalized": "contactemail",
+          "evidence": "common_convention"
+        }
+      ]
+    },
+    "phones": {
+      "label": "Phone",
+      "type": "phone",
+      "description": "Phone number(s); stored as E.164 when the country is known.",
+      "aliases": [
+        {
+          "text": "Phone",
+          "normalized": "phone",
+          "evidence": "research:R19"
+        },
+        {
+          "text": "Phone No",
+          "normalized": "phoneno",
+          "evidence": "user_file:Shagufta workbook"
+        },
+        {
+          "text": "Phone Number",
+          "normalized": "phonenumber",
+          "evidence": "user_file:Austria_Based_Companies"
+        },
+        {
+          "text": "Contact Details",
+          "normalized": "contactdetails",
+          "evidence": "user_file:Saudia_Outreach"
+        },
+        {
+          "text": "Phone (WhatsApp)",
+          "normalized": "phonewhatsapp",
+          "evidence": "user_file:leads_no_website"
+        },
+        {
+          "text": "WhatsApp",
+          "normalized": "whatsapp",
+          "evidence": "user_file:Shagufta workbook"
+        },
+        {
+          "text": "Mobile",
+          "normalized": "mobile",
+          "evidence": "common_convention"
+        },
+        {
+          "text": "Tel",
+          "normalized": "tel",
+          "evidence": "common_convention"
+        }
+      ]
+    },
+    "website": {
+      "label": "Website",
+      "type": "url",
+      "description": "Company's own website (social pages are routed elsewhere).",
+      "aliases": [
+        {
+          "text": "Website",
+          "normalized": "website",
+          "evidence": "user_file:Saudia_Outreach"
+        },
+        {
+          "text": "Website Link",
+          "normalized": "websitelink",
+          "evidence": "user_file:Austria_Based_Companies"
+        },
+        {
+          "text": "Account Website",
+          "normalized": "accountwebsite",
+          "evidence": "research:R13"
+        },
+        {
+          "text": "website",
+          "normalized": "website",
+          "evidence": "user_file:restuarants_in_lahore.csv"
+        },
+        {
+          "text": "Site",
+          "normalized": "site",
+          "evidence": "common_convention"
+        },
+        {
+          "text": "companyDomain",
+          "normalized": "companydomain",
+          "evidence": "research:R14"
+        }
+      ]
+    },
+    "instagram_handle": {
+      "label": "Instagram",
+      "type": "string",
+      "description": "Instagram handle without @.",
+      "aliases": [
+        {
+          "text": "Instagram Handle",
+          "normalized": "instagramhandle",
+          "evidence": "user_file:US_Based_EventPlanners"
+        },
+        {
+          "text": "Instagram",
+          "normalized": "instagram",
+          "evidence": "common_convention"
+        }
+      ]
+    },
+    "instagram_url": {
+      "label": "Instagram URL",
+      "type": "url",
+      "description": "Instagram profile link.",
+      "aliases": [
+        {
+          "text": "Instagram Link",
+          "normalized": "instagramlink",
+          "evidence": "user_file:US_Based_EventPlanners"
+        }
+      ]
+    },
+    "facebook_url": {
+      "label": "Facebook URL",
+      "type": "url",
+      "description": "Facebook page link.",
+      "aliases": [
+        {
+          "text": "Profile link",
+          "normalized": "profilelink",
+          "evidence": "user_file:Shagufta workbook (Clinics)"
+        },
+        {
+          "text": "Facebook",
+          "normalized": "facebook",
+          "evidence": "common_convention"
+        }
+      ]
+    },
+    "google_maps_url": {
+      "label": "Google Maps URL",
+      "type": "url",
+      "description": "Google Maps place link (tracking parameters removed).",
+      "aliases": [
+        {
+          "text": "google_maps_url",
+          "normalized": "googlemapsurl",
+          "evidence": "user_file:restuarants_in_lahore.csv"
+        },
+        {
+          "text": "Google Maps",
+          "normalized": "googlemaps",
+          "evidence": "user_file:leads_no_website"
+        },
+        {
+          "text": "Maps Link",
+          "normalized": "mapslink",
+          "evidence": "common_convention"
+        }
+      ]
+    },
+    "address": {
+      "label": "Address",
+      "type": "string",
+      "description": "Street address.",
+      "aliases": [
+        {
+          "text": "Address",
+          "normalized": "address",
+          "evidence": "user_file:leads_no_website"
+        },
+        {
+          "text": "address",
+          "normalized": "address",
+          "evidence": "user_file:restuarants_in_lahore.csv"
+        },
+        {
+          "text": "Street",
+          "normalized": "street",
+          "evidence": "research:R04"
+        }
+      ]
+    },
+    "city": {
+      "label": "City",
+      "type": "string",
+      "description": "City.",
+      "aliases": [
+        {
+          "text": "City",
+          "normalized": "city",
+          "evidence": "user_file:leads_no_website"
+        },
+        {
+          "text": "Location",
+          "normalized": "location",
+          "evidence": "research:R20"
+        }
+      ]
+    },
+    "area": {
+      "label": "Area",
+      "type": "string",
+      "description": "Neighbourhood / district.",
+      "aliases": [
+        {
+          "text": "Area",
+          "normalized": "area",
+          "evidence": "user_file:leads_no_website"
+        }
+      ]
+    },
+    "region_state": {
+      "label": "State / Region",
+      "type": "string",
+      "description": "State or province.",
+      "aliases": [
+        {
+          "text": "State",
+          "normalized": "state",
+          "evidence": "user_file:US_Based_EventPlanners"
+        }
+      ]
+    },
+    "country": {
+      "label": "Country",
+      "type": "string",
+      "description": "Country name or code (converted to ISO 3166-1 alpha-2).",
+      "aliases": [
+        {
+          "text": "Country",
+          "normalized": "country",
+          "evidence": "user_file:Dubai/Saudia/edtech"
+        },
+        {
+          "text": "Region",
+          "normalized": "region",
+          "evidence": "user_file:Shagufta workbook"
+        },
+        {
+          "text": "Country/Region",
+          "normalized": "countryregion",
+          "evidence": "common_convention"
+        }
+      ]
+    },
+    "industry": {
+      "label": "Industry",
+      "type": "string",
+      "description": "Industry / niche / category.",
+      "aliases": [
+        {
+          "text": "Industry",
+          "normalized": "industry",
+          "evidence": "common_convention"
+        },
+        {
+          "text": "Clinic Niche",
+          "normalized": "clinicniche",
+          "evidence": "user_file:Shagufta workbook"
+        },
+        {
+          "text": "category",
+          "normalized": "category",
+          "evidence": "user_file:restuarants_in_lahore.csv"
+        },
+        {
+          "text": "Specialty / Niche (detailed)",
+          "normalized": "specialtynichedetailed",
+          "evidence": "user_file:US_Based_EventPlanners"
+        }
+      ]
+    },
+    "about": {
+      "label": "About",
+      "type": "string",
+      "description": "Short description of the company.",
+      "aliases": [
+        {
+          "text": "About",
+          "normalized": "about",
+          "evidence": "user_file:Austria_Based_Companies"
+        },
+        {
+          "text": "What they build",
+          "normalized": "whattheybuild",
+          "evidence": "user_file:edtech_outreach_list_v2"
+        }
+      ]
+    },
+    "rating": {
+      "label": "Rating",
+      "type": "number",
+      "description": "Google rating.",
+      "aliases": [
+        {
+          "text": "Google Rating",
+          "normalized": "googlerating",
+          "evidence": "user_file:leads_no_website"
+        },
+        {
+          "text": "rating",
+          "normalized": "rating",
+          "evidence": "user_file:restuarants_in_lahore.csv"
+        }
+      ]
+    },
+    "review_count": {
+      "label": "Reviews",
+      "type": "integer",
+      "description": "Number of Google reviews.",
+      "aliases": [
+        {
+          "text": "Reviews",
+          "normalized": "reviews",
+          "evidence": "user_file:leads_no_website"
+        },
+        {
+          "text": "reviews",
+          "normalized": "reviews",
+          "evidence": "user_file:restuarants_in_lahore.csv"
+        }
+      ]
+    },
+    "followers": {
+      "label": "Followers",
+      "type": "integer",
+      "description": "Social followers.",
+      "aliases": [
+        {
+          "text": "Followers",
+          "normalized": "followers",
+          "evidence": "user_file:US_Based_EventPlanners"
+        }
+      ]
+    },
+    "fit_tier": {
+      "label": "Fit Tier",
+      "type": "string",
+      "description": "A / B / C style priority tier.",
+      "aliases": [
+        {
+          "text": "Fit Tier",
+          "normalized": "fittier",
+          "evidence": "user_file:US_Based_EventPlanners"
+        },
+        {
+          "text": "Tier",
+          "normalized": "tier",
+          "evidence": "user_file:edtech_outreach_list_v2"
+        }
+      ]
+    },
+    "lead_strength": {
+      "label": "Lead Strength",
+      "type": "string",
+      "description": "Strong / Good / Fair / Weak.",
+      "aliases": [
+        {
+          "text": "Lead Strength",
+          "normalized": "leadstrength",
+          "evidence": "user_file:leads_no_website"
+        }
+      ]
+    },
+    "website_status": {
+      "label": "Website Status",
+      "type": "string",
+      "description": "What web presence the lead has.",
+      "aliases": [
+        {
+          "text": "Website Status",
+          "normalized": "websitestatus",
+          "evidence": "user_file:leads_no_website"
+        }
+      ]
+    },
+    "suggested_pitch": {
+      "label": "Suggested Pitch",
+      "type": "string",
+      "description": "Pitch the researcher suggested.",
+      "aliases": [
+        {
+          "text": "Suggested Pitch / Digital Product",
+          "normalized": "suggestedpitchdigitalproduct",
+          "evidence": "user_file:US_Based_EventPlanners"
+        }
+      ]
+    },
+    "owner": {
+      "label": "Owner",
+      "type": "string",
+      "description": "Team member responsible.",
+      "aliases": [
+        {
+          "text": "Owner",
+          "normalized": "owner",
+          "evidence": "research:R04"
+        },
+        {
+          "text": "Lead Owner",
+          "normalized": "leadowner",
+          "evidence": "research:R04"
+        },
+        {
+          "text": "Assigned To",
+          "normalized": "assignedto",
+          "evidence": "common_convention"
+        }
+      ]
+    },
+    "source_list": {
+      "label": "Source List",
+      "type": "string",
+      "description": "Which list/batch the lead came from.",
+      "aliases": [
+        {
+          "text": "Source",
+          "normalized": "source",
+          "evidence": "research:R20"
+        },
+        {
+          "text": "List",
+          "normalized": "list",
+          "evidence": "common_convention"
+        }
+      ]
+    },
+    "linkedin_status": {
+      "label": "LinkedIn Status",
+      "type": "status",
+      "description": "Outreach status on LinkedIn.",
+      "aliases": [
+        {
+          "text": "Status",
+          "normalized": "status",
+          "evidence": "user_file:Shagufta workbook"
+        },
+        {
+          "text": "Contact Status",
+          "normalized": "contactstatus",
+          "evidence": "user_file:Austria_Based_Companies"
+        },
+        {
+          "text": "LinkedIn Message Status",
+          "normalized": "linkedinmessagestatus",
+          "evidence": "user_file:Shagufta workbook"
+        },
+        {
+          "text": "Message Status",
+          "normalized": "messagestatus",
+          "evidence": "user_file:Shagufta workbook"
+        }
+      ]
+    },
+    "email_status": {
+      "label": "Email Status",
+      "type": "status",
+      "description": "Outreach status on email.",
+      "aliases": [
+        {
+          "text": "Email Status",
+          "normalized": "emailstatus",
+          "evidence": "user_file:Shagufta workbook"
+        }
+      ]
+    },
+    "phone_status": {
+      "label": "Phone Status",
+      "type": "status",
+      "description": "Outreach status by phone.",
+      "aliases": [
+        {
+          "text": "Phone Status",
+          "normalized": "phonestatus",
+          "evidence": "user_file:Shagufta workbook"
+        }
+      ]
+    },
+    "whatsapp_status": {
+      "label": "WhatsApp Status",
+      "type": "status",
+      "description": "Outreach status on WhatsApp.",
+      "aliases": [
+        {
+          "text": "Contacted?",
+          "normalized": "contacted",
+          "evidence": "user_file:leads_no_website"
+        }
+      ]
+    },
+    "instagram_status": {
+      "label": "Instagram Status",
+      "type": "status",
+      "description": "Outreach status on Instagram.",
+      "aliases": [
+        {
+          "text": "Outreach Status",
+          "normalized": "outreachstatus",
+          "evidence": "user_file:US_Based_EventPlanners"
+        }
+      ]
+    },
+    "date_contacted": {
+      "label": "Date Contacted",
+      "type": "date",
+      "description": "First contact date (YYYY-MM-DD).",
+      "aliases": [
+        {
+          "text": "Date Contacted",
+          "normalized": "datecontacted",
+          "evidence": "user_file:Austria_Based_Companies"
+        },
+        {
+          "text": "Date sent",
+          "normalized": "datesent",
+          "evidence": "user_file:edtech_outreach_list_v2"
+        },
+        {
+          "text": "Last Contacted",
+          "normalized": "lastcontacted",
+          "evidence": "user_file:LinkedIn_Meetings_TrackRecord"
+        }
+      ]
+    },
+    "follow_up_date": {
+      "label": "Follow Up Date",
+      "type": "date",
+      "description": "Next follow-up date.",
+      "aliases": [
+        {
+          "text": "Follow-up Date",
+          "normalized": "followupdate",
+          "evidence": "user_file:Saudia_Outreach"
+        },
+        {
+          "text": "Follow up",
+          "normalized": "followup",
+          "evidence": "user_file:LinkedIn_Meetings_TrackRecord"
+        }
+      ]
+    },
+    "notes": {
+      "label": "Notes",
+      "type": "string",
+      "description": "Free-text notes.",
+      "aliases": [
+        {
+          "text": "Notes",
+          "normalized": "notes",
+          "evidence": "common_convention"
+        },
+        {
+          "text": "Comments",
+          "normalized": "comments",
+          "evidence": "user_file:Shagufta workbook"
+        },
+        {
+          "text": "Reply / Notes",
+          "normalized": "replynotes",
+          "evidence": "user_file:leads_no_website"
+        },
+        {
+          "text": "Your Notes",
+          "normalized": "yournotes",
+          "evidence": "user_file:US_Based_EventPlanners"
+        },
+        {
+          "text": "Notes / risks",
+          "normalized": "notesrisks",
+          "evidence": "user_file:edtech_outreach_list_v2"
+        }
+      ]
+    },
+    "tags": {
+      "label": "Tags",
+      "type": "list",
+      "description": "Semicolon-separated tags.",
+      "aliases": [
+        {
+          "text": "Tags",
+          "normalized": "tags",
+          "evidence": "common_convention"
+        },
+        {
+          "text": "Labels",
+          "normalized": "labels",
+          "evidence": "common_convention"
+        }
+      ]
+    }
+  }
+}

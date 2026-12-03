@@ -1,0 +1,106 @@
+{
+ "source_file": "Shaguftaaaaaaaaa_2.xlsx",
+ "sheet": "Restaurant ",
+ "md5": "a4fb61226a79a1b898bd2b8e439ba4f0",
+ "row_count_nonblank": 11,
+ "max_row": 11,
+ "note": "cells keyed by Excel column letter; blank cells omitted; 'row' is the Excel row number",
+ "formulas": {},
+ "hyperlink_targets": {
+  "C2": "https://www.linkedin.com/in/michele-r-giglio-18a147200/",
+  "G2": "mailto:micgiglio@hotmail.it",
+  "B3": "https://www.linkedin.com/in/ammar-alghotani-1a71153b0/",
+  "C3": "https://www.linkedin.com/in/ammar-alghotani-1a71153b0/",
+  "B4": "https://www.linkedin.com/in/falahhamidi/",
+  "C4": "https://www.linkedin.com/in/falahhamidi/"
+ },
+ "rows": [
+  {
+   "row": 1,
+   "cells": {
+    "A": "#",
+    "B": "Lead's Name",
+    "C": "Profile Link",
+    "D": "Region",
+    "E": "Status",
+    "F": "Email Status",
+    "G": "Email"
+   }
+  },
+  {
+   "row": 2,
+   "cells": {
+    "A": 1.0,
+    "B": "Michele R. Giglio",
+    "C": "https://www.linkedin.com/in/michele-r-giglio-18a147200/",
+    "D": "Italy",
+    "E": "Message Sent",
+    "F": "Email Not Sent",
+    "G": "micgiglio@hotmail.it"
+   }
+  },
+  {
+   "row": 3,
+   "cells": {
+    "A": 2.0,
+    "B": "Ammar Alghotani",
+    "C": "https://www.linkedin.com/in/ammar-alghotani-1a71153b0/",
+    "D": "Canada",
+    "E": "Message Sent"
+   }
+  },
+  {
+   "row": 4,
+   "cells": {
+    "A": 3.0,
+    "B": "Falah Hamidi",
+    "C": "https://www.linkedin.com/in/falahhamidi/",
+    "D": "Malaysia",
+    "E": "Message Sent",
+    "F": "Email not Found"
+   }
+  },
+  {
+   "row": 5,
+   "cells": {
+    "A": 4.0
+   }
+  },
+  {
+   "row": 6,
+   "cells": {
+    "A": 5.0
+   }
+  },
+  {
+   "row": 7,
+   "cells": {
+    "A": 6.0
+   }
+  },
+  {
+   "row": 8,
+   "cells": {
+    "A": 7.0
+   }
+  },
+  {
+   "row": 9,
+   "cells": {
+    "A": 8.0
+   }
+  },
+  {
+   "row": 10,
+   "cells": {
+    "A": 9.0
+   }
+  },
+  {
+   "row": 11,
+   "cells": {
+    "A": 10.0
+   }
+  }
+ ]
+}

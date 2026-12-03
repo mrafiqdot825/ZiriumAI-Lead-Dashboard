@@ -1,0 +1,94 @@
+{
+  "$schema": "../format/mapping.schema.json",
+  "mapping_id": "shagufta.events_planners",
+  "version": 1,
+  "kind": "leads",
+  "description": "Event planners found on LinkedIn; the sheet has no header row.",
+  "match": {
+    "file_name_regex": "(?i)shagufta",
+    "sheet_name": "Events Planners",
+    "header_fingerprint": [],
+    "min_fingerprint_ratio": 0.7
+  },
+  "layout": {
+    "headerless": true,
+    "header_row": null,
+    "first_data_row": 1,
+    "section_markers": {
+      "enabled": false
+    }
+  },
+  "columns": [
+    {
+      "source": "col:B",
+      "to": "full_name",
+      "transforms": [
+        "text"
+      ]
+    },
+    {
+      "source": "col:C",
+      "to": "linkedin_url",
+      "transforms": [
+        "linkedin_url"
+      ]
+    },
+    {
+      "source": "col:D",
+      "to": "country_iso2",
+      "transforms": [
+        "country"
+      ]
+    },
+    {
+      "source": "col:E",
+      "to": "channels.linkedin.status",
+      "transforms": [
+        "status:linkedin"
+      ]
+    },
+    {
+      "source": "col:F",
+      "to": "channels.email.status",
+      "transforms": [
+        "status:email"
+      ]
+    },
+    {
+      "source": "col:G",
+      "to": "email",
+      "transforms": [
+        "email"
+      ]
+    },
+    {
+      "source": "col:H",
+      "to": "phones",
+      "transforms": [
+        "phone"
+      ]
+    }
+  ],
+  "ignore_columns": [
+    {
+      "source": "col:A",
+      "reason": "Row numbers restart inside the sheet (e.g. 1.0 appears again lower down), so they cannot be used as an ID."
+    }
+  ],
+  "defaults": {
+    "fields": {
+      "source_list": "Shagufta workbook / Events Planners"
+    },
+    "tags": [
+      "event_planner"
+    ]
+  },
+  "assumptions": [
+    {
+      "id": "headerless_positions",
+      "text": "Columns inferred from position by comparing with the other sheets (B name, C LinkedIn, D region, E status, F email status, G email, H phone).",
+      "needs_confirmation": true
+    }
+  ],
+  "known_issues": []
+}

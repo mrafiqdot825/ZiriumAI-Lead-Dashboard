@@ -1,0 +1,158 @@
+{
+ "source_file": "LinkedIn_Meetings_TrackRecord_.xlsx",
+ "sheet": "Wahaj LinkedIn",
+ "md5": "fcf46f1c64a2d14e5b62419dfb299514",
+ "row_count_nonblank": 14,
+ "max_row": 14,
+ "note": "cells keyed by Excel column letter; blank cells omitted; 'row' is the Excel row number",
+ "formulas": {},
+ "hyperlink_targets": {
+  "B2": "https://www.linkedin.com/in/tauqeeri/?isSelfProfile=false",
+  "B4": "https://www.linkedin.com/in/chris-robinson-979940b/?isSelfProfile=false",
+  "B5": "https://www.linkedin.com/in/ACoAAFWlI2ABC4eiM5xkjSEfsOU52J1u-K4ZCfc",
+  "B6": "https://www.linkedin.com/in/ACoAAAjO7bYB_Tv5on-UZclU0sJUFntOtFHUtHY",
+  "B8": "https://www.linkedin.com/in/michael-wong-02769025/",
+  "B9": "https://www.linkedin.com/in/sanjin-a-616408444/",
+  "B10": "https://www.linkedin.com/in/ACoAABboSW8BeYyE7zBqjU6b5L6cUAYDzUrfu5Q",
+  "E11": "https://www.linkedin.com/in/mirzaumar?utm_source=share_via&utm_content=profile&utm_medium=member_ios"
+ },
+ "rows": [
+  {
+   "row": 1,
+   "cells": {
+    "A": "#",
+    "B": "Lead's Name",
+    "C": "Status",
+    "D": "Last Contacted",
+    "E": "Comments",
+    "I": "Follow up"
+   }
+  },
+  {
+   "row": 2,
+   "cells": {
+    "A": 1.0,
+    "B": "T I , PhD - Multi-Mastered",
+    "C": "Meeting Done",
+    "D": "26th October 2026",
+    "E": "Meeting over the weekend, 31st oct -1st Nov ."
+   }
+  },
+  {
+   "row": 3,
+   "cells": {
+    "A": 2.0,
+    "B": "Asmaa bzr",
+    "C": "Not Interested",
+    "D": "28th October 2026",
+    "E": "proposal shared, "
+   }
+  },
+  {
+   "row": 4,
+   "cells": {
+    "A": 3.0,
+    "B": "Chris Robinson",
+    "C": "Meeting Done",
+    "D": "28th October 2026",
+    "E": "He previously did similar work and has stepped back, but he’ll connect us if a client or opportunity comes up in his network.",
+    "I": "after few weeks"
+   }
+  },
+  {
+   "row": 5,
+   "cells": {
+    "A": 4.0,
+    "B": "Fahad Essam",
+    "C": "Meeting Pending",
+    "D": "26th October 2026",
+    "E": "Tahcoom, An old lead, Proposed a meeting"
+   }
+  },
+  {
+   "row": 6,
+   "cells": {
+    "A": 5.0,
+    "B": "Ashok Malani",
+    "C": "Meeting Done",
+    "D": "26th October 2026",
+    "E": "Meeting pending in islamabad"
+   }
+  },
+  {
+   "row": 7,
+   "cells": {
+    "A": 6.0,
+    "B": "Atom Camp",
+    "C": "Meeting Pending",
+    "D": "23rd October 2026",
+    "E": "Collaboration Proposal sent over email, waiting for response"
+   }
+  },
+  {
+   "row": 8,
+   "cells": {
+    "A": 7.0,
+    "B": "Michael Wong",
+    "C": "Meeting Pending",
+    "D": "30th October 2026",
+    "E": "He'll connect us to the team, agentic overlay has room to play."
+   }
+  },
+  {
+   "row": 9,
+   "cells": {
+    "A": 8.0,
+    "B": "Sanjin A",
+    "C": "Meeting Pending",
+    "D": "1st November 2026",
+    "E": "He asked us to share our 2 relevant systems on the 3 emails provided before meeting "
+   }
+  },
+  {
+   "row": 10,
+   "cells": {
+    "A": 9.0,
+    "B": "Karim Elsaka"
+   }
+  },
+  {
+   "row": 11,
+   "cells": {
+    "A": 10.0,
+    "B": "umar mirza ",
+    "C": "Meeting Done",
+    "D": "2026-09-11T00:00:00",
+    "E": "https://www.linkedin.com/in/mirzaumar?utm_source=share_via&utm_content=profile&utm_medium=member_ios"
+   }
+  },
+  {
+   "row": 12,
+   "cells": {
+    "A": 11.0,
+    "B": "yusra mehmood ",
+    "C": "Agreed for Meeting",
+    "D": "2026-09-11T00:00:00",
+    "E": "7:30 pm meeting on monday "
+   }
+  },
+  {
+   "row": 13,
+   "cells": {
+    "A": 12.0,
+    "B": "iqra tirmazi ",
+    "C": "Agreed for Meeting",
+    "D": "16/11/2026",
+    "E": "12:00 am on moday "
+   }
+  },
+  {
+   "row": 14,
+   "cells": {
+    "A": 13.0,
+    "B": "umar mirza ",
+    "C": "Agreed for Meeting"
+   }
+  }
+ ]
+}

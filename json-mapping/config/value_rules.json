@@ -1,0 +1,162 @@
+{
+  "_about": "Small, explicit lists used by transforms. Edit here, not in code.",
+  "null_tokens": [
+    "",
+    "none",
+    "n/a",
+    "na",
+    "null",
+    "nil",
+    "nan",
+    "-",
+    "--",
+    "not found",
+    "not available",
+    "unknown"
+  ],
+  "email": {
+    "placeholder_domains": [
+      "doe.com",
+      "example.com",
+      "example.org",
+      "test.com",
+      "domain.com",
+      "email.com",
+      "yourcompany.com"
+    ],
+    "generic_local_parts": [
+      "info",
+      "contact",
+      "support",
+      "hello",
+      "office",
+      "admin",
+      "sales",
+      "enquiries",
+      "inquiries",
+      "inquiry",
+      "customercare",
+      "customerservice",
+      "feedback",
+      "orders",
+      "order",
+      "mail",
+      "team",
+      "hr",
+      "help",
+      "reservations",
+      "booking",
+      "bookings",
+      "care",
+      "corporate",
+      "ecm",
+      "snpfood"
+    ],
+    "third_party_domains": [
+      "foodpanda.pk",
+      "foodpanda.com",
+      "foodbooking.com",
+      "placyo.com"
+    ],
+    "free_providers": [
+      "gmail.com",
+      "hotmail.com",
+      "hotmail.co.uk",
+      "yahoo.com",
+      "yahoo.co.uk",
+      "outlook.com",
+      "live.com",
+      "icloud.com",
+      "aol.com",
+      "proton.me",
+      "protonmail.com"
+    ],
+    "note": "Generic or shared mailboxes are WEAK identity keys: they never auto-merge two leads (R24)."
+  },
+  "websites": {
+    "social_hosts": {
+      "facebook.com": "facebook_url",
+      "fb.com": "facebook_url",
+      "instagram.com": "instagram_url",
+      "wa.me": "extra.whatsapp_link",
+      "linkedin.com": "linkedin",
+      "twitter.com": "extra.twitter_url",
+      "x.com": "extra.twitter_url",
+      "tiktok.com": "extra.tiktok_url",
+      "youtube.com": "extra.youtube_url",
+      "linktr.ee": "extra.linktree_url"
+    },
+    "third_party_hosts": [
+      "foodpanda.pk",
+      "foodpanda.com",
+      "placyo.com",
+      "foodbooking.com",
+      "airbnb.com",
+      "vio.com",
+      "podsot.com",
+      "ubereats.com",
+      "zomato.com"
+    ],
+    "tracking_params": [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_content",
+      "igsh",
+      "fref",
+      "_rdr",
+      "authuser",
+      "hl",
+      "rclk",
+      "skipRedirect"
+    ]
+  },
+  "phones": {
+    "label_words": [
+      "work",
+      "mobile",
+      "home",
+      "cell",
+      "office",
+      "direct",
+      "whatsapp"
+    ],
+    "prefixes_to_strip": [
+      "phone",
+      "tel",
+      "mobile",
+      "cell",
+      "whatsapp",
+      "contact"
+    ],
+    "e164_regex": "^\\+[1-9]\\d{1,14}$",
+    "research": [
+      "R26"
+    ]
+  },
+  "area_hints": [
+    "Gulberg",
+    "DHA",
+    "Johar Town",
+    "Model Town",
+    "Garden Town",
+    "Walled City",
+    "Lake City",
+    "Saddar",
+    "Cantt",
+    "Manga Mandi",
+    "Valencia",
+    "Bahria Town",
+    "Wapda Town",
+    "Fortress Stadium",
+    "Mozang",
+    "Sabzazar",
+    "Liberty"
+  ],
+  "dates": {
+    "month_typo_cutoff": 0.75,
+    "dayfirst": true,
+    "outlier_days_from_median": 30,
+    "note": "Typos like 'Sepetember' are repaired by fuzzy match to month names. Weekday words are checked against the date and mismatches flagged."
+  }
+}

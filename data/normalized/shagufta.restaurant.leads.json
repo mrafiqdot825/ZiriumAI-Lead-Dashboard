@@ -1,0 +1,124 @@
+[
+ {
+  "tags": [
+   "restaurant"
+  ],
+  "country_raw": "Italy",
+  "country_iso2": "IT",
+  "full_name": "Michele R. Giglio",
+  "linkedin_slug": "michele-r-giglio-18a147200",
+  "linkedin_url": "https://www.linkedin.com/in/michele-r-giglio-18a147200",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message Sent",
+    "status_confidence": "high",
+    "status": "messaged"
+   },
+   "email": {
+    "status_raw": "Email Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "emails": [
+   "micgiglio@hotmail.it"
+  ],
+  "email": "micgiglio@hotmail.it",
+  "first_name_guess": "Michele",
+  "display_name": "Michele R. Giglio",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "li:michele-r-giglio-18a147200",
+  "lead_id": "ld_9b974a6c17bc",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.restaurant",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Restaurant ",
+   "source_row": 2,
+   "source_list": "Shagufta workbook / Restaurant",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "restaurant"
+  ],
+  "country_raw": "Canada",
+  "country_iso2": "CA",
+  "full_name": "Ammar Alghotani",
+  "linkedin_slug": "ammar-alghotani-1a71153b0",
+  "linkedin_url": "https://www.linkedin.com/in/ammar-alghotani-1a71153b0",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message Sent",
+    "status_confidence": "high",
+    "status": "messaged"
+   }
+  },
+  "first_name_guess": "Ammar",
+  "display_name": "Ammar Alghotani",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "li:ammar-alghotani-1a71153b0",
+  "lead_id": "ld_950a01aa5da8",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.restaurant",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Restaurant ",
+   "source_row": 3,
+   "source_list": "Shagufta workbook / Restaurant",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "restaurant"
+  ],
+  "country_raw": "Malaysia",
+  "country_iso2": "MY",
+  "full_name": "Falah Hamidi",
+  "linkedin_slug": "falahhamidi",
+  "linkedin_url": "https://www.linkedin.com/in/falahhamidi",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message Sent",
+    "status_confidence": "high",
+    "status": "messaged"
+   },
+   "email": {
+    "status_raw": "Email not Found",
+    "status_confidence": "high",
+    "status": "unreachable"
+   }
+  },
+  "first_name_guess": "Falah",
+  "display_name": "Falah Hamidi",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "li:falahhamidi",
+  "lead_id": "ld_47ba29975701",
+  "flags": [
+   "email_not_found"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.restaurant",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Restaurant ",
+   "source_row": 4,
+   "source_list": "Shagufta workbook / Restaurant",
+   "batch_label": null
+  }
+ }
+]

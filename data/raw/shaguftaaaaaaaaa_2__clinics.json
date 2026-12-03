@@ -1,0 +1,496 @@
+{
+ "source_file": "Shaguftaaaaaaaaa_2.xlsx",
+ "sheet": "Clinics",
+ "md5": "a4fb61226a79a1b898bd2b8e439ba4f0",
+ "row_count_nonblank": 38,
+ "max_row": 149,
+ "note": "cells keyed by Excel column letter; blank cells omitted; 'row' is the Excel row number",
+ "formulas": {
+  "I3": "=923343609920"
+ },
+ "hyperlink_targets": {
+  "D2": "https://www.facebook.com/dubaiclinics.net",
+  "G2": "mailto:dubai_clinics@hotmail.com",
+  "D3": "https://www.facebook.com/RadixClinicAndDiagnosticsKarachi",
+  "J3": "http://radixlab.pk/",
+  "D4": "https://www.facebook.com/dentalsquarekarachi",
+  "J4": "http://dentalsquare.com.pk/",
+  "D5": "https://www.facebook.com/thesleepcentreandclinics",
+  "J5": "http://thesleepcentre.pk/",
+  "D6": "https://www.facebook.com/profile.php?id=61594423381584&sk=photos",
+  "D7": "https://www.facebook.com/hijamaclinicdastagir",
+  "D8": "https://www.facebook.com/profile.php?id=100063655701531",
+  "G8": "mailto:info@surecell.pk",
+  "J8": "http://surecell.pk/",
+  "D9": "https://www.facebook.com/Shineclinicskhi",
+  "G9": "mailto:info@shineclinics.pk",
+  "J9": "http://shineclinics.pk/",
+  "D10": "https://www.facebook.com/Laserstarclinics",
+  "D11": "https://www.facebook.com/abdullahclinicss",
+  "J11": "http://abdullahclinics.com/",
+  "D12": "https://www.facebook.com/profile.php?id=61588321057931",
+  "G12": "mailto:71muskanjamil@gmail.com",
+  "D13": "https://www.facebook.com/alsaqibclinic",
+  "G13": "mailto:malisaqib13@gmail.com",
+  "D14": "https://www.facebook.com/FDCLHR",
+  "G14": "mailto:haroonrao@hotmail.com",
+  "J14": "http://familydentallahore.com/",
+  "D15": "https://www.facebook.com/alternatemedicine.pk",
+  "D16": "https://www.facebook.com/profile.php?id=61565612612089",
+  "G16": "mailto:moverehabilitation1@gmail.com",
+  "D17": "https://www.facebook.com/SoftSmileDentalClinic1",
+  "G17": "mailto:axaddurrani2@gmail.com",
+  "D18": "https://www.facebook.com/profile.php?id=61565118281552",
+  "D19": "https://www.facebook.com/dentalsenselhr",
+  "G19": "mailto:drnaveed.anwar843@gmail.com",
+  "J19": "http://dentalsense.pk/",
+  "D20": "https://www.facebook.com/profile.php?id=61576781700875",
+  "D21": "https://www.facebook.com/depileve.beauty.saloon.lahore",
+  "D22": "https://www.facebook.com/profile.php?id=61570131410147",
+  "G22": "mailto:waleeddentalclinic1122@gmail.com",
+  "D149": "https://www.facebook.com/profile.php?id=61590031696484",
+  "J149": "https://menscareclinics.com/"
+ },
+ "rows": [
+  {
+   "row": 1,
+   "cells": {
+    "B": "Clinic Name",
+    "C": "Clinic Niche",
+    "D": "Profile link ",
+    "E": "Region",
+    "F": "Source",
+    "G": "Email",
+    "H": "Phone No",
+    "I": "WhatsApp",
+    "J": "Comments",
+    "K": "Status"
+   }
+  },
+  {
+   "row": 2,
+   "cells": {
+    "A": 1.0,
+    "B": "Dubai Dental clinics",
+    "C": "Dental Services",
+    "D": "https://www.facebook.com/dubaiclinics.net",
+    "E": "Dubai",
+    "F": "Facebook",
+    "G": "dubai_clinics@hotmail.com",
+    "H": "970 592 738 87",
+    "J": "Has website"
+   }
+  },
+  {
+   "row": 3,
+   "cells": {
+    "A": 2.0,
+    "B": "Radix Clinics and Labs - Karachi",
+    "C": "Health Services",
+    "D": "https://www.facebook.com/RadixClinicAndDiagnosticsKarachi",
+    "E": "Karachi",
+    "F": "Facebook",
+    "G": "info@radixlab.pk",
+    "H": "(021) 35146060",
+    "I": 923343609920,
+    "J": "Has website: radixlab.pk"
+   }
+  },
+  {
+   "row": 4,
+   "cells": {
+    "A": 3.0,
+    "B": "Dental Square Clinics",
+    "C": "Dental Services",
+    "D": "https://www.facebook.com/dentalsquarekarachi",
+    "E": "Karachi",
+    "F": "Facebook",
+    "G": "dentalsquare.pk@gmail.com",
+    "H": "0331 8223308",
+    "I": "92 331 8223308",
+    "J": "Has website: dentalsquare.com.pk"
+   }
+  },
+  {
+   "row": 5,
+   "cells": {
+    "A": 4.0,
+    "B": "The Sleep Centre and Clinics",
+    "C": "Sleep Services",
+    "D": "https://www.facebook.com/thesleepcentreandclinics",
+    "E": "Karachi",
+    "F": "Facebook",
+    "G": "info@thesleepcentre.pk",
+    "H": "0304 1275337",
+    "I": "0304 1275337",
+    "J": "Has website: thesleepcentre.pk"
+   }
+  },
+  {
+   "row": 6,
+   "cells": {
+    "A": 5.0,
+    "B": "Karachi FUE Hair Transplant Clinic",
+    "C": "Hair Transplant",
+    "D": "https://www.facebook.com/profile.php?id=61594423381584&sk=photos",
+    "E": "Karachi",
+    "F": "Facebook",
+    "G": "Not Found",
+    "H": "0326 2240478",
+    "I": "92 326 2240478",
+    "J": "No website, 1 follower only, "
+   }
+  },
+  {
+   "row": 7,
+   "cells": {
+    "A": 6.0,
+    "B": "Hijamah Clinics Farzana Dawakhana Dastagir No 9",
+    "D": "https://www.facebook.com/hijamaclinicdastagir",
+    "E": "Karachi",
+    "F": "Facebook",
+    "G": "Not Found",
+    "H": "Not Found",
+    "I": "0335 1214919",
+    "J": "No website, Less then 300 followers, Owner's Name: Hakim Ubaid Aslam"
+   }
+  },
+  {
+   "row": 8,
+   "cells": {
+    "A": 7.0,
+    "B": "Sure Cell Australian Stem Clinics",
+    "C": "Beauty Services",
+    "D": "https://www.facebook.com/profile.php?id=100063655701531",
+    "E": "Karachi",
+    "F": "Facebook",
+    "G": "info@surecell.pk",
+    "H": "0333 2284595",
+    "I": "92 333 2284595",
+    "J": "Has website: surecell.pk"
+   }
+  },
+  {
+   "row": 9,
+   "cells": {
+    "A": 8.0,
+    "B": "Shine Clinics (Skin + Teeth)",
+    "C": "Dental Services",
+    "D": "https://www.facebook.com/Shineclinicskhi",
+    "E": "Karachi",
+    "F": "Facebook",
+    "G": "info@shineclinics.pk",
+    "H": "0330 5477111",
+    "I": "92 330 2877111",
+    "J": "Has website: shineclinics.pk"
+   }
+  },
+  {
+   "row": 10,
+   "cells": {
+    "A": 9.0,
+    "B": "Laser Star Clinics",
+    "C": "Hair Transplant",
+    "D": "https://www.facebook.com/Laserstarclinics",
+    "E": "Karachi",
+    "F": "Facebook",
+    "G": "laserstar303@gmail.com",
+    "H": "0308 5222700",
+    "I": "92 308 5222700",
+    "J": "No website"
+   }
+  },
+  {
+   "row": 11,
+   "cells": {
+    "A": 10.0,
+    "B": "Abdullah Clinics (Skin + Hair)",
+    "C": "Hair Transplant",
+    "D": "https://www.facebook.com/abdullahclinicss",
+    "E": "Karachi",
+    "F": "Facebook",
+    "G": "Not Found",
+    "H": "0333 7207419",
+    "I": "92 301 9284080",
+    "J": "Has Website: abdullahclinics.com, offers skin care services as well along with hair transplant (major)"
+   }
+  },
+  {
+   "row": 12,
+   "cells": {
+    "A": 11.0,
+    "B": "Muskan Spine & Pain Clinic Lahore",
+    "C": "Physiotherapy",
+    "D": "https://www.facebook.com/profile.php?id=61588321057931",
+    "E": "Lahore",
+    "F": "Facebook",
+    "G": "71muskanjamil@gmail.com",
+    "H": "0301 7197020",
+    "I": "92 301 7197020",
+    "J": "No website"
+   }
+  },
+  {
+   "row": 13,
+   "cells": {
+    "A": 12.0,
+    "B": "Al Saqib Clinic Lahore",
+    "C": "Homoeopathic",
+    "D": "https://www.facebook.com/alsaqibclinic",
+    "E": "Lahore",
+    "F": "Facebook",
+    "G": "malisaqib13@gmail.com",
+    "H": "0306 5049592",
+    "I": "Not Found",
+    "J": "No website, Deals E.N.T, Clinic only on Monday & Thursday"
+   }
+  },
+  {
+   "row": 14,
+   "cells": {
+    "A": 13.0,
+    "B": "Family Dental Clinic-Lahore",
+    "C": "Dental Services",
+    "D": "https://www.facebook.com/FDCLHR",
+    "E": "Lahore",
+    "F": "Facebook",
+    "G": "haroonrao@hotmail.com",
+    "H": "(042) 35805500",
+    "I": "92 300 8487936",
+    "J": "Has website: familydentallahore.com"
+   }
+  },
+  {
+   "row": 15,
+   "cells": {
+    "A": 14.0,
+    "B": "Al-Noor Eye Clinic Lahore",
+    "C": "Eyes Services",
+    "D": "https://www.facebook.com/alternatemedicine.pk",
+    "E": "Lahore",
+    "F": "Facebook",
+    "G": "Not Found",
+    "H": "0321 4057537",
+    "I": "Not Found",
+    "J": "No website"
+   }
+  },
+  {
+   "row": 16,
+   "cells": {
+    "A": 15.0,
+    "B": "Move Chiropractor & Physiotherapy Clinic Lahore",
+    "C": "Physiotherapy",
+    "D": "https://www.facebook.com/profile.php?id=61565612612089",
+    "E": "Lahore",
+    "F": "Facebook",
+    "G": "moverehabilitation1@gmail.com",
+    "H": "0312 7046166",
+    "I": "92312 7046166",
+    "J": "No website, has Youtube channel"
+   }
+  },
+  {
+   "row": 17,
+   "cells": {
+    "A": 16.0,
+    "B": "Soft Smile Dental Clinic - Lahore",
+    "C": "Dental Services",
+    "D": "https://www.facebook.com/SoftSmileDentalClinic1",
+    "E": "Lahore",
+    "F": "Facebook",
+    "G": "axaddurrani2@gmail.com",
+    "H": "0313 4999685",
+    "I": "Not Found",
+    "J": "No website"
+   }
+  },
+  {
+   "row": 18,
+   "cells": {
+    "A": 17.0,
+    "B": "E.N.T Clinic Lahore",
+    "C": "E.N.T",
+    "D": "https://www.facebook.com/profile.php?id=61565118281552",
+    "E": "Lahore",
+    "F": "Facebook",
+    "G": "Not Found",
+    "H": "0307 4229779",
+    "I": "Not Found",
+    "J": "No website"
+   }
+  },
+  {
+   "row": 19,
+   "cells": {
+    "A": 18.0,
+    "B": "Dental Sense Clinic",
+    "C": "Dental Services",
+    "D": "https://www.facebook.com/dentalsenselhr",
+    "E": "Lahore",
+    "F": "Facebook",
+    "G": "drnaveed.anwar843@gmail.com",
+    "H": "0322 7564594",
+    "I": "Not Found",
+    "J": "Has webiste : dentalsense.pk"
+   }
+  },
+  {
+   "row": 20,
+   "cells": {
+    "A": 19.0,
+    "B": "Community Dental Clinic Cantt Lahore",
+    "C": "Dental Services",
+    "D": "https://www.facebook.com/profile.php?id=61576781700875",
+    "E": "Lahore",
+    "F": "Facebook",
+    "G": "Not Found",
+    "H": "0300 0113754",
+    "I": "Not Found",
+    "J": "No website"
+   }
+  },
+  {
+   "row": 21,
+   "cells": {
+    "A": 20.0,
+    "B": "Make up by Azmia",
+    "C": "Beauty Services",
+    "D": "https://www.facebook.com/depileve.beauty.saloon.lahore",
+    "E": "Lahore",
+    "F": "Facebook",
+    "G": "Not Found",
+    "H": "0321 4911122",
+    "I": 923004911122.0,
+    "J": "No website"
+   }
+  },
+  {
+   "row": 22,
+   "cells": {
+    "B": "Waleed Dental Clinic",
+    "C": "Dental Services",
+    "D": "https://www.facebook.com/profile.php?id=61570131410147",
+    "E": "Lahore",
+    "F": "Facebook",
+    "G": "waleeddentalclinic1122@gmail.com",
+    "H": "0321 7990345",
+    "I": "Not Found",
+    "J": "No website"
+   }
+  },
+  {
+   "row": 23,
+   "cells": {
+    "C": "Dental Services",
+    "F": "Facebook"
+   }
+  },
+  {
+   "row": 24,
+   "cells": {
+    "C": "Dental Services",
+    "F": "Facebook"
+   }
+  },
+  {
+   "row": 25,
+   "cells": {
+    "C": "Dental Services",
+    "F": "Facebook"
+   }
+  },
+  {
+   "row": 26,
+   "cells": {
+    "C": "Dental Services",
+    "F": "Facebook"
+   }
+  },
+  {
+   "row": 27,
+   "cells": {
+    "C": "Dental Services",
+    "F": "Facebook"
+   }
+  },
+  {
+   "row": 28,
+   "cells": {
+    "C": "Dental Services",
+    "F": "Facebook"
+   }
+  },
+  {
+   "row": 29,
+   "cells": {
+    "C": "Dental Services",
+    "F": "Facebook"
+   }
+  },
+  {
+   "row": 30,
+   "cells": {
+    "C": "Dental Services",
+    "F": "Facebook"
+   }
+  },
+  {
+   "row": 31,
+   "cells": {
+    "C": "Dental Services",
+    "F": "Facebook"
+   }
+  },
+  {
+   "row": 32,
+   "cells": {
+    "F": "Facebook"
+   }
+  },
+  {
+   "row": 33,
+   "cells": {
+    "F": "Facebook"
+   }
+  },
+  {
+   "row": 34,
+   "cells": {
+    "F": "Facebook"
+   }
+  },
+  {
+   "row": 35,
+   "cells": {
+    "F": "Facebook"
+   }
+  },
+  {
+   "row": 36,
+   "cells": {
+    "F": "Facebook"
+   }
+  },
+  {
+   "row": 37,
+   "cells": {
+    "F": "Facebook"
+   }
+  },
+  {
+   "row": 149,
+   "cells": {
+    "B": "Mens Care Clinics",
+    "C": "Men Care",
+    "D": "https://www.facebook.com/profile.php?id=61590031696484",
+    "E": "Karachi",
+    "F": "Facebook",
+    "G": "info@menscareclinics.com",
+    "H": "0343 2821919",
+    "I": "92 343 2821919",
+    "J": "Has website: https://menscareclinics.com/"
+   }
+  }
+ ]
+}

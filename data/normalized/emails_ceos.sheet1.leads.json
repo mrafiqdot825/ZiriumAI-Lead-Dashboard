@@ -1,0 +1,3612 @@
+[
+ {
+  "full_name": "Marco Slavecki",
+  "emails": [
+   "marko@conceptbranch.co.uk"
+  ],
+  "email": "marko@conceptbranch.co.uk",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-18",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Marco",
+  "display_name": "Marco Slavecki",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:marko@conceptbranch.co.uk",
+  "lead_id": "ld_b2a95c68953f",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 4,
+   "source_list": "CEO emails",
+   "batch_label": "Friday, 18th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Hamza Ishaq",
+  "emails": [
+   "chaudhryhamza68@gmail.com"
+  ],
+  "email": "chaudhryhamza68@gmail.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-18",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Hamza",
+  "display_name": "Hamza Ishaq",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:chaudhryhamza68@gmail.com",
+  "lead_id": "ld_47f4f0eddd34",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 5,
+   "source_list": "CEO emails",
+   "batch_label": "Friday, 18th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Taimoor Sikander",
+  "emails": [
+   "support@codingwitht.com"
+  ],
+  "email": "support@codingwitht.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-18",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Taimoor",
+  "display_name": "Taimoor Sikander",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:support@codingwitht.com",
+  "lead_id": "ld_0b30f49330c4",
+  "flags": [
+   "email_generic"
+  ],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 6,
+   "source_list": "CEO emails",
+   "batch_label": "Friday, 18th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Kifayat Khan",
+  "emails": [
+   "kifayat@outlook.com"
+  ],
+  "email": "kifayat@outlook.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-19",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Kifayat",
+  "display_name": "Kifayat Khan",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:kifayat@outlook.com",
+  "lead_id": "ld_02857f1bcc68",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 8,
+   "source_list": "CEO emails",
+   "batch_label": "Saturday, 19th Sepetember 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Vassilis Seferidis",
+  "emails": [
+   "vassilis@teo.com"
+  ],
+  "email": "vassilis@teo.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-19",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Vassilis",
+  "display_name": "Vassilis Seferidis",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:vassilis@teo.com",
+  "lead_id": "ld_5093cc76ba0c",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 9,
+   "source_list": "CEO emails",
+   "batch_label": "Saturday, 19th Sepetember 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Richard Betts",
+  "emails": [
+   "rbetts10@gmail.com"
+  ],
+  "email": "rbetts10@gmail.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-19",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Richard",
+  "display_name": "Richard Betts",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:rbetts10@gmail.com",
+  "lead_id": "ld_3d7153fbb15d",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 10,
+   "source_list": "CEO emails",
+   "batch_label": "Saturday, 19th Sepetember 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Andy Ramgobin",
+  "emails": [
+   "a.ramgobin@btopenworld.com"
+  ],
+  "email": "a.ramgobin@btopenworld.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-19",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Andy",
+  "display_name": "Andy Ramgobin",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:a.ramgobin@btopenworld.com",
+  "lead_id": "ld_09bc82252b83",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 11,
+   "source_list": "CEO emails",
+   "batch_label": "Saturday, 19th Sepetember 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Geno Jose",
+  "emails": [
+   "genojose@gmail.com"
+  ],
+  "email": "genojose@gmail.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-19",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Geno",
+  "display_name": "Geno Jose",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:genojose@gmail.com",
+  "lead_id": "ld_87446d218a6b",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 12,
+   "source_list": "CEO emails",
+   "batch_label": "Saturday, 19th Sepetember 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Andrew Powers",
+  "emails": [
+   "arpowers@gmail.com"
+  ],
+  "email": "arpowers@gmail.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-19",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Andrew",
+  "display_name": "Andrew Powers",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:arpowers@gmail.com",
+  "lead_id": "ld_674e2a96c4a2",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 13,
+   "source_list": "CEO emails",
+   "batch_label": "Saturday, 19th Sepetember 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Shaseevan Ganeshananthan",
+  "emails": [
+   "shaseevan@gmail.com"
+  ],
+  "email": "shaseevan@gmail.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-19",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Shaseevan",
+  "display_name": "Shaseevan Ganeshananthan",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:shaseevan@gmail.com",
+  "lead_id": "ld_2b818ad42cd2",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 14,
+   "source_list": "CEO emails",
+   "batch_label": "Saturday, 19th Sepetember 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Emmanuel Quarm",
+  "emails": [
+   "emmanuel.quarm@tek-inc.co.uk"
+  ],
+  "email": "emmanuel.quarm@tek-inc.co.uk",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-19",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Emmanuel",
+  "display_name": "Emmanuel Quarm",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:emmanuel.quarm@tek-inc.co.uk",
+  "lead_id": "ld_ffe7882ff862",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 15,
+   "source_list": "CEO emails",
+   "batch_label": "Saturday, 19th Sepetember 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Mahmood Nasir",
+  "emails": [
+   "mahmood.ahmad@ebitlogix.com"
+  ],
+  "email": "mahmood.ahmad@ebitlogix.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-20",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Mahmood",
+  "display_name": "Mahmood Nasir",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:mahmood.ahmad@ebitlogix.com",
+  "lead_id": "ld_10ad5ec0fa98",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 17,
+   "source_list": "CEO emails",
+   "batch_label": "Sunday, 20th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Ayaan Raza",
+  "emails": [
+   "ceo@premiumtechs.uk"
+  ],
+  "email": "ceo@premiumtechs.uk",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-20",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Ayaan",
+  "display_name": "Ayaan Raza",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:ceo@premiumtechs.uk",
+  "lead_id": "ld_7342358274c8",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 18,
+   "source_list": "CEO emails",
+   "batch_label": "Sunday, 20th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Christopher Burgess",
+  "emails": [
+   "chris@futuretechip.co.uk"
+  ],
+  "email": "chris@futuretechip.co.uk",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-20",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Christopher",
+  "display_name": "Christopher Burgess",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:chris@futuretechip.co.uk",
+  "lead_id": "ld_484a6f8abcdc",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 19,
+   "source_list": "CEO emails",
+   "batch_label": "Sunday, 20th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Masum Shamjad",
+  "emails": [
+   "mshamjad@outlook.com"
+  ],
+  "email": "mshamjad@outlook.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-20",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Masum",
+  "display_name": "Masum Shamjad",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:mshamjad@outlook.com",
+  "lead_id": "ld_c6b68f5b2058",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 20,
+   "source_list": "CEO emails",
+   "batch_label": "Sunday, 20th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Marek Ręglewski",
+  "emails": [
+   "billing@netrix.ltd"
+  ],
+  "email": "billing@netrix.ltd",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-20",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Marek",
+  "display_name": "Marek Ręglewski",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:billing@netrix.ltd",
+  "lead_id": "ld_d0c04f363f87",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 21,
+   "source_list": "CEO emails",
+   "batch_label": "Sunday, 20th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Mohammad Issa",
+  "emails": [
+   "m.issa.700@gmail.com"
+  ],
+  "email": "m.issa.700@gmail.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-20",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Mohammad",
+  "display_name": "Mohammad Issa",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:m.issa.700@gmail.com",
+  "lead_id": "ld_b0da0c27fe9b",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 22,
+   "source_list": "CEO emails",
+   "batch_label": "Sunday, 20th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Bobby Singh",
+  "emails": [
+   "bobby@connect4comms.co.uk"
+  ],
+  "email": "bobby@connect4comms.co.uk",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-20",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Bobby",
+  "display_name": "Bobby Singh",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:bobby@connect4comms.co.uk",
+  "lead_id": "ld_d7059ac37997",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 23,
+   "source_list": "CEO emails",
+   "batch_label": "Sunday, 20th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Nitin Patel",
+  "emails": [
+   "nitinp@live.co.uk"
+  ],
+  "email": "nitinp@live.co.uk",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-20",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Nitin",
+  "display_name": "Nitin Patel",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:nitinp@live.co.uk",
+  "lead_id": "ld_74cdbe61a3fd",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 24,
+   "source_list": "CEO emails",
+   "batch_label": "Sunday, 20th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "David Hathiramani",
+  "emails": [
+   "david.hathiramani@gmail.com"
+  ],
+  "email": "david.hathiramani@gmail.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Replied to message",
+    "status_confidence": "high",
+    "status": "replied",
+    "date_contacted": "2026-09-20",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "David",
+  "display_name": "David Hathiramani",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "replied",
+  "lead_key": "em:david.hathiramani@gmail.com",
+  "lead_id": "ld_fbc363ba8461",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 25,
+   "source_list": "CEO emails",
+   "batch_label": "Sunday, 20th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "christos christou",
+  "emails": [
+   "christosx132@gmail.com"
+  ],
+  "email": "christosx132@gmail.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-20",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "christos",
+  "display_name": "christos christou",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:christosx132@gmail.com",
+  "lead_id": "ld_0a727c14cb3a",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 26,
+   "source_list": "CEO emails",
+   "batch_label": "Sunday, 20th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Sven Al Hamad",
+  "emails": [
+   "sven@webiny.com"
+  ],
+  "email": "sven@webiny.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-20",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Sven",
+  "display_name": "Sven Al Hamad",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:sven@webiny.com",
+  "lead_id": "ld_22f7448fea53",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 27,
+   "source_list": "CEO emails",
+   "batch_label": "Sunday, 20th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Mike Rosanje",
+  "emails": [
+   "mike@cashbuddy.ng"
+  ],
+  "email": "mike@cashbuddy.ng",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-20",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Mike",
+  "display_name": "Mike Rosanje",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:mike@cashbuddy.ng",
+  "lead_id": "ld_e77ce130544c",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 28,
+   "source_list": "CEO emails",
+   "batch_label": "Sunday, 20th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Khaled Doulami]",
+  "emails": [
+   "cto@wappdev.com"
+  ],
+  "email": "cto@wappdev.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-20",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Khaled",
+  "display_name": "Khaled Doulami]",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:cto@wappdev.com",
+  "lead_id": "ld_fd8902e7b08a",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 29,
+   "source_list": "CEO emails",
+   "batch_label": "Sunday, 20th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Ahmed (Al Qassab) Al Ajmi",
+  "emails": [
+   "ahmed.ajmi@omi.om"
+  ],
+  "email": "ahmed.ajmi@omi.om",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-21",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Ahmed",
+  "display_name": "Ahmed (Al Qassab) Al Ajmi",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:ahmed.ajmi@omi.om",
+  "lead_id": "ld_8cdac2fbd6b6",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 31,
+   "source_list": "CEO emails",
+   "batch_label": "Monday, 21st September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Khalil Harfouche",
+  "emails": [
+   "khalilharfouche@hotmail.com"
+  ],
+  "email": "khalilharfouche@hotmail.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-21",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Khalil",
+  "display_name": "Khalil Harfouche",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:khalilharfouche@hotmail.com",
+  "lead_id": "ld_f28894198991",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 32,
+   "source_list": "CEO emails",
+   "batch_label": "Monday, 21st September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "John Lyons",
+  "emails": [
+   "john@espace.ae"
+  ],
+  "email": "john@espace.ae",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-21",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "John",
+  "display_name": "John Lyons",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:john@espace.ae",
+  "lead_id": "ld_6d66c609880f",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 33,
+   "source_list": "CEO emails",
+   "batch_label": "Monday, 21st September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Hussain Alshakri",
+  "emails": [
+   "alshakri.h@gmail.com"
+  ],
+  "email": "alshakri.h@gmail.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-21",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Hussain",
+  "display_name": "Hussain Alshakri",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:alshakri.h@gmail.com",
+  "lead_id": "ld_3e61a8e7107d",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 34,
+   "source_list": "CEO emails",
+   "batch_label": "Monday, 21st September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Gohar Ali",
+  "emails": [
+   "goharali16@hotmail.com"
+  ],
+  "email": "goharali16@hotmail.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-21",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Gohar",
+  "display_name": "Gohar Ali",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:goharali16@hotmail.com",
+  "lead_id": "ld_25df916013ba",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 35,
+   "source_list": "CEO emails",
+   "batch_label": "Monday, 21st September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Muhammad Umar",
+  "emails": [
+   "info@fiieve.com"
+  ],
+  "email": "info@fiieve.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-21",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Muhammad",
+  "display_name": "Muhammad Umar",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:info@fiieve.com",
+  "lead_id": "ld_ae3d6f643c1a",
+  "flags": [
+   "email_generic"
+  ],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 36,
+   "source_list": "CEO emails",
+   "batch_label": "Monday, 21st September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Usama Aziz",
+  "emails": [
+   "themasterpeice@gmail.com"
+  ],
+  "email": "themasterpeice@gmail.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-21",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Usama",
+  "display_name": "Usama Aziz",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:themasterpeice@gmail.com",
+  "lead_id": "ld_557121120138",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 37,
+   "source_list": "CEO emails",
+   "batch_label": "Monday, 21st September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Lester Galanis",
+  "emails": [
+   "egalanis@euroaccess.org"
+  ],
+  "email": "egalanis@euroaccess.org",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-21",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Lester",
+  "display_name": "Lester Galanis",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:egalanis@euroaccess.org",
+  "lead_id": "ld_f17c1d52937c",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 38,
+   "source_list": "CEO emails",
+   "batch_label": "Monday, 21st September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Maneesh Manmadan",
+  "emails": [
+   "maneeshm49@gmail.com"
+  ],
+  "email": "maneeshm49@gmail.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Replied to message",
+    "status_confidence": "high",
+    "status": "replied",
+    "date_contacted": "2026-09-21",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Maneesh",
+  "display_name": "Maneesh Manmadan",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "replied",
+  "lead_key": "em:maneeshm49@gmail.com",
+  "lead_id": "ld_596b9785f9da",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 39,
+   "source_list": "CEO emails",
+   "batch_label": "Monday, 21st September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Zakir Daud",
+  "emails": [
+   "zak@eazi-business.com"
+  ],
+  "email": "zak@eazi-business.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-21",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Zakir",
+  "display_name": "Zakir Daud",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:zak@eazi-business.com",
+  "lead_id": "ld_214a69e6da39",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 40,
+   "source_list": "CEO emails",
+   "batch_label": "Monday, 21st September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Ley Kamthong",
+  "emails": [
+   "thong.education@gmail.com"
+  ],
+  "email": "thong.education@gmail.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-21",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Ley",
+  "display_name": "Ley Kamthong",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:thong.education@gmail.com",
+  "lead_id": "ld_5c3d768a6b8a",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 41,
+   "source_list": "CEO emails",
+   "batch_label": "Monday, 21st September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Vlad Dubuque",
+  "emails": [
+   "dubuque@usintech.com"
+  ],
+  "email": "dubuque@usintech.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-21",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Vlad",
+  "display_name": "Vlad Dubuque",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:dubuque@usintech.com",
+  "lead_id": "ld_dfb4c0a14a2b",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 42,
+   "source_list": "CEO emails",
+   "batch_label": "Monday, 21st September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Ben Zheng",
+  "emails": [
+   "benzheng@6ixcore.com"
+  ],
+  "email": "benzheng@6ixcore.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-21",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Ben",
+  "display_name": "Ben Zheng",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:benzheng@6ixcore.com",
+  "lead_id": "ld_8c2ad86a9750",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 43,
+   "source_list": "CEO emails",
+   "batch_label": "Monday, 21st September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Amets Lanchas",
+  "emails": [
+   "ametslanchas@gmail.com"
+  ],
+  "email": "ametslanchas@gmail.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-21",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Amets",
+  "display_name": "Amets Lanchas",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:ametslanchas@gmail.com",
+  "lead_id": "ld_c67e98d7aad5",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 44,
+   "source_list": "CEO emails",
+   "batch_label": "Monday, 21st September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Wes Tatters",
+  "emails": [
+   "wtatters@live.com.au"
+  ],
+  "email": "wtatters@live.com.au",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-21",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Wes",
+  "display_name": "Wes Tatters",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:wtatters@live.com.au",
+  "lead_id": "ld_e91dbdd66645",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 45,
+   "source_list": "CEO emails",
+   "batch_label": "Monday, 21st September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Milan Krunic",
+  "emails": [
+   "krunicmilan@yahoo.com"
+  ],
+  "email": "krunicmilan@yahoo.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-22",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Milan",
+  "display_name": "Milan Krunic",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:krunicmilan@yahoo.com",
+  "lead_id": "ld_fbc88ab6570f",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 47,
+   "source_list": "CEO emails",
+   "batch_label": "Tuesday, 22nd September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "mohamad alhaskeh",
+  "emails": [
+   "mohamad.alhaskeh@gmail.com"
+  ],
+  "email": "mohamad.alhaskeh@gmail.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Replied to message",
+    "status_confidence": "high",
+    "status": "replied",
+    "date_contacted": "2026-09-22",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "mohamad",
+  "display_name": "mohamad alhaskeh",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "replied",
+  "lead_key": "em:mohamad.alhaskeh@gmail.com",
+  "lead_id": "ld_2ccb8ede1f9b",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 48,
+   "source_list": "CEO emails",
+   "batch_label": "Tuesday, 22nd September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Amir Zarifnia",
+  "emails": [
+   "amir@kixy.com"
+  ],
+  "email": "amir@kixy.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-22",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Amir",
+  "display_name": "Amir Zarifnia",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:amir@kixy.com",
+  "lead_id": "ld_72aecfc9d5a3",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 49,
+   "source_list": "CEO emails",
+   "batch_label": "Tuesday, 22nd September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "S Shridhar",
+  "emails": [
+   "xhridhar@hotmail.com"
+  ],
+  "email": "xhridhar@hotmail.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-22",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "S",
+  "display_name": "S Shridhar",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:xhridhar@hotmail.com",
+  "lead_id": "ld_eb4314a57e63",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 50,
+   "source_list": "CEO emails",
+   "batch_label": "Tuesday, 22nd September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Pablo Barbón Rodríguez",
+  "emails": [
+   "barbonrodriguezpablo@gmail.com"
+  ],
+  "email": "barbonrodriguezpablo@gmail.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-22",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Pablo",
+  "display_name": "Pablo Barbón Rodríguez",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:barbonrodriguezpablo@gmail.com",
+  "lead_id": "ld_1b5609e5b46f",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 51,
+   "source_list": "CEO emails",
+   "batch_label": "Tuesday, 22nd September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Pablo Furque Baigorria",
+  "emails": [
+   "pablo.furque4536@gmail.com"
+  ],
+  "email": "pablo.furque4536@gmail.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-22",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Pablo",
+  "display_name": "Pablo Furque Baigorria",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:pablo.furque4536@gmail.com",
+  "lead_id": "ld_1303bc2124c5",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 52,
+   "source_list": "CEO emails",
+   "batch_label": "Tuesday, 22nd September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Seda Tosun",
+  "emails": [
+   "seda@immersia.eu"
+  ],
+  "email": "seda@immersia.eu",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-22",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Seda",
+  "display_name": "Seda Tosun",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:seda@immersia.eu",
+  "lead_id": "ld_83ee4d60d64e",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 53,
+   "source_list": "CEO emails",
+   "batch_label": "Tuesday, 22nd September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Muhammad ZK Alizai",
+  "emails": [
+   "azasco.uae@gmail.com"
+  ],
+  "email": "azasco.uae@gmail.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-22",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Muhammad",
+  "display_name": "Muhammad ZK Alizai",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:azasco.uae@gmail.com",
+  "lead_id": "ld_99f80d9d2470",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 54,
+   "source_list": "CEO emails",
+   "batch_label": "Tuesday, 22nd September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Manolis Labovas",
+  "emails": [
+   "labovas@gmail.com"
+  ],
+  "email": "labovas@gmail.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-22",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Manolis",
+  "display_name": "Manolis Labovas",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:labovas@gmail.com",
+  "lead_id": "ld_ced7cd9d99c7",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 55,
+   "source_list": "CEO emails",
+   "batch_label": "Tuesday, 22nd September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Assad Kazkaz",
+  "emails": [
+   "soud_kazkaz@yahoo.com"
+  ],
+  "email": "soud_kazkaz@yahoo.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-22",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Assad",
+  "display_name": "Assad Kazkaz",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:soud_kazkaz@yahoo.com",
+  "lead_id": "ld_948c676ffc5f",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 56,
+   "source_list": "CEO emails",
+   "batch_label": "Tuesday, 22nd September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Shankar Subramoniam",
+  "emails": [
+   "dubaibrain@gmail.com"
+  ],
+  "email": "dubaibrain@gmail.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-22",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Shankar",
+  "display_name": "Shankar Subramoniam",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:dubaibrain@gmail.com",
+  "lead_id": "ld_6d3ffd4db0d7",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 57,
+   "source_list": "CEO emails",
+   "batch_label": "Tuesday, 22nd September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Malik Hamza Riaz",
+  "emails": [
+   "malikhamzariax@gmail.com"
+  ],
+  "email": "malikhamzariax@gmail.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-23",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Malik",
+  "display_name": "Malik Hamza Riaz",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:malikhamzariax@gmail.com",
+  "lead_id": "ld_230966c22fee",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 59,
+   "source_list": "CEO emails",
+   "batch_label": "Wednesday, 23rd September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Saurabh Bhatt",
+  "emails": [
+   "iwillneverloose@yahoo.co.in"
+  ],
+  "email": "iwillneverloose@yahoo.co.in",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-23",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Saurabh",
+  "display_name": "Saurabh Bhatt",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:iwillneverloose@yahoo.co.in",
+  "lead_id": "ld_b095e19ab574",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 60,
+   "source_list": "CEO emails",
+   "batch_label": "Wednesday, 23rd September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Abhishek Shah",
+  "emails": [
+   "ab.shah15@gmail.com"
+  ],
+  "email": "ab.shah15@gmail.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-23",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Abhishek",
+  "display_name": "Abhishek Shah",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:ab.shah15@gmail.com",
+  "lead_id": "ld_38460404b237",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 61,
+   "source_list": "CEO emails",
+   "batch_label": "Wednesday, 23rd September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Sathish Subramanian",
+  "emails": [
+   "info@eduflare.com.au"
+  ],
+  "email": "info@eduflare.com.au",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-23",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Sathish",
+  "display_name": "Sathish Subramanian",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:info@eduflare.com.au",
+  "lead_id": "ld_4e12617fa133",
+  "flags": [
+   "email_generic"
+  ],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 62,
+   "source_list": "CEO emails",
+   "batch_label": "Wednesday, 23rd September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Adnan Khan",
+  "emails": [
+   "adkhan20@hotmail.com"
+  ],
+  "email": "adkhan20@hotmail.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-23",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Adnan",
+  "display_name": "Adnan Khan",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:adkhan20@hotmail.com",
+  "lead_id": "ld_b77aa9ec57d9",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 63,
+   "source_list": "CEO emails",
+   "batch_label": "Wednesday, 23rd September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Jeevan Aryal",
+  "emails": [
+   "jiwanaryal2050@gmail.com"
+  ],
+  "email": "jiwanaryal2050@gmail.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-23",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Jeevan",
+  "display_name": "Jeevan Aryal",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:jiwanaryal2050@gmail.com",
+  "lead_id": "ld_b1f0909b4904",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 64,
+   "source_list": "CEO emails",
+   "batch_label": "Wednesday, 23rd September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Darrell King",
+  "emails": [
+   "darrell.king@polarseven.com"
+  ],
+  "email": "darrell.king@polarseven.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-23",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Darrell",
+  "display_name": "Darrell King",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:darrell.king@polarseven.com",
+  "lead_id": "ld_93ea0766707b",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 65,
+   "source_list": "CEO emails",
+   "batch_label": "Wednesday, 23rd September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Adam Centorrino",
+  "emails": [
+   "acentorrino@ct.com.au"
+  ],
+  "email": "acentorrino@ct.com.au",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-23",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Adam",
+  "display_name": "Adam Centorrino",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:acentorrino@ct.com.au",
+  "lead_id": "ld_7e49ad19e5fd",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 66,
+   "source_list": "CEO emails",
+   "batch_label": "Wednesday, 23rd September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Thomas Cao",
+  "emails": [
+   "caocanh007@gmail.com"
+  ],
+  "email": "caocanh007@gmail.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-23",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Thomas",
+  "display_name": "Thomas Cao",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:caocanh007@gmail.com",
+  "lead_id": "ld_d7eeefeab3e6",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 67,
+   "source_list": "CEO emails",
+   "batch_label": "Wednesday, 23rd September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Tarik Voirin",
+  "emails": [
+   "tarikvoirin@gmail.com"
+  ],
+  "email": "tarikvoirin@gmail.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-23",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Tarik",
+  "display_name": "Tarik Voirin",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:tarikvoirin@gmail.com",
+  "lead_id": "ld_2c3805041cbe",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 68,
+   "source_list": "CEO emails",
+   "batch_label": "Wednesday, 23rd September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Laz Angelovski",
+  "emails": [
+   "info@facitech.com.au"
+  ],
+  "email": "info@facitech.com.au",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-23",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Laz",
+  "display_name": "Laz Angelovski",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:info@facitech.com.au",
+  "lead_id": "ld_45b28a09ae72",
+  "flags": [
+   "email_generic"
+  ],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 69,
+   "source_list": "CEO emails",
+   "batch_label": "Wednesday, 23rd September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Flurin Isler",
+  "emails": [
+   "flurin.isler@butcherfinch.com"
+  ],
+  "email": "flurin.isler@butcherfinch.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-23",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Flurin",
+  "display_name": "Flurin Isler",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:flurin.isler@butcherfinch.com",
+  "lead_id": "ld_f2fcfd6fff80",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 70,
+   "source_list": "CEO emails",
+   "batch_label": "Wednesday, 23rd September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Toni Ronayne",
+  "emails": [
+   "tonironayne@me.com"
+  ],
+  "email": "tonironayne@me.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-23",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Toni",
+  "display_name": "Toni Ronayne",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:tonironayne@me.com",
+  "lead_id": "ld_27e65410a069",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 71,
+   "source_list": "CEO emails",
+   "batch_label": "Wednesday, 23rd September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Frank Josué Vigil Vega",
+  "emails": [
+   "fjvigil89@gmail.com"
+  ],
+  "email": "fjvigil89@gmail.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-24",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Frank",
+  "display_name": "Frank Josué Vigil Vega",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:fjvigil89@gmail.com",
+  "lead_id": "ld_698032b240c9",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 73,
+   "source_list": "CEO emails",
+   "batch_label": "Thursday, 24th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Jeremy RAVOUNA",
+  "emails": [
+   "jravouna@gmail.com"
+  ],
+  "email": "jravouna@gmail.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-24",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Jeremy",
+  "display_name": "Jeremy RAVOUNA",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:jravouna@gmail.com",
+  "lead_id": "ld_1b6f7086622d",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 74,
+   "source_list": "CEO emails",
+   "batch_label": "Thursday, 24th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Sachintha Nanayakkara",
+  "emails": [
+   "sachinthananayakkara2@gmail.com"
+  ],
+  "email": "sachinthananayakkara2@gmail.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-24",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Sachintha",
+  "display_name": "Sachintha Nanayakkara",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:sachinthananayakkara2@gmail.com",
+  "lead_id": "ld_601e9bfa1150",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 75,
+   "source_list": "CEO emails",
+   "batch_label": "Thursday, 24th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Hasnain Haider",
+  "emails": [
+   "marketing.inspiretechnology@gmail.com"
+  ],
+  "email": "marketing.inspiretechnology@gmail.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-24",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Hasnain",
+  "display_name": "Hasnain Haider",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:marketing.inspiretechnology@gmail.com",
+  "lead_id": "ld_a027be253166",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 76,
+   "source_list": "CEO emails",
+   "batch_label": "Thursday, 24th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Dainu Devis",
+  "emails": [
+   "dainudavid@outlook.com"
+  ],
+  "email": "dainudavid@outlook.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-24",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Dainu",
+  "display_name": "Dainu Devis",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:dainudavid@outlook.com",
+  "lead_id": "ld_e5b7ff214b9f",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 77,
+   "source_list": "CEO emails",
+   "batch_label": "Thursday, 24th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Mirza Hassan",
+  "emails": [
+   "operations@impressive-tech.com"
+  ],
+  "email": "operations@impressive-tech.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-24",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Mirza",
+  "display_name": "Mirza Hassan",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:operations@impressive-tech.com",
+  "lead_id": "ld_3093ca29f977",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 78,
+   "source_list": "CEO emails",
+   "batch_label": "Thursday, 24th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Umar Syed",
+  "emails": [
+   "umar@marquis.education"
+  ],
+  "email": "umar@marquis.education",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-24",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Umar",
+  "display_name": "Umar Syed",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:umar@marquis.education",
+  "lead_id": "ld_813dcf8587ee",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 79,
+   "source_list": "CEO emails",
+   "batch_label": "Thursday, 24th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Imran Mirza",
+  "emails": [
+   "mirza.imran@gmail.com"
+  ],
+  "email": "mirza.imran@gmail.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-24",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Imran",
+  "display_name": "Imran Mirza",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:mirza.imran@gmail.com",
+  "lead_id": "ld_afe8e3513159",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 80,
+   "source_list": "CEO emails",
+   "batch_label": "Thursday, 24th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Omar Zuaiter",
+  "emails": [
+   "dento_one@yahoo.com"
+  ],
+  "email": "dento_one@yahoo.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-24",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Omar",
+  "display_name": "Omar Zuaiter",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:dento_one@yahoo.com",
+  "lead_id": "ld_e2897bdded14",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 81,
+   "source_list": "CEO emails",
+   "batch_label": "Thursday, 24th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Kirolus Ghattas",
+  "emails": [
+   "kirolus.ghattas@hotmail.co.uk"
+  ],
+  "email": "kirolus.ghattas@hotmail.co.uk",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-24",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Kirolus",
+  "display_name": "Kirolus Ghattas",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:kirolus.ghattas@hotmail.co.uk",
+  "lead_id": "ld_c3978b091cfd",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 82,
+   "source_list": "CEO emails",
+   "batch_label": "Thursday, 24th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Antonio Payan Blanco",
+  "emails": [
+   "dir.gestion@eseorenovables.com"
+  ],
+  "email": "dir.gestion@eseorenovables.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-25",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Antonio",
+  "display_name": "Antonio Payan Blanco",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:dir.gestion@eseorenovables.com",
+  "lead_id": "ld_c88ec9a8e96c",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 84,
+   "source_list": "CEO emails",
+   "batch_label": "Friday, 25th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Michael Hazilias",
+  "emails": [
+   "michael@breakoutsolutions.com"
+  ],
+  "email": "michael@breakoutsolutions.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-25",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Michael",
+  "display_name": "Michael Hazilias",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:michael@breakoutsolutions.com",
+  "lead_id": "ld_1a7aa8712a6d",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 85,
+   "source_list": "CEO emails",
+   "batch_label": "Friday, 25th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Sunny Bhatnagar",
+  "emails": [
+   "sunny.bhatnagar@gmail.com"
+  ],
+  "email": "sunny.bhatnagar@gmail.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-25",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Sunny",
+  "display_name": "Sunny Bhatnagar",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:sunny.bhatnagar@gmail.com",
+  "lead_id": "ld_d364fd8ed741",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 86,
+   "source_list": "CEO emails",
+   "batch_label": "Friday, 25th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Christiaan Esmeijer",
+  "emails": [
+   "christiaan.esmeijer@processmind.com"
+  ],
+  "email": "christiaan.esmeijer@processmind.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-25",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Christiaan",
+  "display_name": "Christiaan Esmeijer",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:christiaan.esmeijer@processmind.com",
+  "lead_id": "ld_0b159e9531c3",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 87,
+   "source_list": "CEO emails",
+   "batch_label": "Friday, 25th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Abhishek Sharma",
+  "emails": [
+   "abhi123sharma789@gmail.com"
+  ],
+  "email": "abhi123sharma789@gmail.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-26",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Abhishek",
+  "display_name": "Abhishek Sharma",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:abhi123sharma789@gmail.com",
+  "lead_id": "ld_a099f696f6e4",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 89,
+   "source_list": "CEO emails",
+   "batch_label": "Saturday, 26th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Dan Belkie",
+  "emails": [
+   "dbelkie@toadfire.com"
+  ],
+  "email": "dbelkie@toadfire.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-26",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Dan",
+  "display_name": "Dan Belkie",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:dbelkie@toadfire.com",
+  "lead_id": "ld_30da3bae9b2f",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 90,
+   "source_list": "CEO emails",
+   "batch_label": "Saturday, 26th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Sherif Gemayel",
+  "emails": [
+   "sherif.g@trufla.com"
+  ],
+  "email": "sherif.g@trufla.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-26",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Sherif",
+  "display_name": "Sherif Gemayel",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:sherif.g@trufla.com",
+  "lead_id": "ld_2e0b2ab95322",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 91,
+   "source_list": "CEO emails",
+   "batch_label": "Saturday, 26th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Rizwan Mohammed Saieed",
+  "emails": [
+   "rizwansaieed@gmail.com"
+  ],
+  "email": "rizwansaieed@gmail.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-26",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Rizwan",
+  "display_name": "Rizwan Mohammed Saieed",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:rizwansaieed@gmail.com",
+  "lead_id": "ld_35cb2559af31",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 92,
+   "source_list": "CEO emails",
+   "batch_label": "Saturday, 26th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Surjeet Singh",
+  "emails": [
+   "ersurjeetsingh1@gmail.com"
+  ],
+  "email": "ersurjeetsingh1@gmail.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-26",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Surjeet",
+  "display_name": "Surjeet Singh",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:ersurjeetsingh1@gmail.com",
+  "lead_id": "ld_360144b32961",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 93,
+   "source_list": "CEO emails",
+   "batch_label": "Saturday, 26th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Bilal Ahmad",
+  "emails": [
+   "bilal.ahmad@alumni.stanford.edu"
+  ],
+  "email": "bilal.ahmad@alumni.stanford.edu",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-26",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Bilal",
+  "display_name": "Bilal Ahmad",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:bilal.ahmad@alumni.stanford.edu",
+  "lead_id": "ld_a8e464b2699a",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 94,
+   "source_list": "CEO emails",
+   "batch_label": "Saturday, 26th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Amir Azimi",
+  "emails": [
+   "amir@digitalmobilityinc.com"
+  ],
+  "email": "amir@digitalmobilityinc.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-26",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Amir",
+  "display_name": "Amir Azimi",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:amir@digitalmobilityinc.com",
+  "lead_id": "ld_62a63f20e8bc",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 95,
+   "source_list": "CEO emails",
+   "batch_label": "Saturday, 26th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Jared Kahn",
+  "emails": [
+   "jared.kahn@techeasy.ca"
+  ],
+  "email": "jared.kahn@techeasy.ca",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-26",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Jared",
+  "display_name": "Jared Kahn",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:jared.kahn@techeasy.ca",
+  "lead_id": "ld_932849636a05",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 96,
+   "source_list": "CEO emails",
+   "batch_label": "Saturday, 26th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Kamaljeet Singh Sidhu",
+  "emails": [
+   "sidhuboys000@gmail.com"
+  ],
+  "email": "sidhuboys000@gmail.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-26",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Kamaljeet",
+  "display_name": "Kamaljeet Singh Sidhu",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:sidhuboys000@gmail.com",
+  "lead_id": "ld_114e2408fccd",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 97,
+   "source_list": "CEO emails",
+   "batch_label": "Saturday, 26th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "João Gubolin",
+  "emails": [
+   "joao@gubolinco.com"
+  ],
+  "email": "joao@gubolinco.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-26",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "João",
+  "display_name": "João Gubolin",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:joao@gubolinco.com",
+  "lead_id": "ld_6ef39f0f7a60",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 98,
+   "source_list": "CEO emails",
+   "batch_label": "Saturday, 26th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Kazi Hasnain",
+  "emails": [
+   "contact@reformedtech.ca"
+  ],
+  "email": "contact@reformedtech.ca",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-26",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Kazi",
+  "display_name": "Kazi Hasnain",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:contact@reformedtech.ca",
+  "lead_id": "ld_ac98cdbc441d",
+  "flags": [
+   "email_generic"
+  ],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 99,
+   "source_list": "CEO emails",
+   "batch_label": "Saturday, 26th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Mahmoud Elshimy",
+  "emails": [
+   "engineer.elshimy@gmail.com"
+  ],
+  "email": "engineer.elshimy@gmail.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-26",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Mahmoud",
+  "display_name": "Mahmoud Elshimy",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:engineer.elshimy@gmail.com",
+  "lead_id": "ld_499013594745",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 100,
+   "source_list": "CEO emails",
+   "batch_label": "Saturday, 26th September 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Miguel Angel Zafrilla",
+  "emails": [
+   "mazafrilla@gmail.com"
+  ],
+  "email": "mazafrilla@gmail.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent, not replied",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-09-26",
+    "date_source": "section_banner"
+   },
+   "email": {
+    "status_raw": "Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Miguel",
+  "display_name": "Miguel Angel Zafrilla",
+  "lead_type": "person",
+  "contact_points": [
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "em:mazafrilla@gmail.com",
+  "lead_id": "ld_492c6a3451ff",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "emails_ceos.sheet1",
+   "source_file": "d62f2ff5-emails_ceos.xlsx",
+   "source_sheet": "Sheet1",
+   "source_row": 101,
+   "source_list": "CEO emails",
+   "batch_label": "Saturday, 26th September 2026"
+  },
+  "tags": []
+ }
+]

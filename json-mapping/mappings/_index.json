@@ -1,0 +1,36 @@
+{
+  "_about": "Index of mapping files. 'ignored_sheets' are documentation, not data.",
+  "mappings": [
+    "austria.tech_companies",
+    "clean_email_list.emails",
+    "dubai.dubai_companies",
+    "edtech.outreach_list",
+    "edtech.parked",
+    "edtech.settings",
+    "emails_ceos.sheet1",
+    "leads_no_website.clinics",
+    "leads_no_website.rest_houses",
+    "restaurants_lahore.csv",
+    "saudia.leads",
+    "shagufta.clinics",
+    "shagufta.emails",
+    "shagufta.events_planners",
+    "shagufta.hamza_linkedin",
+    "shagufta.new_emails",
+    "shagufta.phone_nos",
+    "shagufta.recruitment_agencies",
+    "shagufta.restaurant",
+    "shagufta.wahaj_linkedin",
+    "shagufta.weekly_report",
+    "tracker.haseeb_linkedin",
+    "tracker.wahaj_linkedin",
+    "us_eventplanners.leads"
+  ],
+  "ignored_sheets": [
+    {
+      "file": "edtech_outreach_list_v2.xlsx",
+      "sheet": "Read me",
+      "reason": "Instructions text; its rules are summarised in docs/OBSERVATIONS.md"
+    }
+  ]
+}

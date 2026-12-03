@@ -1,0 +1,2010 @@
+[
+ {
+  "mapping_id": "austria.tech_companies",
+  "source_file": "120f1d76-Austria_Based_Companies_1.xlsx",
+  "sheet": "Tech Companies",
+  "header_row": 1,
+  "headers": [
+   "Company Name",
+   "LinkedIn URL",
+   "Country",
+   "CEO",
+   "CEO LinkedIn",
+   "Website Link",
+   "About",
+   "Contact Status",
+   "Date Contacted",
+   "Phone Number",
+   "Emails",
+   "col:L",
+   "col:M",
+   "col:N",
+   "col:O",
+   "col:P",
+   "col:Q",
+   "col:R",
+   "col:S",
+   "col:T",
+   "col:U",
+   "col:V",
+   "col:W",
+   "col:X",
+   "col:Y",
+   "col:Z",
+   "col:AA"
+  ],
+  "banners": [],
+  "markers": [],
+  "skipped": {},
+  "flags": {
+   "email_generic": 42,
+   "phone_country_differs_from_lead_country": 1,
+   "email_domain_differs_from_website": 16,
+   "linkedin_not_a_url": 8,
+   "conflict_in_row:extra.linkedin_label": 1,
+   "linkedin_url_in_wrong_column": 1,
+   "website_not_a_url": 1,
+   "name_missing_used_company_linkedin_slug": 1,
+   "needs_enrichment_no_name": 1
+  },
+  "unresolved": {},
+  "rows_seen": 54,
+  "events": [],
+  "fingerprint_score": 0.91,
+  "schema_errors": 0,
+  "unmapped_columns_with_data": []
+ },
+ {
+  "mapping_id": "clean_email_list.emails",
+  "source_file": "c4fb986b-Clean_Email_List_1.xlsx",
+  "sheet": "Emails",
+  "header_row": null,
+  "headers": [
+   "col:A"
+  ],
+  "banners": [],
+  "markers": [],
+  "skipped": {},
+  "flags": {
+   "name_missing_used_email": 545,
+   "needs_enrichment_no_name": 545,
+   "email_generic": 54
+  },
+  "unresolved": {},
+  "rows_seen": 545,
+  "events": [],
+  "schema_errors": 0,
+  "unmapped_columns_with_data": []
+ },
+ {
+  "mapping_id": "dubai.dubai_companies",
+  "source_file": "37b76970-Dubai_Outreach_Zirium.xlsx",
+  "sheet": "Dubai Companies",
+  "header_row": 1,
+  "headers": [
+   "Company Name",
+   "Company LinkedIn URL",
+   "Region",
+   "CEO / Primary Contact",
+   "Contact LinkedIn",
+   "Website Link",
+   "About",
+   "Phone Number",
+   "CEO / Contact Email",
+   "Contact Status",
+   "col:K",
+   "col:L"
+  ],
+  "banners": [],
+  "markers": [],
+  "skipped": {},
+  "flags": {
+   "name_role_split": 11,
+   "email_generic": 20,
+   "linkedin_not_a_url": 14,
+   "email_domain_differs_from_website": 5,
+   "phone_country_differs_from_lead_country": 2,
+   "website_not_a_url": 1
+  },
+  "unresolved": {},
+  "rows_seen": 42,
+  "events": [],
+  "fingerprint_score": 0.9,
+  "schema_errors": 0,
+  "unmapped_columns_with_data": []
+ },
+ {
+  "mapping_id": "edtech.outreach_list",
+  "source_file": "24d147a0-edtech_outreach_list_v2.xlsx",
+  "sheet": "Outreach list",
+  "header_row": 1,
+  "headers": [
+   "#",
+   "Tier",
+   "Company",
+   "Country",
+   "What they build",
+   "LinkedIn followers",
+   "Verified?",
+   "Who to message",
+   "First name (edit)",
+   "Pitch angle",
+   "Opener (personalised line)",
+   "Connection note (copy)",
+   "Note length (keep <=200)",
+   "Follow-up message (send after they accept)",
+   "Find people on LinkedIn",
+   "LinkedIn page",
+   "Website",
+   "Status",
+   "Date sent",
+   "Notes / risks"
+  ],
+  "banners": [],
+  "markers": [],
+  "skipped": {},
+  "flags": {},
+  "unresolved": {},
+  "rows_seen": 29,
+  "events": [],
+  "fingerprint_score": 1.0,
+  "schema_errors": 0,
+  "unmapped_columns_with_data": []
+ },
+ {
+  "mapping_id": "edtech.parked",
+  "source_file": "24d147a0-edtech_outreach_list_v2.xlsx",
+  "sheet": "Parked",
+  "header_row": 1,
+  "headers": [
+   "Company",
+   "Country",
+   "LinkedIn followers",
+   "What they build",
+   "Why parked",
+   "Original 'Prospect fit'",
+   "LinkedIn page",
+   "Website"
+  ],
+  "banners": [],
+  "markers": [],
+  "skipped": {},
+  "flags": {
+   "country_not_specific": 8
+  },
+  "unresolved": {},
+  "rows_seen": 27,
+  "events": [],
+  "fingerprint_score": 1.0,
+  "schema_errors": 0,
+  "unmapped_columns_with_data": []
+ },
+ {
+  "mapping_id": "edtech.settings",
+  "source_file": "24d147a0-edtech_outreach_list_v2.xlsx",
+  "sheet": "Settings",
+  "header_row": null,
+  "headers": [
+   "col:A",
+   "col:B"
+  ],
+  "banners": [],
+  "markers": [],
+  "skipped": {},
+  "flags": {},
+  "unresolved": {},
+  "rows_seen": 0,
+  "events": [],
+  "schema_errors": 0,
+  "unmapped_columns_with_data": [
+   "col:A",
+   "col:B"
+  ]
+ },
+ {
+  "mapping_id": "emails_ceos.sheet1",
+  "source_file": "d62f2ff5-emails_ceos.xlsx",
+  "sheet": "Sheet1",
+  "header_row": 2,
+  "headers": [
+   "#",
+   "Lead's Name",
+   "Emails",
+   "Message Status",
+   "Email Status",
+   "col:F",
+   "col:G",
+   "col:H",
+   "col:I",
+   "col:J",
+   "col:K",
+   "col:L",
+   "col:M",
+   "col:N",
+   "col:O",
+   "col:P",
+   "col:Q",
+   "col:R",
+   "col:S",
+   "col:T",
+   "col:U",
+   "col:V",
+   "col:W",
+   "col:X",
+   "col:Y"
+  ],
+  "banners": [
+   {
+    "row": 1,
+    "text": "Tech company's CEO/Founders Emails and Phone No's"
+   }
+  ],
+  "markers": [
+   {
+    "row": 3,
+    "text": "Friday, 18th September 2026",
+    "date": "2026-09-18",
+    "notes": [],
+    "kind": "date_banner"
+   },
+   {
+    "row": 7,
+    "text": "Saturday, 19th Sepetember 2026",
+    "date": "2026-09-19",
+    "notes": [
+     "month_typo_repaired:Sepetember"
+    ],
+    "kind": "date_banner"
+   },
+   {
+    "row": 16,
+    "text": "Sunday, 20th September 2026",
+    "date": "2026-09-20",
+    "notes": [],
+    "kind": "date_banner"
+   },
+   {
+    "row": 30,
+    "text": "Monday, 21st September 2026",
+    "date": "2026-09-21",
+    "notes": [],
+    "kind": "date_banner"
+   },
+   {
+    "row": 46,
+    "text": "Tuesday, 22nd September 2026",
+    "date": "2026-09-22",
+    "notes": [],
+    "kind": "date_banner"
+   },
+   {
+    "row": 58,
+    "text": "Wednesday, 23rd September 2026",
+    "date": "2026-09-23",
+    "notes": [],
+    "kind": "date_banner"
+   },
+   {
+    "row": 72,
+    "text": "Thursday, 24th September 2026",
+    "date": "2026-09-24",
+    "notes": [],
+    "kind": "date_banner"
+   },
+   {
+    "row": 83,
+    "text": "Friday, 25th September 2026",
+    "date": "2026-09-25",
+    "notes": [],
+    "kind": "date_banner"
+   },
+   {
+    "row": 88,
+    "text": "Saturday, 26th September 2026",
+    "date": "2026-09-26",
+    "notes": [],
+    "kind": "date_banner"
+   }
+  ],
+  "skipped": {},
+  "flags": {
+   "email_generic": 5
+  },
+  "unresolved": {},
+  "rows_seen": 99,
+  "events": [],
+  "fingerprint_score": 1.0,
+  "schema_errors": 0,
+  "unmapped_columns_with_data": [
+   "col:F"
+  ]
+ },
+ {
+  "mapping_id": "leads_no_website.clinics",
+  "source_file": "22496bc3-leads_no_website.xlsx",
+  "sheet": "Clinics - Lahore & Islamabad",
+  "header_row": 1,
+  "headers": [
+   "Business",
+   "City",
+   "Area",
+   "Address",
+   "Phone (WhatsApp)",
+   "Google Rating",
+   "Reviews",
+   "Website Status",
+   "Lead Strength",
+   "Google Maps",
+   "Contacted?",
+   "Reply / Notes"
+  ],
+  "banners": [],
+  "markers": [],
+  "skipped": {
+   "footer_source_note": 1
+  },
+  "flags": {},
+  "unresolved": {},
+  "rows_seen": 13,
+  "events": [
+   {
+    "row": 15,
+    "kind": "list_note",
+    "text": "Source: Google Maps / Google Places listings, checked 28 Sep 2026. Website status is based on the website field of each Google listing; verify with a quick Google search before contacting."
+   }
+  ],
+  "fingerprint_score": 1.0,
+  "schema_errors": 0,
+  "unmapped_columns_with_data": []
+ },
+ {
+  "mapping_id": "leads_no_website.rest_houses",
+  "source_file": "22496bc3-leads_no_website.xlsx",
+  "sheet": "Rest Houses - Lahore",
+  "header_row": 1,
+  "headers": [
+   "Business",
+   "City",
+   "Area",
+   "Address",
+   "Phone (WhatsApp)",
+   "Google Rating",
+   "Reviews",
+   "Website Status",
+   "Lead Strength",
+   "Google Maps",
+   "Contacted?",
+   "Reply / Notes"
+  ],
+  "banners": [],
+  "markers": [],
+  "skipped": {
+   "footer_source_note": 1
+  },
+  "flags": {},
+  "unresolved": {},
+  "rows_seen": 8,
+  "events": [
+   {
+    "row": 10,
+    "kind": "list_note",
+    "text": "Source: Google Maps / Google Places listings, checked 28 Sep 2026. Website status is based on the website field of each Google listing; verify with a quick Google search before contacting."
+   }
+  ],
+  "fingerprint_score": 1.0,
+  "schema_errors": 0,
+  "unmapped_columns_with_data": []
+ },
+ {
+  "mapping_id": "restaurants_lahore.csv",
+  "source_file": "124a9666-restuarants_in_lahore.csv",
+  "sheet": null,
+  "header_row": 1,
+  "headers": [
+   "name",
+   "category",
+   "rating",
+   "reviews",
+   "address",
+   "phone",
+   "website",
+   "email",
+   "google_maps_url"
+  ],
+  "banners": [],
+  "markers": [],
+  "skipped": {},
+  "flags": {
+   "email_generic": 24,
+   "email_domain_differs_from_website": 12,
+   "email_third_party": 3,
+   "website_is_social_page": 24,
+   "website_is_third_party_page": 2,
+   "email_placeholder": 1
+  },
+  "unresolved": {},
+  "rows_seen": 143,
+  "events": [],
+  "fingerprint_score": 1.0,
+  "schema_errors": 0,
+  "unmapped_columns_with_data": []
+ },
+ {
+  "mapping_id": "saudia.leads",
+  "source_file": "cbc9c732-Saudia_Outreach_Zirium_1.xlsx",
+  "sheet": "Leads",
+  "header_row": 1,
+  "headers": [
+   "#",
+   "Company Name",
+   "Country",
+   "Company's Linkedin",
+   "Ceo Name",
+   "Linkedin",
+   "Status",
+   "Website",
+   "Contact Details",
+   "Date Contacted",
+   "Follow-up Date",
+   "About",
+   "col:M",
+   "col:N",
+   "col:O",
+   "col:P",
+   "col:Q",
+   "col:R",
+   "col:S",
+   "col:T",
+   "col:U",
+   "col:V",
+   "col:W",
+   "col:X",
+   "col:Y",
+   "col:Z"
+  ],
+  "banners": [],
+  "markers": [],
+  "skipped": {
+   "list_title_or_blank_row": 1
+  },
+  "flags": {
+   "email_generic": 11,
+   "email_found_in_phone_column": 11,
+   "email_domain_differs_from_website": 3,
+   "phone_assumed_plus_prefix": 1,
+   "phone_country_differs_from_lead_country": 1,
+   "date_column_contains_text": 1
+  },
+  "unresolved": {},
+  "rows_seen": 20,
+  "events": [],
+  "fingerprint_score": 1.0,
+  "schema_errors": 0,
+  "unmapped_columns_with_data": []
+ },
+ {
+  "mapping_id": "shagufta.clinics",
+  "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+  "sheet": "Clinics",
+  "header_row": 1,
+  "headers": [
+   "col:A",
+   "Clinic Name",
+   "Clinic Niche",
+   "Profile link",
+   "Region",
+   "Source",
+   "Email",
+   "Phone No",
+   "WhatsApp",
+   "Comments",
+   "Status",
+   "col:L",
+   "col:M",
+   "col:N",
+   "col:O",
+   "col:P",
+   "col:Q",
+   "col:R",
+   "col:S",
+   "col:T",
+   "col:U",
+   "col:V",
+   "col:W",
+   "col:X",
+   "col:Y",
+   "col:Z",
+   "col:AA",
+   "col:AB",
+   "col:AC",
+   "col:AD"
+  ],
+  "banners": [],
+  "markers": [],
+  "skipped": {
+   "row_has_no_identity": 15
+  },
+  "flags": {
+   "website_is_social_page": 22,
+   "phone_invalid": 1,
+   "email_generic": 5
+  },
+  "unresolved": {},
+  "rows_seen": 37,
+  "events": [
+   {
+    "row": 23,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   },
+   {
+    "row": 24,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   },
+   {
+    "row": 25,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   },
+   {
+    "row": 26,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   },
+   {
+    "row": 27,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   },
+   {
+    "row": 28,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   },
+   {
+    "row": 29,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   },
+   {
+    "row": 30,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   },
+   {
+    "row": 31,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   },
+   {
+    "row": 32,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   },
+   {
+    "row": 33,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   },
+   {
+    "row": 34,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   },
+   {
+    "row": 35,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   },
+   {
+    "row": 36,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   },
+   {
+    "row": 37,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   }
+  ],
+  "fingerprint_score": 1.0,
+  "schema_errors": 0,
+  "unmapped_columns_with_data": []
+ },
+ {
+  "mapping_id": "shagufta.emails",
+  "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+  "sheet": "Emails",
+  "header_row": 2,
+  "headers": [
+   "#",
+   "Lead's Name",
+   "Emails",
+   "Message Status",
+   "Email Status",
+   "Phone No",
+   "col:G",
+   "col:H",
+   "col:I",
+   "col:J",
+   "col:K",
+   "col:L",
+   "col:M",
+   "col:N",
+   "col:O",
+   "col:P",
+   "col:Q",
+   "col:R",
+   "col:S",
+   "col:T",
+   "col:U",
+   "col:V",
+   "col:W",
+   "col:X",
+   "col:Y"
+  ],
+  "banners": [
+   {
+    "row": 1,
+    "text": "Tech company's CEO/Founders Emails and Phone No's"
+   }
+  ],
+  "markers": [
+   {
+    "row": 3,
+    "text": "Friday, 18th September 2026",
+    "date": "2026-09-18",
+    "notes": [],
+    "kind": "date_banner"
+   },
+   {
+    "row": 7,
+    "text": "Saturday, 19th Sepetember 2026",
+    "date": "2026-09-19",
+    "notes": [
+     "month_typo_repaired:Sepetember"
+    ],
+    "kind": "date_banner"
+   },
+   {
+    "row": 16,
+    "text": "Sunday, 20th September 2026",
+    "date": "2026-09-20",
+    "notes": [],
+    "kind": "date_banner"
+   },
+   {
+    "row": 32,
+    "text": "Monday, 21st September 2026",
+    "date": "2026-09-21",
+    "notes": [],
+    "kind": "date_banner"
+   },
+   {
+    "row": 48,
+    "text": "Tuesday, 22nd September 2026",
+    "date": "2026-09-22",
+    "notes": [],
+    "kind": "date_banner"
+   },
+   {
+    "row": 60,
+    "text": "Wednesday, 23rd September 2026",
+    "date": "2026-09-23",
+    "notes": [],
+    "kind": "date_banner"
+   },
+   {
+    "row": 74,
+    "text": "Thursday, 24th September 2026",
+    "date": "2026-09-24",
+    "notes": [],
+    "kind": "date_banner"
+   },
+   {
+    "row": 85,
+    "text": "Friday, 25th September 2026",
+    "date": "2026-09-25",
+    "notes": [],
+    "kind": "date_banner"
+   },
+   {
+    "row": 90,
+    "text": "Saturday, 26th September 2026",
+    "date": "2026-09-26",
+    "notes": [],
+    "kind": "date_banner"
+   },
+   {
+    "row": 104,
+    "text": "Monday, 28th September 2026",
+    "date": "2026-09-28",
+    "notes": [],
+    "kind": "date_banner"
+   },
+   {
+    "row": 113,
+    "text": "Tuesday, 29th September 2026",
+    "date": "2026-09-29",
+    "notes": [],
+    "kind": "date_banner"
+   },
+   {
+    "row": 122,
+    "text": "Wednesday, 30th September 2026",
+    "date": "2026-09-30",
+    "notes": [],
+    "kind": "date_banner"
+   },
+   {
+    "row": 133,
+    "text": "Thursday, 1st October 2026",
+    "date": "2026-10-01",
+    "notes": [],
+    "kind": "date_banner"
+   },
+   {
+    "row": 137,
+    "text": "Friday, 2nd October 2026",
+    "date": "2026-10-02",
+    "notes": [],
+    "kind": "date_banner"
+   },
+   {
+    "row": 142,
+    "text": "Saturday, 3rd October 2026",
+    "date": "2026-10-03",
+    "notes": [],
+    "kind": "date_banner"
+   },
+   {
+    "row": 152,
+    "text": "Monday, 5th October 2026",
+    "date": "2026-10-05",
+    "notes": [],
+    "kind": "date_banner"
+   },
+   {
+    "row": 163,
+    "text": "Tuesday, 6th October 2026",
+    "date": "2026-10-06",
+    "notes": [],
+    "kind": "date_banner"
+   },
+   {
+    "row": 173,
+    "text": "Wednesday, 7th October 2026",
+    "date": "2026-10-07",
+    "notes": [],
+    "kind": "date_banner"
+   },
+   {
+    "row": 181,
+    "text": "Thursday, 8th October 2026",
+    "date": "2026-10-08",
+    "notes": [],
+    "kind": "date_banner"
+   },
+   {
+    "row": 189,
+    "text": "Friday, 9th October 2026",
+    "date": "2026-10-09",
+    "notes": [],
+    "kind": "date_banner"
+   }
+  ],
+  "skipped": {
+   "row_has_no_identity": 3
+  },
+  "flags": {
+   "email_generic": 12,
+   "phone_country_unknown": 22,
+   "phone_assumed_plus_prefix": 32,
+   "email_is_company_mailbox": 2
+  },
+  "unresolved": {},
+  "rows_seen": 192,
+  "events": [
+   {
+    "row": 193,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   },
+   {
+    "row": 194,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   },
+   {
+    "row": 195,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   }
+  ],
+  "fingerprint_score": 1.0,
+  "schema_errors": 0,
+  "unmapped_columns_with_data": [
+   "col:I"
+  ]
+ },
+ {
+  "mapping_id": "shagufta.events_planners",
+  "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+  "sheet": "Events Planners",
+  "header_row": null,
+  "headers": [
+   "col:A",
+   "col:B",
+   "col:C",
+   "col:D",
+   "col:E",
+   "col:F",
+   "col:G",
+   "col:H"
+  ],
+  "banners": [],
+  "markers": [],
+  "skipped": {
+   "row_has_no_identity": 13
+  },
+  "flags": {},
+  "unresolved": {},
+  "rows_seen": 18,
+  "events": [
+   {
+    "row": 8,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   },
+   {
+    "row": 9,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   },
+   {
+    "row": 10,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   },
+   {
+    "row": 11,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   },
+   {
+    "row": 12,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   },
+   {
+    "row": 13,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   },
+   {
+    "row": 14,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   },
+   {
+    "row": 15,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   },
+   {
+    "row": 16,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   },
+   {
+    "row": 17,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   },
+   {
+    "row": 18,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   },
+   {
+    "row": 19,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   },
+   {
+    "row": 20,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   }
+  ],
+  "schema_errors": 0,
+  "unmapped_columns_with_data": []
+ },
+ {
+  "mapping_id": "shagufta.hamza_linkedin",
+  "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+  "sheet": "Hamza LinkedIn",
+  "header_row": 1,
+  "headers": [
+   "#",
+   "Lead's Name",
+   "Profile Link",
+   "Region",
+   "Status",
+   "Company",
+   "Comments",
+   "col:H",
+   "col:I",
+   "col:J",
+   "col:K",
+   "col:L"
+  ],
+  "banners": [],
+  "markers": [
+   {
+    "row": 2,
+    "text": "7th September 2026",
+    "date": "2026-09-07",
+    "notes": [],
+    "kind": "date_banner"
+   },
+   {
+    "row": 6,
+    "text": "8th September 2026",
+    "date": "2026-09-08",
+    "notes": [],
+    "kind": "date_banner"
+   },
+   {
+    "row": 10,
+    "text": "9th Sepetember 2026",
+    "date": "2026-09-09",
+    "notes": [
+     "month_typo_repaired:Sepetember"
+    ],
+    "kind": "date_banner"
+   },
+   {
+    "row": 30,
+    "text": "10th September 2026",
+    "date": "2026-09-10",
+    "notes": [],
+    "kind": "date_banner"
+   },
+   {
+    "row": 45,
+    "text": "11th September 2026",
+    "date": "2026-09-11",
+    "notes": [],
+    "kind": "date_banner"
+   },
+   {
+    "row": 66,
+    "text": "12th September 2026",
+    "date": "2026-09-12",
+    "notes": [],
+    "kind": "date_banner"
+   },
+   {
+    "row": 82,
+    "text": "13th September 2026",
+    "date": "2026-09-13",
+    "notes": [],
+    "kind": "date_banner"
+   },
+   {
+    "row": 95,
+    "text": "14th September 2026",
+    "date": "2026-09-14",
+    "notes": [],
+    "kind": "date_banner"
+   },
+   {
+    "row": 123,
+    "text": "15th September 2026",
+    "date": "2026-09-15",
+    "notes": [],
+    "kind": "date_banner"
+   },
+   {
+    "row": 139,
+    "text": "16th September 2026",
+    "date": "2026-09-16",
+    "notes": [],
+    "kind": "date_banner"
+   },
+   {
+    "row": 165,
+    "text": "17th September 2026",
+    "date": "2026-09-17",
+    "notes": [],
+    "kind": "date_banner"
+   },
+   {
+    "row": 180,
+    "text": "18th September 2026",
+    "date": "2026-09-18",
+    "notes": [],
+    "kind": "date_banner"
+   }
+  ],
+  "skipped": {
+   "row_has_no_identity": 3
+  },
+  "flags": {
+   "name_missing_used_linkedin_slug": 22,
+   "needs_enrichment_no_name": 22
+  },
+  "unresolved": {},
+  "rows_seen": 184,
+  "events": [
+   {
+    "row": 183,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   },
+   {
+    "row": 184,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   },
+   {
+    "row": 185,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   }
+  ],
+  "fingerprint_score": 1.0,
+  "schema_errors": 0,
+  "unmapped_columns_with_data": []
+ },
+ {
+  "mapping_id": "shagufta.new_emails",
+  "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+  "sheet": "New Emails",
+  "header_row": 1,
+  "headers": [
+   "#",
+   "Lead's Name",
+   "LinkedIn Profile Link",
+   "Email",
+   "Phone No",
+   "LinkedIn Message Status",
+   "Email Status",
+   "col:H",
+   "col:I",
+   "col:J",
+   "col:K",
+   "col:L",
+   "col:M",
+   "col:N",
+   "col:O",
+   "col:P",
+   "col:Q",
+   "col:R",
+   "col:S",
+   "col:T",
+   "col:U",
+   "col:V",
+   "col:W",
+   "col:X",
+   "col:Y",
+   "col:Z"
+  ],
+  "banners": [],
+  "markers": [
+   {
+    "row": 2,
+    "text": "17th October 2026",
+    "date": "2026-10-17",
+    "notes": [],
+    "kind": "date_banner"
+   },
+   {
+    "row": 9,
+    "text": "19th October 2026",
+    "date": "2026-10-19",
+    "notes": [],
+    "kind": "date_banner"
+   },
+   {
+    "row": 15,
+    "text": "20th October 2026",
+    "date": "2026-10-20",
+    "notes": [],
+    "kind": "date_banner"
+   },
+   {
+    "row": 20,
+    "text": "21st October 2026",
+    "date": "2026-10-21",
+    "notes": [],
+    "kind": "date_banner"
+   },
+   {
+    "row": 24,
+    "text": "22nd October 2026",
+    "date": "2026-10-22",
+    "notes": [],
+    "kind": "date_banner"
+   },
+   {
+    "row": 28,
+    "text": "23rd October 2026",
+    "date": "2026-10-23",
+    "notes": [],
+    "kind": "date_banner"
+   },
+   {
+    "row": 31,
+    "text": "24th October 2026",
+    "date": "2026-10-24",
+    "notes": [],
+    "kind": "date_banner"
+   },
+   {
+    "row": 37,
+    "text": "25th October 2026",
+    "date": "2026-10-25",
+    "notes": [],
+    "kind": "date_banner"
+   },
+   {
+    "row": 48,
+    "text": "26th October 2026",
+    "date": "2026-10-26",
+    "notes": [],
+    "kind": "date_banner"
+   },
+   {
+    "row": 56,
+    "text": "27th October 2026",
+    "date": "2026-10-27",
+    "notes": [],
+    "kind": "date_banner"
+   },
+   {
+    "row": 65,
+    "text": "28th October 2026",
+    "date": "2026-10-28",
+    "notes": [],
+    "kind": "date_banner"
+   }
+  ],
+  "skipped": {
+   "row_has_no_identity": 5
+  },
+  "flags": {
+   "phone_country_unknown": 8,
+   "phone_assumed_plus_prefix": 9
+  },
+  "unresolved": {},
+  "rows_seen": 69,
+  "events": [
+   {
+    "row": 66,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   },
+   {
+    "row": 67,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   },
+   {
+    "row": 68,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   },
+   {
+    "row": 69,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   },
+   {
+    "row": 70,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   }
+  ],
+  "fingerprint_score": 1.0,
+  "schema_errors": 0,
+  "unmapped_columns_with_data": [
+   "col:H"
+  ]
+ },
+ {
+  "mapping_id": "shagufta.phone_nos",
+  "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+  "sheet": "Phone Nos",
+  "header_row": 2,
+  "headers": [
+   "#",
+   "Lead's Name",
+   "Phone No",
+   "Message Status",
+   "Phone Status",
+   "col:F",
+   "col:G",
+   "col:H",
+   "col:I",
+   "col:J",
+   "col:K",
+   "col:L",
+   "col:M",
+   "col:N",
+   "col:O",
+   "col:P",
+   "col:Q",
+   "col:R",
+   "col:S",
+   "col:T",
+   "col:U",
+   "col:V",
+   "col:W",
+   "col:X",
+   "col:Y",
+   "col:Z"
+  ],
+  "banners": [
+   {
+    "row": 1,
+    "text": "Tech company's CEO/Founders Phone Numbers"
+   }
+  ],
+  "markers": [],
+  "skipped": {
+   "row_has_no_identity": 2
+  },
+  "flags": {
+   "phone_country_unknown": 7,
+   "phone_assumed_plus_prefix": 10
+  },
+  "unresolved": {},
+  "rows_seen": 20,
+  "events": [
+   {
+    "row": 21,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   },
+   {
+    "row": 22,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   }
+  ],
+  "fingerprint_score": 1.0,
+  "schema_errors": 0,
+  "unmapped_columns_with_data": [
+   "col:F"
+  ]
+ },
+ {
+  "mapping_id": "shagufta.recruitment_agencies",
+  "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+  "sheet": "Recruitment Agencies",
+  "header_row": 1,
+  "headers": [
+   "#",
+   "Lead's Name",
+   "Profile Link",
+   "Region",
+   "Status",
+   "Email Status",
+   "Email",
+   "col:H",
+   "col:I",
+   "col:J",
+   "col:K",
+   "col:L",
+   "col:M",
+   "col:N",
+   "col:O",
+   "col:P",
+   "col:Q",
+   "col:R",
+   "col:S",
+   "col:T",
+   "col:U",
+   "col:V",
+   "col:W",
+   "col:X",
+   "col:Y",
+   "col:Z"
+  ],
+  "banners": [],
+  "markers": [
+   {
+    "row": 2,
+    "text": "Thursday, 1st October 2026",
+    "date": "2026-10-01",
+    "notes": [],
+    "kind": "date_banner"
+   },
+   {
+    "row": 15,
+    "text": "Friday, 2nd October 2026",
+    "date": "2026-10-02",
+    "notes": [],
+    "kind": "date_banner"
+   },
+   {
+    "row": 31,
+    "text": "Saturday, 3rd October 2026",
+    "date": "2026-10-03",
+    "notes": [],
+    "kind": "date_banner"
+   },
+   {
+    "row": 57,
+    "text": "Sunday, 4th October 2026",
+    "date": "2026-10-04",
+    "notes": [],
+    "kind": "date_banner"
+   }
+  ],
+  "skipped": {
+   "row_has_no_identity": 20
+  },
+  "flags": {
+   "email_not_found": 43,
+   "email_is_company_mailbox": 1,
+   "email_generic": 1
+  },
+  "unresolved": {},
+  "rows_seen": 76,
+  "events": [
+   {
+    "row": 58,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   },
+   {
+    "row": 59,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   },
+   {
+    "row": 60,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   },
+   {
+    "row": 61,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   },
+   {
+    "row": 62,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   },
+   {
+    "row": 63,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   },
+   {
+    "row": 64,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   },
+   {
+    "row": 65,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   },
+   {
+    "row": 66,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   },
+   {
+    "row": 67,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   },
+   {
+    "row": 68,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   },
+   {
+    "row": 69,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   },
+   {
+    "row": 70,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   },
+   {
+    "row": 71,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   },
+   {
+    "row": 72,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   },
+   {
+    "row": 73,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   },
+   {
+    "row": 74,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   },
+   {
+    "row": 75,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   },
+   {
+    "row": 76,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   },
+   {
+    "row": 77,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   }
+  ],
+  "fingerprint_score": 1.0,
+  "schema_errors": 0,
+  "unmapped_columns_with_data": [
+   "col:H",
+   "col:I"
+  ]
+ },
+ {
+  "mapping_id": "shagufta.restaurant",
+  "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+  "sheet": "Restaurant ",
+  "header_row": 1,
+  "headers": [
+   "#",
+   "Lead's Name",
+   "Profile Link",
+   "Region",
+   "Status",
+   "Email Status",
+   "Email",
+   "col:H",
+   "col:I",
+   "col:J",
+   "col:K",
+   "col:L",
+   "col:M",
+   "col:N",
+   "col:O",
+   "col:P",
+   "col:Q",
+   "col:R",
+   "col:S",
+   "col:T",
+   "col:U",
+   "col:V",
+   "col:W",
+   "col:X",
+   "col:Y",
+   "col:Z"
+  ],
+  "banners": [],
+  "markers": [],
+  "skipped": {
+   "row_has_no_identity": 7
+  },
+  "flags": {
+   "email_not_found": 1
+  },
+  "unresolved": {},
+  "rows_seen": 10,
+  "events": [
+   {
+    "row": 5,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   },
+   {
+    "row": 6,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   },
+   {
+    "row": 7,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   },
+   {
+    "row": 8,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   },
+   {
+    "row": 9,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   },
+   {
+    "row": 10,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   },
+   {
+    "row": 11,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   }
+  ],
+  "fingerprint_score": 1.0,
+  "schema_errors": 0,
+  "unmapped_columns_with_data": []
+ },
+ {
+  "mapping_id": "shagufta.wahaj_linkedin",
+  "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+  "sheet": "Wahaj LinkedIn",
+  "header_row": 2,
+  "headers": [
+   "#",
+   "Lead's Name",
+   "Profile Link",
+   "Region",
+   "Status",
+   "Email Status",
+   "Email",
+   "col:H",
+   "Comments",
+   "col:J",
+   "col:K",
+   "col:L",
+   "col:M",
+   "col:N",
+   "col:O",
+   "col:P",
+   "col:Q",
+   "col:R",
+   "col:S",
+   "col:T",
+   "col:U",
+   "col:V",
+   "col:W",
+   "col:X",
+   "col:Y"
+  ],
+  "banners": [
+   {
+    "row": 1,
+    "text": "LinkedIn Premium"
+   }
+  ],
+  "markers": [
+   {
+    "row": 3,
+    "text": "Friday, 18th September 2026",
+    "date": "2026-09-18",
+    "notes": [],
+    "kind": "date_banner"
+   },
+   {
+    "row": 7,
+    "text": "Saturday, 19th Sepetember 2026",
+    "date": "2026-09-19",
+    "notes": [
+     "month_typo_repaired:Sepetember"
+    ],
+    "kind": "date_banner"
+   },
+   {
+    "row": 28,
+    "text": "Sunday, 20th September 2026",
+    "date": "2026-09-20",
+    "notes": [],
+    "kind": "date_banner"
+   },
+   {
+    "row": 84,
+    "text": "Monday, 21st September 2026",
+    "date": "2026-09-21",
+    "notes": [],
+    "kind": "date_banner"
+   },
+   {
+    "row": 130,
+    "text": "Tuesday, 22nd September 2026",
+    "date": "2026-09-22",
+    "notes": [],
+    "kind": "date_banner"
+   },
+   {
+    "row": 151,
+    "text": "Wednesday, 23rd September 2026",
+    "date": "2026-09-23",
+    "notes": [],
+    "kind": "date_banner"
+   },
+   {
+    "row": 192,
+    "text": "Thursday, 24th September 2026",
+    "date": "2026-09-24",
+    "notes": [],
+    "kind": "date_banner"
+   },
+   {
+    "row": 228,
+    "text": "Friday, 25th September 2026",
+    "date": "2026-09-25",
+    "notes": [],
+    "kind": "date_banner"
+   },
+   {
+    "row": 254,
+    "text": "Saturday, 26th September 2026",
+    "date": "2026-09-26",
+    "notes": [],
+    "kind": "date_banner"
+   },
+   {
+    "row": 298,
+    "text": "Monday, 28th September 2026",
+    "date": "2026-09-28",
+    "notes": [],
+    "kind": "date_banner"
+   },
+   {
+    "row": 349,
+    "text": "Tuesday, 29th September 2026",
+    "date": "2026-09-29",
+    "notes": [],
+    "kind": "date_banner"
+   },
+   {
+    "row": 365,
+    "text": "Wednesday, 30th September 2026",
+    "date": "2026-09-30",
+    "notes": [],
+    "kind": "date_banner"
+   },
+   {
+    "row": 401,
+    "text": "Thursday, 1st October 2026",
+    "date": "2026-10-01",
+    "notes": [],
+    "kind": "date_banner"
+   },
+   {
+    "row": 413,
+    "text": "Friday, 2nd October 2026",
+    "date": "2026-10-02",
+    "notes": [],
+    "kind": "date_banner"
+   },
+   {
+    "row": 429,
+    "text": "Saturday, 3rd October 2026",
+    "date": "2026-10-03",
+    "notes": [],
+    "kind": "date_banner"
+   },
+   {
+    "row": 458,
+    "text": "Monday, 5th October 2026",
+    "date": "2026-10-05",
+    "notes": [],
+    "kind": "date_banner"
+   },
+   {
+    "row": 499,
+    "text": "Tuesday, 6th October 2026",
+    "date": "2026-10-06",
+    "notes": [],
+    "kind": "date_banner"
+   },
+   {
+    "row": 518,
+    "text": "Wednesday, 7th October 2026",
+    "date": "2026-10-07",
+    "notes": [],
+    "kind": "date_banner"
+   },
+   {
+    "row": 541,
+    "text": "Thursday, 8th October 2026",
+    "date": "2026-10-08",
+    "notes": [],
+    "kind": "date_banner"
+   },
+   {
+    "row": 553,
+    "text": "Friday, 9th October 2026",
+    "date": "2026-10-09",
+    "notes": [],
+    "kind": "date_banner"
+   },
+   {
+    "row": 571,
+    "text": "Connection Requests sent with Connetion Notes, (This list is of only those wo accepted request)",
+    "date": null,
+    "notes": [
+     "month_typo_repaired:sent"
+    ],
+    "kind": "label"
+   },
+   {
+    "row": 652,
+    "text": "Thursday, 15th October 2026",
+    "date": "2026-10-15",
+    "notes": [],
+    "kind": "date_banner"
+   },
+   {
+    "row": 653,
+    "text": "In-mail Credits & Free Messages",
+    "date": null,
+    "notes": [],
+    "kind": "label"
+   },
+   {
+    "row": 661,
+    "text": "Event and Wedding planners",
+    "date": null,
+    "notes": [],
+    "kind": "label"
+   }
+  ],
+  "skipped": {
+   "row_has_no_identity": 5
+  },
+  "flags": {
+   "email_not_found": 163,
+   "email_generic": 11,
+   "phone_found_instead_of_email": 8,
+   "email_invalid": 9,
+   "phone_invalid": 11,
+   "phone_assumed_plus_prefix": 4,
+   "phone_country_differs_from_lead_country": 6,
+   "stray_number_in_notes": 2,
+   "email_is_company_mailbox": 8,
+   "do_not_email_comment": 2,
+   "status_unmapped": 3
+  },
+  "unresolved": {
+   "status:email": {
+    "Free Message": 3
+   }
+  },
+  "rows_seen": 650,
+  "events": [
+   {
+    "row": 296,
+    "text": "LinkedIn  Weekly Connection Requests Limit",
+    "date": null,
+    "notes": [],
+    "kind": "linkedin_limit_event"
+   },
+   {
+    "row": 297,
+    "text": "Sunday, 27th September 2026 (Connection limit)",
+    "date": "2026-09-27",
+    "notes": [],
+    "kind": "linkedin_limit_event"
+   },
+   {
+    "row": 457,
+    "text": "Sunday, 4th October 2026  LinkedIn  Weekly Connection Requests Limit",
+    "date": "2026-10-04",
+    "notes": [],
+    "kind": "linkedin_limit_event"
+   },
+   {
+    "row": 627,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   },
+   {
+    "row": 628,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   },
+   {
+    "row": 629,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   },
+   {
+    "row": 630,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   },
+   {
+    "row": 631,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   }
+  ],
+  "fingerprint_score": 1.0,
+  "schema_errors": 0,
+  "unmapped_columns_with_data": []
+ },
+ {
+  "mapping_id": "shagufta.weekly_report",
+  "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+  "sheet": "Weekly Report",
+  "header_row": 2,
+  "headers": [
+   "#",
+   "Date",
+   "Total Connection Requests Sent",
+   "Accepted /Messages Sent",
+   "Meetings Booked",
+   "Replied",
+   "Message Left on Seen",
+   "Not Interested",
+   "col:I",
+   "col:J",
+   "col:K",
+   "col:L",
+   "col:M",
+   "col:N",
+   "col:O",
+   "col:P",
+   "col:Q",
+   "col:R",
+   "col:S",
+   "col:T",
+   "col:U",
+   "col:V",
+   "col:W",
+   "col:X",
+   "col:Y",
+   "col:Z"
+  ],
+  "banners": [
+   {
+    "row": 1,
+    "text": "WEEKLY PROGRESS  (Friday 18th September 2026  -  Friday 25th September 2026)"
+   }
+  ],
+  "markers": [],
+  "skipped": {},
+  "flags": {},
+  "unresolved": {},
+  "rows_seen": 0,
+  "events": [],
+  "activity_blocks": 3,
+  "fingerprint_score": 1.0,
+  "schema_errors": 0,
+  "unmapped_columns_with_data": []
+ },
+ {
+  "mapping_id": "tracker.haseeb_linkedin",
+  "source_file": "249a654b-LinkedIn_Meetings_TrackRecord_.xlsx",
+  "sheet": "Haseeb LinkedIn ",
+  "header_row": 1,
+  "headers": [
+   "#",
+   "Lead's Name",
+   "Status",
+   "Comments"
+  ],
+  "banners": [],
+  "markers": [],
+  "skipped": {
+   "row_has_no_identity": 7
+  },
+  "flags": {},
+  "unresolved": {},
+  "rows_seen": 10,
+  "events": [
+   {
+    "row": 5,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   },
+   {
+    "row": 6,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   },
+   {
+    "row": 7,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   },
+   {
+    "row": 8,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   },
+   {
+    "row": 9,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   },
+   {
+    "row": 10,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   },
+   {
+    "row": 11,
+    "kind": "no_identity_row",
+    "text": "status only, no name / link / email / phone"
+   }
+  ],
+  "fingerprint_score": 1.0,
+  "schema_errors": 0,
+  "unmapped_columns_with_data": []
+ },
+ {
+  "mapping_id": "tracker.wahaj_linkedin",
+  "source_file": "249a654b-LinkedIn_Meetings_TrackRecord_.xlsx",
+  "sheet": "Wahaj LinkedIn",
+  "header_row": 1,
+  "headers": [
+   "#",
+   "Lead's Name",
+   "Status",
+   "Last Contacted",
+   "Comments",
+   "col:F",
+   "col:G",
+   "col:H",
+   "Follow up"
+  ],
+  "banners": [],
+  "markers": [],
+  "skipped": {},
+  "flags": {},
+  "unresolved": {},
+  "rows_seen": 13,
+  "events": [],
+  "fingerprint_score": 1.0,
+  "schema_errors": 0,
+  "unmapped_columns_with_data": []
+ },
+ {
+  "mapping_id": "us_eventplanners.leads",
+  "source_file": "32aea606-US_Based_EventPlanners.xlsx",
+  "sheet": "Leads",
+  "header_row": 1,
+  "headers": [
+   "#",
+   "Business / Planner",
+   "Instagram Handle",
+   "Instagram Link",
+   "City",
+   "State",
+   "Followers",
+   "Fit Tier",
+   "Specialty / Niche (detailed)",
+   "Suggested Pitch / Digital Product",
+   "Outreach Status",
+   "Date Contacted",
+   "Follow-up Date",
+   "Response",
+   "Your Notes"
+  ],
+  "banners": [],
+  "markers": [],
+  "skipped": {},
+  "flags": {
+   "website_is_social_page": 272,
+   "conflict_in_row:city": 3
+  },
+  "unresolved": {},
+  "rows_seen": 272,
+  "events": [],
+  "fingerprint_score": 1.0,
+  "schema_errors": 0,
+  "unmapped_columns_with_data": []
+ }
+]

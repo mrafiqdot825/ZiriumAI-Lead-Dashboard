@@ -1,0 +1,268 @@
+{
+  "_about": "Standard template. Upload this layout and no mapping is needed. Dates YYYY-MM-DD (R18); multiple values separated by ';' (R12, R18); header names <=20 chars, unique, UTF-8 (R16).",
+  "research": [
+    "R12",
+    "R16",
+    "R17",
+    "R18",
+    "R19"
+  ],
+  "columns": [
+    {
+      "header": "Full Name",
+      "field": "full_name",
+      "type": "string",
+      "description": "Person's full name (decision maker / contact)."
+    },
+    {
+      "header": "First Name",
+      "field": "first_name",
+      "type": "string",
+      "description": "Given name (used in message drafts)."
+    },
+    {
+      "header": "Last Name",
+      "field": "last_name",
+      "type": "string",
+      "description": "Family name."
+    },
+    {
+      "header": "Job Title",
+      "field": "job_title",
+      "type": "string",
+      "description": "Role of the contact."
+    },
+    {
+      "header": "Company Name",
+      "field": "company_name",
+      "type": "string",
+      "description": "Company / business / clinic / restaurant / planner name."
+    },
+    {
+      "header": "Company LinkedIn URL",
+      "field": "company_linkedin_url",
+      "type": "url",
+      "description": "LinkedIn company page."
+    },
+    {
+      "header": "LinkedIn URL",
+      "field": "linkedin_url",
+      "type": "url",
+      "description": "Personal LinkedIn profile (canonical https://www.linkedin.com/in/<slug>)."
+    },
+    {
+      "header": "Email",
+      "field": "email",
+      "type": "email",
+      "description": "Primary email (lowercase)."
+    },
+    {
+      "header": "Phone",
+      "field": "phones",
+      "type": "phone",
+      "description": "Phone number(s); stored as E.164 when the country is known."
+    },
+    {
+      "header": "Website",
+      "field": "website",
+      "type": "url",
+      "description": "Company's own website (social pages are routed elsewhere)."
+    },
+    {
+      "header": "Instagram",
+      "field": "instagram_handle",
+      "type": "string",
+      "description": "Instagram handle without @."
+    },
+    {
+      "header": "Instagram URL",
+      "field": "instagram_url",
+      "type": "url",
+      "description": "Instagram profile link."
+    },
+    {
+      "header": "Facebook URL",
+      "field": "facebook_url",
+      "type": "url",
+      "description": "Facebook page link."
+    },
+    {
+      "header": "Google Maps URL",
+      "field": "google_maps_url",
+      "type": "url",
+      "description": "Google Maps place link (tracking parameters removed)."
+    },
+    {
+      "header": "Address",
+      "field": "address",
+      "type": "string",
+      "description": "Street address."
+    },
+    {
+      "header": "City",
+      "field": "city",
+      "type": "string",
+      "description": "City."
+    },
+    {
+      "header": "Area",
+      "field": "area",
+      "type": "string",
+      "description": "Neighbourhood / district."
+    },
+    {
+      "header": "State / Region",
+      "field": "region_state",
+      "type": "string",
+      "description": "State or province."
+    },
+    {
+      "header": "Country",
+      "field": "country",
+      "type": "string",
+      "description": "Country name or code (converted to ISO 3166-1 alpha-2)."
+    },
+    {
+      "header": "Industry",
+      "field": "industry",
+      "type": "string",
+      "description": "Industry / niche / category."
+    },
+    {
+      "header": "About",
+      "field": "about",
+      "type": "string",
+      "description": "Short description of the company."
+    },
+    {
+      "header": "Rating",
+      "field": "rating",
+      "type": "number",
+      "description": "Google rating."
+    },
+    {
+      "header": "Reviews",
+      "field": "review_count",
+      "type": "integer",
+      "description": "Number of Google reviews."
+    },
+    {
+      "header": "Followers",
+      "field": "followers",
+      "type": "integer",
+      "description": "Social followers."
+    },
+    {
+      "header": "Fit Tier",
+      "field": "fit_tier",
+      "type": "string",
+      "description": "A / B / C style priority tier."
+    },
+    {
+      "header": "Lead Strength",
+      "field": "lead_strength",
+      "type": "string",
+      "description": "Strong / Good / Fair / Weak."
+    },
+    {
+      "header": "Website Status",
+      "field": "website_status",
+      "type": "string",
+      "description": "What web presence the lead has."
+    },
+    {
+      "header": "Suggested Pitch",
+      "field": "suggested_pitch",
+      "type": "string",
+      "description": "Pitch the researcher suggested."
+    },
+    {
+      "header": "Owner",
+      "field": "owner",
+      "type": "string",
+      "description": "Team member responsible."
+    },
+    {
+      "header": "Source List",
+      "field": "source_list",
+      "type": "string",
+      "description": "Which list/batch the lead came from."
+    },
+    {
+      "header": "LinkedIn Status",
+      "field": "linkedin_status",
+      "type": "status",
+      "description": "Outreach status on LinkedIn."
+    },
+    {
+      "header": "Email Status",
+      "field": "email_status",
+      "type": "status",
+      "description": "Outreach status on email."
+    },
+    {
+      "header": "Phone Status",
+      "field": "phone_status",
+      "type": "status",
+      "description": "Outreach status by phone."
+    },
+    {
+      "header": "WhatsApp Status",
+      "field": "whatsapp_status",
+      "type": "status",
+      "description": "Outreach status on WhatsApp."
+    },
+    {
+      "header": "Instagram Status",
+      "field": "instagram_status",
+      "type": "status",
+      "description": "Outreach status on Instagram."
+    },
+    {
+      "header": "Date Contacted",
+      "field": "date_contacted",
+      "type": "date",
+      "description": "First contact date (YYYY-MM-DD)."
+    },
+    {
+      "header": "Follow Up Date",
+      "field": "follow_up_date",
+      "type": "date",
+      "description": "Next follow-up date."
+    },
+    {
+      "header": "Notes",
+      "field": "notes",
+      "type": "string",
+      "description": "Free-text notes."
+    },
+    {
+      "header": "Tags",
+      "field": "tags",
+      "type": "list",
+      "description": "Semicolon-separated tags."
+    }
+  ],
+  "required_any_of": [
+    [
+      "LinkedIn URL"
+    ],
+    [
+      "Email"
+    ],
+    [
+      "Phone"
+    ],
+    [
+      "Instagram"
+    ],
+    [
+      "Google Maps URL"
+    ],
+    [
+      "Full Name",
+      "Company Name"
+    ]
+  ],
+  "required_note": "A row needs at least one identity key (LinkedIn URL, Email, Phone, Instagram, Google Maps URL) or Full Name + Company Name. Otherwise it is rejected with a row-level message (R28)."
+}

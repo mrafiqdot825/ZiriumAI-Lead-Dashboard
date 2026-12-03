@@ -1,0 +1,1004 @@
+{
+ "source_file": "Austria_Based_Companies_1.xlsx",
+ "sheet": "Tech Companies",
+ "md5": "3c9eb11342022712f6722f939b205992",
+ "row_count_nonblank": 55,
+ "max_row": 55,
+ "note": "cells keyed by Excel column letter; blank cells omitted; 'row' is the Excel row number",
+ "formulas": {
+  "B2": "=HYPERLINK(\"https://www.linkedin.com/company/software-sources/\", \"https://www.linkedin.com/company/software-sources/\")",
+  "E2": "=HYPERLINK(\"https://www.linkedin.com/in/chaim-ron-76a27a1/\", \"https://www.linkedin.com/in/chaim-ron-76a27a1/\")",
+  "F2": "=HYPERLINK(\"http://www.software-sources.com\", \"http://www.software-sources.com\")",
+  "B3": "=HYPERLINK(\"https://www.linkedin.com/company/software-daten-service/\", \"https://www.linkedin.com/company/software-daten-service/\")",
+  "E3": "=HYPERLINK(\"https://www.linkedin.com/in/alexander-strobl-15068a7b/\", \"https://www.linkedin.com/in/alexander-strobl-15068a7b/\")",
+  "F3": "=HYPERLINK(\"http://www.sds.at\", \"http://www.sds.at\")",
+  "B4": "=HYPERLINK(\"https://www.linkedin.com/company/softwareday/\", \"https://www.linkedin.com/company/softwareday/\")",
+  "B5": "=HYPERLINK(\"https://www.linkedin.com/company/software-architects-og/\", \"https://www.linkedin.com/company/software-architects-og/\")",
+  "E5": "=HYPERLINK(\"https://www.linkedin.com/in/rainerstropek/\", \"https://www.linkedin.com/in/rainerstropek/\")",
+  "F5": "=HYPERLINK(\"https://www.software-architects.at\", \"https://www.software-architects.at\")",
+  "B6": "=HYPERLINK(\"https://www.linkedin.com/showcase/softwarepark-hagenberg/\", \"https://www.linkedin.com/showcase/softwarepark-hagenberg/\")",
+  "F6": "=HYPERLINK(\"http://www.softwarepark-hagenberg.com\", \"http://www.softwarepark-hagenberg.com\")",
+  "B7": "=HYPERLINK(\"https://www.linkedin.com/company/ki-automatisierung-f%C3%BCr-kmu/\", \"https://www.linkedin.com/company/ki-automatisierung-f%C3%BCr-kmu/\")",
+  "E7": "=HYPERLINK(\"https://www.linkedin.com/in/david-moling/\", \"https://www.linkedin.com/in/david-moling/\")",
+  "F7": "=HYPERLINK(\"https://www.software-moling.com\", \"https://www.software-moling.com\")",
+  "B8": "=HYPERLINK(\"https://www.linkedin.com/company/planradar/\", \"https://www.linkedin.com/company/planradar/\")",
+  "F8": "=HYPERLINK(\"https://www.planradar.com\", \"https://www.planradar.com\")",
+  "B9": "=HYPERLINK(\"https://www.linkedin.com/company/storyblok/\", \"https://www.linkedin.com/company/storyblok/\")",
+  "F9": "=HYPERLINK(\"https://www.storyblok.com\", \"https://www.storyblok.com\")",
+  "B10": "=HYPERLINK(\"https://www.linkedin.com/company/kapsch-trafficcom-ag/\", \"https://www.linkedin.com/company/kapsch-trafficcom-ag/\")",
+  "F10": "=HYPERLINK(\"https://www.kapsch.net\", \"https://www.kapsch.net\")",
+  "B11": "=HYPERLINK(\"https://www.linkedin.com/company/tttech-auto/\", \"https://www.linkedin.com/company/tttech-auto/\")",
+  "F11": "=HYPERLINK(\"https://www.tttech-auto.com\", \"https://www.tttech-auto.com\")",
+  "B12": "=HYPERLINK(\"https://www.linkedin.com/company/nuki-home-solutions-gmbh/\", \"https://www.linkedin.com/company/nuki-home-solutions-gmbh/\")",
+  "F12": "=HYPERLINK(\"https://nuki.io\", \"https://nuki.io\")",
+  "B13": "=HYPERLINK(\"https://www.linkedin.com/company/prewave/\", \"https://www.linkedin.com/company/prewave/\")",
+  "F13": "=HYPERLINK(\"https://www.prewave.ai\", \"https://www.prewave.ai\")",
+  "B14": "=HYPERLINK(\"https://www.linkedin.com/company/fabasoft/\", \"https://www.linkedin.com/company/fabasoft/\")",
+  "E14": "=HYPERLINK(\"https://www.linkedin.com/in/fabian-fallmann/\", \"https://www.linkedin.com/in/fabian-fallmann/\")",
+  "F14": "=HYPERLINK(\"https://www.fabasoft.com\", \"https://www.fabasoft.com\")",
+  "B15": "=HYPERLINK(\"https://www.linkedin.com/company/usermaven/\", \"https://www.linkedin.com/company/usermaven/\")",
+  "E15": "=HYPERLINK(\"https://www.linkedin.com/in/founder-waqar-azeem/\", \"https://www.linkedin.com/in/founder-waqar-azeem/\")",
+  "F15": "=HYPERLINK(\"https://usermaven.com\", \"https://usermaven.com\")",
+  "B16": "=HYPERLINK(\"https://www.linkedin.com/company/leftshift-one/\", \"https://www.linkedin.com/company/leftshift-one/\")",
+  "F16": "=HYPERLINK(\"https://www.leftshiftone.com\", \"https://www.leftshiftone.com\")",
+  "B17": "=HYPERLINK(\"https://www.linkedin.com/company/rubicon-it-gmbh/\", \"https://www.linkedin.com/company/rubicon-it-gmbh/\")",
+  "E17": "=HYPERLINK(\"https://www.linkedin.com/in/peter-grassnigg-4a7598a3/\", \"https://www.linkedin.com/in/peter-grassnigg-4a7598a3/\")",
+  "F17": "=HYPERLINK(\"https://www.rubicon.eu\", \"https://www.rubicon.eu\")",
+  "B18": "=HYPERLINK(\"https://www.linkedin.com/company/cloudflight/\", \"https://www.linkedin.com/company/cloudflight/\")",
+  "F18": "=HYPERLINK(\"https://www.cloudflight.io\", \"https://www.cloudflight.io\")",
+  "B19": "=HYPERLINK(\"https://www.linkedin.com/company/mindbreeze/\", \"https://www.linkedin.com/company/mindbreeze/\")",
+  "E19": "=HYPERLINK(\"https://www.linkedin.com/in/danielfallon/\", \"https://www.linkedin.com/in/danielfallon/\")",
+  "F19": "=HYPERLINK(\"https://www.mindbreeze.com\", \"https://www.mindbreeze.com\")",
+  "B20": "=HYPERLINK(\"https://www.linkedin.com/search/results/companies/?keywords=Frequentis\", \"https://www.linkedin.com/search/results/companies/?keywords=Frequentis\")",
+  "F20": "=HYPERLINK(\"https://www.frequentis.com\", \"https://www.frequentis.com\")",
+  "B21": "=HYPERLINK(\"https://www.linkedin.com/search/results/companies/?keywords=Adverity\", \"https://www.linkedin.com/search/results/companies/?keywords=Adverity\")",
+  "F21": "=HYPERLINK(\"https://www.adverity.com\", \"https://www.adverity.com\")",
+  "B22": "=HYPERLINK(\"https://www.linkedin.com/search/results/companies/?keywords=Anyline\", \"https://www.linkedin.com/search/results/companies/?keywords=Anyline\")",
+  "F22": "=HYPERLINK(\"https://anyline.com\", \"https://anyline.com\")",
+  "B23": "=HYPERLINK(\"https://www.linkedin.com/search/results/companies/?keywords=Bitmovin\", \"https://www.linkedin.com/search/results/companies/?keywords=Bitmovin\")",
+  "F23": "=HYPERLINK(\"https://bitmovin.com\", \"https://bitmovin.com\")",
+  "B24": "=HYPERLINK(\"https://www.linkedin.com/search/results/companies/?keywords=Anexia\", \"https://www.linkedin.com/search/results/companies/?keywords=Anexia\")",
+  "F24": "=HYPERLINK(\"https://anexia.com\", \"https://anexia.com\")",
+  "B25": "=HYPERLINK(\"https://www.linkedin.com/search/results/companies/?keywords=Blockpit\", \"https://www.linkedin.com/search/results/companies/?keywords=Blockpit\")",
+  "F25": "=HYPERLINK(\"https://www.blockpit.io\", \"https://www.blockpit.io\")",
+  "B26": "=HYPERLINK(\"https://www.linkedin.com/company/copa-data-headquarters/\", \"https://www.linkedin.com/company/copa-data-headquarters/\")",
+  "F26": "=HYPERLINK(\"https://www.copadata.com\", \"https://www.copadata.com\")",
+  "B27": "=HYPERLINK(\"https://www.linkedin.com/company/porsche-informatik-gmbh/\", \"https://www.linkedin.com/company/porsche-informatik-gmbh/\")",
+  "F27": "=HYPERLINK(\"https://www.porscheinformatik.at\", \"https://www.porscheinformatik.at\")",
+  "B28": "=HYPERLINK(\"https://www.linkedin.com/company/emarsys/\", \"https://www.linkedin.com/company/emarsys/\")",
+  "F28": "=HYPERLINK(\"https://emarsys.com\", \"https://emarsys.com\")",
+  "J28": "=43 1 4782080",
+  "B29": "=HYPERLINK(\"https://www.linkedin.com/company/wavect/\", \"https://www.linkedin.com/company/wavect/\")",
+  "F29": "=HYPERLINK(\"https://wavect.io\", \"https://wavect.io\")",
+  "B30": "=HYPERLINK(\"https://www.linkedin.com/company/dotbite/\", \"https://www.linkedin.com/company/dotbite/\")",
+  "F30": "=HYPERLINK(\"https://www.dotbite.at\", \"https://www.dotbite.at\")",
+  "B31": "=HYPERLINK(\"https://www.linkedin.com/company/margelo/\", \"https://www.linkedin.com/company/margelo/\")",
+  "F31": "=HYPERLINK(\"https://margelo.io\", \"https://margelo.io\")",
+  "B32": "=HYPERLINK(\"https://www.linkedin.com/company/decidio/\", \"https://www.linkedin.com/company/decidio/\")",
+  "F32": "=HYPERLINK(\"https://www.decidio.at\", \"https://www.decidio.at\")",
+  "B33": "=HYPERLINK(\"https://www.linkedin.com/company/contentreactor/\", \"https://www.linkedin.com/company/contentreactor/\")",
+  "F33": "=HYPERLINK(\"https://www.contentreactor.io\", \"https://www.contentreactor.io\")",
+  "B34": "=HYPERLINK(\"https://www.linkedin.com/company/cortical.io/\", \"https://www.linkedin.com/company/cortical.io/\")",
+  "B35": "=HYPERLINK(\"https://www.linkedin.com/company/semantic-web-company/\", \"https://www.linkedin.com/company/semantic-web-company/\")",
+  "F35": "=HYPERLINK(\"https://www.semantic-web.com\", \"https://www.semantic-web.com\")",
+  "B36": "=HYPERLINK(\"https://www.linkedin.com/company/weblyzard-technology/\", \"https://www.linkedin.com/company/weblyzard-technology/\")",
+  "F36": "=HYPERLINK(\"https://www.weblyzard.com\", \"https://www.weblyzard.com\")",
+  "B37": "=HYPERLINK(\"https://www.linkedin.com/company/sclable/\", \"https://www.linkedin.com/company/sclable/\")",
+  "F37": "=HYPERLINK(\"https://www.sclable.com\", \"https://www.sclable.com\")",
+  "B38": "=HYPERLINK(\"https://www.linkedin.com/company/datenvorsprung/\", \"https://www.linkedin.com/company/datenvorsprung/\")",
+  "F38": "=HYPERLINK(\"https://datenvorsprung.at\", \"https://datenvorsprung.at\")",
+  "B39": "=HYPERLINK(\"https://www.linkedin.com/company/avataris/\", \"https://www.linkedin.com/company/avataris/\")",
+  "F39": "=HYPERLINK(\"https://www.avataris.io\", \"https://www.avataris.io\")",
+  "B40": "=HYPERLINK(\"https://www.linkedin.com/company/ontec-ag/\", \"https://www.linkedin.com/company/ontec-ag/\")",
+  "F40": "=HYPERLINK(\"https://www.ontec.at\", \"https://www.ontec.at\")",
+  "B41": "=HYPERLINK(\"https://www.linkedin.com/company/ahoi-kapptn/\", \"https://www.linkedin.com/company/ahoi-kapptn/\")",
+  "F41": "=HYPERLINK(\"https://www.ahoikapptn.com\", \"https://www.ahoikapptn.com\")",
+  "B42": "=HYPERLINK(\"https://www.linkedin.com/company/pixxel-solutions/\", \"https://www.linkedin.com/company/pixxel-solutions/\")",
+  "F42": "=HYPERLINK(\"https://pixxelsolutions.at\", \"https://pixxelsolutions.at\")",
+  "B43": "=HYPERLINK(\"https://www.linkedin.com/company/delphidata/\", \"https://www.linkedin.com/company/delphidata/\")",
+  "F43": "=HYPERLINK(\"https://delphidata.io\", \"https://delphidata.io\")",
+  "B44": "=HYPERLINK(\"https://www.linkedin.com/company/dowosoft/\", \"https://www.linkedin.com/company/dowosoft/\")",
+  "F44": "=HYPERLINK(\"https://dowosoft.at\", \"https://dowosoft.at\")",
+  "B45": "=HYPERLINK(\"https://www.linkedin.com/company/moonshiner/\", \"https://www.linkedin.com/company/moonshiner/\")",
+  "F45": "=HYPERLINK(\"https://moonshiner.at\", \"https://moonshiner.at\")",
+  "B46": "=HYPERLINK(\"https://www.linkedin.com/company/myna-ai/\", \"https://www.linkedin.com/company/myna-ai/\")",
+  "F46": "=HYPERLINK(\"https://myna.ai\", \"https://myna.ai\")",
+  "B47": "=HYPERLINK(\"https://www.linkedin.com/company/qualysoft/\", \"https://www.linkedin.com/company/qualysoft/\")",
+  "F47": "=HYPERLINK(\"https://qualysoft.com\", \"https://qualysoft.com\")",
+  "B48": "=HYPERLINK(\"https://www.linkedin.com/company/kml-vision/\", \"https://www.linkedin.com/company/kml-vision/\")",
+  "F48": "=HYPERLINK(\"https://www.kmlvision.com\", \"https://www.kmlvision.com\")",
+  "B49": "=HYPERLINK(\"https://www.linkedin.com/company/metgis-gmbh/\", \"https://www.linkedin.com/company/metgis-gmbh/\")",
+  "F49": "=HYPERLINK(\"https://www.metgis.com\", \"https://www.metgis.com\")",
+  "B50": "=HYPERLINK(\"https://www.linkedin.com/company/sentry/\", \"https://www.linkedin.com/company/sentry/\")",
+  "F50": "=HYPERLINK(\"https://sentry.io\", \"https://sentry.io\")",
+  "B51": "=HYPERLINK(\"https://www.linkedin.com/company/usersnap/\", \"https://www.linkedin.com/company/usersnap/\")",
+  "F51": "=HYPERLINK(\"https://usersnap.com\", \"https://usersnap.com\")",
+  "F52": "=HYPERLINK(\"https://swarm-analytics.com\", \"https://swarm-analytics.com\")",
+  "F53": "=HYPERLINK(\"https://contextflow.com\", \"https://contextflow.com\")"
+ },
+ "hyperlink_targets": {
+  "E4": "https://www.linkedin.com/in/doris-lippert/",
+  "F4": "https://voesi.or.at/",
+  "E6": "https://www.linkedin.com/in/stephan-winkler-509b132b1/",
+  "E8": "https://www.linkedin.com/in/ibrahim-imam/",
+  "E9": "https://www.linkedin.com/in/dominikangerer/",
+  "E10": "https://www.linkedin.com/in/georg-kapsch-560398211/",
+  "E11": "https://www.linkedin.com/in/dr-dirk-linzmeier-b3530a4/",
+  "E12": "https://www.linkedin.com/in/martin-pansy/",
+  "E13": "https://www.linkedin.com/in/harald-nitschinger-88488280/",
+  "E16": "https://www.linkedin.com/in/norbert-haslacher/",
+  "E18": "https://www.linkedin.com/in/andr%C3%A9-holhozinskyj-631b3681/",
+  "E20": "https://www.linkedin.com/in/norbert-haslacher/",
+  "E21": "https://www.linkedin.com/in/aigelsboeck/",
+  "E22": "https://www.linkedin.com/in/lukas-kinigadner/",
+  "E23": "https://www.linkedin.com/in/stefanlederer/",
+  "E24": "https://www.linkedin.com/in/alexanderwindbichler/",
+  "E25": "https://www.linkedin.com/in/florian-wimmer/",
+  "E26": "https://www.linkedin.com/in/thomas-punzenberger-51005016/",
+  "E27": "https://www.linkedin.com/in/rainer-trischak-518a068a/",
+  "E28": "https://www.linkedin.com/in/jomilliken/",
+  "E29": "https://www.linkedin.com/in/wsdt/",
+  "E30": "https://www.linkedin.com/in/christoph-sprenger/",
+  "E31": "https://www.linkedin.com/in/mrousavy/",
+  "E32": "https://www.linkedin.com/in/fredrik-gustafsson/",
+  "E33": "https://www.linkedin.com/in/gardowsky/",
+  "E34": "https://www.linkedin.com/in/franciscoeduardodesousawebber/",
+  "F34": "http://sf2systems.com/",
+  "E35": "https://www.linkedin.com/in/robert-david-39b47692/",
+  "E36": "https://www.linkedin.com/in/scharl/",
+  "E37": "https://www.linkedin.com/in/markus-nenning-abb5035/",
+  "E38": "https://www.linkedin.com/in/philipp-neubauer-777149329/?locale=de",
+  "E39": "https://www.linkedin.com/in/schoeggl/",
+  "E40": "https://www.linkedin.com/in/manfred-nowotny-2461562/",
+  "E41": "https://www.linkedin.com/in/philippjahoda/",
+  "E42": "https://www.linkedin.com/in/mustafabaris/",
+  "E43": "https://www.linkedin.com/in/lukas-strohmeier/",
+  "E44": "https://www.linkedin.com/in/philippwolschner/",
+  "E45": "https://www.linkedin.com/in/gian-juerg-casanova/",
+  "E46": "https://www.linkedin.com/in/melvinjchris/",
+  "K46": "mailto:contact@myna.cx",
+  "E47": "https://www.linkedin.com/in/tam%C3%A1s-simon-74363b39/",
+  "E48": "https://www.linkedin.com/in/philipp-kainz/",
+  "E49": "https://www.linkedin.com/in/dr-gerald-spreitzhofer-a3190113/",
+  "E50": "https://www.linkedin.com/in/milin-desai-464757/",
+  "E51": "https://www.linkedin.com/in/joseftrauner/",
+  "B52": "https://www.linkedin.com/company/swarmanalytics/",
+  "E52": "https://www.linkedin.com/in/wieland-alge-60728735/",
+  "B53": "https://www.linkedin.com/company/contextflow/",
+  "E53": "https://www.linkedin.com/in/markus-holzer/",
+  "B54": "https://www.linkedin.com/in/markus-holzer-contextflow/",
+  "E54": "https://www.linkedin.com/in/art-feldman-9245012/",
+  "F54": "https://elemica.com/",
+  "B55": "https://www.linkedin.com/company/etu-gmbh/"
+ },
+ "rows": [
+  {
+   "row": 1,
+   "cells": {
+    "A": "Company Name",
+    "B": "LinkedIn URL",
+    "C": "Austria",
+    "D": "CEO",
+    "E": "CEO LinkedIn",
+    "F": "Website Link",
+    "G": "About",
+    "H": "Contact Status",
+    "I": "Date Contacted",
+    "J": "Phone Number",
+    "K": "Emails"
+   }
+  },
+  {
+   "row": 2,
+   "cells": {
+    "A": "Software Sources",
+    "B": "https://www.linkedin.com/company/software-sources/",
+    "C": "Austria",
+    "D": "Chaim Ron",
+    "E": "https://www.linkedin.com/in/chaim-ron-76a27a1/",
+    "F": "http://www.software-sources.com",
+    "G": "Software distribution, licensing, and IT consultancy services.",
+    "H": "Connection request sent ",
+    "I": "2026-11-03T00:00:00",
+    "J": "+49 89 255551-497",
+    "K": "info@software-sources.at"
+   }
+  },
+  {
+   "row": 3,
+   "cells": {
+    "A": "Software Daten Service",
+    "B": "https://www.linkedin.com/company/software-daten-service/",
+    "C": "Austria",
+    "D": "Alexander Strobl",
+    "E": "https://www.linkedin.com/in/alexander-strobl-15068a7b/",
+    "F": "http://www.sds.at",
+    "G": "Standard software solutions for financial processing and banking operations.",
+    "H": "Connection request sent ",
+    "I": "2026-11-03T00:00:00",
+    "J": "+43 1 24056-0",
+    "K": "info@sds.at"
+   }
+  },
+  {
+   "row": 4,
+   "cells": {
+    "A": "Vosi",
+    "B": "https://www.linkedin.com/company/softwareday/",
+    "C": "Austria",
+    "D": "Doris Lippert",
+    "E": "https://www.linkedin.com/in/doris-lippert/",
+    "F": "https://voesi.or.at/",
+    "G": "IT, Software, Digitale Transformation, Konferenz, Innovation, Business, Technologie, and Digitalisierung.",
+    "H": "Connection request sent ",
+    "I": "2026-11-03T00:00:00",
+    "J": "+43 650 4457695",
+    "K": "office@voesi.or.at"
+   }
+  },
+  {
+   "row": 5,
+   "cells": {
+    "A": "software architects gmbh",
+    "B": "https://www.linkedin.com/company/software-architects-og/",
+    "C": "Austria",
+    "D": "Rainer Stropek",
+    "E": "https://www.linkedin.com/in/rainerstropek/",
+    "F": "https://www.software-architects.at",
+    "G": "Software architects builds next generation data-driven business software.",
+    "H": "Connection request sent ",
+    "I": "2026-11-03T00:00:00",
+    "J": "+43 732 673575",
+    "K": "support@software-architects.com"
+   }
+  },
+  {
+   "row": 6,
+   "cells": {
+    "A": "Software hagenberg",
+    "B": "https://www.linkedin.com/showcase/softwarepark-hagenberg/",
+    "C": "Austria",
+    "D": "Stephan Wrinkler",
+    "E": "https://www.linkedin.com/in/stephan-winkler-509b132b1/",
+    "F": "http://www.softwarepark-hagenberg.com",
+    "G": "Information Technology & Services and technology park ecosystem.",
+    "H": "Connection request sent ",
+    "I": "2026-11-03T00:00:00",
+    "J": "+43 5 0804 22720",
+    "K": "\toffice@softwarepark-hagenberg.com"
+   }
+  },
+  {
+   "row": 7,
+   "cells": {
+    "A": "Software Moling",
+    "B": "https://www.linkedin.com/company/ki-automatisierung-f%C3%BCr-kmu/",
+    "C": "Austria",
+    "D": "David Moling",
+    "E": "https://www.linkedin.com/in/david-moling/",
+    "F": "https://www.software-moling.com",
+    "G": "We plan and build software and AI systems.",
+    "H": "Connection request sent ",
+    "I": "2026-11-03T00:00:00",
+    "J": "+43 660 3812455",
+    "K": "mail@software-moling.com"
+   }
+  },
+  {
+   "row": 8,
+   "cells": {
+    "A": "PlanRadar",
+    "B": "https://www.linkedin.com/company/planradar/",
+    "C": "Austria",
+    "D": "Ibrahim Imam",
+    "E": "https://www.linkedin.com/in/ibrahim-imam/",
+    "F": "https://www.planradar.com",
+    "G": "SaaS solution for digital documentation, task management, and defect tracking in construction.",
+    "H": "Connection request sent ",
+    "I": "2026-11-04T00:00:00",
+    "J": "+43 720 517 135",
+    "K": "info@planradar.com"
+   }
+  },
+  {
+   "row": 9,
+   "cells": {
+    "A": "Storyblok",
+    "B": "https://www.linkedin.com/company/storyblok/",
+    "C": "Austria",
+    "D": "Dominik Angerer",
+    "E": "https://www.linkedin.com/in/dominikangerer/",
+    "F": "https://www.storyblok.com",
+    "G": "Headless Content Management System (CMS) empowering developers and content teams.",
+    "H": "Connection request sent ",
+    "I": "2026-11-04T00:00:00",
+    "J": "+43 660 3145741",
+    "K": "-"
+   }
+  },
+  {
+   "row": 10,
+   "cells": {
+    "A": "Kapsch TrafficCom",
+    "B": "https://www.linkedin.com/company/kapsch-trafficcom-ag/",
+    "C": "Austria",
+    "D": "Georg Kapsch",
+    "E": "https://www.linkedin.com/in/georg-kapsch-560398211/",
+    "F": "https://www.kapsch.net",
+    "G": "Provider of intelligent transportation systems, tolling solutions, and smart mobility.",
+    "H": "Connection request sent ",
+    "I": "2026-11-04T00:00:00",
+    "J": "+43 50 811 0",
+    "K": "ktc.info@kapsch.net"
+   }
+  },
+  {
+   "row": 11,
+   "cells": {
+    "A": "TTTech Auto",
+    "B": "https://www.linkedin.com/company/tttech-auto/",
+    "C": "Austria",
+    "D": "Dirk Linzmeier",
+    "E": "https://www.linkedin.com/in/dr-dirk-linzmeier-b3530a4/",
+    "F": "https://www.tttech-auto.com",
+    "G": "Safety software platforms for automated driving and next-gen automotive architectures.",
+    "H": "Connection request sent ",
+    "I": "2026-11-04T00:00:00",
+    "J": "+43 1 585 34 34-0",
+    "K": "office@tttech.com"
+   }
+  },
+  {
+   "row": 12,
+   "cells": {
+    "A": "Nuki Home Solutions",
+    "B": "https://www.linkedin.com/company/nuki-home-solutions-gmbh/",
+    "C": "Austria",
+    "D": "Martin Pansy",
+    "E": "https://www.linkedin.com/in/martin-pansy/",
+    "F": "https://nuki.io",
+    "G": "Smart home software and IoT access control systems.",
+    "H": "Connection request sent ",
+    "I": "2026-11-04T00:00:00",
+    "J": "+43 316 376 115",
+    "K": "contact@nuki.io"
+   }
+  },
+  {
+   "row": 13,
+   "cells": {
+    "A": "Prewave",
+    "B": "https://www.linkedin.com/company/prewave/",
+    "C": "Austria",
+    "D": "Harald Nitschinger",
+    "E": "https://www.linkedin.com/in/harald-nitschinger-88488280/",
+    "F": "https://www.prewave.ai",
+    "G": "AI risk intelligence and supply chain sustainability software.",
+    "H": "Connection request sent ",
+    "I": "2026-11-04T00:00:00",
+    "J": "+43 732 606162-0",
+    "K": "office@fabasoft.com"
+   }
+  },
+  {
+   "row": 14,
+   "cells": {
+    "A": "Fabasoft",
+    "B": "https://www.linkedin.com/company/fabasoft/",
+    "C": "Austria",
+    "D": "Fabian Fallmann",
+    "E": "https://www.linkedin.com/in/fabian-fallmann/",
+    "F": "https://www.fabasoft.com",
+    "G": "Cloud software provider for digital document management, electronic records, and workflow automation.",
+    "H": "Connection request sent ",
+    "I": "2026-11-04T00:00:00",
+    "J": "+43 732 606162-0",
+    "K": "office@fabasoft.com"
+   }
+  },
+  {
+   "row": 15,
+   "cells": {
+    "A": "usermaven",
+    "B": "https://www.linkedin.com/company/usermaven/",
+    "C": "Austria",
+    "D": "Waqar Azeem",
+    "E": "https://www.linkedin.com/in/founder-waqar-azeem/",
+    "F": "https://usermaven.com",
+    "G": "Privacy-focused website analytics and product analytics platform.",
+    "H": "Connection request sent ",
+    "I": "2026-11-04T00:00:00",
+    "J": "-",
+    "K": "marketing@usermaven.com"
+   }
+  },
+  {
+   "row": 16,
+   "cells": {
+    "A": "leftshift one",
+    "B": "https://www.linkedin.com/company/leftshift-one/",
+    "C": "Austria",
+    "D": "Patrick Ratheiser",
+    "E": "https://www.linkedin.com/in/norbert-haslacher/",
+    "F": "https://www.leftshiftone.com",
+    "G": "AI OS platform providing modular cognitive operating solutions for enterprises.",
+    "H": "Connection request sent ",
+    "I": "2026-11-04T00:00:00",
+    "J": "-",
+    "K": "contact@leftshift.one"
+   }
+  },
+  {
+   "row": 17,
+   "cells": {
+    "A": "Rubicon Software Technology",
+    "B": "https://www.linkedin.com/company/rubicon-it-gmbh/",
+    "C": "Austria",
+    "D": "Peter grassnigg",
+    "E": "https://www.linkedin.com/in/peter-grassnigg-4a7598a3/",
+    "F": "https://www.rubicon.eu",
+    "G": "Enterprise software solutions, document management, and e-Government systems.",
+    "H": "Connection request sent ",
+    "I": "2026-11-04T00:00:00",
+    "J": "+43 1 5332555-0",
+    "K": "office@rubicon.eu"
+   }
+  },
+  {
+   "row": 18,
+   "cells": {
+    "A": "Catalysts (Cloudflight)",
+    "B": "https://www.linkedin.com/company/cloudflight/",
+    "C": "Austria",
+    "D": "Andre Holhozinskyj",
+    "E": "https://www.linkedin.com/in/andr%C3%A9-holhozinskyj-631b3681/",
+    "F": "https://www.cloudflight.io",
+    "G": "Custom software development, digital transformation, and cloud solutions.",
+    "H": "Request Accepted",
+    "I": "2026-11-04T00:00:00",
+    "J": "        +43 660 6734309",
+    "K": "info@cloudflight.io"
+   }
+  },
+  {
+   "row": 19,
+   "cells": {
+    "A": "Mindbreeze",
+    "B": "https://www.linkedin.com/company/mindbreeze/",
+    "C": "Austria",
+    "D": "Daniel Fallon",
+    "E": "https://www.linkedin.com/in/danielfallon/",
+    "F": "https://www.mindbreeze.com",
+    "G": "Enterprise search, applied artificial intelligence, and deep learning knowledge management.",
+    "H": "Connection request sent ",
+    "I": "2026-11-04T00:00:00",
+    "J": "+43 732 606162-620",
+    "K": "office@mindbreeze.com"
+   }
+  },
+  {
+   "row": 20,
+   "cells": {
+    "A": "Frequentis",
+    "B": "https://www.linkedin.com/search/results/companies/?keywords=Frequentis",
+    "C": "Austria",
+    "D": "Norbert Haslacher",
+    "E": "https://www.linkedin.com/in/norbert-haslacher/",
+    "F": "https://www.frequentis.com",
+    "G": "Communication and information systems for air traffic management and public safety.",
+    "H": "Connection request sent ",
+    "I": "2026-11-04T00:00:00",
+    "J": "   +43 1 81150-0",
+    "K": "marketing@frequentis.com"
+   }
+  },
+  {
+   "row": 21,
+   "cells": {
+    "A": "Adverity",
+    "B": "https://www.linkedin.com/search/results/companies/?keywords=Adverity",
+    "C": "Austria",
+    "D": "Alexander Igelsböck",
+    "E": "https://www.linkedin.com/in/aigelsboeck/",
+    "F": "https://www.adverity.com",
+    "G": "Marketing analytics and data integration platform.",
+    "H": "Connection request sent ",
+    "I": "2026-11-04T00:00:00",
+    "J": "+43 1 8903155",
+    "K": "office@adverity.com"
+   }
+  },
+  {
+   "row": 22,
+   "cells": {
+    "A": "Anyline",
+    "B": "https://www.linkedin.com/search/results/companies/?keywords=Anyline",
+    "C": "Austria",
+    "D": "Lukas Kinigadner",
+    "E": "https://www.linkedin.com/in/lukas-kinigadner/",
+    "F": "https://anyline.com",
+    "G": "Mobile OCR and scanning SDK for text, ID and meter reading.",
+    "H": "Connection request sent ",
+    "I": "2026-11-04T00:00:00",
+    "J": "+43 1 9972856",
+    "K": "office@anyline.com"
+   }
+  },
+  {
+   "row": 23,
+   "cells": {
+    "A": "Bitmovin",
+    "B": "https://www.linkedin.com/search/results/companies/?keywords=Bitmovin",
+    "C": "Austria",
+    "D": "Stefan Lederer",
+    "E": "https://www.linkedin.com/in/stefanlederer/",
+    "F": "https://bitmovin.com",
+    "G": "Video streaming infrastructure and encoding software.",
+    "H": "Connection request sent ",
+    "I": "2026-11-04T00:00:00",
+    "J": " +43 463 203014",
+    "K": "      office@bitmovin.com"
+   }
+  },
+  {
+   "row": 24,
+   "cells": {
+    "A": "Anexia",
+    "B": "https://www.linkedin.com/search/results/companies/?keywords=Anexia",
+    "C": "Austria",
+    "D": "Alexander Windbichler",
+    "E": "https://www.linkedin.com/in/alexanderwindbichler/",
+    "F": "https://anexia.com",
+    "G": "Cloud hosting, managed IT services and custom software development.",
+    "H": "Connection request sent ",
+    "I": "2026-11-04T00:00:00",
+    "J": "+43 50 556",
+    "K": "office@anexia.com"
+   }
+  },
+  {
+   "row": 25,
+   "cells": {
+    "A": "Blockpit",
+    "B": "https://www.linkedin.com/search/results/companies/?keywords=Blockpit",
+    "C": "Austria",
+    "D": "Florian Wimmer",
+    "E": "https://www.linkedin.com/in/florian-wimmer/",
+    "F": "https://www.blockpit.io",
+    "G": "Crypto tax and portfolio tracking software.",
+    "H": "Connection request sent ",
+    "I": "2026-11-04T00:00:00",
+    "J": "-",
+    "K": "press@blockpit.io"
+   }
+  },
+  {
+   "row": 26,
+   "cells": {
+    "A": "COPA-DATA",
+    "B": "https://www.linkedin.com/company/copa-data-headquarters/",
+    "C": "Austria",
+    "D": "Thomas Punzenberger",
+    "E": "https://www.linkedin.com/in/thomas-punzenberger-51005016/",
+    "F": "https://www.copadata.com",
+    "G": "Industrial automation software developer specializing in zenon smart factory solutions.",
+    "H": "Not Contacted",
+    "J": "+43 662 431002-0",
+    "K": "office@copadata.com"
+   }
+  },
+  {
+   "row": 27,
+   "cells": {
+    "A": "Porsche Informatik",
+    "B": "https://www.linkedin.com/company/porsche-informatik-gmbh/",
+    "C": "Austria",
+    "D": "Rainer Trischak",
+    "E": "https://www.linkedin.com/in/rainer-trischak-518a068a/",
+    "F": "https://www.porscheinformatik.at",
+    "G": "Software development arm providing digital systems for automotive wholesale and retail.",
+    "H": "Not Contacted",
+    "J": "\t+43 662 4670-0",
+    "K": "info@porscheinformatik.com"
+   }
+  },
+  {
+   "row": 28,
+   "cells": {
+    "A": "Emarsys",
+    "B": "https://www.linkedin.com/company/emarsys/",
+    "C": "Austria",
+    "D": "Joanna Milliken",
+    "E": "https://www.linkedin.com/in/jomilliken/",
+    "F": "https://emarsys.com",
+    "G": "Omnichannel customer engagement and cloud marketing automation platform.",
+    "H": "Not Contacted",
+    "J": "=43 1 4782080"
+   }
+  },
+  {
+   "row": 29,
+   "cells": {
+    "A": "Wavect GmbH",
+    "B": "https://www.linkedin.com/company/wavect/",
+    "C": "Austria",
+    "D": "Kevin Riedl",
+    "E": "https://www.linkedin.com/in/wsdt/",
+    "F": "https://wavect.io",
+    "G": "Software development and AI consulting agency specializing in web & blockchain solutions.",
+    "H": "Not Contacted",
+    "J": "+43 650 30 566 44",
+    "K": "\toffice@wavect.io"
+   }
+  },
+  {
+   "row": 30,
+   "cells": {
+    "A": "Dotbite",
+    "B": "https://www.linkedin.com/company/dotbite/",
+    "C": "Austria",
+    "D": "Christoph sprenger (CTO)",
+    "E": "https://www.linkedin.com/in/christoph-sprenger/",
+    "F": "https://www.dotbite.at",
+    "G": "Digital studio developing custom software, AI applications, and UX/UI designs.",
+    "H": "Not Contacted",
+    "J": "+43 699 10688913",
+    "K": "hi@dotbite.at"
+   }
+  },
+  {
+   "row": 31,
+   "cells": {
+    "A": "Margelo",
+    "B": "https://www.linkedin.com/company/margelo/",
+    "C": "Austria",
+    "D": "Marc Rousavy",
+    "E": "https://www.linkedin.com/in/mrousavy/",
+    "F": "https://margelo.io",
+    "G": "Specialized mobile application and high-performance React Native development agency.",
+    "H": "Not Contacted",
+    "J": "-",
+    "K": "hello@margelo.com"
+   }
+  },
+  {
+   "row": 32,
+   "cells": {
+    "A": "Decidio GmbH",
+    "B": "https://www.linkedin.com/company/decidio/",
+    "C": "Austria",
+    "D": "Fredrik Gutafsson",
+    "E": "https://www.linkedin.com/in/fredrik-gustafsson/",
+    "F": "https://www.decidio.at",
+    "G": "Custom software development, CRM integration, and enterprise IT consulting.",
+    "H": "Not Contacted",
+    "J": "+43 1 9974231",
+    "K": "contact@decidio.cc"
+   }
+  },
+  {
+   "row": 33,
+   "cells": {
+    "A": "ContentReactor GmbH",
+    "B": "https://www.linkedin.com/company/contentreactor/",
+    "C": "Austria",
+    "D": "Gardowsky",
+    "E": "https://www.linkedin.com/in/gardowsky/",
+    "F": "https://www.contentreactor.io",
+    "G": "Web platform development, backend API architecture, and digital engineering.",
+    "H": "Not Contacted",
+    "J": "+43 660 8072010",
+    "K": "\tsupport@contentreactor.com"
+   }
+  },
+  {
+   "row": 34,
+   "cells": {
+    "A": "SF2 Systems",
+    "B": "https://www.linkedin.com/company/cortical.io/",
+    "C": "Austria",
+    "D": "Francisco Webber",
+    "E": "https://www.linkedin.com/in/franciscoeduardodesousawebber/",
+    "F": "http://sf2systems.com",
+    "G": "Software Development",
+    "H": "Not Contacted",
+    "J": "-",
+    "K": "info@sf2systems.com"
+   }
+  },
+  {
+   "row": 35,
+   "cells": {
+    "A": "Semantic Web Company",
+    "B": "https://www.linkedin.com/company/semantic-web-company/",
+    "C": "Austria",
+    "D": "Robert David (CIO)",
+    "E": "https://www.linkedin.com/in/robert-david-39b47692/",
+    "F": "https://www.semantic-web.com",
+    "G": "Creators of PoolParty Semantic Suite, enterprise AI knowledge graphs and taxonomy software.",
+    "H": "Not Contacted",
+    "J": "+43 1 4021235",
+    "K": "office@semantic-web.com"
+   }
+  },
+  {
+   "row": 36,
+   "cells": {
+    "A": "webLyzard technology",
+    "B": "https://www.linkedin.com/company/weblyzard-technology/",
+    "C": "Austria",
+    "D": "Arno Scharl",
+    "E": "https://www.linkedin.com/in/scharl/",
+    "F": "https://www.weblyzard.com",
+    "G": "Visual text analytics, AI sentiment engine, and big data visualization platforms.",
+    "H": "Not Contacted",
+    "J": "-",
+    "K": "\tinfo@weblyzard.com"
+   }
+  },
+  {
+   "row": 37,
+   "cells": {
+    "A": "Sclable",
+    "B": "https://www.linkedin.com/company/sclable/",
+    "C": "Austria",
+    "D": "Martin Nenning",
+    "E": "https://www.linkedin.com/in/markus-nenning-abb5035/",
+    "F": "https://www.sclable.com",
+    "G": "Enterprise AI products, business process automation, and digital engineering platform.",
+    "H": "Not Contacted",
+    "J": "+43 1 3489088",
+    "K": "\toffice@sclable.com"
+   }
+  },
+  {
+   "row": 38,
+   "cells": {
+    "A": "Datenvorsprung",
+    "B": "https://www.linkedin.com/company/datenvorsprung/",
+    "C": "Austria",
+    "D": "Philipp Neubauer",
+    "E": "https://www.linkedin.com/in/philipp-neubauer-777149329/?locale=de",
+    "F": "https://datenvorsprung.at",
+    "G": "Artificial intelligence software development, predictive analytics, and enterprise ML.",
+    "H": "Not Contacted",
+    "J": "\t+43 1 513111185",
+    "K": "\tteam@datenvorsprung.at"
+   }
+  },
+  {
+   "row": 39,
+   "cells": {
+    "A": "Avataris",
+    "B": "https://www.linkedin.com/company/avataris/",
+    "C": "Austria",
+    "D": "Daniel Holzner",
+    "E": "https://www.linkedin.com/in/schoeggl/",
+    "F": "https://www.avataris.io",
+    "G": "Emotionally intelligent AI companion avatars and 3D human behavior simulation software.",
+    "H": "Not Contacted",
+    "K": "\toffice@avataris.ai"
+   }
+  },
+  {
+   "row": 40,
+   "cells": {
+    "A": "ONTEC AG",
+    "B": "https://www.linkedin.com/company/ontec-ag/",
+    "C": "Austria",
+    "D": "Peter Karney",
+    "E": "https://www.linkedin.com/in/manfred-nowotny-2461562/",
+    "F": "https://www.ontec.at",
+    "G": "Custom software development, enterprise AI integration, and cloud transformation.",
+    "H": "Not Contacted",
+    "J": "+43 1 20 55 20-0",
+    "K": "info@ontec.ai"
+   }
+  },
+  {
+   "row": 41,
+   "cells": {
+    "A": "Ahoi Kapptn!",
+    "B": "https://www.linkedin.com/company/ahoi-kapptn/",
+    "C": "Austria",
+    "D": "Phillippjahoda",
+    "E": "https://www.linkedin.com/in/philippjahoda/",
+    "F": "https://www.ahoikapptn.com",
+    "G": "AI agents studio, digital product engineering, and intelligent web application development.",
+    "H": "Not Contacted",
+    "J": "+43 677 612 791 77",
+    "K": "ahoi@ahoikapptn.com"
+   }
+  },
+  {
+   "row": 42,
+   "cells": {
+    "A": "Pixxel Solutions",
+    "B": "https://www.linkedin.com/company/pixxel-solutions/",
+    "C": "Austria",
+    "D": "Mustafa Baris",
+    "E": "https://www.linkedin.com/in/mustafabaris/",
+    "F": "https://pixxelsolutions.at",
+    "G": "Custom machine learning models, AI app integration, and web software development.",
+    "H": "Not Contacted",
+    "J": "-",
+    "K": "office@pixxel.solutions"
+   }
+  },
+  {
+   "row": 43,
+   "cells": {
+    "A": "Delphidata",
+    "B": "https://www.linkedin.com/company/delphidata/",
+    "C": "Austria",
+    "D": "Lukas-stromeier",
+    "E": "https://www.linkedin.com/in/lukas-strohmeier/",
+    "F": "https://delphidata.io",
+    "G": "Big data analytics, AI business intelligence, and cloud data architecture.",
+    "H": "Not Contacted",
+    "K": "office@delphidata.com"
+   }
+  },
+  {
+   "row": 44,
+   "cells": {
+    "A": "Dowosoft",
+    "B": "https://www.linkedin.com/company/dowosoft/",
+    "C": "Austria",
+    "D": "Philipp Wolschner",
+    "E": "https://www.linkedin.com/in/philippwolschner/",
+    "F": "https://dowosoft.at",
+    "G": "Artificial intelligence software engineering, computer vision, and AR/VR applications.",
+    "H": "Not Contacted",
+    "J": "+43 681 20822331",
+    "K": "info@dowosoft.com"
+   }
+  },
+  {
+   "row": 45,
+   "cells": {
+    "A": "Moonshiner",
+    "B": "https://www.linkedin.com/company/moonshiner/",
+    "C": "Austria",
+    "D": "Gian Juerg",
+    "E": "https://www.linkedin.com/in/gian-juerg-casanova/",
+    "F": "https://moonshiner.at",
+    "G": "Boutique digital product development studio specializing in custom web and AI software.",
+    "H": "Not Contacted",
+    "J": "+43 1 8901287",
+    "K": "office@moonshiner.at"
+   }
+  },
+  {
+   "row": 46,
+   "cells": {
+    "A": "Myna AI Solutions",
+    "B": "https://www.linkedin.com/company/myna-ai/",
+    "C": "Austria",
+    "D": "Melvin jchris",
+    "E": "https://www.linkedin.com/in/melvinjchris/",
+    "F": "https://myna.ai",
+    "G": "AI agents platform, automated marketing algorithms, and intelligent workflow automation.",
+    "H": "Not Contacted",
+    "K": "contact@myna.cx"
+   }
+  },
+  {
+   "row": 47,
+   "cells": {
+    "A": "Qualysoft",
+    "B": "https://www.linkedin.com/company/qualysoft/",
+    "C": "Austria",
+    "D": "Tamas Simon",
+    "E": "https://www.linkedin.com/in/tam%C3%A1s-simon-74363b39/",
+    "F": "https://qualysoft.com",
+    "G": "Enterprise IT software services, digital transformation, and AI automation engineering.",
+    "H": "Not Contacted",
+    "J": "+43 1 409 59 87",
+    "K": "office@qualysoft.at"
+   }
+  },
+  {
+   "row": 48,
+   "cells": {
+    "A": "KML Vision (IKOSA)",
+    "B": "https://www.linkedin.com/company/kml-vision/",
+    "C": "Austria",
+    "D": "Philipp Kainz",
+    "E": "https://www.linkedin.com/in/philipp-kainz/",
+    "F": "https://www.kmlvision.com",
+    "G": "Automated image analysis and computer vision platform powered by AI for life sciences and microscopy.",
+    "H": "Not Contacted",
+    "K": "\toffice@kmlvision.com"
+   }
+  },
+  {
+   "row": 49,
+   "cells": {
+    "A": "MetGIS",
+    "B": "https://www.linkedin.com/company/metgis-gmbh/",
+    "C": "Austria",
+    "D": "Gerald Spreitzhofer",
+    "E": "https://www.linkedin.com/in/dr-gerald-spreitzhofer-a3190113/",
+    "F": "https://www.metgis.com",
+    "G": "Ultra-high-resolution weather algorithms and geospatial AI software for terrain analysis.",
+    "H": "Not Contacted",
+    "J": "+43 1 890 90 32",
+    "K": "\toffice@metgis.com"
+   }
+  },
+  {
+   "row": 50,
+   "cells": {
+    "A": "Sentry Austria",
+    "B": "https://www.linkedin.com/company/sentry/",
+    "C": "Austria",
+    "D": "Millin Desai",
+    "E": "https://www.linkedin.com/in/milin-desai-464757/",
+    "F": "https://sentry.io",
+    "G": "Developer-first application performance monitoring and error tracking software platform.",
+    "H": "Not Contacted",
+    "J": "+43 1 997 43 66",
+    "K": "nelly.strohmer@sentry.io"
+   }
+  },
+  {
+   "row": 51,
+   "cells": {
+    "A": "Usersnap",
+    "B": "https://www.linkedin.com/company/usersnap/",
+    "C": "Austria",
+    "D": "Josef Trauner",
+    "E": "https://www.linkedin.com/in/joseftrauner/",
+    "F": "https://usersnap.com",
+    "G": "Visual feedback, user testing, and customer issue tracking software platform for web applications.",
+    "H": "Not Contacted",
+    "J": "+43 660 1409608",
+    "K": "contact@usersnap.com"
+   }
+  },
+  {
+   "row": 52,
+   "cells": {
+    "A": "Swarm Analytics",
+    "B": "https://www.linkedin.com/company/swarmanalytics/",
+    "C": "Austria",
+    "D": "Wieland Alge",
+    "E": "https://www.linkedin.com/in/wieland-alge-60728735/",
+    "F": "https://swarm-analytics.com",
+    "G": "Edge AI and smart video analytics software for urban mobility and smart traffic.",
+    "K": "support@swarm-analytics.com"
+   }
+  },
+  {
+   "row": 53,
+   "cells": {
+    "A": "Contextflow",
+    "B": "(5) contextflow: Overview | LinkedIn",
+    "C": "Austria",
+    "D": "Markus Holzer",
+    "E": "Markus Holzer | LinkedIn",
+    "F": "https://contextflow.com",
+    "G": "Medical Imaging AI software for radiology decision support and chest CT analysis."
+   }
+  },
+  {
+   "row": 54,
+   "cells": {
+    "A": "Elemica Austria",
+    "B": "https://www.linkedin.com/in/markus-holzer-contextflow/",
+    "C": "Austria",
+    "D": "Art Felman",
+    "E": "Art Feldman | LinkedIn",
+    "F": "Elemica | Digital Supply Chain Management & Execution",
+    "G": "Digital supply chain network software and B2B process automation platform."
+   }
+  },
+  {
+   "row": 55,
+   "cells": {
+    "B": "https://www.linkedin.com/company/etu-gmbh/"
+   }
+  }
+ ]
+}

@@ -1,0 +1,142 @@
+{
+  "$schema": "../format/mapping.schema.json",
+  "mapping_id": "shagufta.wahaj_linkedin",
+  "version": 1,
+  "kind": "leads",
+  "description": "Main LinkedIn register for Wahaj's account: one row per lead, grouped by send-date banners.",
+  "match": {
+    "file_name_regex": "(?i)shagufta",
+    "sheet_name": "Wahaj LinkedIn",
+    "header_fingerprint": [
+      "#",
+      "Lead's Name",
+      "Profile Link",
+      "Region",
+      "Status",
+      "Email Status",
+      "Email",
+      "Comments"
+    ],
+    "min_fingerprint_ratio": 0.7
+  },
+  "layout": {
+    "headerless": false,
+    "header_row": 2,
+    "first_data_row": null,
+    "section_markers": {
+      "enabled": true,
+      "max_marker_column_index": 1,
+      "date_target": "channels.linkedin.date_contacted",
+      "note": "A row holding only a date (e.g. 'Friday, 18th September 2026') starts a new day-batch; its date is applied to the rows below it."
+    }
+  },
+  "columns": [
+    {
+      "source": "Lead's Name",
+      "to": "full_name",
+      "transforms": [
+        "text"
+      ]
+    },
+    {
+      "source": "Profile Link",
+      "to": "linkedin_url",
+      "transforms": [
+        "linkedin_url"
+      ]
+    },
+    {
+      "source": "Region",
+      "to": "country_iso2",
+      "transforms": [
+        "country"
+      ]
+    },
+    {
+      "source": "Status",
+      "to": "channels.linkedin.status",
+      "transforms": [
+        "status:linkedin"
+      ]
+    },
+    {
+      "source": "Email Status",
+      "to": "channels.email.status",
+      "transforms": [
+        "status:email"
+      ]
+    },
+    {
+      "source": "Email",
+      "to": "email",
+      "transforms": [
+        "email"
+      ]
+    },
+    {
+      "source": "col:H",
+      "to": "phones",
+      "transforms": [
+        "phone"
+      ],
+      "note": "Header cell is blank in the file; values look like '01582 478 888 (Work)' or 'Phone:478040904'.",
+      "value_rules": [
+        {
+          "if_matches": "don'?t send email",
+          "action": "null",
+          "flag": "do_not_email_comment"
+        }
+      ]
+    },
+    {
+      "source": "Comments",
+      "to": "notes",
+      "transforms": [
+        "text"
+      ],
+      "value_rules": [
+        {
+          "if_matches": "^\\d+(\\.0)?$",
+          "action": "null",
+          "flag": "stray_number_in_notes"
+        }
+      ]
+    }
+  ],
+  "ignore_columns": [
+    {
+      "source": "#",
+      "reason": "Row numbers restart inside the sheet (e.g. 1.0 appears again lower down), so they cannot be used as an ID."
+    }
+  ],
+  "defaults": {
+    "fields": {
+      "owner": "Wahaj",
+      "linkedin_account": "Wahaj",
+      "source_list": "Shagufta workbook / Wahaj LinkedIn"
+    }
+  },
+  "assumptions": [
+    {
+      "id": "owner_from_sheet_name",
+      "text": "Sheet name suggests the account/owner is Wahaj; not stated inside the sheet.",
+      "needs_confirmation": true
+    },
+    {
+      "id": "batch_date_is_send_date",
+      "text": "The date banner above a block of rows is the day the LinkedIn message/request was sent. Stored as channels.linkedin.date_contacted with date_source='section_banner'.",
+      "needs_confirmation": true
+    },
+    {
+      "id": "blank_status_is_unknown",
+      "text": "Blank status is stored as null, never guessed as 'new'.",
+      "needs_confirmation": false
+    }
+  ],
+  "known_issues": [
+    "Blank header above the phone column (col H).",
+    "Stray numbers/text under Comments from a side list (e.g. 'Follow up').",
+    "Status 'Free Message' under Email Status is not in the status map and is reported, not guessed.",
+    "Date banner 'Sepetember' is a typo and is repaired by the date parser."
+  ]
+}

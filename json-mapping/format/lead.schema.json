@@ -1,0 +1,614 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://zirium.local/schema/lead.schema.json",
+  "title": "Normalized lead (output of the import engine)",
+  "type": "object",
+  "required": [
+    "lead_id",
+    "lead_type",
+    "display_name",
+    "provenance",
+    "flags"
+  ],
+  "properties": {
+    "lead_id": {
+      "type": "string",
+      "pattern": "^ld_[0-9a-f]{12}$"
+    },
+    "lead_key": {
+      "type": "string"
+    },
+    "lead_type": {
+      "enum": [
+        "person",
+        "business",
+        "unknown"
+      ]
+    },
+    "display_name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "full_name": {
+      "type": "string"
+    },
+    "first_name": {
+      "type": "string"
+    },
+    "first_name_guess": {
+      "type": "string"
+    },
+    "last_name": {
+      "type": "string"
+    },
+    "job_title": {
+      "type": "string"
+    },
+    "company_name": {
+      "type": "string"
+    },
+    "company_linkedin_url": {
+      "type": "string",
+      "pattern": "^https://www\\.linkedin\\.com/(company|school|showcase)/[^/\\s]+$"
+    },
+    "linkedin_url": {
+      "type": "string",
+      "pattern": "^https://www\\.linkedin\\.com/in/[^/\\s]+$"
+    },
+    "linkedin_slug": {
+      "type": "string"
+    },
+    "email": {
+      "type": "string",
+      "pattern": "^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$"
+    },
+    "emails": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "phones": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "raw",
+          "normalization"
+        ],
+        "properties": {
+          "e164": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^\\+[1-9]\\d{1,14}$"
+          },
+          "raw": {
+            "type": "string"
+          },
+          "label": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "region": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "is_whatsapp": {
+            "type": "boolean"
+          },
+          "normalization": {
+            "enum": [
+              "as_given",
+              "national_with_region",
+              "assumed_plus_prefix",
+              "unresolved"
+            ]
+          }
+        }
+      }
+    },
+    "phone_e164": {
+      "type": "string",
+      "pattern": "^\\+[1-9]\\d{1,14}$"
+    },
+    "whatsapp_e164": {
+      "type": "string",
+      "pattern": "^\\+[1-9]\\d{1,14}$"
+    },
+    "website": {
+      "type": "string"
+    },
+    "website_domain": {
+      "type": "string"
+    },
+    "instagram_handle": {
+      "type": "string"
+    },
+    "instagram_url": {
+      "type": "string"
+    },
+    "facebook_url": {
+      "type": "string"
+    },
+    "google_maps_url": {
+      "type": "string"
+    },
+    "google_place_id": {
+      "type": "string"
+    },
+    "address": {
+      "type": "string"
+    },
+    "city": {
+      "type": "string"
+    },
+    "area": {
+      "type": "string"
+    },
+    "region_state": {
+      "type": "string"
+    },
+    "country_iso2": {
+      "type": "string",
+      "pattern": "^[A-Z]{2}$"
+    },
+    "country_raw": {
+      "type": "string"
+    },
+    "industry": {
+      "type": "string"
+    },
+    "about": {
+      "type": "string"
+    },
+    "rating": {
+      "type": "number"
+    },
+    "review_count": {
+      "type": "integer"
+    },
+    "followers": {
+      "type": "integer"
+    },
+    "fit_tier": {
+      "type": "string"
+    },
+    "fit_tier_label": {
+      "type": "string"
+    },
+    "lead_strength": {
+      "type": "string"
+    },
+    "website_status": {
+      "type": "string"
+    },
+    "suggested_pitch": {
+      "type": "string"
+    },
+    "owner": {
+      "type": "string"
+    },
+    "linkedin_account": {
+      "type": "string"
+    },
+    "channels": {
+      "type": "object",
+      "properties": {
+        "linkedin": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "status_raw": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "status_confidence": {
+              "enum": [
+                "high",
+                "medium",
+                "low",
+                null
+              ]
+            },
+            "date_contacted": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+            },
+            "date_source": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "account": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          },
+          "additionalProperties": true
+        },
+        "email": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "status_raw": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "status_confidence": {
+              "enum": [
+                "high",
+                "medium",
+                "low",
+                null
+              ]
+            },
+            "date_contacted": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+            },
+            "date_source": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "account": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          },
+          "additionalProperties": true
+        },
+        "phone": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "status_raw": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "status_confidence": {
+              "enum": [
+                "high",
+                "medium",
+                "low",
+                null
+              ]
+            },
+            "date_contacted": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+            },
+            "date_source": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "account": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          },
+          "additionalProperties": true
+        },
+        "whatsapp": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "status_raw": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "status_confidence": {
+              "enum": [
+                "high",
+                "medium",
+                "low",
+                null
+              ]
+            },
+            "date_contacted": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+            },
+            "date_source": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "account": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          },
+          "additionalProperties": true
+        },
+        "instagram": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "status_raw": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "status_confidence": {
+              "enum": [
+                "high",
+                "medium",
+                "low",
+                null
+              ]
+            },
+            "date_contacted": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+            },
+            "date_source": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "account": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          },
+          "additionalProperties": true
+        },
+        "facebook": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "status_raw": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "status_confidence": {
+              "enum": [
+                "high",
+                "medium",
+                "low",
+                null
+              ]
+            },
+            "date_contacted": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+            },
+            "date_source": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "account": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          },
+          "additionalProperties": true
+        },
+        "other": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "status_raw": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "status_confidence": {
+              "enum": [
+                "high",
+                "medium",
+                "low",
+                null
+              ]
+            },
+            "date_contacted": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+            },
+            "date_source": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "account": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          },
+          "additionalProperties": true
+        }
+      },
+      "additionalProperties": false
+    },
+    "overall_status": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "follow_up_date": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "follow_up_note": {
+      "type": "string"
+    },
+    "batch_date": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "reply_text": {
+      "type": "string"
+    },
+    "notes": {
+      "type": "string"
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "contact_points": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "linkedin",
+          "email",
+          "phone",
+          "whatsapp",
+          "instagram",
+          "facebook"
+        ]
+      },
+      "uniqueItems": true
+    },
+    "flags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "extra": {
+      "type": "object"
+    },
+    "provenance": {
+      "type": "object",
+      "required": [
+        "mapping_id",
+        "source_file",
+        "source_row"
+      ],
+      "properties": {
+        "mapping_id": {
+          "type": "string"
+        },
+        "source_file": {
+          "type": "string"
+        },
+        "source_sheet": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "source_row": {
+          "type": "integer"
+        },
+        "source_list": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "batch_label": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    }
+  },
+  "additionalProperties": false
+}

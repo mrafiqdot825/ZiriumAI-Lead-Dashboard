@@ -1,0 +1,2042 @@
+[
+ {
+  "country_raw": "Dubai, UAE",
+  "city": "Dubai",
+  "country_iso2": "AE",
+  "company_name": "Plato Tech",
+  "company_linkedin_url": "https://www.linkedin.com/company/platotech",
+  "job_title": "Co-Founder & CDO",
+  "full_name": "Karunasagar Mohansundar",
+  "linkedin_slug": "karunasagarm",
+  "linkedin_url": "https://www.linkedin.com/in/karunasagarm",
+  "website_domain": "plato.tech",
+  "website": "https://plato.tech",
+  "about": "AI clinical documentation / ambient medical scribe for clinics and hospitals.",
+  "phones": [
+   {
+    "e164": "+971544628555",
+    "raw": "+971 54 462 8555",
+    "label": null,
+    "region": "AE",
+    "is_whatsapp": false,
+    "normalization": "as_given"
+   }
+  ],
+  "emails": [
+   "info@plato.tech"
+  ],
+  "email": "info@plato.tech",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not contacted",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Karunasagar",
+  "phone_e164": "+971544628555",
+  "display_name": "Karunasagar Mohansundar",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email",
+   "phone"
+  ],
+  "overall_status": "new",
+  "lead_key": "li:karunasagarm",
+  "lead_id": "ld_e47bf8352008",
+  "flags": [
+   "name_role_split",
+   "email_generic"
+  ],
+  "provenance": {
+   "mapping_id": "dubai.dubai_companies",
+   "source_file": "37b76970-Dubai_Outreach_Zirium.xlsx",
+   "source_sheet": "Dubai Companies",
+   "source_row": 2,
+   "source_list": "Dubai outreach",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Dubai, UAE",
+  "city": "Dubai",
+  "country_iso2": "AE",
+  "company_name": "CareAI Technology",
+  "company_linkedin_url": "https://www.linkedin.com/company/careai-technology",
+  "job_title": "Director",
+  "full_name": "Himani Sharma",
+  "linkedin_slug": "himani-sharma-88b257406",
+  "linkedin_url": "https://www.linkedin.com/in/himani-sharma-88b257406",
+  "website_domain": "careaitech.com",
+  "website": "https://careaitech.com",
+  "about": "CareAI ONE supports medical-tourism patient journeys, case files, reports, coordination, appointments and follow-ups.",
+  "phones": [
+   {
+    "e164": "+971585840733",
+    "raw": "+971 58 584 0733",
+    "label": null,
+    "region": "AE",
+    "is_whatsapp": false,
+    "normalization": "as_given"
+   }
+  ],
+  "emails": [
+   "info@careaitech.com"
+  ],
+  "email": "info@careaitech.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not contacted",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Himani",
+  "phone_e164": "+971585840733",
+  "display_name": "Himani Sharma",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email",
+   "phone"
+  ],
+  "overall_status": "new",
+  "lead_key": "li:himani-sharma-88b257406",
+  "lead_id": "ld_53f4e4ecf1ee",
+  "flags": [
+   "name_role_split",
+   "email_generic"
+  ],
+  "provenance": {
+   "mapping_id": "dubai.dubai_companies",
+   "source_file": "37b76970-Dubai_Outreach_Zirium.xlsx",
+   "source_sheet": "Dubai Companies",
+   "source_row": 3,
+   "source_list": "Dubai outreach",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Abu Dhabi / UAE",
+  "city": "Abu Dhabi",
+  "country_iso2": "AE",
+  "company_name": "HealthStay.io",
+  "company_linkedin_url": "https://www.linkedin.com/company/healthstay",
+  "job_title": "COO & Co-Founderr",
+  "full_name": "Ruairí Tubrid",
+  "linkedin_slug": "ruairi-tubrid-58a5699a",
+  "linkedin_url": "https://www.linkedin.com/in/ruairi-tubrid-58a5699a",
+  "website_domain": "healthstay.io",
+  "website": "https://www.healthstay.io",
+  "about": "AI-native patient operating system for private healthcare and medical tourism; automates enquiries, referrals, patient coordination and follow-up.",
+  "phones": [
+   {
+    "e164": "+971585004274",
+    "raw": "+971 58 500 4274",
+    "label": null,
+    "region": "AE",
+    "is_whatsapp": false,
+    "normalization": "as_given"
+   }
+  ],
+  "emails": [
+   "info@healthstay.io"
+  ],
+  "email": "info@healthstay.io",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not contacted",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Ruairí",
+  "phone_e164": "+971585004274",
+  "display_name": "Ruairí Tubrid",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email",
+   "phone"
+  ],
+  "overall_status": "new",
+  "lead_key": "li:ruairi-tubrid-58a5699a",
+  "lead_id": "ld_c87ac899e46c",
+  "flags": [
+   "name_role_split",
+   "email_generic"
+  ],
+  "provenance": {
+   "mapping_id": "dubai.dubai_companies",
+   "source_file": "37b76970-Dubai_Outreach_Zirium.xlsx",
+   "source_sheet": "Dubai Companies",
+   "source_row": 4,
+   "source_list": "Dubai outreach",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Dubai",
+  "city": "Dubai",
+  "country_iso2": "AE",
+  "company_name": "Digi7",
+  "company_linkedin_url": "https://www.linkedin.com/company/digi7ae",
+  "full_name": "Ahmed al Haj",
+  "linkedin_slug": "ahmad-al-haj",
+  "linkedin_url": "https://www.linkedin.com/in/ahmad-al-haj",
+  "website_domain": "digi7.ae",
+  "website": "https://www.digi7.ae",
+  "about": "UAE digital healthcare company focused on HealthTech, digital medicine, AI and cross-border technology partnerships.",
+  "phones": [
+   {
+    "e164": "+97124444551",
+    "raw": "+971 2 444 4551",
+    "label": null,
+    "region": "AE",
+    "is_whatsapp": false,
+    "normalization": "as_given"
+   }
+  ],
+  "emails": [
+   "info@digi7.ae"
+  ],
+  "email": "info@digi7.ae",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not contacted",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Ahmed",
+  "phone_e164": "+97124444551",
+  "display_name": "Ahmed al Haj",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email",
+   "phone"
+  ],
+  "overall_status": "new",
+  "lead_key": "li:ahmad-al-haj",
+  "lead_id": "ld_5df931f1516d",
+  "flags": [
+   "email_generic"
+  ],
+  "provenance": {
+   "mapping_id": "dubai.dubai_companies",
+   "source_file": "37b76970-Dubai_Outreach_Zirium.xlsx",
+   "source_sheet": "Dubai Companies",
+   "source_row": 5,
+   "source_list": "Dubai outreach",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Dubai",
+  "city": "Dubai",
+  "country_iso2": "AE",
+  "company_name": "SynapseHealthTech",
+  "company_linkedin_url": "https://www.linkedin.com/company/synapsehealthtech",
+  "full_name": "Ahmed Al Farsi",
+  "linkedin_slug": "synapsehealthtech",
+  "linkedin_url": "https://www.linkedin.com/in/synapsehealthtech",
+  "website_domain": "synapsehealthtech.com",
+  "website": "https://synapsehealthtech.com",
+  "about": "Healthcare technology company with a Dubai presence and clinical AI strategy / product focus.",
+  "emails": [
+   "info@synapsehealthtech.com"
+  ],
+  "email": "info@synapsehealthtech.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not contacted",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Ahmed",
+  "display_name": "Ahmed Al Farsi",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "new",
+  "lead_key": "li:synapsehealthtech",
+  "lead_id": "ld_6205cbe39b14",
+  "flags": [
+   "email_generic"
+  ],
+  "provenance": {
+   "mapping_id": "dubai.dubai_companies",
+   "source_file": "37b76970-Dubai_Outreach_Zirium.xlsx",
+   "source_sheet": "Dubai Companies",
+   "source_row": 6,
+   "source_list": "Dubai outreach",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Dubai, UAE",
+  "city": "Dubai",
+  "country_iso2": "AE",
+  "company_name": "Kwelio",
+  "company_linkedin_url": "https://www.linkedin.com/company/kwelio",
+  "job_title": "Co-founder & CEO",
+  "full_name": "Mohamed Alrahma",
+  "linkedin_slug": "malrahma",
+  "linkedin_url": "https://www.linkedin.com/in/malrahma",
+  "website_domain": "kwelio.com",
+  "website": "https://kwelio.com",
+  "about": "Medication-adherence and health-insurance technology; POP member app and Kwelix insurer platform.",
+  "emails": [
+   "partners@kwelio.com"
+  ],
+  "email": "partners@kwelio.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not contacted",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Mohamed",
+  "display_name": "Mohamed Alrahma",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "new",
+  "lead_key": "li:malrahma",
+  "lead_id": "ld_652ab31ddc4e",
+  "flags": [
+   "name_role_split"
+  ],
+  "provenance": {
+   "mapping_id": "dubai.dubai_companies",
+   "source_file": "37b76970-Dubai_Outreach_Zirium.xlsx",
+   "source_sheet": "Dubai Companies",
+   "source_row": 7,
+   "source_list": "Dubai outreach",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Dubai, UAE",
+  "city": "Dubai",
+  "country_iso2": "AE",
+  "company_name": "Nabta Health",
+  "company_linkedin_url": "https://www.linkedin.com/company/nabtahealth",
+  "full_name": "Sophie Louise",
+  "linkedin_slug": "sophie-louise-smith",
+  "linkedin_url": "https://www.linkedin.com/in/sophie-louise-smith",
+  "website_domain": "business.nabtahealth.com",
+  "website": "https://www.business.nabtahealth.com",
+  "about": "Women's health platform combining digital, at-home and clinical care with data-supported pathways.",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not contacted",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Sophie",
+  "display_name": "Sophie Louise",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "new",
+  "lead_key": "li:sophie-louise-smith",
+  "lead_id": "ld_a692aa05a7c4",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "dubai.dubai_companies",
+   "source_file": "37b76970-Dubai_Outreach_Zirium.xlsx",
+   "source_sheet": "Dubai Companies",
+   "source_row": 8,
+   "source_list": "Dubai outreach",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Dubai, UAE",
+  "city": "Dubai",
+  "country_iso2": "AE",
+  "company_name": "Hlthera",
+  "company_linkedin_url": "https://www.linkedin.com/company/hlthera",
+  "job_title": "Founder",
+  "full_name": "Nader Nassar",
+  "linkedin_slug": "nader95-n",
+  "linkedin_url": "https://www.linkedin.com/in/nader95-n",
+  "website_domain": "hlthera.com",
+  "website": "https://www.hlthera.com",
+  "about": "AI-powered health ecosystem connecting individuals, healthcare professionals and providers.",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not contacted",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Nader",
+  "display_name": "Nader Nassar",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "new",
+  "lead_key": "li:nader95-n",
+  "lead_id": "ld_811f3d12d6b1",
+  "flags": [
+   "name_role_split"
+  ],
+  "provenance": {
+   "mapping_id": "dubai.dubai_companies",
+   "source_file": "37b76970-Dubai_Outreach_Zirium.xlsx",
+   "source_sheet": "Dubai Companies",
+   "source_row": 9,
+   "source_list": "Dubai outreach",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Dubai, UAE",
+  "city": "Dubai",
+  "country_iso2": "AE",
+  "company_name": "HealthMov Solutions",
+  "company_linkedin_url": "https://www.linkedin.com/company/healthmov",
+  "full_name": "Oliver Jourdeuil",
+  "linkedin_slug": "olivierjourdeuil",
+  "linkedin_url": "https://www.linkedin.com/in/olivierjourdeuil",
+  "website_domain": "healthmov.com",
+  "website": "https://www.healthmov.com",
+  "about": "AI-driven employee health and wellbeing platform focused on risk, prevention and personalized care.",
+  "emails": [
+   "contact@healthmov.com"
+  ],
+  "email": "contact@healthmov.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not contacted",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Oliver",
+  "display_name": "Oliver Jourdeuil",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "new",
+  "lead_key": "li:olivierjourdeuil",
+  "lead_id": "ld_ffda7967b20f",
+  "flags": [
+   "email_generic"
+  ],
+  "provenance": {
+   "mapping_id": "dubai.dubai_companies",
+   "source_file": "37b76970-Dubai_Outreach_Zirium.xlsx",
+   "source_sheet": "Dubai Companies",
+   "source_row": 10,
+   "source_list": "Dubai outreach",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Dubai, UAE",
+  "city": "Dubai",
+  "country_iso2": "AE",
+  "company_name": "UDENZ",
+  "extra": {
+   "linkedin_label": "https://www.linkedin.com/search/results/companies/?keywords=UDENZ"
+  },
+  "full_name": "Hisham Safadi",
+  "linkedin_slug": "hishamsafadi-ceo",
+  "linkedin_url": "https://www.linkedin.com/in/hishamsafadi-ceo",
+  "website_domain": "udenz.io",
+  "website": "https://www.udenz.io",
+  "about": "AI-powered dental diagnostics and practice-management platform.",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not contacted",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Hisham",
+  "display_name": "Hisham Safadi",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "new",
+  "lead_key": "li:hishamsafadi-ceo",
+  "lead_id": "ld_43c965ad52a3",
+  "flags": [
+   "linkedin_not_a_url"
+  ],
+  "provenance": {
+   "mapping_id": "dubai.dubai_companies",
+   "source_file": "37b76970-Dubai_Outreach_Zirium.xlsx",
+   "source_sheet": "Dubai Companies",
+   "source_row": 11,
+   "source_list": "Dubai outreach",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Dubai, UAE",
+  "city": "Dubai",
+  "country_iso2": "AE",
+  "company_name": "TruDoc",
+  "company_linkedin_url": "https://www.linkedin.com/company/trudocgroup",
+  "full_name": "Asad Khan",
+  "linkedin_slug": "asadkhan2",
+  "linkedin_url": "https://www.linkedin.com/in/asadkhan2",
+  "website_domain": "trudocgroup.com",
+  "website": "https://trudocgroup.com",
+  "about": "Virtual-first healthcare and telemedicine services across the GCC.",
+  "emails": [
+   "info@trudocgroup.com"
+  ],
+  "email": "info@trudocgroup.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not contacted",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Asad",
+  "display_name": "Asad Khan",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "new",
+  "lead_key": "li:asadkhan2",
+  "lead_id": "ld_b04603739803",
+  "flags": [
+   "email_generic"
+  ],
+  "provenance": {
+   "mapping_id": "dubai.dubai_companies",
+   "source_file": "37b76970-Dubai_Outreach_Zirium.xlsx",
+   "source_sheet": "Dubai Companies",
+   "source_row": 12,
+   "source_list": "Dubai outreach",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Dubai, UAE",
+  "city": "Dubai",
+  "country_iso2": "AE",
+  "company_name": "Okadoc",
+  "company_linkedin_url": "https://www.linkedin.com/company/okadoc",
+  "job_title": "Founder",
+  "full_name": "Fodhil Benturquia",
+  "linkedin_slug": "fodhil",
+  "linkedin_url": "https://www.linkedin.com/in/fodhil",
+  "website_domain": "okadoc.com",
+  "website": "https://www.okadoc.com",
+  "about": "Digital doctor-booking, telehealth and healthcare-access platform for providers and patients.",
+  "emails": [
+   "info@okadoc.com"
+  ],
+  "email": "info@okadoc.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not contacted",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Fodhil",
+  "display_name": "Fodhil Benturquia",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "new",
+  "lead_key": "li:fodhil",
+  "lead_id": "ld_2ff50e82b287",
+  "flags": [
+   "name_role_split",
+   "email_generic"
+  ],
+  "provenance": {
+   "mapping_id": "dubai.dubai_companies",
+   "source_file": "37b76970-Dubai_Outreach_Zirium.xlsx",
+   "source_sheet": "Dubai Companies",
+   "source_row": 13,
+   "source_list": "Dubai outreach",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Dubai, UAE",
+  "city": "Dubai",
+  "country_iso2": "AE",
+  "company_name": "Health at Hand",
+  "company_linkedin_url": "https://www.linkedin.com/company/health-at-hand-healthcare",
+  "job_title": "MD",
+  "full_name": "Sameer Mankani",
+  "linkedin_slug": "sameer-mankani-092a697a",
+  "linkedin_url": "https://www.linkedin.com/in/sameer-mankani-092a697a",
+  "website_domain": "healthathand.com",
+  "website": "https://www.healthathand.com",
+  "about": "Telehealth provider offering online consultations and digital access to clinicians.",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not contacted",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Sameer",
+  "display_name": "Sameer Mankani",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "new",
+  "lead_key": "li:sameer-mankani-092a697a",
+  "lead_id": "ld_408340ff72d1",
+  "flags": [
+   "name_role_split"
+  ],
+  "provenance": {
+   "mapping_id": "dubai.dubai_companies",
+   "source_file": "37b76970-Dubai_Outreach_Zirium.xlsx",
+   "source_sheet": "Dubai Companies",
+   "source_row": 14,
+   "source_list": "Dubai outreach",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Dubai / UAE",
+  "city": "Dubai",
+  "country_iso2": "AE",
+  "company_name": "Tapy",
+  "company_linkedin_url": "https://www.linkedin.com/company/tapyaman",
+  "full_name": "Yossef al Hussiny",
+  "linkedin_slug": "youssef-al-hussiny-696284380",
+  "linkedin_url": "https://www.linkedin.com/in/youssef-al-hussiny-696284380",
+  "website_domain": "tapy.ae",
+  "website": "https://www.tapy.ae/home",
+  "about": "AI-powered wearable and safety technology for older adults and people of determination.",
+  "phones": [
+   {
+    "e164": "+971506462903",
+    "raw": "+971 50 6462903",
+    "label": null,
+    "region": "AE",
+    "is_whatsapp": false,
+    "normalization": "as_given"
+   }
+  ],
+  "emails": [
+   "info@tapy.ae"
+  ],
+  "email": "info@tapy.ae",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not contacted",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Yossef",
+  "phone_e164": "+971506462903",
+  "display_name": "Yossef al Hussiny",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email",
+   "phone"
+  ],
+  "overall_status": "new",
+  "lead_key": "li:youssef-al-hussiny-696284380",
+  "lead_id": "ld_b05821c506c6",
+  "flags": [
+   "email_generic"
+  ],
+  "provenance": {
+   "mapping_id": "dubai.dubai_companies",
+   "source_file": "37b76970-Dubai_Outreach_Zirium.xlsx",
+   "source_sheet": "Dubai Companies",
+   "source_row": 15,
+   "source_list": "Dubai outreach",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Dubai, UAE",
+  "city": "Dubai",
+  "country_iso2": "AE",
+  "company_name": "Eternell",
+  "company_linkedin_url": "https://www.linkedin.com/company/eternell-holistic-longevity",
+  "full_name": "Vikaash Sharma",
+  "linkedin_slug": "thatsjustme",
+  "linkedin_url": "https://www.linkedin.com/in/thatsjustme",
+  "website_domain": "eternell.org",
+  "website": "https://www.eternell.org",
+  "about": "Precision-longevity platform combining diagnostics, multi-omics and AI-supported healthspan insights.",
+  "phones": [
+   {
+    "e164": "+971585366055",
+    "raw": "+971 58 536 6055",
+    "label": null,
+    "region": "AE",
+    "is_whatsapp": false,
+    "normalization": "as_given"
+   }
+  ],
+  "emails": [
+   "info@eternell.org"
+  ],
+  "email": "info@eternell.org",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not contacted",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Vikaash",
+  "phone_e164": "+971585366055",
+  "display_name": "Vikaash Sharma",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email",
+   "phone"
+  ],
+  "overall_status": "new",
+  "lead_key": "li:thatsjustme",
+  "lead_id": "ld_395235b7162e",
+  "flags": [
+   "email_generic"
+  ],
+  "provenance": {
+   "mapping_id": "dubai.dubai_companies",
+   "source_file": "37b76970-Dubai_Outreach_Zirium.xlsx",
+   "source_sheet": "Dubai Companies",
+   "source_row": 16,
+   "source_list": "Dubai outreach",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Abu Dhabi / UAE",
+  "city": "Abu Dhabi",
+  "country_iso2": "AE",
+  "company_name": "Alliance Care Technologies",
+  "company_linkedin_url": "https://www.linkedin.com/company/alliance-care-technologies",
+  "full_name": "Michele Tarnow",
+  "linkedin_slug": "micheletarnow",
+  "linkedin_url": "https://www.linkedin.com/in/micheletarnow",
+  "website_domain": "alliancecaretechnologies.com",
+  "website": "https://alliancecaretechnologies.com",
+  "about": "AI early-warning system analyzing symptoms to help hospitals identify infectious-disease spread.",
+  "emails": [
+   "value@alliancecaretech.com"
+  ],
+  "email": "value@alliancecaretech.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not contacted",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Michele",
+  "display_name": "Michele Tarnow",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "new",
+  "lead_key": "li:micheletarnow",
+  "lead_id": "ld_919882175704",
+  "flags": [
+   "email_domain_differs_from_website"
+  ],
+  "provenance": {
+   "mapping_id": "dubai.dubai_companies",
+   "source_file": "37b76970-Dubai_Outreach_Zirium.xlsx",
+   "source_sheet": "Dubai Companies",
+   "source_row": 17,
+   "source_list": "Dubai outreach",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Dubai, UAE",
+  "city": "Dubai",
+  "country_iso2": "AE",
+  "company_name": "ORYX Medical AI",
+  "company_linkedin_url": "https://www.linkedin.com/company/oryx-medical-ai",
+  "full_name": "Maha Khamlichi",
+  "linkedin_slug": "maha-khamlichi-5284ba186",
+  "linkedin_url": "https://www.linkedin.com/in/maha-khamlichi-5284ba186",
+  "website_domain": "oryxmedical.ai",
+  "website": "https://oryxmedical.ai",
+  "about": "AI-enabled electronic medical records and clinic workflow software for scheduling, billing and documentation.",
+  "phones": [
+   {
+    "e164": "+971585871103",
+    "raw": "+971 58 587 1103",
+    "label": null,
+    "region": "AE",
+    "is_whatsapp": false,
+    "normalization": "as_given"
+   }
+  ],
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not contacted",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Maha",
+  "phone_e164": "+971585871103",
+  "display_name": "Maha Khamlichi",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "phone"
+  ],
+  "overall_status": "new",
+  "lead_key": "li:maha-khamlichi-5284ba186",
+  "lead_id": "ld_ebbc3248ab49",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "dubai.dubai_companies",
+   "source_file": "37b76970-Dubai_Outreach_Zirium.xlsx",
+   "source_sheet": "Dubai Companies",
+   "source_row": 18,
+   "source_list": "Dubai outreach",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Dubai, UAE",
+  "city": "Dubai",
+  "country_iso2": "AE",
+  "company_name": "HYVE AI Labs",
+  "company_linkedin_url": "https://www.linkedin.com/company/hyve-ai-labs",
+  "job_title": "CTO",
+  "full_name": "S Ranjan",
+  "linkedin_slug": "s-ranjan-272b513a6",
+  "linkedin_url": "https://www.linkedin.com/in/s-ranjan-272b513a6",
+  "website_domain": "hyve.ae",
+  "website": "https://www.hyve.ae",
+  "about": "AI agents, enterprise software, MLOps and mobile applications for regulated and commercial sectors.",
+  "phones": [
+   {
+    "e164": "+971509141513",
+    "raw": "+971 50 914 1513",
+    "label": null,
+    "region": "AE",
+    "is_whatsapp": false,
+    "normalization": "as_given"
+   }
+  ],
+  "emails": [
+   "ai@hyve.ae"
+  ],
+  "email": "ai@hyve.ae",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not contacted",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "S",
+  "phone_e164": "+971509141513",
+  "display_name": "S Ranjan",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email",
+   "phone"
+  ],
+  "overall_status": "new",
+  "lead_key": "li:s-ranjan-272b513a6",
+  "lead_id": "ld_6d01b0178818",
+  "flags": [
+   "name_role_split"
+  ],
+  "provenance": {
+   "mapping_id": "dubai.dubai_companies",
+   "source_file": "37b76970-Dubai_Outreach_Zirium.xlsx",
+   "source_sheet": "Dubai Companies",
+   "source_row": 19,
+   "source_list": "Dubai outreach",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Dubai, UAE",
+  "city": "Dubai",
+  "country_iso2": "AE",
+  "company_name": "1001 AI",
+  "company_linkedin_url": "https://www.linkedin.com/company/ai-1001",
+  "job_title": "Founder",
+  "full_name": "Bilal Abu-Ghazaleh",
+  "linkedin_slug": "blag",
+  "linkedin_url": "https://www.linkedin.com/in/blag",
+  "website_domain": "1001.ai",
+  "website": "https://1001.ai",
+  "about": "AI research and infrastructure company building AI-native systems for critical industries.",
+  "emails": [
+   "contact@1001.ai"
+  ],
+  "email": "contact@1001.ai",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not contacted",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Bilal",
+  "display_name": "Bilal Abu-Ghazaleh",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "new",
+  "lead_key": "li:blag",
+  "lead_id": "ld_26fe1497df7d",
+  "flags": [
+   "name_role_split",
+   "email_generic"
+  ],
+  "provenance": {
+   "mapping_id": "dubai.dubai_companies",
+   "source_file": "37b76970-Dubai_Outreach_Zirium.xlsx",
+   "source_sheet": "Dubai Companies",
+   "source_row": 20,
+   "source_list": "Dubai outreach",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Dubai, UAE",
+  "city": "Dubai",
+  "country_iso2": "AE",
+  "company_name": "BankBuddy.ai (Affinsys AI)",
+  "company_linkedin_url": "https://www.linkedin.com/company/affinsys-ai",
+  "full_name": "Aditya Bhagat",
+  "linkedin_slug": "adityabhagat",
+  "linkedin_url": "https://www.linkedin.com/in/adityabhagat",
+  "website_domain": "bankbuddy.ai",
+  "website": "https://bankbuddy.ai",
+  "about": "Conversational AI, digital banking, identity verification and customer-engagement solutions for banks and telcos.",
+  "phones": [
+   {
+    "e164": "+971501627569",
+    "raw": "+971 50 1627569",
+    "label": null,
+    "region": "AE",
+    "is_whatsapp": false,
+    "normalization": "as_given"
+   }
+  ],
+  "emails": [
+   "hello@affinsys.com"
+  ],
+  "email": "hello@affinsys.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not contacted",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Aditya",
+  "phone_e164": "+971501627569",
+  "display_name": "Aditya Bhagat",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email",
+   "phone"
+  ],
+  "overall_status": "new",
+  "lead_key": "li:adityabhagat",
+  "lead_id": "ld_9b0d658d90a7",
+  "flags": [
+   "email_generic",
+   "email_domain_differs_from_website"
+  ],
+  "provenance": {
+   "mapping_id": "dubai.dubai_companies",
+   "source_file": "37b76970-Dubai_Outreach_Zirium.xlsx",
+   "source_sheet": "Dubai Companies",
+   "source_row": 21,
+   "source_list": "Dubai outreach",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Dubai, UAE",
+  "city": "Dubai",
+  "country_iso2": "AE",
+  "company_name": "Qureos",
+  "company_linkedin_url": "https://www.linkedin.com/company/qureos",
+  "full_name": "Alexander Epure",
+  "linkedin_slug": "alexanderepure",
+  "linkedin_url": "https://www.linkedin.com/in/alexanderepure",
+  "website_domain": "qureos.com",
+  "website": "https://www.qureos.com",
+  "about": "AI-powered recruitment and talent-matching software for employers and job seekers.",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not contacted",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Alexander",
+  "display_name": "Alexander Epure",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "new",
+  "lead_key": "li:alexanderepure",
+  "lead_id": "ld_cce9b72f3ce6",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "dubai.dubai_companies",
+   "source_file": "37b76970-Dubai_Outreach_Zirium.xlsx",
+   "source_sheet": "Dubai Companies",
+   "source_row": 22,
+   "source_list": "Dubai outreach",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Dubai, UAE",
+  "city": "Dubai",
+  "country_iso2": "AE",
+  "company_name": "ZIWO",
+  "company_linkedin_url": "https://www.linkedin.com/company/ziwo",
+  "full_name": "Renaud D.",
+  "linkedin_slug": "renauddegonfreville",
+  "linkedin_url": "https://www.linkedin.com/in/renauddegonfreville",
+  "website_domain": "ziwo.io",
+  "website": "https://www.ziwo.io",
+  "about": "Cloud telephony, contact-center software and AI-powered voice agents for customer conversations.",
+  "phones": [
+   {
+    "e164": "+97145126226",
+    "raw": "+971 4 512 62 26",
+    "label": null,
+    "region": "AE",
+    "is_whatsapp": false,
+    "normalization": "as_given"
+   }
+  ],
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not contacted",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Renaud",
+  "phone_e164": "+97145126226",
+  "display_name": "Renaud D.",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "phone"
+  ],
+  "overall_status": "new",
+  "lead_key": "li:renauddegonfreville",
+  "lead_id": "ld_09b20d1dce8a",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "dubai.dubai_companies",
+   "source_file": "37b76970-Dubai_Outreach_Zirium.xlsx",
+   "source_sheet": "Dubai Companies",
+   "source_row": 23,
+   "source_list": "Dubai outreach",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Dubai / UAE",
+  "city": "Dubai",
+  "country_iso2": "AE",
+  "company_name": "WideBot",
+  "company_linkedin_url": "https://www.linkedin.com/company/widebot",
+  "full_name": "Mohammed Nabeel",
+  "linkedin_slug": "thisisnabil",
+  "linkedin_url": "https://www.linkedin.com/in/thisisnabil",
+  "website_domain": "widebot.ai",
+  "website": "https://widebot.ai",
+  "about": "Arabic-first generative AI and enterprise agent platform for businesses and government.",
+  "phones": [
+   {
+    "e164": "+966509498071",
+    "raw": "+966 50 949 8071",
+    "label": null,
+    "region": "SA",
+    "is_whatsapp": false,
+    "normalization": "as_given"
+   }
+  ],
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not contacted",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Mohammed",
+  "phone_e164": "+966509498071",
+  "display_name": "Mohammed Nabeel",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "phone"
+  ],
+  "overall_status": "new",
+  "lead_key": "li:thisisnabil",
+  "lead_id": "ld_3c150231535a",
+  "flags": [
+   "phone_country_differs_from_lead_country"
+  ],
+  "provenance": {
+   "mapping_id": "dubai.dubai_companies",
+   "source_file": "37b76970-Dubai_Outreach_Zirium.xlsx",
+   "source_sheet": "Dubai Companies",
+   "source_row": 24,
+   "source_list": "Dubai outreach",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Dubai, UAE",
+  "city": "Dubai",
+  "country_iso2": "AE",
+  "company_name": "Micropolis Robotics",
+  "company_linkedin_url": "https://www.linkedin.com/company/micropolis-robotics",
+  "full_name": "Fareed Al Jawhari",
+  "linkedin_slug": "fareed-aljawhari-1061a821",
+  "linkedin_url": "https://www.linkedin.com/in/fareed-aljawhari-1061a821",
+  "website_domain": "micropolis.ai",
+  "website": "https://www.micropolis.ai",
+  "about": "Robotics and AI systems for automating large-scale operations and autonomous mobility.",
+  "phones": [
+   {
+    "e164": "+97142767008",
+    "raw": "+971 4 276 7008",
+    "label": null,
+    "region": "AE",
+    "is_whatsapp": false,
+    "normalization": "as_given"
+   }
+  ],
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not contacted",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Fareed",
+  "phone_e164": "+97142767008",
+  "display_name": "Fareed Al Jawhari",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "phone"
+  ],
+  "overall_status": "new",
+  "lead_key": "li:fareed-aljawhari-1061a821",
+  "lead_id": "ld_938b6f769744",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "dubai.dubai_companies",
+   "source_file": "37b76970-Dubai_Outreach_Zirium.xlsx",
+   "source_sheet": "Dubai Companies",
+   "source_row": 25,
+   "source_list": "Dubai outreach",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Dubai / UAE",
+  "city": "Dubai",
+  "country_iso2": "AE",
+  "company_name": "teammates ai",
+  "company_linkedin_url": "https://www.linkedin.com/company/uktobai",
+  "full_name": "Kareem Ayad",
+  "linkedin_slug": "kareemayyad",
+  "linkedin_url": "https://www.linkedin.com/in/kareemayyad",
+  "website_domain": "uktob.ai",
+  "website": "https://www.uktob.ai",
+  "about": "Generative AI platform and AI agents for businesses across the MENA region.",
+  "emails": [
+   "info@teamatesai.com"
+  ],
+  "email": "info@teamatesai.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not contacted",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Kareem",
+  "display_name": "Kareem Ayad",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "new",
+  "lead_key": "li:kareemayyad",
+  "lead_id": "ld_e5f90abc1279",
+  "flags": [
+   "email_generic",
+   "email_domain_differs_from_website"
+  ],
+  "provenance": {
+   "mapping_id": "dubai.dubai_companies",
+   "source_file": "37b76970-Dubai_Outreach_Zirium.xlsx",
+   "source_sheet": "Dubai Companies",
+   "source_row": 26,
+   "source_list": "Dubai outreach",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Dubai / UAE",
+  "city": "Dubai",
+  "country_iso2": "AE",
+  "company_name": "Synapse Analytics",
+  "company_linkedin_url": "https://www.linkedin.com/company/synapse-analytics",
+  "job_title": "Co-founder",
+  "full_name": "Ahmed Abaza",
+  "linkedin_slug": "ahmed-fouad-abaza",
+  "linkedin_url": "https://www.linkedin.com/in/ahmed-fouad-abaza",
+  "website_domain": "synapse-analytics.io",
+  "website": "https://www.synapse-analytics.io",
+  "about": "AI and data-science solutions helping enterprises build and deploy machine-learning systems.",
+  "emails": [
+   "conatct@synapseanalytics.com"
+  ],
+  "email": "conatct@synapseanalytics.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not contacted",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Ahmed",
+  "display_name": "Ahmed Abaza",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "new",
+  "lead_key": "li:ahmed-fouad-abaza",
+  "lead_id": "ld_941dde5ddb38",
+  "flags": [
+   "name_role_split",
+   "email_domain_differs_from_website"
+  ],
+  "provenance": {
+   "mapping_id": "dubai.dubai_companies",
+   "source_file": "37b76970-Dubai_Outreach_Zirium.xlsx",
+   "source_sheet": "Dubai Companies",
+   "source_row": 27,
+   "source_list": "Dubai outreach",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Dubai, UAE",
+  "city": "Dubai",
+  "country_iso2": "AE",
+  "company_name": "Alaan",
+  "company_linkedin_url": "https://www.linkedin.com/company/alaanpay",
+  "full_name": "Parthi Duraisamy",
+  "linkedin_slug": "parthiduraisamy",
+  "linkedin_url": "https://www.linkedin.com/in/parthiduraisamy",
+  "website_domain": "alaan.com",
+  "website": "https://www.alaan.com",
+  "about": "AI-enabled corporate cards, spend management and finance automation for businesses.",
+  "phones": [
+   {
+    "e164": "+971588258554",
+    "raw": "+971588258554",
+    "label": null,
+    "region": "AE",
+    "is_whatsapp": false,
+    "normalization": "as_given"
+   }
+  ],
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not contacted",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Parthi",
+  "phone_e164": "+971588258554",
+  "display_name": "Parthi Duraisamy",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "phone"
+  ],
+  "overall_status": "new",
+  "lead_key": "li:parthiduraisamy",
+  "lead_id": "ld_9768a8dc8c53",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "dubai.dubai_companies",
+   "source_file": "37b76970-Dubai_Outreach_Zirium.xlsx",
+   "source_sheet": "Dubai Companies",
+   "source_row": 28,
+   "source_list": "Dubai outreach",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Dubai",
+  "city": "Dubai",
+  "country_iso2": "AE",
+  "company_name": "Progmize solutions",
+  "extra": {
+   "linkedin_label": "(6) Progmize Software Systems: About | LinkedIn"
+  },
+  "website_domain": "progmize.ae",
+  "website": "https://progmize.ae",
+  "about": "A software development company offering custom software, website and mobile-related digital solutions, SaaS development, and e-commerce platforms",
+  "phones": [
+   {
+    "e164": "+971508940143",
+    "raw": "971508940143",
+    "label": null,
+    "region": "AE",
+    "is_whatsapp": false,
+    "normalization": "national_with_region"
+   }
+  ],
+  "emails": [
+   "info@progmize.ae"
+  ],
+  "email": "info@progmize.ae",
+  "phone_e164": "+971508940143",
+  "display_name": "Progmize solutions",
+  "lead_type": "business",
+  "contact_points": [
+   "email",
+   "phone"
+  ],
+  "overall_status": null,
+  "lead_key": "em:info@progmize.ae",
+  "lead_id": "ld_e7f08eab6a59",
+  "flags": [
+   "linkedin_not_a_url",
+   "email_generic"
+  ],
+  "provenance": {
+   "mapping_id": "dubai.dubai_companies",
+   "source_file": "37b76970-Dubai_Outreach_Zirium.xlsx",
+   "source_sheet": "Dubai Companies",
+   "source_row": 29,
+   "source_list": "Dubai outreach",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Dubai",
+  "city": "Dubai",
+  "country_iso2": "AE",
+  "company_name": "Logic Byte",
+  "company_linkedin_url": "https://www.linkedin.com/company/logicbyte-software-house-llc",
+  "full_name": "Aijaz Parkar",
+  "extra": {
+   "linkedin_label": "Aijaz Parkar | LinkedIn"
+  },
+  "website_domain": "logicbyte.ae",
+  "website": "http://www.logicbyte.ae",
+  "about": "An IT solutions provider specializing in web and mobile application development, software testing, and quality assurance.",
+  "phones": [
+   {
+    "e164": "+97143215131",
+    "raw": "+971 4 3215131",
+    "label": null,
+    "region": "AE",
+    "is_whatsapp": false,
+    "normalization": "as_given"
+   }
+  ],
+  "emails": [
+   "info@logicbyte.ae"
+  ],
+  "email": "info@logicbyte.ae",
+  "first_name_guess": "Aijaz",
+  "phone_e164": "+97143215131",
+  "display_name": "Aijaz Parkar",
+  "lead_type": "person",
+  "contact_points": [
+   "email",
+   "phone"
+  ],
+  "overall_status": null,
+  "lead_key": "em:info@logicbyte.ae",
+  "lead_id": "ld_7db7575f9f5c",
+  "flags": [
+   "linkedin_not_a_url",
+   "email_generic"
+  ],
+  "provenance": {
+   "mapping_id": "dubai.dubai_companies",
+   "source_file": "37b76970-Dubai_Outreach_Zirium.xlsx",
+   "source_sheet": "Dubai Companies",
+   "source_row": 30,
+   "source_list": "Dubai outreach",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Dubai",
+  "city": "Dubai",
+  "country_iso2": "AE",
+  "company_name": "Codativity",
+  "company_linkedin_url": "https://www.linkedin.com/company/codativity",
+  "full_name": "Roman Thaler",
+  "extra": {
+   "linkedin_label": "Roman Thaler | LinkedIn"
+  },
+  "website_domain": "codativity.com",
+  "website": "https://www.codativity.com",
+  "about": "A software development agency that builds custom business applications and digital platforms for startups and established businesses.",
+  "phones": [
+   {
+    "e164": "+97144273781",
+    "raw": "+971 4 427 37 81",
+    "label": null,
+    "region": "AE",
+    "is_whatsapp": false,
+    "normalization": "as_given"
+   }
+  ],
+  "emails": [
+   "projects@codativity.com"
+  ],
+  "email": "projects@codativity.com",
+  "first_name_guess": "Roman",
+  "phone_e164": "+97144273781",
+  "display_name": "Roman Thaler",
+  "lead_type": "person",
+  "contact_points": [
+   "email",
+   "phone"
+  ],
+  "overall_status": null,
+  "lead_key": "em:projects@codativity.com",
+  "lead_id": "ld_0ec7a386c9f0",
+  "flags": [
+   "linkedin_not_a_url"
+  ],
+  "provenance": {
+   "mapping_id": "dubai.dubai_companies",
+   "source_file": "37b76970-Dubai_Outreach_Zirium.xlsx",
+   "source_sheet": "Dubai Companies",
+   "source_row": 31,
+   "source_list": "Dubai outreach",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Dubai",
+  "city": "Dubai",
+  "country_iso2": "AE",
+  "company_name": "Software stem",
+  "company_linkedin_url": "https://www.linkedin.com/company/software-stem",
+  "website_domain": "softwarestem.com",
+  "website": "https://softwarestem.com",
+  "about": "An AI development company specializing in machine learning, computer vision, and generative AI solutions",
+  "phones": [
+   {
+    "e164": "+971544995174",
+    "raw": "+971 54 499 5174",
+    "label": null,
+    "region": "AE",
+    "is_whatsapp": false,
+    "normalization": "as_given"
+   }
+  ],
+  "emails": [
+   "hello@softwarestem.com"
+  ],
+  "email": "hello@softwarestem.com",
+  "phone_e164": "+971544995174",
+  "display_name": "Software stem",
+  "lead_type": "business",
+  "contact_points": [
+   "email",
+   "phone"
+  ],
+  "overall_status": null,
+  "lead_key": "em:hello@softwarestem.com",
+  "lead_id": "ld_41c70552dbfc",
+  "flags": [
+   "email_generic"
+  ],
+  "provenance": {
+   "mapping_id": "dubai.dubai_companies",
+   "source_file": "37b76970-Dubai_Outreach_Zirium.xlsx",
+   "source_sheet": "Dubai Companies",
+   "source_row": 32,
+   "source_list": "Dubai outreach",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Dubai",
+  "city": "Dubai",
+  "country_iso2": "AE",
+  "company_name": "Entrepidd Software",
+  "company_linkedin_url": "https://www.linkedin.com/company/entreppid-software",
+  "full_name": "Glenny B.",
+  "extra": {
+   "linkedin_label": "Glenny B. | LinkedIn"
+  },
+  "website_domain": "entreppid.com",
+  "website": "https://entreppid.com",
+  "about": "A software company focused on digital management solutions for the food, hospitality, and healthcare industries. Its platform helps restaurants, hotels, hospitals, and food manufacturers manage recipes, nutrition information, inventory, meal plans, orders, and food operations.",
+  "phones": [
+   {
+    "e164": "+971542132011",
+    "raw": "+971 54 213 2011",
+    "label": null,
+    "region": "AE",
+    "is_whatsapp": false,
+    "normalization": "as_given"
+   }
+  ],
+  "first_name_guess": "Glenny",
+  "phone_e164": "+971542132011",
+  "display_name": "Glenny B.",
+  "lead_type": "person",
+  "contact_points": [
+   "phone"
+  ],
+  "overall_status": null,
+  "lead_key": "ph:+971542132011",
+  "lead_id": "ld_fdd5d9f1e36b",
+  "flags": [
+   "linkedin_not_a_url"
+  ],
+  "provenance": {
+   "mapping_id": "dubai.dubai_companies",
+   "source_file": "37b76970-Dubai_Outreach_Zirium.xlsx",
+   "source_sheet": "Dubai Companies",
+   "source_row": 33,
+   "source_list": "Dubai outreach",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Dubai",
+  "city": "Dubai",
+  "country_iso2": "AE",
+  "company_name": "Saxon Software",
+  "company_linkedin_url": "https://www.linkedin.com/company/saxon-software",
+  "full_name": "Leifur Saemundsson",
+  "extra": {
+   "linkedin_label": "Leifur Saemundsson | LinkedIn"
+  },
+  "website_domain": "saxonsoftware.com",
+  "website": "https://saxonsoftware.com",
+  "about": "A software company developing technology solutions for industrial and high-stakes business environments. Its products focus on cybersecurity, drilling operations, real-time operational data, and asset management for energy and industrial companies.",
+  "phones": [
+   {
+    "e164": "+97145876552",
+    "raw": "+971 4 587 6552",
+    "label": null,
+    "region": "AE",
+    "is_whatsapp": false,
+    "normalization": "as_given"
+   }
+  ],
+  "emails": [
+   "sales@saxonsoftware.com"
+  ],
+  "email": "sales@saxonsoftware.com",
+  "first_name_guess": "Leifur",
+  "phone_e164": "+97145876552",
+  "display_name": "Leifur Saemundsson",
+  "lead_type": "person",
+  "contact_points": [
+   "email",
+   "phone"
+  ],
+  "overall_status": null,
+  "lead_key": "em:sales@saxonsoftware.com",
+  "lead_id": "ld_36aa35daa9f0",
+  "flags": [
+   "linkedin_not_a_url",
+   "email_generic"
+  ],
+  "provenance": {
+   "mapping_id": "dubai.dubai_companies",
+   "source_file": "37b76970-Dubai_Outreach_Zirium.xlsx",
+   "source_sheet": "Dubai Companies",
+   "source_row": 34,
+   "source_list": "Dubai outreach",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Dubai",
+  "city": "Dubai",
+  "country_iso2": "AE",
+  "company_name": "Chacra Software",
+  "company_linkedin_url": "https://www.linkedin.com/company/chacrasoftware",
+  "job_title": "MD",
+  "full_name": "Jaad Chacra",
+  "extra": {
+   "linkedin_label": "Jaad Chacra | LinkedIn"
+  },
+  "website_domain": "chacrasoftware.com",
+  "website": "https://chacrasoftware.com",
+  "about": "A software services company providing custom software development, website and web application development, and digital solutions.",
+  "phones": [
+   {
+    "e164": "+971585945632",
+    "raw": "971585945632",
+    "label": null,
+    "region": "AE",
+    "is_whatsapp": false,
+    "normalization": "national_with_region"
+   }
+  ],
+  "emails": [
+   "info@chacrasoftware.com"
+  ],
+  "email": "info@chacrasoftware.com",
+  "first_name_guess": "Jaad",
+  "phone_e164": "+971585945632",
+  "display_name": "Jaad Chacra",
+  "lead_type": "person",
+  "contact_points": [
+   "email",
+   "phone"
+  ],
+  "overall_status": null,
+  "lead_key": "em:info@chacrasoftware.com",
+  "lead_id": "ld_02c19dcc8069",
+  "flags": [
+   "name_role_split",
+   "linkedin_not_a_url",
+   "email_generic"
+  ],
+  "provenance": {
+   "mapping_id": "dubai.dubai_companies",
+   "source_file": "37b76970-Dubai_Outreach_Zirium.xlsx",
+   "source_sheet": "Dubai Companies",
+   "source_row": 35,
+   "source_list": "Dubai outreach",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Dubai",
+  "city": "Dubai",
+  "country_iso2": "AE",
+  "company_name": "Crescotec",
+  "company_linkedin_url": "https://www.linkedin.com/company/cresco-software-technology",
+  "full_name": "Harish Sv",
+  "extra": {
+   "linkedin_label": "Harish SV | LinkedIn"
+  },
+  "website_domain": "crescotec.com",
+  "website": "http://www.crescotec.com",
+  "about": "A software services company providing custom software development, website and web application development, and digital solutions",
+  "phones": [
+   {
+    "e164": "+97144069640",
+    "raw": "97144069640",
+    "label": null,
+    "region": "AE",
+    "is_whatsapp": false,
+    "normalization": "national_with_region"
+   }
+  ],
+  "emails": [
+   "enquiry@crescotec.com"
+  ],
+  "email": "enquiry@crescotec.com",
+  "first_name_guess": "Harish",
+  "phone_e164": "+97144069640",
+  "display_name": "Harish Sv",
+  "lead_type": "person",
+  "contact_points": [
+   "email",
+   "phone"
+  ],
+  "overall_status": null,
+  "lead_key": "em:enquiry@crescotec.com",
+  "lead_id": "ld_a009e91c846d",
+  "flags": [
+   "linkedin_not_a_url"
+  ],
+  "provenance": {
+   "mapping_id": "dubai.dubai_companies",
+   "source_file": "37b76970-Dubai_Outreach_Zirium.xlsx",
+   "source_sheet": "Dubai Companies",
+   "source_row": 36,
+   "source_list": "Dubai outreach",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Dubai",
+  "city": "Dubai",
+  "country_iso2": "AE",
+  "company_name": "Tecsol Software",
+  "company_linkedin_url": "https://www.linkedin.com/company/tecsol-software-pvt-ltd",
+  "full_name": "Basil Abbas",
+  "extra": {
+   "linkedin_label": "Search | LinkedIn"
+  },
+  "website_domain": "tecsolsoftware.com",
+  "website": "http://www.tecsolsoftware.com",
+  "about": "A software products company that develops technology solutions for businesses.",
+  "phones": [
+   {
+    "e164": "+14157998055",
+    "raw": "'+14157998055",
+    "label": null,
+    "region": "US",
+    "is_whatsapp": false,
+    "normalization": "as_given"
+   }
+  ],
+  "emails": [
+   "hello@clockit.io"
+  ],
+  "email": "hello@clockit.io",
+  "first_name_guess": "Basil",
+  "phone_e164": "+14157998055",
+  "display_name": "Basil Abbas",
+  "lead_type": "person",
+  "contact_points": [
+   "email",
+   "phone"
+  ],
+  "overall_status": null,
+  "lead_key": "em:hello@clockit.io",
+  "lead_id": "ld_b35e94e553fc",
+  "flags": [
+   "linkedin_not_a_url",
+   "email_generic",
+   "phone_country_differs_from_lead_country",
+   "email_domain_differs_from_website"
+  ],
+  "provenance": {
+   "mapping_id": "dubai.dubai_companies",
+   "source_file": "37b76970-Dubai_Outreach_Zirium.xlsx",
+   "source_sheet": "Dubai Companies",
+   "source_row": 37,
+   "source_list": "Dubai outreach",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "California",
+  "region_state": "California",
+  "country_iso2": "US",
+  "company_name": "Software Development AI",
+  "extra": {
+   "linkedin_label": "(7) Software Development AI: About | LinkedIn"
+  },
+  "website_domain": "softdevai.com",
+  "website": "https://softdevai.com",
+  "phones": [
+   {
+    "e164": "+16503197284",
+    "raw": "+1(650) 319-7284",
+    "label": null,
+    "region": "US",
+    "is_whatsapp": false,
+    "normalization": "as_given"
+   }
+  ],
+  "emails": [
+   "contact@softdevai.com"
+  ],
+  "email": "contact@softdevai.com",
+  "phone_e164": "+16503197284",
+  "display_name": "Software Development AI",
+  "lead_type": "business",
+  "contact_points": [
+   "email",
+   "phone"
+  ],
+  "overall_status": null,
+  "lead_key": "em:contact@softdevai.com",
+  "lead_id": "ld_d7a0e0d6950e",
+  "flags": [
+   "linkedin_not_a_url",
+   "email_generic"
+  ],
+  "provenance": {
+   "mapping_id": "dubai.dubai_companies",
+   "source_file": "37b76970-Dubai_Outreach_Zirium.xlsx",
+   "source_sheet": "Dubai Companies",
+   "source_row": 38,
+   "source_list": "Dubai outreach",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Dubai",
+  "city": "Dubai",
+  "country_iso2": "AE",
+  "company_name": "Equinox Software Solutions",
+  "extra": {
+   "linkedin_label": "(7) Equinox Software Solutions: About | LinkedIn",
+   "website_raw": "UAE E-Invoicing | Equinox International"
+  },
+  "phones": [
+   {
+    "e164": "+971504599540",
+    "raw": "971504599540",
+    "label": null,
+    "region": "AE",
+    "is_whatsapp": false,
+    "normalization": "national_with_region"
+   }
+  ],
+  "phone_e164": "+971504599540",
+  "display_name": "Equinox Software Solutions",
+  "lead_type": "business",
+  "contact_points": [
+   "phone"
+  ],
+  "overall_status": null,
+  "lead_key": "ph:+971504599540",
+  "lead_id": "ld_9a6198d46f71",
+  "flags": [
+   "linkedin_not_a_url",
+   "website_not_a_url"
+  ],
+  "provenance": {
+   "mapping_id": "dubai.dubai_companies",
+   "source_file": "37b76970-Dubai_Outreach_Zirium.xlsx",
+   "source_sheet": "Dubai Companies",
+   "source_row": 39,
+   "source_list": "Dubai outreach",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Dubai",
+  "city": "Dubai",
+  "country_iso2": "AE",
+  "company_name": "SCD Company",
+  "extra": {
+   "linkedin_label": "(7) SCD Company | Software Engineering: About | LinkedIn"
+  },
+  "website_domain": "scd-company.com",
+  "website": "https://scd-company.com",
+  "phones": [
+   {
+    "e164": "+971585341814",
+    "raw": "971585341814",
+    "label": null,
+    "region": "AE",
+    "is_whatsapp": false,
+    "normalization": "national_with_region"
+   }
+  ],
+  "emails": [
+   "business@scd-company.com"
+  ],
+  "email": "business@scd-company.com",
+  "phone_e164": "+971585341814",
+  "display_name": "SCD Company",
+  "lead_type": "business",
+  "contact_points": [
+   "email",
+   "phone"
+  ],
+  "overall_status": null,
+  "lead_key": "em:business@scd-company.com",
+  "lead_id": "ld_270d43f121b7",
+  "flags": [
+   "linkedin_not_a_url"
+  ],
+  "provenance": {
+   "mapping_id": "dubai.dubai_companies",
+   "source_file": "37b76970-Dubai_Outreach_Zirium.xlsx",
+   "source_sheet": "Dubai Companies",
+   "source_row": 40,
+   "source_list": "Dubai outreach",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Dubai",
+  "city": "Dubai",
+  "country_iso2": "AE",
+  "company_name": "TechnoCrat",
+  "extra": {
+   "linkedin_label": "(7) TechnoCrat Software: Overview | LinkedIn"
+  },
+  "website_domain": "technocratsoftware.com",
+  "website": "https://technocratsoftware.com",
+  "display_name": "TechnoCrat",
+  "lead_type": "business",
+  "contact_points": [],
+  "overall_status": null,
+  "lead_key": "weak:89c34dafd3",
+  "lead_id": "ld_65c141122af2",
+  "flags": [
+   "linkedin_not_a_url"
+  ],
+  "provenance": {
+   "mapping_id": "dubai.dubai_companies",
+   "source_file": "37b76970-Dubai_Outreach_Zirium.xlsx",
+   "source_sheet": "Dubai Companies",
+   "source_row": 41,
+   "source_list": "Dubai outreach",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Dubai",
+  "city": "Dubai",
+  "country_iso2": "AE",
+  "company_name": "Enterprise Mobility Software Solutions",
+  "extra": {
+   "linkedin_label": "(7) Enterprise Mobility Software Solutions L.L.C: Overview | LinkedIn"
+  },
+  "phones": [
+   {
+    "e164": "+971551340505",
+    "raw": "971551340505",
+    "label": null,
+    "region": "AE",
+    "is_whatsapp": false,
+    "normalization": "national_with_region"
+   }
+  ],
+  "phone_e164": "+971551340505",
+  "display_name": "Enterprise Mobility Software Solutions",
+  "lead_type": "business",
+  "contact_points": [
+   "phone"
+  ],
+  "overall_status": null,
+  "lead_key": "ph:+971551340505",
+  "lead_id": "ld_fe74164ca0ce",
+  "flags": [
+   "linkedin_not_a_url"
+  ],
+  "provenance": {
+   "mapping_id": "dubai.dubai_companies",
+   "source_file": "37b76970-Dubai_Outreach_Zirium.xlsx",
+   "source_sheet": "Dubai Companies",
+   "source_row": 42,
+   "source_list": "Dubai outreach",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Dubai",
+  "city": "Dubai",
+  "country_iso2": "AE",
+  "company_name": "Token 13 software",
+  "company_linkedin_url": "https://www.linkedin.com/company/token-13-software-l-l-c",
+  "display_name": "Token 13 software",
+  "lead_type": "business",
+  "contact_points": [],
+  "overall_status": null,
+  "lead_key": "weak:8d3de585cc",
+  "lead_id": "ld_61f916e0768f",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "dubai.dubai_companies",
+   "source_file": "37b76970-Dubai_Outreach_Zirium.xlsx",
+   "source_sheet": "Dubai Companies",
+   "source_row": 43,
+   "source_list": "Dubai outreach",
+   "batch_label": null
+  },
+  "tags": []
+ }
+]

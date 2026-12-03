@@ -1,0 +1,151 @@
+{
+ "source_file": "leads_no_website.xlsx",
+ "sheet": "Rest Houses - Lahore",
+ "md5": "2018f85f71c4d6649fffb9be2f30b1e5",
+ "row_count_nonblank": 9,
+ "max_row": 10,
+ "note": "cells keyed by Excel column letter; blank cells omitted; 'row' is the Excel row number",
+ "formulas": {},
+ "hyperlink_targets": {
+  "J2": "https://maps.google.com/?cid=7977482974885103898",
+  "J3": "https://maps.google.com/?cid=8751229948819264110",
+  "J4": "https://maps.google.com/?cid=12076830322477448529",
+  "J5": "https://maps.google.com/?cid=6474006122150263198",
+  "J6": "https://maps.google.com/?cid=889547295596701496",
+  "J7": "https://maps.google.com/?cid=11006494591618473519",
+  "J8": "https://maps.google.com/?cid=5770664373238323048"
+ },
+ "rows": [
+  {
+   "row": 1,
+   "cells": {
+    "A": "Business",
+    "B": "City",
+    "C": "Area",
+    "D": "Address",
+    "E": "Phone (WhatsApp)",
+    "F": "Google Rating",
+    "G": "Reviews",
+    "H": "Website Status",
+    "I": "Lead Strength",
+    "J": "Google Maps",
+    "K": "Contacted?",
+    "L": "Reply / Notes"
+   }
+  },
+  {
+   "row": 2,
+   "cells": {
+    "A": "Royal Chelet Guest House",
+    "B": "Lahore",
+    "C": "Johar Town",
+    "D": "167-A G-III, behind Doctor Hospital, Block G3 Phase 2",
+    "E": "+92 300 9818789",
+    "F": 4.1,
+    "G": 126,
+    "H": "No website",
+    "I": "Strong",
+    "J": "Open map",
+    "K": "Not yet"
+   }
+  },
+  {
+   "row": 3,
+   "cells": {
+    "A": "Grace Guest House",
+    "B": "Lahore",
+    "C": "DHA Phase 9",
+    "D": "1969D, DHA Phase 9 Town",
+    "E": "+92 301 4111531",
+    "F": 4.8,
+    "G": 11,
+    "H": "No website",
+    "I": "Good",
+    "J": "Open map",
+    "K": "Not yet"
+   }
+  },
+  {
+   "row": 4,
+   "cells": {
+    "A": "Family Guest House (Block P)",
+    "B": "Lahore",
+    "C": "Gulberg 2",
+    "D": "G9F2+FH3, Block P, Gulberg 2",
+    "E": "+92 300 4896616",
+    "F": 3.9,
+    "G": 7,
+    "H": "No website",
+    "I": "Good",
+    "J": "Open map",
+    "K": "Not yet"
+   }
+  },
+  {
+   "row": 5,
+   "cells": {
+    "A": "NBP Guest House",
+    "B": "Lahore",
+    "C": "Main Gulberg",
+    "D": "Jail Rd, near Nishat Mills",
+    "F": 4.8,
+    "G": 5,
+    "H": "No website",
+    "I": "Weak (no phone, likely bank-run)",
+    "J": "Open map",
+    "K": "Not yet"
+   }
+  },
+  {
+   "row": 6,
+   "cells": {
+    "A": "Eastern Lodge Guest House",
+    "B": "Lahore",
+    "C": "Gulberg III",
+    "D": "256/A-1 Gurumangat Rd, Block A1",
+    "E": "+92 300 8843338",
+    "F": 4.3,
+    "G": 287,
+    "H": "Third-party page only (podsot.com)",
+    "I": "Strong",
+    "J": "Open map",
+    "K": "Not yet"
+   }
+  },
+  {
+   "row": 7,
+   "cells": {
+    "A": "The Fern House",
+    "B": "Lahore",
+    "C": "Gulberg III",
+    "D": "House 155, Block A2, off Mian Mehmood Ali Kasoori Rd",
+    "E": "+92 330 3455550",
+    "F": 5,
+    "G": 5,
+    "H": "Airbnb page only",
+    "I": "Good",
+    "J": "Open map",
+    "K": "Not yet"
+   }
+  },
+  {
+   "row": 8,
+   "cells": {
+    "A": "Royal Guest House",
+    "B": "Lahore",
+    "C": "DHA Phase 4",
+    "D": "Sector DD, DHA Phase 4",
+    "H": "Vio.com deals page only",
+    "I": "Weak (no phone, no reviews)",
+    "J": "Open map",
+    "K": "Not yet"
+   }
+  },
+  {
+   "row": 10,
+   "cells": {
+    "A": "Source: Google Maps / Google Places listings, checked 28 Sep 2026. Website status is based on the website field of each Google listing; verify with a quick Google search before contacting."
+   }
+  }
+ ]
+}

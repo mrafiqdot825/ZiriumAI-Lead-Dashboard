@@ -1,0 +1,1176 @@
+[
+ {
+  "tags": [
+   "clinic",
+   "has_website"
+  ],
+  "country_raw": "Dubai",
+  "city": "Dubai",
+  "country_iso2": "AE",
+  "company_name": "Dubai Dental clinics",
+  "industry": "Dental Services",
+  "facebook_url": "https://www.facebook.com/dubaiclinics.net",
+  "extra": {
+   "found_via": "facebook"
+  },
+  "emails": [
+   "dubai_clinics@hotmail.com"
+  ],
+  "email": "dubai_clinics@hotmail.com",
+  "phones": [
+   {
+    "e164": null,
+    "raw": "970 592 738 87",
+    "label": null,
+    "region": null,
+    "is_whatsapp": false,
+    "normalization": "unresolved",
+    "national_digits": "97059273887"
+   }
+  ],
+  "display_name": "Dubai Dental clinics",
+  "lead_type": "business",
+  "contact_points": [
+   "email",
+   "phone",
+   "facebook"
+  ],
+  "overall_status": null,
+  "lead_key": "em:dubai_clinics@hotmail.com",
+  "lead_id": "ld_de9e8f75ad05",
+  "flags": [
+   "website_is_social_page",
+   "phone_invalid"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.clinics",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Clinics",
+   "source_row": 2,
+   "source_list": "Shagufta workbook / Clinics",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "clinic",
+   "has_website"
+  ],
+  "country_raw": "Karachi",
+  "city": "Karachi",
+  "country_iso2": "PK",
+  "company_name": "Radix Clinics and Labs - Karachi",
+  "industry": "Health Services",
+  "facebook_url": "https://www.facebook.com/RadixClinicAndDiagnosticsKarachi",
+  "extra": {
+   "found_via": "facebook"
+  },
+  "emails": [
+   "info@radixlab.pk"
+  ],
+  "email": "info@radixlab.pk",
+  "phones": [
+   {
+    "e164": "+922135146060",
+    "raw": "(021) 35146060",
+    "label": null,
+    "region": "PK",
+    "is_whatsapp": false,
+    "normalization": "national_with_region"
+   },
+   {
+    "e164": "+923343609920",
+    "raw": "923343609920",
+    "label": null,
+    "region": "PK",
+    "is_whatsapp": true,
+    "normalization": "national_with_region"
+   }
+  ],
+  "website_domain": "radixlab.pk",
+  "website": "https://radixlab.pk",
+  "phone_e164": "+922135146060",
+  "whatsapp_e164": "+923343609920",
+  "display_name": "Radix Clinics and Labs - Karachi",
+  "lead_type": "business",
+  "contact_points": [
+   "email",
+   "phone",
+   "whatsapp",
+   "facebook"
+  ],
+  "overall_status": null,
+  "lead_key": "em:info@radixlab.pk",
+  "lead_id": "ld_5176a4e22e64",
+  "flags": [
+   "website_is_social_page",
+   "email_generic"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.clinics",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Clinics",
+   "source_row": 3,
+   "source_list": "Shagufta workbook / Clinics",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "clinic",
+   "has_website"
+  ],
+  "country_raw": "Karachi",
+  "city": "Karachi",
+  "country_iso2": "PK",
+  "company_name": "Dental Square Clinics",
+  "industry": "Dental Services",
+  "facebook_url": "https://www.facebook.com/dentalsquarekarachi",
+  "extra": {
+   "found_via": "facebook"
+  },
+  "emails": [
+   "dentalsquare.pk@gmail.com"
+  ],
+  "email": "dentalsquare.pk@gmail.com",
+  "phones": [
+   {
+    "e164": "+923318223308",
+    "raw": "0331 8223308",
+    "label": null,
+    "region": "PK",
+    "is_whatsapp": true,
+    "normalization": "national_with_region"
+   }
+  ],
+  "website_domain": "dentalsquare.com.pk",
+  "website": "https://dentalsquare.com.pk",
+  "phone_e164": "+923318223308",
+  "whatsapp_e164": "+923318223308",
+  "display_name": "Dental Square Clinics",
+  "lead_type": "business",
+  "contact_points": [
+   "email",
+   "phone",
+   "whatsapp",
+   "facebook"
+  ],
+  "overall_status": null,
+  "lead_key": "em:dentalsquare.pk@gmail.com",
+  "lead_id": "ld_eb910d6f932e",
+  "flags": [
+   "website_is_social_page"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.clinics",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Clinics",
+   "source_row": 4,
+   "source_list": "Shagufta workbook / Clinics",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "clinic",
+   "has_website"
+  ],
+  "country_raw": "Karachi",
+  "city": "Karachi",
+  "country_iso2": "PK",
+  "company_name": "The Sleep Centre and Clinics",
+  "industry": "Sleep Services",
+  "facebook_url": "https://www.facebook.com/thesleepcentreandclinics",
+  "extra": {
+   "found_via": "facebook"
+  },
+  "emails": [
+   "info@thesleepcentre.pk"
+  ],
+  "email": "info@thesleepcentre.pk",
+  "phones": [
+   {
+    "e164": "+923041275337",
+    "raw": "0304 1275337",
+    "label": null,
+    "region": "PK",
+    "is_whatsapp": true,
+    "normalization": "national_with_region"
+   }
+  ],
+  "website_domain": "thesleepcentre.pk",
+  "website": "https://thesleepcentre.pk",
+  "phone_e164": "+923041275337",
+  "whatsapp_e164": "+923041275337",
+  "display_name": "The Sleep Centre and Clinics",
+  "lead_type": "business",
+  "contact_points": [
+   "email",
+   "phone",
+   "whatsapp",
+   "facebook"
+  ],
+  "overall_status": null,
+  "lead_key": "em:info@thesleepcentre.pk",
+  "lead_id": "ld_7a625c305d5a",
+  "flags": [
+   "website_is_social_page",
+   "email_generic"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.clinics",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Clinics",
+   "source_row": 5,
+   "source_list": "Shagufta workbook / Clinics",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "clinic"
+  ],
+  "country_raw": "Karachi",
+  "city": "Karachi",
+  "country_iso2": "PK",
+  "company_name": "Karachi FUE Hair Transplant Clinic",
+  "industry": "Hair Transplant",
+  "facebook_url": "https://www.facebook.com/profile.php?id=61594423381584&sk=photos",
+  "extra": {
+   "found_via": "facebook"
+  },
+  "phones": [
+   {
+    "e164": "+923262240478",
+    "raw": "0326 2240478",
+    "label": null,
+    "region": "PK",
+    "is_whatsapp": true,
+    "normalization": "national_with_region"
+   }
+  ],
+  "notes": "No website, 1 follower only,",
+  "phone_e164": "+923262240478",
+  "whatsapp_e164": "+923262240478",
+  "display_name": "Karachi FUE Hair Transplant Clinic",
+  "lead_type": "business",
+  "contact_points": [
+   "phone",
+   "whatsapp",
+   "facebook"
+  ],
+  "overall_status": null,
+  "lead_key": "ph:+923262240478",
+  "lead_id": "ld_2b7d82c43251",
+  "flags": [
+   "website_is_social_page"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.clinics",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Clinics",
+   "source_row": 6,
+   "source_list": "Shagufta workbook / Clinics",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "clinic"
+  ],
+  "country_raw": "Karachi",
+  "city": "Karachi",
+  "country_iso2": "PK",
+  "company_name": "Hijamah Clinics Farzana Dawakhana Dastagir No 9",
+  "facebook_url": "https://www.facebook.com/hijamaclinicdastagir",
+  "extra": {
+   "found_via": "facebook"
+  },
+  "phones": [
+   {
+    "e164": "+923351214919",
+    "raw": "0335 1214919",
+    "label": null,
+    "region": "PK",
+    "is_whatsapp": true,
+    "normalization": "national_with_region"
+   }
+  ],
+  "notes": "No website, Less then 300 followers, Owner's Name: Hakim Ubaid Aslam",
+  "phone_e164": "+923351214919",
+  "whatsapp_e164": "+923351214919",
+  "display_name": "Hijamah Clinics Farzana Dawakhana Dastagir No 9",
+  "lead_type": "business",
+  "contact_points": [
+   "phone",
+   "whatsapp",
+   "facebook"
+  ],
+  "overall_status": null,
+  "lead_key": "ph:+923351214919",
+  "lead_id": "ld_b35ef84088b4",
+  "flags": [
+   "website_is_social_page"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.clinics",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Clinics",
+   "source_row": 7,
+   "source_list": "Shagufta workbook / Clinics",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "clinic",
+   "has_website"
+  ],
+  "country_raw": "Karachi",
+  "city": "Karachi",
+  "country_iso2": "PK",
+  "company_name": "Sure Cell Australian Stem Clinics",
+  "industry": "Beauty Services",
+  "facebook_url": "https://www.facebook.com/profile.php?id=100063655701531",
+  "extra": {
+   "found_via": "facebook"
+  },
+  "emails": [
+   "info@surecell.pk"
+  ],
+  "email": "info@surecell.pk",
+  "phones": [
+   {
+    "e164": "+923332284595",
+    "raw": "0333 2284595",
+    "label": null,
+    "region": "PK",
+    "is_whatsapp": true,
+    "normalization": "national_with_region"
+   }
+  ],
+  "website_domain": "surecell.pk",
+  "website": "https://surecell.pk",
+  "phone_e164": "+923332284595",
+  "whatsapp_e164": "+923332284595",
+  "display_name": "Sure Cell Australian Stem Clinics",
+  "lead_type": "business",
+  "contact_points": [
+   "email",
+   "phone",
+   "whatsapp",
+   "facebook"
+  ],
+  "overall_status": null,
+  "lead_key": "em:info@surecell.pk",
+  "lead_id": "ld_8222968e242a",
+  "flags": [
+   "website_is_social_page",
+   "email_generic"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.clinics",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Clinics",
+   "source_row": 8,
+   "source_list": "Shagufta workbook / Clinics",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "clinic",
+   "has_website"
+  ],
+  "country_raw": "Karachi",
+  "city": "Karachi",
+  "country_iso2": "PK",
+  "company_name": "Shine Clinics (Skin + Teeth)",
+  "industry": "Dental Services",
+  "facebook_url": "https://www.facebook.com/Shineclinicskhi",
+  "extra": {
+   "found_via": "facebook"
+  },
+  "emails": [
+   "info@shineclinics.pk"
+  ],
+  "email": "info@shineclinics.pk",
+  "phones": [
+   {
+    "e164": "+923305477111",
+    "raw": "0330 5477111",
+    "label": null,
+    "region": "PK",
+    "is_whatsapp": false,
+    "normalization": "national_with_region"
+   },
+   {
+    "e164": "+923302877111",
+    "raw": "92 330 2877111",
+    "label": null,
+    "region": "PK",
+    "is_whatsapp": true,
+    "normalization": "national_with_region"
+   }
+  ],
+  "website_domain": "shineclinics.pk",
+  "website": "https://shineclinics.pk",
+  "phone_e164": "+923305477111",
+  "whatsapp_e164": "+923302877111",
+  "display_name": "Shine Clinics (Skin + Teeth)",
+  "lead_type": "business",
+  "contact_points": [
+   "email",
+   "phone",
+   "whatsapp",
+   "facebook"
+  ],
+  "overall_status": null,
+  "lead_key": "em:info@shineclinics.pk",
+  "lead_id": "ld_9feb9f4edf42",
+  "flags": [
+   "website_is_social_page",
+   "email_generic"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.clinics",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Clinics",
+   "source_row": 9,
+   "source_list": "Shagufta workbook / Clinics",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "clinic"
+  ],
+  "country_raw": "Karachi",
+  "city": "Karachi",
+  "country_iso2": "PK",
+  "company_name": "Laser Star Clinics",
+  "industry": "Hair Transplant",
+  "facebook_url": "https://www.facebook.com/Laserstarclinics",
+  "extra": {
+   "found_via": "facebook"
+  },
+  "emails": [
+   "laserstar303@gmail.com"
+  ],
+  "email": "laserstar303@gmail.com",
+  "phones": [
+   {
+    "e164": "+923085222700",
+    "raw": "0308 5222700",
+    "label": null,
+    "region": "PK",
+    "is_whatsapp": true,
+    "normalization": "national_with_region"
+   }
+  ],
+  "notes": "No website",
+  "phone_e164": "+923085222700",
+  "whatsapp_e164": "+923085222700",
+  "display_name": "Laser Star Clinics",
+  "lead_type": "business",
+  "contact_points": [
+   "email",
+   "phone",
+   "whatsapp",
+   "facebook"
+  ],
+  "overall_status": null,
+  "lead_key": "em:laserstar303@gmail.com",
+  "lead_id": "ld_1de9b098034d",
+  "flags": [
+   "website_is_social_page"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.clinics",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Clinics",
+   "source_row": 10,
+   "source_list": "Shagufta workbook / Clinics",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "clinic"
+  ],
+  "country_raw": "Karachi",
+  "city": "Karachi",
+  "country_iso2": "PK",
+  "company_name": "Abdullah Clinics (Skin + Hair)",
+  "industry": "Hair Transplant",
+  "facebook_url": "https://www.facebook.com/abdullahclinicss",
+  "extra": {
+   "found_via": "facebook"
+  },
+  "phones": [
+   {
+    "e164": "+923337207419",
+    "raw": "0333 7207419",
+    "label": null,
+    "region": "PK",
+    "is_whatsapp": false,
+    "normalization": "national_with_region"
+   },
+   {
+    "e164": "+923019284080",
+    "raw": "92 301 9284080",
+    "label": null,
+    "region": "PK",
+    "is_whatsapp": true,
+    "normalization": "national_with_region"
+   }
+  ],
+  "notes": "Has Website: abdullahclinics.com, offers skin care services as well along with hair transplant (major)",
+  "phone_e164": "+923337207419",
+  "whatsapp_e164": "+923019284080",
+  "display_name": "Abdullah Clinics (Skin + Hair)",
+  "lead_type": "business",
+  "contact_points": [
+   "phone",
+   "whatsapp",
+   "facebook"
+  ],
+  "overall_status": null,
+  "lead_key": "ph:+923337207419",
+  "lead_id": "ld_29e23eac95f5",
+  "flags": [
+   "website_is_social_page"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.clinics",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Clinics",
+   "source_row": 11,
+   "source_list": "Shagufta workbook / Clinics",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "clinic"
+  ],
+  "country_raw": "Lahore",
+  "city": "Lahore",
+  "country_iso2": "PK",
+  "company_name": "Muskan Spine & Pain Clinic Lahore",
+  "industry": "Physiotherapy",
+  "facebook_url": "https://www.facebook.com/profile.php?id=61588321057931",
+  "extra": {
+   "found_via": "facebook"
+  },
+  "emails": [
+   "71muskanjamil@gmail.com"
+  ],
+  "email": "71muskanjamil@gmail.com",
+  "phones": [
+   {
+    "e164": "+923017197020",
+    "raw": "0301 7197020",
+    "label": null,
+    "region": "PK",
+    "is_whatsapp": true,
+    "normalization": "national_with_region"
+   }
+  ],
+  "notes": "No website",
+  "phone_e164": "+923017197020",
+  "whatsapp_e164": "+923017197020",
+  "display_name": "Muskan Spine & Pain Clinic Lahore",
+  "lead_type": "business",
+  "contact_points": [
+   "email",
+   "phone",
+   "whatsapp",
+   "facebook"
+  ],
+  "overall_status": null,
+  "lead_key": "em:71muskanjamil@gmail.com",
+  "lead_id": "ld_ecf3f69d3915",
+  "flags": [
+   "website_is_social_page"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.clinics",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Clinics",
+   "source_row": 12,
+   "source_list": "Shagufta workbook / Clinics",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "clinic"
+  ],
+  "country_raw": "Lahore",
+  "city": "Lahore",
+  "country_iso2": "PK",
+  "company_name": "Al Saqib Clinic Lahore",
+  "industry": "Homoeopathic",
+  "facebook_url": "https://www.facebook.com/alsaqibclinic",
+  "extra": {
+   "found_via": "facebook"
+  },
+  "emails": [
+   "malisaqib13@gmail.com"
+  ],
+  "email": "malisaqib13@gmail.com",
+  "phones": [
+   {
+    "e164": "+923065049592",
+    "raw": "0306 5049592",
+    "label": null,
+    "region": "PK",
+    "is_whatsapp": false,
+    "normalization": "national_with_region"
+   }
+  ],
+  "notes": "No website, Deals E.N.T, Clinic only on Monday & Thursday",
+  "phone_e164": "+923065049592",
+  "display_name": "Al Saqib Clinic Lahore",
+  "lead_type": "business",
+  "contact_points": [
+   "email",
+   "phone",
+   "facebook"
+  ],
+  "overall_status": null,
+  "lead_key": "em:malisaqib13@gmail.com",
+  "lead_id": "ld_1413b734e935",
+  "flags": [
+   "website_is_social_page"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.clinics",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Clinics",
+   "source_row": 13,
+   "source_list": "Shagufta workbook / Clinics",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "clinic",
+   "has_website"
+  ],
+  "country_raw": "Lahore",
+  "city": "Lahore",
+  "country_iso2": "PK",
+  "company_name": "Family Dental Clinic-Lahore",
+  "industry": "Dental Services",
+  "facebook_url": "https://www.facebook.com/FDCLHR",
+  "extra": {
+   "found_via": "facebook"
+  },
+  "emails": [
+   "haroonrao@hotmail.com"
+  ],
+  "email": "haroonrao@hotmail.com",
+  "phones": [
+   {
+    "e164": "+924235805500",
+    "raw": "(042) 35805500",
+    "label": null,
+    "region": "PK",
+    "is_whatsapp": false,
+    "normalization": "national_with_region"
+   },
+   {
+    "e164": "+923008487936",
+    "raw": "92 300 8487936",
+    "label": null,
+    "region": "PK",
+    "is_whatsapp": true,
+    "normalization": "national_with_region"
+   }
+  ],
+  "website_domain": "familydentallahore.com",
+  "website": "https://familydentallahore.com",
+  "phone_e164": "+924235805500",
+  "whatsapp_e164": "+923008487936",
+  "display_name": "Family Dental Clinic-Lahore",
+  "lead_type": "business",
+  "contact_points": [
+   "email",
+   "phone",
+   "whatsapp",
+   "facebook"
+  ],
+  "overall_status": null,
+  "lead_key": "em:haroonrao@hotmail.com",
+  "lead_id": "ld_78162715cf0c",
+  "flags": [
+   "website_is_social_page"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.clinics",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Clinics",
+   "source_row": 14,
+   "source_list": "Shagufta workbook / Clinics",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "clinic"
+  ],
+  "country_raw": "Lahore",
+  "city": "Lahore",
+  "country_iso2": "PK",
+  "company_name": "Al-Noor Eye Clinic Lahore",
+  "industry": "Eyes Services",
+  "facebook_url": "https://www.facebook.com/alternatemedicine.pk",
+  "extra": {
+   "found_via": "facebook"
+  },
+  "phones": [
+   {
+    "e164": "+923214057537",
+    "raw": "0321 4057537",
+    "label": null,
+    "region": "PK",
+    "is_whatsapp": false,
+    "normalization": "national_with_region"
+   }
+  ],
+  "notes": "No website",
+  "phone_e164": "+923214057537",
+  "display_name": "Al-Noor Eye Clinic Lahore",
+  "lead_type": "business",
+  "contact_points": [
+   "phone",
+   "facebook"
+  ],
+  "overall_status": null,
+  "lead_key": "ph:+923214057537",
+  "lead_id": "ld_9dba6644413d",
+  "flags": [
+   "website_is_social_page"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.clinics",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Clinics",
+   "source_row": 15,
+   "source_list": "Shagufta workbook / Clinics",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "clinic"
+  ],
+  "country_raw": "Lahore",
+  "city": "Lahore",
+  "country_iso2": "PK",
+  "company_name": "Move Chiropractor & Physiotherapy Clinic Lahore",
+  "industry": "Physiotherapy",
+  "facebook_url": "https://www.facebook.com/profile.php?id=61565612612089",
+  "extra": {
+   "found_via": "facebook"
+  },
+  "emails": [
+   "moverehabilitation1@gmail.com"
+  ],
+  "email": "moverehabilitation1@gmail.com",
+  "phones": [
+   {
+    "e164": "+923127046166",
+    "raw": "0312 7046166",
+    "label": null,
+    "region": "PK",
+    "is_whatsapp": true,
+    "normalization": "national_with_region"
+   }
+  ],
+  "notes": "No website, has Youtube channel",
+  "phone_e164": "+923127046166",
+  "whatsapp_e164": "+923127046166",
+  "display_name": "Move Chiropractor & Physiotherapy Clinic Lahore",
+  "lead_type": "business",
+  "contact_points": [
+   "email",
+   "phone",
+   "whatsapp",
+   "facebook"
+  ],
+  "overall_status": null,
+  "lead_key": "em:moverehabilitation1@gmail.com",
+  "lead_id": "ld_1906f271eab1",
+  "flags": [
+   "website_is_social_page"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.clinics",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Clinics",
+   "source_row": 16,
+   "source_list": "Shagufta workbook / Clinics",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "clinic"
+  ],
+  "country_raw": "Lahore",
+  "city": "Lahore",
+  "country_iso2": "PK",
+  "company_name": "Soft Smile Dental Clinic - Lahore",
+  "industry": "Dental Services",
+  "facebook_url": "https://www.facebook.com/SoftSmileDentalClinic1",
+  "extra": {
+   "found_via": "facebook"
+  },
+  "emails": [
+   "axaddurrani2@gmail.com"
+  ],
+  "email": "axaddurrani2@gmail.com",
+  "phones": [
+   {
+    "e164": "+923134999685",
+    "raw": "0313 4999685",
+    "label": null,
+    "region": "PK",
+    "is_whatsapp": false,
+    "normalization": "national_with_region"
+   }
+  ],
+  "notes": "No website",
+  "phone_e164": "+923134999685",
+  "display_name": "Soft Smile Dental Clinic - Lahore",
+  "lead_type": "business",
+  "contact_points": [
+   "email",
+   "phone",
+   "facebook"
+  ],
+  "overall_status": null,
+  "lead_key": "em:axaddurrani2@gmail.com",
+  "lead_id": "ld_22fdb1c038cc",
+  "flags": [
+   "website_is_social_page"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.clinics",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Clinics",
+   "source_row": 17,
+   "source_list": "Shagufta workbook / Clinics",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "clinic"
+  ],
+  "country_raw": "Lahore",
+  "city": "Lahore",
+  "country_iso2": "PK",
+  "company_name": "E.N.T Clinic Lahore",
+  "industry": "E.N.T",
+  "facebook_url": "https://www.facebook.com/profile.php?id=61565118281552",
+  "extra": {
+   "found_via": "facebook"
+  },
+  "phones": [
+   {
+    "e164": "+923074229779",
+    "raw": "0307 4229779",
+    "label": null,
+    "region": "PK",
+    "is_whatsapp": false,
+    "normalization": "national_with_region"
+   }
+  ],
+  "notes": "No website",
+  "phone_e164": "+923074229779",
+  "display_name": "E.N.T Clinic Lahore",
+  "lead_type": "business",
+  "contact_points": [
+   "phone",
+   "facebook"
+  ],
+  "overall_status": null,
+  "lead_key": "ph:+923074229779",
+  "lead_id": "ld_7b4cc2195ef4",
+  "flags": [
+   "website_is_social_page"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.clinics",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Clinics",
+   "source_row": 18,
+   "source_list": "Shagufta workbook / Clinics",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "clinic"
+  ],
+  "country_raw": "Lahore",
+  "city": "Lahore",
+  "country_iso2": "PK",
+  "company_name": "Dental Sense Clinic",
+  "industry": "Dental Services",
+  "facebook_url": "https://www.facebook.com/dentalsenselhr",
+  "extra": {
+   "found_via": "facebook"
+  },
+  "emails": [
+   "drnaveed.anwar843@gmail.com"
+  ],
+  "email": "drnaveed.anwar843@gmail.com",
+  "phones": [
+   {
+    "e164": "+923227564594",
+    "raw": "0322 7564594",
+    "label": null,
+    "region": "PK",
+    "is_whatsapp": false,
+    "normalization": "national_with_region"
+   }
+  ],
+  "notes": "Has webiste : dentalsense.pk",
+  "phone_e164": "+923227564594",
+  "display_name": "Dental Sense Clinic",
+  "lead_type": "business",
+  "contact_points": [
+   "email",
+   "phone",
+   "facebook"
+  ],
+  "overall_status": null,
+  "lead_key": "em:drnaveed.anwar843@gmail.com",
+  "lead_id": "ld_18e39a4cc752",
+  "flags": [
+   "website_is_social_page"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.clinics",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Clinics",
+   "source_row": 19,
+   "source_list": "Shagufta workbook / Clinics",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "clinic"
+  ],
+  "country_raw": "Lahore",
+  "city": "Lahore",
+  "country_iso2": "PK",
+  "company_name": "Community Dental Clinic Cantt Lahore",
+  "industry": "Dental Services",
+  "facebook_url": "https://www.facebook.com/profile.php?id=61576781700875",
+  "extra": {
+   "found_via": "facebook"
+  },
+  "phones": [
+   {
+    "e164": "+923000113754",
+    "raw": "0300 0113754",
+    "label": null,
+    "region": "PK",
+    "is_whatsapp": false,
+    "normalization": "national_with_region"
+   }
+  ],
+  "notes": "No website",
+  "phone_e164": "+923000113754",
+  "display_name": "Community Dental Clinic Cantt Lahore",
+  "lead_type": "business",
+  "contact_points": [
+   "phone",
+   "facebook"
+  ],
+  "overall_status": null,
+  "lead_key": "ph:+923000113754",
+  "lead_id": "ld_52dc4234876c",
+  "flags": [
+   "website_is_social_page"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.clinics",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Clinics",
+   "source_row": 20,
+   "source_list": "Shagufta workbook / Clinics",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "clinic"
+  ],
+  "country_raw": "Lahore",
+  "city": "Lahore",
+  "country_iso2": "PK",
+  "company_name": "Make up by Azmia",
+  "industry": "Beauty Services",
+  "facebook_url": "https://www.facebook.com/depileve.beauty.saloon.lahore",
+  "extra": {
+   "found_via": "facebook"
+  },
+  "phones": [
+   {
+    "e164": "+923214911122",
+    "raw": "0321 4911122",
+    "label": null,
+    "region": "PK",
+    "is_whatsapp": false,
+    "normalization": "national_with_region"
+   },
+   {
+    "e164": "+923004911122",
+    "raw": "923004911122",
+    "label": null,
+    "region": "PK",
+    "is_whatsapp": true,
+    "normalization": "national_with_region"
+   }
+  ],
+  "notes": "No website",
+  "phone_e164": "+923214911122",
+  "whatsapp_e164": "+923004911122",
+  "display_name": "Make up by Azmia",
+  "lead_type": "business",
+  "contact_points": [
+   "phone",
+   "whatsapp",
+   "facebook"
+  ],
+  "overall_status": null,
+  "lead_key": "ph:+923214911122",
+  "lead_id": "ld_9bb693db660d",
+  "flags": [
+   "website_is_social_page"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.clinics",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Clinics",
+   "source_row": 21,
+   "source_list": "Shagufta workbook / Clinics",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "clinic"
+  ],
+  "country_raw": "Lahore",
+  "city": "Lahore",
+  "country_iso2": "PK",
+  "company_name": "Waleed Dental Clinic",
+  "industry": "Dental Services",
+  "facebook_url": "https://www.facebook.com/profile.php?id=61570131410147",
+  "extra": {
+   "found_via": "facebook"
+  },
+  "emails": [
+   "waleeddentalclinic1122@gmail.com"
+  ],
+  "email": "waleeddentalclinic1122@gmail.com",
+  "phones": [
+   {
+    "e164": "+923217990345",
+    "raw": "0321 7990345",
+    "label": null,
+    "region": "PK",
+    "is_whatsapp": false,
+    "normalization": "national_with_region"
+   }
+  ],
+  "notes": "No website",
+  "phone_e164": "+923217990345",
+  "display_name": "Waleed Dental Clinic",
+  "lead_type": "business",
+  "contact_points": [
+   "email",
+   "phone",
+   "facebook"
+  ],
+  "overall_status": null,
+  "lead_key": "em:waleeddentalclinic1122@gmail.com",
+  "lead_id": "ld_6dec4ceeb8bb",
+  "flags": [
+   "website_is_social_page"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.clinics",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Clinics",
+   "source_row": 22,
+   "source_list": "Shagufta workbook / Clinics",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "clinic",
+   "has_website"
+  ],
+  "country_raw": "Karachi",
+  "city": "Karachi",
+  "country_iso2": "PK",
+  "company_name": "Mens Care Clinics",
+  "industry": "Men Care",
+  "facebook_url": "https://www.facebook.com/profile.php?id=61590031696484",
+  "extra": {
+   "found_via": "facebook"
+  },
+  "emails": [
+   "info@menscareclinics.com"
+  ],
+  "email": "info@menscareclinics.com",
+  "phones": [
+   {
+    "e164": "+923432821919",
+    "raw": "0343 2821919",
+    "label": null,
+    "region": "PK",
+    "is_whatsapp": true,
+    "normalization": "national_with_region"
+   }
+  ],
+  "website_domain": "menscareclinics.com",
+  "website": "https://menscareclinics.com",
+  "phone_e164": "+923432821919",
+  "whatsapp_e164": "+923432821919",
+  "display_name": "Mens Care Clinics",
+  "lead_type": "business",
+  "contact_points": [
+   "email",
+   "phone",
+   "whatsapp",
+   "facebook"
+  ],
+  "overall_status": null,
+  "lead_key": "em:info@menscareclinics.com",
+  "lead_id": "ld_7b068f6820ad",
+  "flags": [
+   "website_is_social_page",
+   "email_generic"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.clinics",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Clinics",
+   "source_row": 149,
+   "source_list": "Shagufta workbook / Clinics",
+   "batch_label": null
+  }
+ }
+]

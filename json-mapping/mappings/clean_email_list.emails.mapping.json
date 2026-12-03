@@ -1,0 +1,46 @@
+{
+  "$schema": "../format/mapping.schema.json",
+  "mapping_id": "clean_email_list.emails",
+  "version": 1,
+  "kind": "leads",
+  "description": "A plain list of emails with no header and no names.",
+  "match": {
+    "file_name_regex": "(?i)clean_email",
+    "sheet_name": "Emails",
+    "header_fingerprint": [],
+    "min_fingerprint_ratio": 0.7
+  },
+  "layout": {
+    "headerless": true,
+    "header_row": null,
+    "first_data_row": 1,
+    "section_markers": {
+      "enabled": false
+    }
+  },
+  "columns": [
+    {
+      "source": "col:A",
+      "to": "email",
+      "transforms": [
+        "email"
+      ]
+    }
+  ],
+  "ignore_columns": [],
+  "defaults": {
+    "fields": {
+      "source_list": "Clean email list"
+    }
+  },
+  "assumptions": [
+    {
+      "id": "first_row_is_data",
+      "text": "Row 1 is an email (no header). Tools that auto-detect headers would treat it as a header; this mapping says headerless.",
+      "needs_confirmation": false
+    }
+  ],
+  "known_issues": [
+    "Leads have no name: display name is the email and they are flagged needs_enrichment_no_name."
+  ]
+}

@@ -1,0 +1,234 @@
+{
+ "source_file": "Shaguftaaaaaaaaa_2.xlsx",
+ "sheet": "Phone Nos",
+ "md5": "a4fb61226a79a1b898bd2b8e439ba4f0",
+ "row_count_nonblank": 22,
+ "max_row": 22,
+ "note": "cells keyed by Excel column letter; blank cells omitted; 'row' is the Excel row number",
+ "formulas": {},
+ "hyperlink_targets": {
+  "B3": "https://www.linkedin.com/in/jachinraja/",
+  "B4": "https://www.linkedin.com/in/westatters/",
+  "B6": "https://www.linkedin.com/in/muhammad-zk-alizai-80653a220/",
+  "B9": "https://www.linkedin.com/in/abshah15/",
+  "B11": "https://www.linkedin.com/in/jeevan-aryal/",
+  "B12": "https://www.linkedin.com/in/aliasgar-rassiwala/",
+  "B14": "https://www.linkedin.com/in/laz-angelovski-78b9913b/",
+  "B15": "https://www.linkedin.com/in/flurinisler/",
+  "B16": "https://www.linkedin.com/in/frank-josu%C3%A9-vigil-vega/",
+  "B18": "https://www.linkedin.com/in/dainu/",
+  "B19": "https://www.linkedin.com/in/mirza-hassan-9b1810174/",
+  "B20": "https://www.linkedin.com/in/imranmirza2008/"
+ },
+ "rows": [
+  {
+   "row": 1,
+   "cells": {
+    "A": "                                   Tech company's CEO/Founders Phone Numbers"
+   }
+  },
+  {
+   "row": 2,
+   "cells": {
+    "A": "#",
+    "B": "Lead's Name",
+    "C": "Phone No",
+    "D": "Message Status",
+    "E": "Phone Status"
+   }
+  },
+  {
+   "row": 3,
+   "cells": {
+    "A": 1.0,
+    "B": "Jachin R.",
+    "C": "07405540350 (Mobile)",
+    "D": "Message sent, not replied",
+    "E": "Not followed up yet"
+   }
+  },
+  {
+   "row": 4,
+   "cells": {
+    "A": 2.0,
+    "B": "Wes Tatters",
+    "C": "Phone:478040904",
+    "D": "Message sent, not replied",
+    "E": "Not followed up yet"
+   }
+  },
+  {
+   "row": 5,
+   "cells": {
+    "A": 3.0,
+    "B": "Pablo Barbón Rodríguez",
+    "C": "610238897 (Mobile)",
+    "D": "Message sent, not replied",
+    "E": "Not followed up yet"
+   }
+  },
+  {
+   "row": 6,
+   "cells": {
+    "A": 4.0,
+    "B": "Muhammad ZK Alizai",
+    "C": "971 58 572 5009 (Mobile)",
+    "D": "Message sent, not replied",
+    "E": "Not followed up yet"
+   }
+  },
+  {
+   "row": 7,
+   "cells": {
+    "A": 5.0,
+    "B": "Assad Kazkaz",
+    "C": "00971559967757 (Home)",
+    "D": "Message sent, not replied",
+    "E": "Not followed up yet"
+   }
+  },
+  {
+   "row": 8,
+   "cells": {
+    "A": 6.0,
+    "B": "Shankar Subramoniam",
+    "C": "050 7802631 (Work)",
+    "D": "Message sent, not replied",
+    "E": "Not followed up yet"
+   }
+  },
+  {
+   "row": 9,
+   "cells": {
+    "A": 7.0,
+    "B": "Abhishek Shah",
+    "C": "9898095767 (Mobile)",
+    "D": "Message sent, not replied",
+    "E": "Not followed up yet"
+   }
+  },
+  {
+   "row": 10,
+   "cells": {
+    "A": 8.0,
+    "B": "Sathish Subramanian",
+    "C": "61467027275 (Mobile)",
+    "D": "Message sent, not replied",
+    "E": "Not followed up yet"
+   }
+  },
+  {
+   "row": 11,
+   "cells": {
+    "A": 9.0,
+    "B": "Jeevan Aryal",
+    "C": "61424579678 (Mobile)",
+    "D": "Message sent, not replied",
+    "E": "Not followed up yet"
+   }
+  },
+  {
+   "row": 12,
+   "cells": {
+    "A": 10.0,
+    "B": "Aliasgar Rassiwala",
+    "C": "61 2 9748 0795 (Work)",
+    "D": "Message sent, not replied",
+    "E": "Not followed up yet"
+   }
+  },
+  {
+   "row": 13,
+   "cells": {
+    "A": 11.0,
+    "B": "Thomas Cao",
+    "C": "840935981112 (Mobile)",
+    "D": "Message sent, not replied",
+    "E": "Not followed up yet",
+    "F": "only No"
+   }
+  },
+  {
+   "row": 14,
+   "cells": {
+    "A": 12.0,
+    "B": "Laz Angelovski",
+    "C": "61800322454 (Mobile)",
+    "D": "Message sent, not replied",
+    "E": "Not followed up yet"
+   }
+  },
+  {
+   "row": 15,
+   "cells": {
+    "A": 13.0,
+    "B": "Flurin Isler",
+    "C": "41 56 566 70 60 (Work)",
+    "D": "Message sent, not replied",
+    "E": "Not followed up yet"
+   }
+  },
+  {
+   "row": 16,
+   "cells": {
+    "A": 14.0,
+    "B": "Frank Josué Vigil Vega",
+    "C": "34614020961 (Home)",
+    "D": "Message sent, not replied",
+    "E": "Not followed up yet"
+   }
+  },
+  {
+   "row": 17,
+   "cells": {
+    "A": 15.0,
+    "B": "Hasnain Haider",
+    "C": "6151668936 (Work)",
+    "D": "Message sent, not replied",
+    "E": "Not followed up yet"
+   }
+  },
+  {
+   "row": 18,
+   "cells": {
+    "A": 16.0,
+    "B": "Dainu Devis",
+    "C": "61468487373 (Work)",
+    "D": "Message sent, not replied",
+    "E": "Not followed up yet"
+   }
+  },
+  {
+   "row": 19,
+   "cells": {
+    "A": 17.0,
+    "B": "Mirza Hassan",
+    "C": "61410846786 (Mobile)",
+    "D": "Message sent, not replied",
+    "E": "Not followed up yet"
+   }
+  },
+  {
+   "row": 20,
+   "cells": {
+    "A": 18.0,
+    "B": "Imran Mirza",
+    "C": "61418241710 (Mobile)",
+    "D": "Message sent, not replied",
+    "E": "Not followed up yet"
+   }
+  },
+  {
+   "row": 21,
+   "cells": {
+    "A": 19.0
+   }
+  },
+  {
+   "row": 22,
+   "cells": {
+    "A": 20.0
+   }
+  }
+ ]
+}

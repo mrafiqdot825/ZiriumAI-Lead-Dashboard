@@ -1,0 +1,851 @@
+{
+ "source_file": "Shaguftaaaaaaaaa_2.xlsx",
+ "sheet": "Recruitment Agencies",
+ "md5": "a4fb61226a79a1b898bd2b8e439ba4f0",
+ "row_count_nonblank": 77,
+ "max_row": 77,
+ "note": "cells keyed by Excel column letter; blank cells omitted; 'row' is the Excel row number",
+ "formulas": {},
+ "hyperlink_targets": {
+  "C3": "https://www.linkedin.com/in/steve-di-piazza-0bb55b6b/",
+  "B4": "https://www.linkedin.com/in/daniela81/",
+  "C4": "https://www.linkedin.com/in/daniela81/",
+  "B5": "https://www.linkedin.com/in/sean-liberty-b7679a422/",
+  "C5": "https://www.linkedin.com/in/sean-liberty-b7679a422/",
+  "C6": "https://www.linkedin.com/in/anastasiia-vorozheikina/?isSelfProfile=false",
+  "C7": "https://www.linkedin.com/in/mumtaz-agencies-78328a291/?isSelfProfile=false",
+  "B8": "https://www.linkedin.com/in/andrei-neamtu-brothers-agency/?isSelfProfile=false",
+  "C8": "https://www.linkedin.com/in/andrei-neamtu-brothers-agency/?isSelfProfile=false",
+  "C9": "https://www.linkedin.com/in/steveparmar/?isSelfProfile=false",
+  "B10": "https://www.linkedin.com/in/kerrybonfigliobains/?isSelfProfile=false",
+  "C10": "https://www.linkedin.com/in/kerrybonfigliobains/?isSelfProfile=false",
+  "C11": "https://www.linkedin.com/in/thestaffingagency/?isSelfProfile=false",
+  "C12": "https://www.linkedin.com/in/georgia-copestick/?isSelfProfile=false",
+  "C13": "https://www.linkedin.com/in/ellie-batchelor-24445811a/",
+  "C14": "https://www.linkedin.com/in/kalvir-uppal/",
+  "B16": "https://www.linkedin.com/in/niqueneighbour/?isSelfProfile=false",
+  "C16": "https://www.linkedin.com/in/niqueneighbour/?isSelfProfile=false",
+  "C17": "https://www.linkedin.com/in/lisaprofessional/",
+  "G17": "mailto:lisamarieaitchison82@yahoo.com",
+  "C18": "https://www.linkedin.com/in/wmohammed86/?isSelfProfile=false",
+  "C19": "https://www.linkedin.com/in/samanthahunter1/?isSelfProfile=false",
+  "C20": "https://www.linkedin.com/in/vikkiyarwood/?isSelfProfile=false",
+  "C21": "https://www.linkedin.com/in/roseannestockton/?isSelfProfile=false",
+  "C22": "https://www.linkedin.com/in/neetaevans/?isSelfProfile=false",
+  "C23": "https://www.linkedin.com/in/stuart-beech-0b224439a/?isSelfProfile=false",
+  "C24": "https://www.linkedin.com/in/supreet-vohra-b89871174/",
+  "B25": "https://www.linkedin.com/in/paulina-baczkowska-1a378b266/",
+  "C25": "https://www.linkedin.com/in/paulina-baczkowska-1a378b266/",
+  "B26": "https://www.linkedin.com/in/alison-fairs/?isSelfProfile=false",
+  "C26": "https://www.linkedin.com/in/alison-fairs/?isSelfProfile=false",
+  "B27": "https://www.linkedin.com/in/tajrai/?isSelfProfile=false",
+  "C27": "https://www.linkedin.com/in/tajrai/?isSelfProfile=false",
+  "C28": "https://www.linkedin.com/in/sharmila1banerjee/?isSelfProfile=false",
+  "G28": "mailto:sharmila.1.banerjee@gmail.com",
+  "C29": "https://www.linkedin.com/in/jack-kovacs-48b5a9136/?isSelfProfile=false",
+  "G29": "mailto:jackkovacs@hotmail.co.uk",
+  "B30": "https://www.linkedin.com/in/viacheslav-humeniuk-051519381/?isSelfProfile=false",
+  "C30": "https://www.linkedin.com/in/viacheslav-humeniuk-051519381/?isSelfProfile=false",
+  "B32": "https://www.linkedin.com/in/astutijaiswal/",
+  "C32": "https://www.linkedin.com/in/astutijaiswal/",
+  "G32": "mailto:a.jaiswal@inspiringminds.net",
+  "C33": "https://www.linkedin.com/in/thomasw1/",
+  "C34": "https://www.linkedin.com/in/scott-neto-b332a51/?isSelfProfile=false",
+  "B35": "https://www.linkedin.com/in/frankie-maxwell-5a32094b/?isSelfProfile=false",
+  "C35": "https://www.linkedin.com/in/frankie-maxwell-5a32094b/?isSelfProfile=false",
+  "B36": "https://www.linkedin.com/in/james-cooper-uk/?isSelfProfile=false",
+  "C36": "https://www.linkedin.com/in/james-cooper-uk/?isSelfProfile=false",
+  "B37": "https://www.linkedin.com/in/rhiannon-m-700736127/?isSelfProfile=false",
+  "C37": "https://www.linkedin.com/in/rhiannon-m-700736127/?isSelfProfile=false",
+  "C38": "https://www.linkedin.com/in/steveforwell/?isSelfProfile=false",
+  "B39": "https://www.linkedin.com/in/ahuva-greenspoon-2169192a5/?isSelfProfile=false",
+  "C39": "https://www.linkedin.com/in/ahuva-greenspoon-2169192a5/?isSelfProfile=false",
+  "B40": "https://www.linkedin.com/in/gurpal-matharu-19208062/?isSelfProfile=false",
+  "C40": "https://www.linkedin.com/in/gurpal-matharu-19208062/?isSelfProfile=false",
+  "B41": "https://www.linkedin.com/in/steve-burgess-582461175/?isSelfProfile=false",
+  "C41": "https://www.linkedin.com/in/steve-burgess-582461175/?isSelfProfile=false",
+  "B42": "https://www.linkedin.com/in/abdullahrecruitmentgroup/?isSelfProfile=false",
+  "C42": "https://www.linkedin.com/in/abdullahrecruitmentgroup/?isSelfProfile=false",
+  "C43": "https://www.linkedin.com/in/omeir-jafri-939885169/?isSelfProfile=false",
+  "B44": "https://www.linkedin.com/in/lijy-t-m-b63437b1/?isSelfProfile=false",
+  "C44": "https://www.linkedin.com/in/lijy-t-m-b63437b1/?isSelfProfile=false",
+  "C45": "https://www.linkedin.com/in/ijaz-ahmad-5302b5230/?isSelfProfile=false",
+  "G45": "mailto:beaconbright.manpower@gmail.com",
+  "B46": "https://www.linkedin.com/in/gibran-ali-8506251a6/",
+  "C46": "https://www.linkedin.com/in/gibran-ali-8506251a6/",
+  "G46": "mailto:itsgibran36@gmail.com",
+  "B47": "https://www.linkedin.com/in/angelica-m-133772249/",
+  "C47": "https://www.linkedin.com/in/angelica-m-133772249/",
+  "C48": "https://www.linkedin.com/in/farukh-ameer-7a2185110/?isSelfProfile=false",
+  "C49": "https://www.linkedin.com/in/betty-naggita-51ba453b9/?isSelfProfile=false",
+  "B50": "https://www.linkedin.com/in/firoz-khan-725116108/",
+  "C50": "https://www.linkedin.com/in/firoz-khan-725116108/",
+  "G50": "mailto:firoz.khan9604@gmail.com",
+  "C51": "https://www.linkedin.com/in/vivianemelatti/",
+  "C52": "https://www.linkedin.com/in/stella-stancy-679428332/",
+  "C53": "https://www.linkedin.com/in/neha-senior-technical-recruiter-7a505714/",
+  "C54": "https://www.linkedin.com/in/ava-green-727286393/?isSelfProfile=false",
+  "C55": "https://www.linkedin.com/in/krishnan-l-90918196/?isSelfProfile=false",
+  "G55": "mailto:krishnanlb.1976@gmail.com",
+  "B56": "https://www.linkedin.com/in/mdg24/?isSelfProfile=false",
+  "C56": "https://www.linkedin.com/in/mdg24/?isSelfProfile=false"
+ },
+ "rows": [
+  {
+   "row": 1,
+   "cells": {
+    "A": "#",
+    "B": "Lead's Name",
+    "C": "Profile Link",
+    "D": "Region",
+    "E": "Status",
+    "F": "Email Status",
+    "G": "Email"
+   }
+  },
+  {
+   "row": 2,
+   "cells": {
+    "A": "                                                                                    Thursday, 1st October 2026"
+   }
+  },
+  {
+   "row": 3,
+   "cells": {
+    "A": 1.0,
+    "B": "Steve Di Piazza",
+    "C": "https://www.linkedin.com/in/steve-di-piazza-0bb55b6b/",
+    "D": "UK",
+    "E": "Connection Request",
+    "F": "Email not Found"
+   }
+  },
+  {
+   "row": 4,
+   "cells": {
+    "A": 2.0,
+    "B": "Danny Ahern",
+    "C": "https://www.linkedin.com/in/daniela81/",
+    "D": "UK",
+    "E": "Connection Request",
+    "F": "Email not Found"
+   }
+  },
+  {
+   "row": 5,
+   "cells": {
+    "A": 3.0,
+    "B": "Sean Liberty",
+    "C": "https://www.linkedin.com/in/sean-liberty-b7679a422/",
+    "D": "UK",
+    "E": "Connection Request",
+    "F": "Email not Found"
+   }
+  },
+  {
+   "row": 6,
+   "cells": {
+    "A": 4.0,
+    "B": "Anastasiia Vorozheikina",
+    "C": "https://www.linkedin.com/in/anastasiia-vorozheikina/?isSelfProfile=false",
+    "D": "UK",
+    "E": "Message Sent",
+    "F": "Email not Found"
+   }
+  },
+  {
+   "row": 7,
+   "cells": {
+    "A": 5.0,
+    "B": "Mumtaz Agencies",
+    "C": "https://www.linkedin.com/in/mumtaz-agencies-78328a291/?isSelfProfile=false",
+    "D": "UK",
+    "E": "Connection Request",
+    "F": "Email not Found",
+    "H": "Company has 5 connections only"
+   }
+  },
+  {
+   "row": 8,
+   "cells": {
+    "A": 6.0,
+    "B": "Andrei Neamtu",
+    "C": "https://www.linkedin.com/in/andrei-neamtu-brothers-agency/?isSelfProfile=false",
+    "D": "UK",
+    "E": "Connection Request",
+    "F": "Email not Found"
+   }
+  },
+  {
+   "row": 9,
+   "cells": {
+    "A": 7.0,
+    "B": "Steve Parmar-Greaves",
+    "C": "https://www.linkedin.com/in/steveparmar/?isSelfProfile=false",
+    "D": "UK",
+    "E": "Message Sent",
+    "F": "Email not Found"
+   }
+  },
+  {
+   "row": 10,
+   "cells": {
+    "A": 8.0,
+    "B": "Kerry Bonfiglio-Bains",
+    "C": "https://www.linkedin.com/in/kerrybonfigliobains/?isSelfProfile=false",
+    "D": "UK",
+    "E": "Connection Request",
+    "F": "Email not Found"
+   }
+  },
+  {
+   "row": 11,
+   "cells": {
+    "A": 9.0,
+    "B": "Alex M",
+    "C": "https://www.linkedin.com/in/thestaffingagency/?isSelfProfile=false",
+    "D": "UK",
+    "E": "Connection Request",
+    "F": "Email not Found"
+   }
+  },
+  {
+   "row": 12,
+   "cells": {
+    "A": 10.0,
+    "B": "Georgia C.",
+    "C": "https://www.linkedin.com/in/georgia-copestick/?isSelfProfile=false",
+    "D": "UK",
+    "E": "Connection Request",
+    "F": "Email not Found"
+   }
+  },
+  {
+   "row": 13,
+   "cells": {
+    "A": 11.0,
+    "B": "Ellie Batchelor",
+    "C": "https://www.linkedin.com/in/ellie-batchelor-24445811a/",
+    "D": "UK",
+    "E": "Message Sent",
+    "F": "Email not Found"
+   }
+  },
+  {
+   "row": 14,
+   "cells": {
+    "A": 12.0,
+    "B": "Kalvir Uppal",
+    "C": "https://www.linkedin.com/in/kalvir-uppal/",
+    "D": "UK",
+    "E": "Connection Request",
+    "F": "Email not Found"
+   }
+  },
+  {
+   "row": 15,
+   "cells": {
+    "A": "                                                                                    Friday, 2nd October 2026   "
+   }
+  },
+  {
+   "row": 16,
+   "cells": {
+    "A": 1.0,
+    "B": "Nique Neighbour",
+    "C": "https://www.linkedin.com/in/niqueneighbour/?isSelfProfile=false",
+    "D": "UK",
+    "E": "Connection Request",
+    "F": "Email not Found"
+   }
+  },
+  {
+   "row": 17,
+   "cells": {
+    "A": 2.0,
+    "B": "Lisa Aitchison",
+    "C": "https://www.linkedin.com/in/lisaprofessional/",
+    "D": "UK",
+    "E": "Message Sent",
+    "F": "Email Not Sent",
+    "G": "lisamarieaitchison82@yahoo.com"
+   }
+  },
+  {
+   "row": 18,
+   "cells": {
+    "A": 3.0,
+    "B": "Waleed Mohammed",
+    "C": "https://www.linkedin.com/in/wmohammed86/?isSelfProfile=false",
+    "D": "UK",
+    "E": "Connection Request",
+    "F": "Email not Found"
+   }
+  },
+  {
+   "row": 19,
+   "cells": {
+    "A": 4.0,
+    "B": "Samantha H.",
+    "C": "https://www.linkedin.com/in/samanthahunter1/?isSelfProfile=false",
+    "D": "UK",
+    "E": "Connection Request",
+    "F": "Email not Found"
+   }
+  },
+  {
+   "row": 20,
+   "cells": {
+    "A": 5.0,
+    "B": "Vikki Yarwood MIRP",
+    "C": "https://www.linkedin.com/in/vikkiyarwood/?isSelfProfile=false",
+    "D": "UK",
+    "E": "Connection Request",
+    "F": "Company email",
+    "G": "info@cv-recruitment.co.uk"
+   }
+  },
+  {
+   "row": 21,
+   "cells": {
+    "A": 6.0,
+    "B": "Roseanne S.",
+    "C": "https://www.linkedin.com/in/roseannestockton/?isSelfProfile=false",
+    "D": "UK",
+    "E": "Connection Request",
+    "F": "Email not Found"
+   }
+  },
+  {
+   "row": 22,
+   "cells": {
+    "A": 7.0,
+    "B": "Neeta Evans",
+    "C": "https://www.linkedin.com/in/neetaevans/?isSelfProfile=false",
+    "D": "UK",
+    "E": "Connection Request",
+    "F": "Email not Found",
+    "H": "Company in Romania, Lead's profile states UK"
+   }
+  },
+  {
+   "row": 23,
+   "cells": {
+    "A": 8.0,
+    "B": "Stuart Beech",
+    "C": "https://www.linkedin.com/in/stuart-beech-0b224439a/?isSelfProfile=false",
+    "D": "UK",
+    "E": "Connection Request",
+    "F": "Email not Found"
+   }
+  },
+  {
+   "row": 24,
+   "cells": {
+    "A": 9.0,
+    "B": "Supreet Vohra",
+    "C": "https://www.linkedin.com/in/supreet-vohra-b89871174/",
+    "D": "UK",
+    "E": "Connection Request",
+    "F": "Email not Found"
+   }
+  },
+  {
+   "row": 25,
+   "cells": {
+    "A": 10.0,
+    "B": "Paulina Baczkowska",
+    "C": "https://www.linkedin.com/in/paulina-baczkowska-1a378b266/",
+    "D": "UK",
+    "E": "Connection Request",
+    "F": "Email not Found"
+   }
+  },
+  {
+   "row": 26,
+   "cells": {
+    "A": 11.0,
+    "B": "Alison Fairs",
+    "C": "https://www.linkedin.com/in/alison-fairs/?isSelfProfile=false",
+    "D": "UK",
+    "E": "Connection Request",
+    "F": "Email not Found"
+   }
+  },
+  {
+   "row": 27,
+   "cells": {
+    "A": 12.0,
+    "B": "Taj Rai",
+    "C": "https://www.linkedin.com/in/tajrai/?isSelfProfile=false",
+    "D": "UK",
+    "E": "Connection Request",
+    "F": "Email not Found"
+   }
+  },
+  {
+   "row": 28,
+   "cells": {
+    "A": 13.0,
+    "B": "Sharmila Banerjee",
+    "C": "https://www.linkedin.com/in/sharmila1banerjee/?isSelfProfile=false",
+    "D": "UK",
+    "E": "Message Sent",
+    "F": "Email Not Sent",
+    "G": "sharmila.1.banerjee@gmail.com"
+   }
+  },
+  {
+   "row": 29,
+   "cells": {
+    "A": 14.0,
+    "B": "Jack Kovacs",
+    "C": "https://www.linkedin.com/in/jack-kovacs-48b5a9136/?isSelfProfile=false",
+    "D": "UK",
+    "E": "Message Sent",
+    "F": "Email Not Sent",
+    "G": "jackkovacs@hotmail.co.uk"
+   }
+  },
+  {
+   "row": 30,
+   "cells": {
+    "A": 15.0,
+    "B": "Viacheslav Humeniuk",
+    "C": "https://www.linkedin.com/in/viacheslav-humeniuk-051519381/?isSelfProfile=false",
+    "D": "UK",
+    "E": "Message Sent",
+    "F": "Email Not Sent",
+    "G": "viacheslav.humen@gmail.com",
+    "H": "Company's Email: info@jobstaff.uk, Contact: 44 7491 509979",
+    "I": "Startup, 7 months ago"
+   }
+  },
+  {
+   "row": 31,
+   "cells": {
+    "A": "                                                                                    Saturday, 3rd October 2026"
+   }
+  },
+  {
+   "row": 32,
+   "cells": {
+    "A": 1.0,
+    "B": "Astuti Jaiswal - Chartered MCIPD",
+    "C": "https://www.linkedin.com/in/astutijaiswal/",
+    "D": "UK",
+    "E": "Connection Request",
+    "F": "Email Not Sent",
+    "G": "a.jaiswal@inspiringminds.net"
+   }
+  },
+  {
+   "row": 33,
+   "cells": {
+    "A": 2.0,
+    "B": "Tom W.",
+    "C": "https://www.linkedin.com/in/thomasw1/",
+    "D": "UK",
+    "E": "Connection Request",
+    "F": "Email not Found"
+   }
+  },
+  {
+   "row": 34,
+   "cells": {
+    "A": 3.0,
+    "B": "Scott Neto",
+    "C": "https://www.linkedin.com/in/scott-neto-b332a51/?isSelfProfile=false",
+    "D": "UK",
+    "E": "Connection Request",
+    "F": "Email not Found"
+   }
+  },
+  {
+   "row": 35,
+   "cells": {
+    "A": 4.0,
+    "B": "Frankie Maxwell",
+    "C": "https://www.linkedin.com/in/frankie-maxwell-5a32094b/?isSelfProfile=false",
+    "D": "UK",
+    "E": "Connection Request",
+    "F": "Email not Found"
+   }
+  },
+  {
+   "row": 36,
+   "cells": {
+    "A": 5.0,
+    "B": "James Cooper",
+    "C": "https://www.linkedin.com/in/james-cooper-uk/?isSelfProfile=false",
+    "D": "UK",
+    "E": "Connection Request",
+    "F": "Email not Found"
+   }
+  },
+  {
+   "row": 37,
+   "cells": {
+    "A": 6.0,
+    "B": "Rhiannon M.",
+    "C": "https://www.linkedin.com/in/rhiannon-m-700736127/?isSelfProfile=false",
+    "D": "UK",
+    "E": "Connection Request",
+    "F": "Email not Found"
+   }
+  },
+  {
+   "row": 38,
+   "cells": {
+    "A": 7.0,
+    "B": "Steve Forwell",
+    "C": "https://www.linkedin.com/in/steveforwell/?isSelfProfile=false",
+    "D": "UK",
+    "E": "Connection Request",
+    "F": "Email not Found"
+   }
+  },
+  {
+   "row": 39,
+   "cells": {
+    "A": 8.0,
+    "B": "Ahuva Greenspoon",
+    "C": "https://www.linkedin.com/in/ahuva-greenspoon-2169192a5/?isSelfProfile=false",
+    "D": "UK",
+    "E": "Connection Request",
+    "F": "Email not Found"
+   }
+  },
+  {
+   "row": 40,
+   "cells": {
+    "A": 9.0,
+    "B": "Gurpal Matharu",
+    "C": "https://www.linkedin.com/in/gurpal-matharu-19208062/?isSelfProfile=false",
+    "D": "UK",
+    "E": "Connection Request",
+    "F": "Email not Found"
+   }
+  },
+  {
+   "row": 41,
+   "cells": {
+    "A": 10.0,
+    "B": "Steve Burgess",
+    "C": "https://www.linkedin.com/in/steve-burgess-582461175/?isSelfProfile=false",
+    "D": "UK",
+    "E": "Connection Request",
+    "F": "Email not Found"
+   }
+  },
+  {
+   "row": 42,
+   "cells": {
+    "A": 11.0,
+    "B": "Abdullah Atif",
+    "C": "https://www.linkedin.com/in/abdullahrecruitmentgroup/?isSelfProfile=false",
+    "D": "UAE",
+    "E": "Connection Request",
+    "F": "Email not Found"
+   }
+  },
+  {
+   "row": 43,
+   "cells": {
+    "A": 12.0,
+    "B": "Omeir Jafri",
+    "C": "https://www.linkedin.com/in/omeir-jafri-939885169/?isSelfProfile=false",
+    "D": "UAE",
+    "E": "Connection Request",
+    "F": "Email not Found",
+    "H": "HOT LEAD, 13 connections "
+   }
+  },
+  {
+   "row": 44,
+   "cells": {
+    "A": 13.0,
+    "B": "Lijy T M",
+    "C": "https://www.linkedin.com/in/lijy-t-m-b63437b1/?isSelfProfile=false",
+    "D": "UAE",
+    "E": "Connection Request",
+    "F": "Email not Found"
+   }
+  },
+  {
+   "row": 45,
+   "cells": {
+    "A": 14.0,
+    "B": "IJAZ AHMAD",
+    "C": "https://www.linkedin.com/in/ijaz-ahmad-5302b5230/?isSelfProfile=false",
+    "D": "UAE",
+    "E": "Replied",
+    "F": "Email Not Sent",
+    "G": "beaconbright.manpower@gmail.com",
+    "H": "Have to chat no call."
+   }
+  },
+  {
+   "row": 46,
+   "cells": {
+    "A": 15.0,
+    "B": "Gibran Ali",
+    "C": "https://www.linkedin.com/in/gibran-ali-8506251a6/",
+    "D": "UAE",
+    "E": "Message Sent",
+    "F": "Email Not Sent",
+    "G": "itsgibran36@gmail.com",
+    "H": "971524806311 (Work)"
+   }
+  },
+  {
+   "row": 47,
+   "cells": {
+    "A": 16.0,
+    "B": "Angelica M.",
+    "C": "https://www.linkedin.com/in/angelica-m-133772249/",
+    "D": "UAE",
+    "E": "Message Sent",
+    "F": "Email not Found"
+   }
+  },
+  {
+   "row": 48,
+   "cells": {
+    "A": 17.0,
+    "B": "Farukh Ameer",
+    "C": "https://www.linkedin.com/in/farukh-ameer-7a2185110/?isSelfProfile=false",
+    "D": "UAE",
+    "E": "Connection Request",
+    "F": "Email not Found"
+   }
+  },
+  {
+   "row": 49,
+   "cells": {
+    "A": 18.0,
+    "B": "Betty Naggita",
+    "C": "https://www.linkedin.com/in/betty-naggita-51ba453b9/?isSelfProfile=false",
+    "D": "UAE",
+    "E": "Connection Request",
+    "F": "Email not Found"
+   }
+  },
+  {
+   "row": 50,
+   "cells": {
+    "A": 19.0,
+    "B": "Firoz Khan",
+    "C": "https://www.linkedin.com/in/firoz-khan-725116108/",
+    "D": "UAE",
+    "E": "Message Sent",
+    "F": "Email not Found",
+    "G": "firoz.khan9604@gmail.com"
+   }
+  },
+  {
+   "row": 51,
+   "cells": {
+    "A": 20.0,
+    "B": "Viviane Montagner Melatti",
+    "C": "https://www.linkedin.com/in/vivianemelatti/",
+    "D": "UAE",
+    "E": "Connection Request",
+    "F": "Email not Found"
+   }
+  },
+  {
+   "row": 52,
+   "cells": {
+    "A": 21.0,
+    "B": "Stella Stancy",
+    "C": "https://www.linkedin.com/in/stella-stancy-679428332/",
+    "D": "UAE",
+    "E": "Connection Request",
+    "F": "Email not Found"
+   }
+  },
+  {
+   "row": 53,
+   "cells": {
+    "A": 22.0,
+    "B": "Neha, Senior Technical Recruiter",
+    "C": "https://www.linkedin.com/in/neha-senior-technical-recruiter-7a505714/",
+    "D": "UAE",
+    "E": "Connection Request",
+    "F": "Email not Found"
+   }
+  },
+  {
+   "row": 54,
+   "cells": {
+    "A": 23.0,
+    "B": "Ava Green",
+    "C": "https://www.linkedin.com/in/ava-green-727286393/?isSelfProfile=false",
+    "D": "UAE",
+    "E": "Connection Request",
+    "F": "Email not Found"
+   }
+  },
+  {
+   "row": 55,
+   "cells": {
+    "A": 24.0,
+    "B": "Krishnan L.",
+    "C": "https://www.linkedin.com/in/krishnan-l-90918196/?isSelfProfile=false",
+    "D": "UAE",
+    "E": "Message Sent",
+    "F": "Email Not Sent",
+    "G": "krishnanlb.1976@gmail.com",
+    "H": "0091-9176034904 (Mobile)"
+   }
+  },
+  {
+   "row": 56,
+   "cells": {
+    "A": 25.0,
+    "B": "Michael Gloria",
+    "C": "https://www.linkedin.com/in/mdg24/?isSelfProfile=false",
+    "D": "UAE",
+    "E": "Connection Request",
+    "F": "Email not Found"
+   }
+  },
+  {
+   "row": 57,
+   "cells": {
+    "A": "                                                                                    Sunday, 4th October 2026"
+   }
+  },
+  {
+   "row": 58,
+   "cells": {
+    "A": 1.0,
+    "D": "UAE"
+   }
+  },
+  {
+   "row": 59,
+   "cells": {
+    "A": 2.0,
+    "D": "UAE"
+   }
+  },
+  {
+   "row": 60,
+   "cells": {
+    "A": 3.0,
+    "D": "UAE"
+   }
+  },
+  {
+   "row": 61,
+   "cells": {
+    "A": 4.0,
+    "D": "UAE"
+   }
+  },
+  {
+   "row": 62,
+   "cells": {
+    "A": 5.0,
+    "D": "UAE"
+   }
+  },
+  {
+   "row": 63,
+   "cells": {
+    "A": 6.0,
+    "D": "UAE"
+   }
+  },
+  {
+   "row": 64,
+   "cells": {
+    "A": 7.0,
+    "D": "UAE"
+   }
+  },
+  {
+   "row": 65,
+   "cells": {
+    "A": 8.0,
+    "D": "UAE"
+   }
+  },
+  {
+   "row": 66,
+   "cells": {
+    "A": 9.0,
+    "D": "UAE"
+   }
+  },
+  {
+   "row": 67,
+   "cells": {
+    "A": 10.0,
+    "D": "UAE"
+   }
+  },
+  {
+   "row": 68,
+   "cells": {
+    "A": 11.0
+   }
+  },
+  {
+   "row": 69,
+   "cells": {
+    "A": 12.0
+   }
+  },
+  {
+   "row": 70,
+   "cells": {
+    "A": 13.0
+   }
+  },
+  {
+   "row": 71,
+   "cells": {
+    "A": 14.0
+   }
+  },
+  {
+   "row": 72,
+   "cells": {
+    "A": 15.0
+   }
+  },
+  {
+   "row": 73,
+   "cells": {
+    "A": 16.0
+   }
+  },
+  {
+   "row": 74,
+   "cells": {
+    "A": 17.0
+   }
+  },
+  {
+   "row": 75,
+   "cells": {
+    "A": 18.0
+   }
+  },
+  {
+   "row": 76,
+   "cells": {
+    "A": 19.0
+   }
+  },
+  {
+   "row": 77,
+   "cells": {
+    "A": 20.0
+   }
+  }
+ ]
+}

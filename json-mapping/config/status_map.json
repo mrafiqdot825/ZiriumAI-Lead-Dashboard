@@ -1,0 +1,334 @@
+{
+  "_about": "Canonical statuses. 'order' = progress along the funnel; >=20 are closed/side states. Raw wording is always kept in status_raw. A raw value that is not in 'aliases' is NEVER guessed - it goes to reports/unresolved_values.json and the preview screen asks a human.",
+  "research": [
+    "R03",
+    "R07",
+    "R33"
+  ],
+  "null_status_means": "new",
+  "null_status_note": "Blank status is stored as null (unknown). The dashboard may display null as 'new', but the import never invents a status.",
+  "canonical": [
+    {
+      "id": "new",
+      "label": "Not contacted",
+      "order": 0,
+      "kind": "open",
+      "description": "Lead exists; nothing sent on this channel yet."
+    },
+    {
+      "id": "requested",
+      "label": "Connection requested",
+      "order": 1,
+      "kind": "open",
+      "description": "LinkedIn connection request sent, not accepted yet."
+    },
+    {
+      "id": "connected",
+      "label": "Connected",
+      "order": 2,
+      "kind": "open",
+      "description": "Request accepted / connection made, no message yet."
+    },
+    {
+      "id": "messaged",
+      "label": "Message sent",
+      "order": 3,
+      "kind": "open",
+      "description": "A message or email has been sent."
+    },
+    {
+      "id": "seen",
+      "label": "Seen, no reply",
+      "order": 4,
+      "kind": "open",
+      "description": "Message was seen but there is no reply."
+    },
+    {
+      "id": "replied",
+      "label": "Replied",
+      "order": 5,
+      "kind": "open",
+      "description": "Lead replied - a human must answer."
+    },
+    {
+      "id": "meeting_agreed",
+      "label": "Meeting agreed / pending",
+      "order": 6,
+      "kind": "open",
+      "description": "Meeting agreed or scheduled but not held."
+    },
+    {
+      "id": "meeting_done",
+      "label": "Meeting done",
+      "order": 7,
+      "kind": "open",
+      "description": "Meeting held."
+    },
+    {
+      "id": "proposal_sent",
+      "label": "Proposal sent",
+      "order": 8,
+      "kind": "open",
+      "description": "Proposal or collaboration offer sent."
+    },
+    {
+      "id": "won",
+      "label": "Won",
+      "order": 9,
+      "kind": "closed_positive",
+      "description": "Client won."
+    },
+    {
+      "id": "not_interested",
+      "label": "Not interested",
+      "order": 20,
+      "kind": "closed_negative",
+      "description": "Lead declined."
+    },
+    {
+      "id": "cold",
+      "label": "Cold lead",
+      "order": 21,
+      "kind": "closed_soft",
+      "description": "Parked as cold."
+    },
+    {
+      "id": "unreachable",
+      "label": "No contact on this channel",
+      "order": 22,
+      "kind": "channel_blocked",
+      "description": "No email/phone found for this channel."
+    },
+    {
+      "id": "do_not_contact",
+      "label": "Do not contact",
+      "order": 23,
+      "kind": "closed_negative",
+      "description": "Must not be contacted again."
+    }
+  ],
+  "overall_status_rule": "closed_negative wins; else highest 'order' among channels with order < 20; if no channel has a status -> null.",
+  "aliases": {
+    "notcontacted": {
+      "id": "new",
+      "confidence": "high",
+      "text_seen": "Not contacted"
+    },
+    "notstarted": {
+      "id": "new",
+      "confidence": "high",
+      "text_seen": "Not started"
+    },
+    "notyet": {
+      "id": "new",
+      "confidence": "high",
+      "text_seen": "Not yet"
+    },
+    "new": {
+      "id": "new",
+      "confidence": "high",
+      "text_seen": "New"
+    },
+    "emailnotsent": {
+      "id": "new",
+      "confidence": "high",
+      "text_seen": "Email Not Sent"
+    },
+    "notsent": {
+      "id": "new",
+      "confidence": "high",
+      "text_seen": "Not Sent"
+    },
+    "notfollowedupyet": {
+      "id": "new",
+      "confidence": "high",
+      "text_seen": "Not followed up yet"
+    },
+    "connectionrequest": {
+      "id": "requested",
+      "confidence": "high",
+      "text_seen": "Connection Request"
+    },
+    "connectionrequestsent": {
+      "id": "requested",
+      "confidence": "high",
+      "text_seen": "Connection request sent"
+    },
+    "requestsent": {
+      "id": "requested",
+      "confidence": "high",
+      "text_seen": "Request Sent"
+    },
+    "notacceptedconnectionrequest": {
+      "id": "requested",
+      "confidence": "medium",
+      "text_seen": "Not Accepted connection request"
+    },
+    "requestaccepted": {
+      "id": "connected",
+      "confidence": "high",
+      "text_seen": "Request Accepted"
+    },
+    "messagesent": {
+      "id": "messaged",
+      "confidence": "high",
+      "text_seen": "Message Sent"
+    },
+    "messagesentnotreplied": {
+      "id": "messaged",
+      "confidence": "high",
+      "text_seen": "Message sent, not replied"
+    },
+    "messagenotseen": {
+      "id": "messaged",
+      "confidence": "high",
+      "text_seen": "Message Not Seen"
+    },
+    "sent": {
+      "id": "messaged",
+      "confidence": "medium",
+      "text_seen": "Sent"
+    },
+    "messageleftonseen": {
+      "id": "seen",
+      "confidence": "high",
+      "text_seen": "Message left on Seen"
+    },
+    "seen": {
+      "id": "seen",
+      "confidence": "high",
+      "text_seen": "Seen"
+    },
+    "replied": {
+      "id": "replied",
+      "confidence": "high",
+      "text_seen": "Replied"
+    },
+    "repliedtomessage": {
+      "id": "replied",
+      "confidence": "high",
+      "text_seen": "Replied to message"
+    },
+    "agreedforthemeeting": {
+      "id": "meeting_agreed",
+      "confidence": "high",
+      "text_seen": "Agreed for the Meeting"
+    },
+    "agreedformeeting": {
+      "id": "meeting_agreed",
+      "confidence": "high",
+      "text_seen": "Agreed for Meeting"
+    },
+    "meetingpending": {
+      "id": "meeting_agreed",
+      "confidence": "medium",
+      "text_seen": "Meeting Pending"
+    },
+    "meetingdone": {
+      "id": "meeting_done",
+      "confidence": "high",
+      "text_seen": "Meeting Done"
+    },
+    "proposalsent": {
+      "id": "proposal_sent",
+      "confidence": "high",
+      "text_seen": "Proposal sent"
+    },
+    "won": {
+      "id": "won",
+      "confidence": "high",
+      "text_seen": "Won"
+    },
+    "client": {
+      "id": "won",
+      "confidence": "medium",
+      "text_seen": "Client"
+    },
+    "notinterested": {
+      "id": "not_interested",
+      "confidence": "high",
+      "text_seen": "Not Interested"
+    },
+    "coldlead": {
+      "id": "cold",
+      "confidence": "high",
+      "text_seen": "Cold Lead"
+    },
+    "cold": {
+      "id": "cold",
+      "confidence": "high",
+      "text_seen": "Cold"
+    },
+    "donotcontact": {
+      "id": "do_not_contact",
+      "confidence": "high",
+      "text_seen": "Do not contact"
+    },
+    "dnc": {
+      "id": "do_not_contact",
+      "confidence": "medium",
+      "text_seen": "DNC"
+    }
+  },
+  "channel_overrides": {
+    "email": {
+      "emailnotfound": {
+        "id": "unreachable",
+        "confidence": "high",
+        "flags": [
+          "email_not_found"
+        ],
+        "text_seen": "Email not Found"
+      },
+      "companyemail": {
+        "id": "new",
+        "confidence": "medium",
+        "flags": [
+          "email_is_company_mailbox"
+        ],
+        "text_seen": "Company email"
+      },
+      "phoneno": {
+        "id": "unreachable",
+        "confidence": "medium",
+        "flags": [
+          "phone_found_instead_of_email"
+        ],
+        "text_seen": "Phone No"
+      },
+      "sent": {
+        "id": "messaged",
+        "confidence": "high",
+        "text_seen": "Sent"
+      }
+    }
+  },
+  "reference_vendor_statuses": {
+    "hubspot_lead_status": [
+      "New",
+      "Open",
+      "In Progress",
+      "Open Deal",
+      "Unqualified",
+      "Attempted to Contact",
+      "Connected",
+      "Bad Timing"
+    ],
+    "salesforce_default_lead_status_picklist": [
+      "Open",
+      "Contacted",
+      "Qualified",
+      "Unqualified"
+    ],
+    "note": "Reference only (R03, R07). Our list is longer because the team tracks LinkedIn steps (requested/connected/seen) that CRMs do not."
+  },
+  "channels": [
+    "linkedin",
+    "email",
+    "phone",
+    "whatsapp",
+    "instagram",
+    "facebook",
+    "other"
+  ]
+}

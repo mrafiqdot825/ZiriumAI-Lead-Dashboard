@@ -1,0 +1,410 @@
+{
+ "source_file": "edtech_outreach_list_v2.xlsx",
+ "sheet": "Parked",
+ "md5": "d071b0b15dfc8283fc95bb14dbbdf94a",
+ "row_count_nonblank": 28,
+ "max_row": 28,
+ "note": "cells keyed by Excel column letter; blank cells omitted; 'row' is the Excel row number",
+ "formulas": {},
+ "hyperlink_targets": {
+  "G2": "https://www.linkedin.com/company/rise-bright/",
+  "H2": "https://risebright.com.au/",
+  "G3": "https://ie.linkedin.com/company/neurobridgeedu",
+  "H3": "https://neurobridgeedu.eu/",
+  "G4": "https://www.linkedin.com/company/edjucat",
+  "H4": "https://www.edjucat.com/",
+  "G5": "https://www.linkedin.com/company/adepta-pro",
+  "H5": "https://adepta.pro/",
+  "G6": "https://au.linkedin.com/company/mindmentors01",
+  "H6": "http://www.mindmentors.net/",
+  "G7": "https://www.linkedin.com/company/voto-ai-education",
+  "H7": "https://try.voto/",
+  "G8": "https://www.linkedin.com/company/zyko-study",
+  "H8": "https://zykostudy.com/",
+  "G9": "https://www.linkedin.com/company/xchange-platform",
+  "G10": "https://www.linkedin.com/company/tigertutor-aus",
+  "H10": "https://ui-page-alchemist.lovable.app/",
+  "G11": "https://www.linkedin.com/company/lurniva",
+  "H11": "https://lurniva.com/",
+  "G12": "https://www.linkedin.com/company/studeylearn",
+  "H12": "https://studeylearn.com/",
+  "G13": "https://www.linkedin.com/company/ibloom-learning",
+  "H13": "https://ibloom.io/",
+  "G14": "https://www.linkedin.com/company/teachbetterai",
+  "G15": "https://www.linkedin.com/company/iteach-ind",
+  "G16": "https://www.linkedin.com/company/arcss-edutech",
+  "G17": "https://www.linkedin.com/company/arbookedu",
+  "G18": "https://www.linkedin.com/company/interacbook",
+  "G19": "https://www.linkedin.com/company/jitsik",
+  "H19": "http://www.jitsik.com/",
+  "G20": "https://www.linkedin.com/company/cello-app",
+  "H20": "https://celloapp.be/",
+  "G21": "https://www.linkedin.com/company/greatsuccesss",
+  "H21": "https://greatsuccess.gg/",
+  "G22": "https://www.linkedin.com/company/intertwined-finance",
+  "H22": "http://www.intertwinedfinance.com/",
+  "G23": "https://www.linkedin.com/company/flowpeakleadership",
+  "H23": "https://flowpeak.xyz/",
+  "G24": "https://www.linkedin.com/company/myschooluae/",
+  "H24": "https://myschooluae.com/",
+  "G25": "https://www.linkedin.com/company/deenroute",
+  "G26": "https://uk.linkedin.com/company/theschoolai",
+  "H26": "https://www.fenwickcyril.com/",
+  "G27": "https://www.linkedin.com/company/adaptivelearning",
+  "H27": "http://www.adaptivelearning.nl/",
+  "G28": "https://ca.linkedin.com/company/costerservices",
+  "H28": "http://www.costerservices.com/"
+ },
+ "rows": [
+  {
+   "row": 1,
+   "cells": {
+    "A": "Company",
+    "B": "Country",
+    "C": "LinkedIn followers",
+    "D": "What they build",
+    "E": "Why parked",
+    "F": "Original 'Prospect fit'",
+    "G": "LinkedIn page",
+    "H": "Website"
+   }
+  },
+  {
+   "row": 2,
+   "cells": {
+    "A": "Rise Bright",
+    "B": "Australia",
+    "C": 23,
+    "D": "AI adaptive learning for neurodiverse children",
+    "E": "Very early (23 followers); niche (neurodiverse children) - low budget likely",
+    "F": "High",
+    "G": "https://www.linkedin.com/company/rise-bright/",
+    "H": "https://risebright.com.au/"
+   }
+  },
+  {
+   "row": 3,
+   "cells": {
+    "A": "NeuroBridgeEDU",
+    "B": "Ireland",
+    "C": 47,
+    "D": "AI accessibility and personalized learning for diverse learners",
+    "E": "Small, grant-style higher-ed accessibility project; unclear budget",
+    "F": "High",
+    "G": "https://ie.linkedin.com/company/neurobridgeedu",
+    "H": "https://neurobridgeedu.eu/"
+   }
+  },
+  {
+   "row": 4,
+   "cells": {
+    "A": "Edju Cat",
+    "B": "UK",
+    "C": 5,
+    "D": "Gamified children's learning universe with stories, quizzes and minigames",
+    "E": "Very early (5 followers) - pre-revenue likely",
+    "F": "High",
+    "G": "https://www.linkedin.com/company/edjucat",
+    "H": "https://www.edjucat.com/"
+   }
+  },
+  {
+   "row": 5,
+   "cells": {
+    "A": "Adepta.pro",
+    "B": "Netherlands",
+    "C": 2,
+    "D": "AI-enhanced adaptive microlearning with gamification",
+    "E": "Very early (2 followers) - pre-revenue likely",
+    "F": "High",
+    "G": "https://www.linkedin.com/company/adepta-pro",
+    "H": "https://adepta.pro/"
+   }
+  },
+  {
+   "row": 6,
+   "cells": {
+    "A": "MindMentors",
+    "B": "Australia",
+    "C": 5,
+    "D": "AI-powered adaptive learning and exam preparation",
+    "E": "Very early (5 followers) - pre-revenue likely",
+    "F": "High",
+    "G": "https://au.linkedin.com/company/mindmentors01",
+    "H": "http://www.mindmentors.net"
+   }
+  },
+  {
+   "row": 7,
+   "cells": {
+    "A": "Voto - AI Education",
+    "B": "USA",
+    "C": 5,
+    "D": "Gamified AI upskilling with quest-based learning paths",
+    "E": "Very early (5 followers) - pre-revenue likely",
+    "F": "High",
+    "G": "https://www.linkedin.com/company/voto-ai-education",
+    "H": "https://try.voto/"
+   }
+  },
+  {
+   "row": 8,
+   "cells": {
+    "A": "ZykoStudy",
+    "B": "International / US",
+    "C": 25,
+    "D": "Gamified learning platform with games and rewards",
+    "E": "Very early (25 followers); low confidence in budget",
+    "F": "High",
+    "G": "https://www.linkedin.com/company/zyko-study",
+    "H": "https://zykostudy.com/"
+   }
+  },
+  {
+   "row": 9,
+   "cells": {
+    "A": "X-Change",
+    "B": "Egypt",
+    "C": 35,
+    "D": "Interactive EdTech combining skill sharing and gamification",
+    "E": "Early-stage, no website listed",
+    "F": "High",
+    "G": "https://www.linkedin.com/company/xchange-platform"
+   }
+  },
+  {
+   "row": 10,
+   "cells": {
+    "A": "Tiger Tutor",
+    "B": "Australia",
+    "C": 38,
+    "D": "AI curriculum-aligned quizzes and learning insights",
+    "E": "Website is a lovable.app placeholder; could not find it online - likely pre-product",
+    "F": "High",
+    "G": "https://www.linkedin.com/company/tigertutor-aus",
+    "H": "https://ui-page-alchemist.lovable.app/"
+   }
+  },
+  {
+   "row": 11,
+   "cells": {
+    "A": "Lurniva",
+    "B": "International",
+    "D": "AI learning ecosystem with adaptive assessments and AI tutoring",
+    "E": "No follower count or country in original; needs research first",
+    "F": "High",
+    "G": "https://www.linkedin.com/company/lurniva",
+    "H": "https://lurniva.com/"
+   }
+  },
+  {
+   "row": 12,
+   "cells": {
+    "A": "Studeylearn",
+    "B": "International",
+    "D": "AI-powered personalized study and assessment platform",
+    "E": "No follower count or country in original; needs research first",
+    "F": "High",
+    "G": "https://www.linkedin.com/company/studeylearn",
+    "H": "https://studeylearn.com/"
+   }
+  },
+  {
+   "row": 13,
+   "cells": {
+    "A": "iBloom Learning",
+    "B": "International",
+    "D": "AI personalized learning, phonics and smart assessments",
+    "E": "No follower count or country in original; needs research first",
+    "F": "High",
+    "G": "https://www.linkedin.com/company/ibloom-learning",
+    "H": "https://ibloom.io/"
+   }
+  },
+  {
+   "row": 14,
+   "cells": {
+    "A": "TeachBetter.ai",
+    "B": "International",
+    "D": "20+ AI tools, STEM simulations and real-time assessments",
+    "E": "No follower count, country or website in original; needs research first",
+    "F": "High",
+    "G": "https://www.linkedin.com/company/teachbetterai"
+   }
+  },
+  {
+   "row": 15,
+   "cells": {
+    "A": "iTeach",
+    "B": "India",
+    "D": "AR and interactive simulations for classroom learning",
+    "E": "No follower count or website; AR-heavy, outside ZiriumAI's visible strengths",
+    "F": "High",
+    "G": "https://www.linkedin.com/company/iteach-ind"
+   }
+  },
+  {
+   "row": 16,
+   "cells": {
+    "A": "ARCSS Edutech",
+    "B": "International",
+    "D": "AI, robotics, AR/VR and smart-kit experiential education",
+    "E": "No follower count or website; hardware/kit-heavy",
+    "F": "High",
+    "G": "https://www.linkedin.com/company/arcss-edutech"
+   }
+  },
+  {
+   "row": 17,
+   "cells": {
+    "A": "AR Book",
+    "B": "International",
+    "D": "K-12 platform combining 2D/3D/AR/VR, games and analytics",
+    "E": "No follower count or website; AR-heavy, outside ZiriumAI's visible strengths",
+    "F": "High",
+    "G": "https://www.linkedin.com/company/arbookedu"
+   }
+  },
+  {
+   "row": 18,
+   "cells": {
+    "A": "InteracBook",
+    "B": "India",
+    "C": 88,
+    "D": "Interactive books, gamified learning and AI-ready content",
+    "E": "Content/publishing business with no website listed",
+    "F": "High",
+    "G": "https://www.linkedin.com/company/interacbook"
+   }
+  },
+  {
+   "row": 19,
+   "cells": {
+    "A": "Jitsik",
+    "B": "USA",
+    "C": 171,
+    "D": "Mixed-reality driver education and VR simulation",
+    "E": "Driver-education VR, not mainstream edtech software",
+    "F": "High",
+    "G": "https://www.linkedin.com/company/jitsik",
+    "H": "http://www.jitsik.com/"
+   }
+  },
+  {
+   "row": 20,
+   "cells": {
+    "A": "Cello",
+    "B": "Belgium",
+    "C": 120,
+    "D": "Gamified AI practice for phone confidence in young people",
+    "E": "Consumer skills app (phone confidence), off-niche",
+    "F": "Medium",
+    "G": "https://www.linkedin.com/company/cello-app",
+    "H": "https://celloapp.be/"
+   }
+  },
+  {
+   "row": 21,
+   "cells": {
+    "A": "Great Success",
+    "B": "International",
+    "C": 794,
+    "D": "Gamified finance and interview preparation",
+    "E": "Finance/interview prep, off-niche",
+    "F": "Medium",
+    "G": "https://www.linkedin.com/company/greatsuccesss",
+    "H": "https://greatsuccess.gg/"
+   }
+  },
+  {
+   "row": 22,
+   "cells": {
+    "A": "Intertwined",
+    "B": "USA",
+    "C": 514,
+    "D": "AI-powered financial wellness education with simulation",
+    "E": "Financial wellness, off-niche",
+    "F": "Medium",
+    "G": "https://www.linkedin.com/company/intertwined-finance",
+    "H": "http://www.intertwinedfinance.com/"
+   }
+  },
+  {
+   "row": 23,
+   "cells": {
+    "A": "Flowpeak",
+    "B": "France",
+    "C": 222,
+    "D": "AI coach for mindset and leadership learning",
+    "E": "Leadership/mindset coaching, off-niche",
+    "F": "Medium",
+    "G": "https://www.linkedin.com/company/flowpeakleadership",
+    "H": "https://flowpeak.xyz/"
+   }
+  },
+  {
+   "row": 24,
+   "cells": {
+    "A": "MySchoolUAE",
+    "B": "UAE",
+    "C": 338,
+    "D": "AI-powered school discovery and parent guidance",
+    "E": "School-discovery marketplace for parents, not a learning product",
+    "F": "Medium",
+    "G": "https://www.linkedin.com/company/myschooluae/",
+    "H": "https://myschooluae.com/"
+   }
+  },
+  {
+   "row": 25,
+   "cells": {
+    "A": "DeenRoute",
+    "B": "International",
+    "C": 14,
+    "D": "Gamified Islamic learning platform",
+    "E": "Very early (14 followers) and niche",
+    "F": "Medium",
+    "G": "https://www.linkedin.com/company/deenroute"
+   }
+  },
+  {
+   "row": 26,
+   "cells": {
+    "A": "School AI",
+    "B": "UK",
+    "C": 160,
+    "D": "AI-readiness platform and training for schools",
+    "E": "Training/consulting; website in original points to an unrelated domain (fenwickcyril.com) - likely wrong",
+    "F": "High",
+    "G": "https://uk.linkedin.com/company/theschoolai",
+    "H": "https://www.fenwickcyril.com/"
+   }
+  },
+  {
+   "row": 27,
+   "cells": {
+    "A": "Adaptive Learning",
+    "B": "Netherlands",
+    "C": 96,
+    "D": "Adaptive-learning API for personalized education",
+    "E": "Technical API company that likely has its own developers",
+    "F": "High",
+    "G": "https://www.linkedin.com/company/adaptivelearning",
+    "H": "http://www.adaptivelearning.nl/"
+   }
+  },
+  {
+   "row": 28,
+   "cells": {
+    "A": "Coster Services",
+    "B": "Canada",
+    "C": 43,
+    "D": "EdTech market expansion and reading-assessment solutions",
+    "E": "Consultancy that helps edtechs expand markets - better as a referral partner than a client",
+    "F": "Medium",
+    "G": "https://ca.linkedin.com/company/costerservices",
+    "H": "http://www.costerservices.com/"
+   }
+  }
+ ]
+}

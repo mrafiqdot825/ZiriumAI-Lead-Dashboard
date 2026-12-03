@@ -1,0 +1,720 @@
+{
+ "source_file": "Dubai_Outreach_Zirium.xlsx",
+ "sheet": "Dubai Companies",
+ "md5": "994bd1efaa3cbbbf1be4f58a07925213",
+ "row_count_nonblank": 43,
+ "max_row": 43,
+ "note": "cells keyed by Excel column letter; blank cells omitted; 'row' is the Excel row number",
+ "formulas": {
+  "H29": "=+971508940143",
+  "H36": "=+97144069640",
+  "H40": "=+971585341814",
+  "H42": "=+971551340505"
+ },
+ "hyperlink_targets": {
+  "B2": "https://www.linkedin.com/company/platotech/",
+  "E2": "https://www.linkedin.com/in/karunasagarm/",
+  "F2": "https://plato.tech/",
+  "B3": "https://ae.linkedin.com/company/careai-technology",
+  "E3": "https://www.linkedin.com/in/himani-sharma-88b257406/",
+  "F3": "https://careaitech.com/",
+  "B4": "https://www.linkedin.com/company/healthstay/",
+  "E4": "https://www.linkedin.com/in/ruairi-tubrid-58a5699a/",
+  "F4": "https://www.healthstay.io/",
+  "B5": "https://www.linkedin.com/company/digi7ae/",
+  "E5": "https://www.linkedin.com/in/ahmad-al-haj/",
+  "F5": "https://www.digi7.ae/",
+  "B6": "https://www.linkedin.com/company/synapsehealthtech/",
+  "E6": "https://www.linkedin.com/in/synapsehealthtech/",
+  "F6": "https://synapsehealthtech.com/",
+  "B7": "https://www.linkedin.com/company/kwelio/",
+  "E7": "https://www.linkedin.com/in/malrahma/",
+  "F7": "https://kwelio.com/",
+  "I7": "mailto:partners@kwelio.com",
+  "B8": "https://www.linkedin.com/company/nabtahealth/",
+  "E8": "https://www.linkedin.com/in/sophie-louise-smith/",
+  "F8": "https://www.business.nabtahealth.com/",
+  "B9": "https://www.linkedin.com/company/hlthera/",
+  "E9": "https://www.linkedin.com/in/nader95-n/",
+  "F9": "https://www.hlthera.com/",
+  "B10": "https://www.linkedin.com/company/healthmov/",
+  "E10": "https://www.linkedin.com/in/olivierjourdeuil/",
+  "F10": "https://www.healthmov.com/",
+  "I10": "mailto:contact@healthmov.com?subject=Enquiry",
+  "B11": "https://www.linkedin.com/search/results/companies/?keywords=UDENZ",
+  "E11": "https://www.linkedin.com/in/hishamsafadi-ceo/",
+  "F11": "https://www.udenz.io/",
+  "B12": "https://www.linkedin.com/company/trudocgroup/",
+  "E12": "https://www.linkedin.com/in/asadkhan2/",
+  "F12": "https://trudocgroup.com/",
+  "B13": "https://www.linkedin.com/company/okadoc/",
+  "E13": "https://www.linkedin.com/in/fodhil/",
+  "F13": "https://www.okadoc.com/",
+  "B14": "https://www.linkedin.com/company/health-at-hand-healthcare/",
+  "E14": "https://www.linkedin.com/in/sameer-mankani-092a697a/",
+  "F14": "https://www.healthathand.com/",
+  "B15": "https://www.linkedin.com/company/tapyaman/",
+  "E15": "https://www.linkedin.com/in/youssef-al-hussiny-696284380/",
+  "F15": "https://www.tapy.ae/home",
+  "B16": "https://www.linkedin.com/company/eternell-holistic-longevity/",
+  "E16": "https://www.linkedin.com/in/thatsjustme/",
+  "F16": "https://www.eternell.org/",
+  "B17": "https://www.linkedin.com/company/alliance-care-technologies/",
+  "E17": "https://www.linkedin.com/in/micheletarnow/",
+  "F17": "https://alliancecaretechnologies.com/",
+  "I17": "mailto:value@alliancecaretech.com",
+  "B18": "https://www.linkedin.com/company/oryx-medical-ai/",
+  "E18": "https://www.linkedin.com/in/maha-khamlichi-5284ba186/",
+  "F18": "https://oryxmedical.ai/",
+  "B19": "https://www.linkedin.com/company/hyve-ai-labs/",
+  "E19": "https://www.linkedin.com/in/s-ranjan-272b513a6/",
+  "F19": "https://www.hyve.ae/",
+  "I19": "mailto:ai@hyve.ae",
+  "B20": "https://www.linkedin.com/company/ai-1001/",
+  "E20": "https://www.linkedin.com/in/blag/",
+  "F20": "https://1001.ai/",
+  "I20": "mailto:contact@1001.ai",
+  "B21": "https://www.linkedin.com/company/affinsys-ai/",
+  "E21": "https://www.linkedin.com/in/adityabhagat/",
+  "F21": "https://bankbuddy.ai/",
+  "I21": "mailto:hello@affinsys.com",
+  "B22": "https://www.linkedin.com/company/qureos/",
+  "E22": "https://www.linkedin.com/in/alexanderepure/",
+  "F22": "https://www.qureos.com/",
+  "B23": "https://www.linkedin.com/company/ziwo/",
+  "E23": "https://www.linkedin.com/in/renauddegonfreville/",
+  "F23": "https://www.ziwo.io/",
+  "B24": "https://www.linkedin.com/company/widebot/",
+  "E24": "https://www.linkedin.com/in/thisisnabil/",
+  "F24": "https://widebot.ai/",
+  "B25": "https://www.linkedin.com/company/micropolis-robotics/",
+  "E25": "https://www.linkedin.com/in/fareed-aljawhari-1061a821/",
+  "F25": "https://www.micropolis.ai/",
+  "A26": "http://teammates.ai/",
+  "B26": "https://www.linkedin.com/company/uktobai/",
+  "E26": "https://www.linkedin.com/in/kareemayyad/",
+  "F26": "https://www.uktob.ai/",
+  "B27": "https://www.linkedin.com/company/synapse-analytics/",
+  "E27": "https://www.linkedin.com/in/ahmed-fouad-abaza/",
+  "F27": "https://www.synapse-analytics.io/",
+  "B28": "https://www.linkedin.com/company/alaanpay/",
+  "E28": "https://www.linkedin.com/in/parthiduraisamy/",
+  "F28": "https://www.alaan.com/",
+  "B29": "https://www.linkedin.com/company/progmize/about/",
+  "F29": "https://progmize.ae/",
+  "I29": "mailto:info@progmize.ae",
+  "B30": "https://www.linkedin.com/company/logicbyte-software-house-llc/",
+  "E30": "https://www.linkedin.com/in/aijaz-parkar-77650553",
+  "F30": "http://www.logicbyte.ae/",
+  "I30": "mailto:info@logicbyte.ae",
+  "B31": "https://www.linkedin.com/company/codativity/",
+  "E31": "https://www.linkedin.com/in/thalerr/",
+  "F31": "https://www.codativity.com/",
+  "B32": "https://www.linkedin.com/company/software-stem/",
+  "F32": "https://softwarestem.com/",
+  "B33": "https://www.linkedin.com/company/entreppid-software/",
+  "E33": "https://www.linkedin.com/in/glennybarcena/",
+  "F33": "https://entreppid.com/",
+  "B34": "https://www.linkedin.com/company/saxon-software/",
+  "E34": "https://www.linkedin.com/in/leifur-saemundsson-987b301b/",
+  "F34": "https://saxonsoftware.com/",
+  "B35": "https://www.linkedin.com/company/chacrasoftware/",
+  "E35": "https://www.linkedin.com/in/jaadchacra/",
+  "F35": "https://chacrasoftware.com/",
+  "B36": "https://www.linkedin.com/company/cresco-software-technology/",
+  "E36": "https://www.linkedin.com/in/svharishtech/",
+  "F36": "http://www.crescotec.com/",
+  "B37": "https://www.linkedin.com/company/tecsol-software-pvt-ltd/people/",
+  "E37": "https://www.linkedin.com/in/basil-abbas/",
+  "F37": "http://www.tecsolsoftware.com/",
+  "B38": "https://www.linkedin.com/company/softdevai/about/",
+  "F38": "https://softdevai.com/",
+  "B39": "https://www.linkedin.com/company/equinox-software-solutions/about/",
+  "F39": "https://www.equinox-int.com/",
+  "B40": "https://www.linkedin.com/company/scd-company/about/",
+  "F40": "https://scd-company.com/",
+  "I40": "mailto:business@scd-company.com",
+  "B41": "https://www.linkedin.com/company/technocratsoftware/",
+  "F41": "https://technocratsoftware.com/",
+  "B42": "https://www.linkedin.com/company/enterprisemobilityuae/",
+  "B43": "https://www.linkedin.com/company/token-13-software-l-l-c/people/"
+ },
+ "rows": [
+  {
+   "row": 1,
+   "cells": {
+    "A": "Company Name",
+    "B": "Company LinkedIn URL",
+    "C": "Region",
+    "D": "CEO / Primary Contact",
+    "E": "Contact LinkedIn",
+    "F": "Website Link",
+    "G": "About ",
+    "H": "Phone Number",
+    "I": "CEO / Contact Email",
+    "J": "Not contacted"
+   }
+  },
+  {
+   "row": 2,
+   "cells": {
+    "A": "Plato Tech",
+    "B": "https://www.linkedin.com/company/platotech/",
+    "C": "Dubai, UAE",
+    "D": "Karunasagar Mohansundar -Co-Founder & CDO",
+    "E": "https://www.linkedin.com/in/karunasagarm/",
+    "F": "https://plato.tech/",
+    "G": "AI clinical documentation / ambient medical scribe for clinics and hospitals.",
+    "H": "+971 54 462 8555",
+    "I": "info@plato.tech",
+    "J": "Not contacted"
+   }
+  },
+  {
+   "row": 3,
+   "cells": {
+    "A": "CareAI Technology",
+    "B": "https://ae.linkedin.com/company/careai-technology",
+    "C": "Dubai, UAE",
+    "D": "Himani Sharma - Director",
+    "E": "https://www.linkedin.com/in/himani-sharma-88b257406/",
+    "F": "https://careaitech.com/",
+    "G": "CareAI ONE supports medical-tourism patient journeys, case files, reports, coordination, appointments and follow-ups.",
+    "H": "+971 58 584 0733",
+    "I": "info@careaitech.com",
+    "J": "Not contacted"
+   }
+  },
+  {
+   "row": 4,
+   "cells": {
+    "A": "HealthStay.io",
+    "B": "https://www.linkedin.com/company/healthstay/",
+    "C": "Abu Dhabi / UAE",
+    "D": "Ruairí Tubrid - COO & Co-Founderr",
+    "E": "https://www.linkedin.com/in/ruairi-tubrid-58a5699a/",
+    "F": "https://www.healthstay.io/",
+    "G": "AI-native patient operating system for private healthcare and medical tourism; automates enquiries, referrals, patient coordination and follow-up.",
+    "H": "+971 58 500 4274",
+    "I": "info@healthstay.io",
+    "J": "Not contacted"
+   }
+  },
+  {
+   "row": 5,
+   "cells": {
+    "A": "Digi7",
+    "B": "https://www.linkedin.com/company/digi7ae/",
+    "C": "Dubai",
+    "D": "Ahmed al Haj",
+    "E": "https://www.linkedin.com/in/ahmad-al-haj/",
+    "F": "https://www.digi7.ae/",
+    "G": "UAE digital healthcare company focused on HealthTech, digital medicine, AI and cross-border technology partnerships.",
+    "H": "+971 2 444 4551",
+    "I": "info@digi7.ae",
+    "J": "Not contacted"
+   }
+  },
+  {
+   "row": 6,
+   "cells": {
+    "A": "SynapseHealthTech",
+    "B": "https://www.linkedin.com/company/synapsehealthtech/",
+    "C": "Dubai",
+    "D": "Ahmed Al Farsi",
+    "E": "https://www.linkedin.com/in/synapsehealthtech/",
+    "F": "https://synapsehealthtech.com/",
+    "G": "Healthcare technology company with a Dubai presence and clinical AI strategy / product focus.",
+    "I": "info@synapsehealthtech.com",
+    "J": "Not contacted"
+   }
+  },
+  {
+   "row": 7,
+   "cells": {
+    "A": "Kwelio",
+    "B": "https://www.linkedin.com/company/kwelio/",
+    "C": "Dubai, UAE",
+    "D": "Mohamed Alrahma - Co-founder & CEO",
+    "E": "https://www.linkedin.com/in/malrahma/",
+    "F": "https://kwelio.com/",
+    "G": "Medication-adherence and health-insurance technology; POP member app and Kwelix insurer platform.",
+    "I": "partners@kwelio.com",
+    "J": "Not contacted",
+    "L": "  "
+   }
+  },
+  {
+   "row": 8,
+   "cells": {
+    "A": "Nabta Health",
+    "B": "https://www.linkedin.com/company/nabtahealth/",
+    "C": "Dubai, UAE",
+    "D": "Sophie Louise",
+    "E": "https://www.linkedin.com/in/sophie-louise-smith/",
+    "F": "https://www.business.nabtahealth.com/",
+    "G": "Women's health platform combining digital, at-home and clinical care with data-supported pathways.",
+    "J": "Not contacted"
+   }
+  },
+  {
+   "row": 9,
+   "cells": {
+    "A": "Hlthera",
+    "B": "https://www.linkedin.com/company/hlthera/",
+    "C": "Dubai, UAE",
+    "D": "Nader Nassar - Founder",
+    "E": "https://www.linkedin.com/in/nader95-n/",
+    "F": "https://www.hlthera.com/",
+    "G": "AI-powered health ecosystem connecting individuals, healthcare professionals and providers.",
+    "J": "Not contacted"
+   }
+  },
+  {
+   "row": 10,
+   "cells": {
+    "A": "HealthMov Solutions",
+    "B": "https://www.linkedin.com/company/healthmov/",
+    "C": "Dubai, UAE",
+    "D": "Oliver Jourdeuil",
+    "E": "https://www.linkedin.com/in/olivierjourdeuil/",
+    "F": "https://www.healthmov.com/",
+    "G": "AI-driven employee health and wellbeing platform focused on risk, prevention and personalized care.",
+    "I": "contact@healthmov.com",
+    "J": "Not contacted"
+   }
+  },
+  {
+   "row": 11,
+   "cells": {
+    "A": "UDENZ",
+    "B": "https://www.linkedin.com/search/results/companies/?keywords=UDENZ",
+    "C": "Dubai, UAE",
+    "D": "Hisham Safadi",
+    "E": "https://www.linkedin.com/in/hishamsafadi-ceo/",
+    "F": "https://www.udenz.io/",
+    "G": "AI-powered dental diagnostics and practice-management platform.",
+    "J": "Not contacted"
+   }
+  },
+  {
+   "row": 12,
+   "cells": {
+    "A": "TruDoc",
+    "B": "https://www.linkedin.com/company/trudocgroup/",
+    "C": "Dubai, UAE",
+    "D": "Asad Khan",
+    "E": "https://www.linkedin.com/in/asadkhan2/",
+    "F": "https://trudocgroup.com/",
+    "G": "Virtual-first healthcare and telemedicine services across the GCC.",
+    "I": "info@trudocgroup.com",
+    "J": "Not contacted"
+   }
+  },
+  {
+   "row": 13,
+   "cells": {
+    "A": "Okadoc",
+    "B": "https://www.linkedin.com/company/okadoc/",
+    "C": "Dubai, UAE",
+    "D": "Fodhil Benturquia — Founder",
+    "E": "https://www.linkedin.com/in/fodhil/",
+    "F": "https://www.okadoc.com/",
+    "G": "Digital doctor-booking, telehealth and healthcare-access platform for providers and patients.",
+    "I": "info@okadoc.com",
+    "J": "Not contacted"
+   }
+  },
+  {
+   "row": 14,
+   "cells": {
+    "A": "Health at Hand",
+    "B": "https://www.linkedin.com/company/health-at-hand-healthcare/",
+    "C": "Dubai, UAE",
+    "D": "Sameer Mankani - MD",
+    "E": "https://www.linkedin.com/in/sameer-mankani-092a697a/",
+    "F": "https://www.healthathand.com/",
+    "G": "Telehealth provider offering online consultations and digital access to clinicians.",
+    "J": "Not contacted"
+   }
+  },
+  {
+   "row": 15,
+   "cells": {
+    "A": "Tapy",
+    "B": "https://www.linkedin.com/company/tapyaman/",
+    "C": "Dubai / UAE",
+    "D": "Yossef al Hussiny",
+    "E": "https://www.linkedin.com/in/youssef-al-hussiny-696284380/",
+    "F": "https://www.tapy.ae/home",
+    "G": "AI-powered wearable and safety technology for older adults and people of determination.",
+    "H": "+971 50 6462903",
+    "I": "info@tapy.ae",
+    "J": "Not contacted"
+   }
+  },
+  {
+   "row": 16,
+   "cells": {
+    "A": "Eternell",
+    "B": "https://www.linkedin.com/company/eternell-holistic-longevity/",
+    "C": "Dubai, UAE",
+    "D": "Vikaash Sharma",
+    "E": "https://www.linkedin.com/in/thatsjustme/",
+    "F": "https://www.eternell.org/",
+    "G": "Precision-longevity platform combining diagnostics, multi-omics and AI-supported healthspan insights.",
+    "H": "+971 58 536 6055",
+    "I": " info@eternell.org",
+    "J": "Not contacted"
+   }
+  },
+  {
+   "row": 17,
+   "cells": {
+    "A": "Alliance Care Technologies",
+    "B": "https://www.linkedin.com/company/alliance-care-technologies/",
+    "C": "Abu Dhabi / UAE",
+    "D": "Michele Tarnow",
+    "E": "https://www.linkedin.com/in/micheletarnow/",
+    "F": "https://alliancecaretechnologies.com/",
+    "G": "AI early-warning system analyzing symptoms to help hospitals identify infectious-disease spread.",
+    "I": "value@alliancecaretech.com",
+    "J": "Not contacted"
+   }
+  },
+  {
+   "row": 18,
+   "cells": {
+    "A": "ORYX Medical AI",
+    "B": "https://www.linkedin.com/company/oryx-medical-ai/",
+    "C": "Dubai, UAE",
+    "D": "Maha Khamlichi",
+    "E": "https://www.linkedin.com/in/maha-khamlichi-5284ba186/",
+    "F": "https://oryxmedical.ai/",
+    "G": "AI-enabled electronic medical records and clinic workflow software for scheduling, billing and documentation.",
+    "H": "+971 58 587 1103",
+    "J": "Not contacted"
+   }
+  },
+  {
+   "row": 19,
+   "cells": {
+    "A": "HYVE AI Labs",
+    "B": "https://www.linkedin.com/company/hyve-ai-labs/",
+    "C": "Dubai, UAE",
+    "D": "S Ranjan - CTO",
+    "E": "https://www.linkedin.com/in/s-ranjan-272b513a6/",
+    "F": "https://www.hyve.ae/",
+    "G": "AI agents, enterprise software, MLOps and mobile applications for regulated and commercial sectors.",
+    "H": "+971 50 914 1513",
+    "I": "ai@hyve.ae",
+    "J": "Not contacted"
+   }
+  },
+  {
+   "row": 20,
+   "cells": {
+    "A": "1001 AI",
+    "B": "https://www.linkedin.com/company/ai-1001/",
+    "C": "Dubai, UAE",
+    "D": "Bilal Abu-Ghazaleh -Founder",
+    "E": "https://www.linkedin.com/in/blag/",
+    "F": "https://1001.ai/",
+    "G": "AI research and infrastructure company building AI-native systems for critical industries.",
+    "I": "contact@1001.ai",
+    "J": "Not contacted"
+   }
+  },
+  {
+   "row": 21,
+   "cells": {
+    "A": "BankBuddy.ai (Affinsys AI)",
+    "B": "https://www.linkedin.com/company/affinsys-ai/",
+    "C": "Dubai, UAE",
+    "D": "Aditya Bhagat",
+    "E": "https://www.linkedin.com/in/adityabhagat/",
+    "F": "https://bankbuddy.ai/",
+    "G": "Conversational AI, digital banking, identity verification and customer-engagement solutions for banks and telcos.",
+    "H": "+971 50 1627569",
+    "I": "hello@affinsys.com",
+    "J": "Not contacted"
+   }
+  },
+  {
+   "row": 22,
+   "cells": {
+    "A": "Qureos",
+    "B": "https://www.linkedin.com/company/qureos/",
+    "C": "Dubai, UAE",
+    "D": "Alexander Epure ",
+    "E": "https://www.linkedin.com/in/alexanderepure/",
+    "F": "https://www.qureos.com/",
+    "G": "AI-powered recruitment and talent-matching software for employers and job seekers.",
+    "J": "Not contacted"
+   }
+  },
+  {
+   "row": 23,
+   "cells": {
+    "A": "ZIWO",
+    "B": "https://www.linkedin.com/company/ziwo/",
+    "C": "Dubai, UAE",
+    "D": "Renaud D.",
+    "E": "https://www.linkedin.com/in/renauddegonfreville/",
+    "F": "https://www.ziwo.io/",
+    "G": "Cloud telephony, contact-center software and AI-powered voice agents for customer conversations.",
+    "H": "+971 4 512 62 26",
+    "J": "Not contacted"
+   }
+  },
+  {
+   "row": 24,
+   "cells": {
+    "A": "WideBot",
+    "B": "https://www.linkedin.com/company/widebot/",
+    "C": "Dubai / UAE",
+    "D": "Mohammed Nabeel",
+    "E": "https://www.linkedin.com/in/thisisnabil/",
+    "F": "https://widebot.ai/",
+    "G": "Arabic-first generative AI and enterprise agent platform for businesses and government.",
+    "H": "+966 50 949 8071",
+    "J": "Not contacted"
+   }
+  },
+  {
+   "row": 25,
+   "cells": {
+    "A": "Micropolis Robotics",
+    "B": "https://www.linkedin.com/company/micropolis-robotics/",
+    "C": "Dubai, UAE",
+    "D": "Fareed Al Jawhari",
+    "E": "https://www.linkedin.com/in/fareed-aljawhari-1061a821/",
+    "F": "https://www.micropolis.ai/",
+    "G": "Robotics and AI systems for automating large-scale operations and autonomous mobility.",
+    "H": "+971 4 276 7008",
+    "J": "Not contacted"
+   }
+  },
+  {
+   "row": 26,
+   "cells": {
+    "A": "teammates ai",
+    "B": "https://www.linkedin.com/company/uktobai/",
+    "C": "Dubai / UAE",
+    "D": "Kareem Ayad",
+    "E": "https://www.linkedin.com/in/kareemayyad/",
+    "F": "https://www.uktob.ai/",
+    "G": "Generative AI platform and AI agents for businesses across the MENA region.",
+    "I": "info@teamatesai.com",
+    "J": "Not contacted"
+   }
+  },
+  {
+   "row": 27,
+   "cells": {
+    "A": "Synapse Analytics",
+    "B": "https://www.linkedin.com/company/synapse-analytics/",
+    "C": "Dubai / UAE",
+    "D": "Ahmed Abaza - Co-founder",
+    "E": "https://www.linkedin.com/in/ahmed-fouad-abaza/",
+    "F": "https://www.synapse-analytics.io/",
+    "G": "AI and data-science solutions helping enterprises build and deploy machine-learning systems.",
+    "I": "conatct@synapseanalytics.com",
+    "J": "Not contacted"
+   }
+  },
+  {
+   "row": 28,
+   "cells": {
+    "A": "Alaan",
+    "B": "https://www.linkedin.com/company/alaanpay/",
+    "C": "Dubai, UAE",
+    "D": "Parthi Duraisamy",
+    "E": "https://www.linkedin.com/in/parthiduraisamy/",
+    "F": "https://www.alaan.com/",
+    "G": "AI-enabled corporate cards, spend management and finance automation for businesses.",
+    "H": "+971588258554",
+    "J": "Not contacted"
+   }
+  },
+  {
+   "row": 29,
+   "cells": {
+    "A": "Progmize solutions",
+    "B": "(6) Progmize Software Systems: About | LinkedIn",
+    "C": "Dubai",
+    "F": "https://progmize.ae",
+    "G": "A software development company offering custom software, website and mobile-related digital solutions, SaaS development, and e-commerce platforms",
+    "H": 971508940143,
+    "I": "info@progmize.ae"
+   }
+  },
+  {
+   "row": 30,
+   "cells": {
+    "A": "Logic Byte",
+    "B": "https://www.linkedin.com/company/logicbyte-software-house-llc/",
+    "C": "Dubai",
+    "D": "Aijaz Parkar",
+    "E": "Aijaz Parkar | LinkedIn",
+    "F": "http://www.logicbyte.ae/",
+    "G": "An IT solutions provider specializing in web and mobile application development, software testing, and quality assurance.",
+    "H": "+971 4 3215131",
+    "I": "info@logicbyte.ae"
+   }
+  },
+  {
+   "row": 31,
+   "cells": {
+    "A": "Codativity",
+    "B": "https://www.linkedin.com/company/codativity/",
+    "C": "Dubai",
+    "D": "Roman Thaler",
+    "E": "Roman Thaler | LinkedIn",
+    "F": "https://www.codativity.com/",
+    "G": "A software development agency that builds custom business applications and digital platforms for startups and established businesses.",
+    "H": "+971 4 427 37 81",
+    "I": "projects@codativity.com"
+   }
+  },
+  {
+   "row": 32,
+   "cells": {
+    "A": "Software stem",
+    "B": "https://www.linkedin.com/company/software-stem/",
+    "C": "Dubai",
+    "F": "https://softwarestem.com/",
+    "G": "An AI development company specializing in machine learning, computer vision, and generative AI solutions",
+    "H": "+971 54 499 5174",
+    "I": "hello@softwarestem.com"
+   }
+  },
+  {
+   "row": 33,
+   "cells": {
+    "A": "Entrepidd Software",
+    "B": "https://www.linkedin.com/company/entreppid-software/",
+    "C": "Dubai",
+    "D": "Glenny B.",
+    "E": "Glenny B. | LinkedIn",
+    "F": " https://entreppid.com/",
+    "G": "A software company focused on digital management solutions for the food, hospitality, and healthcare industries. Its platform helps restaurants, hotels, hospitals, and food manufacturers manage recipes, nutrition information, inventory, meal plans, orders, and food operations.",
+    "H": "+971 54 213 2011"
+   }
+  },
+  {
+   "row": 34,
+   "cells": {
+    "A": "Saxon Software",
+    "B": "https://www.linkedin.com/company/saxon-software/",
+    "C": "Dubai",
+    "D": "Leifur Saemundsson",
+    "E": "Leifur Saemundsson | LinkedIn",
+    "F": "https://saxonsoftware.com/",
+    "G": "A software company developing technology solutions for industrial and high-stakes business environments. Its products focus on cybersecurity, drilling operations, real-time operational data, and asset management for energy and industrial companies.",
+    "H": "+971 4 587 6552",
+    "I": "sales@saxonsoftware.com"
+   }
+  },
+  {
+   "row": 35,
+   "cells": {
+    "A": "Chacra Software",
+    "B": "https://www.linkedin.com/company/chacrasoftware/",
+    "C": "Dubai",
+    "D": "Jaad Chacra - MD",
+    "E": "Jaad Chacra | LinkedIn",
+    "F": "https://chacrasoftware.com/",
+    "G": "A software services company providing custom software development, website and web application development, and digital solutions.",
+    "H": 971585945632.0,
+    "I": "info@chacrasoftware.com"
+   }
+  },
+  {
+   "row": 36,
+   "cells": {
+    "A": "Crescotec",
+    "B": "https://www.linkedin.com/company/cresco-software-technology/",
+    "C": "Dubai",
+    "D": "Harish Sv",
+    "E": "Harish SV | LinkedIn",
+    "F": "http://www.crescotec.com/",
+    "G": "A software services company providing custom software development, website and web application development, and digital solutions",
+    "H": 97144069640,
+    "I": "enquiry@crescotec.com"
+   }
+  },
+  {
+   "row": 37,
+   "cells": {
+    "A": "Tecsol Software",
+    "B": "https://www.linkedin.com/company/tecsol-software-pvt-ltd/people/",
+    "C": "Dubai",
+    "D": "Basil Abbas",
+    "E": "Search | LinkedIn",
+    "F": "http://www.tecsolsoftware.com/",
+    "G": "A software products company that develops technology solutions for businesses.",
+    "H": "            '+14157998055",
+    "I": "hello@clockit.io"
+   }
+  },
+  {
+   "row": 38,
+   "cells": {
+    "A": "Software Development AI",
+    "B": "(7) Software Development AI: About | LinkedIn",
+    "C": "California",
+    "F": "https://softdevai.com/",
+    "H": "+1(650) 319-7284",
+    "I": "contact@softdevai.com"
+   }
+  },
+  {
+   "row": 39,
+   "cells": {
+    "A": "Equinox Software Solutions",
+    "B": "(7) Equinox Software Solutions: About | LinkedIn",
+    "C": "Dubai",
+    "F": "UAE E-Invoicing | Equinox International",
+    "H": 971504599540.0
+   }
+  },
+  {
+   "row": 40,
+   "cells": {
+    "A": "SCD Company",
+    "B": "(7) SCD Company | Software Engineering: About | LinkedIn",
+    "C": "Dubai",
+    "F": "https://scd-company.com",
+    "H": 971585341814,
+    "I": "business@scd-company.com"
+   }
+  },
+  {
+   "row": 41,
+   "cells": {
+    "A": "TechnoCrat",
+    "B": "(7) TechnoCrat Software: Overview | LinkedIn",
+    "C": "Dubai",
+    "F": "https://technocratsoftware.com"
+   }
+  },
+  {
+   "row": 42,
+   "cells": {
+    "A": "Enterprise Mobility Software Solutions",
+    "B": "(7) Enterprise Mobility Software Solutions L.L.C: Overview | LinkedIn",
+    "C": "Dubai",
+    "H": 971551340505
+   }
+  },
+  {
+   "row": 43,
+   "cells": {
+    "A": "Token 13 software",
+    "B": "https://www.linkedin.com/company/token-13-software-l-l-c/people/",
+    "C": "Dubai"
+   }
+  }
+ ]
+}

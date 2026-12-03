@@ -1,0 +1,1133 @@
+{
+ "source_file": "emails_ceos.xlsx",
+ "sheet": "Sheet1",
+ "md5": "ff3c46c1ef1a07722f210c3f2d3a2435",
+ "row_count_nonblank": 101,
+ "max_row": 101,
+ "note": "cells keyed by Excel column letter; blank cells omitted; 'row' is the Excel row number",
+ "formulas": {},
+ "hyperlink_targets": {
+  "B4": "https://www.linkedin.com/in/marcoslavecki/?isSelfProfile=false",
+  "C4": "mailto:marko@conceptbranch.co.uk",
+  "C5": "mailto:chaudhryhamza68@gmail.com",
+  "C6": "mailto:support@codingwitht.com",
+  "C8": "mailto:kifayat@outlook.com",
+  "C9": "mailto:vassilis@teo.com",
+  "B10": "https://www.linkedin.com/in/ceoprivateequity/",
+  "C10": "mailto:rbetts10@gmail.com",
+  "C11": "mailto:a.ramgobin@btopenworld.com",
+  "B12": "https://www.linkedin.com/in/genojose/",
+  "C12": "mailto:genojose@gmail.com",
+  "B13": "https://www.linkedin.com/in/arpowers/",
+  "C14": "mailto:shaseevan@gmail.com",
+  "B15": "https://www.linkedin.com/in/emmanuel-quarm-4269682b/",
+  "C15": "mailto:emmanuel.quarm@tek-inc.co.uk",
+  "B17": "https://www.linkedin.com/in/mahmood-nasirr/",
+  "C17": "mailto:mahmood.ahmad@ebitlogix.com",
+  "B18": "https://www.linkedin.com/in/ayaanrazaofficial/",
+  "C18": "mailto:ceo@premiumtechs.uk",
+  "B19": "https://www.linkedin.com/in/christopher-burgess-79b9115/?skipRedirect=true",
+  "C19": "mailto:chris@futuretechip.co.uk",
+  "B20": "https://www.linkedin.com/in/masumshamjad/",
+  "C20": "mailto:mshamjad@outlook.com",
+  "B21": "https://www.linkedin.com/in/marek-r%C4%99glewski-8308b2371/",
+  "C21": "mailto:billing@netrix.ltd",
+  "B22": "https://www.linkedin.com/in/mohammad-issa-10b08948/",
+  "C22": "mailto:m.issa.700@gmail.com",
+  "C23": "mailto:bobby@connect4comms.co.uk",
+  "B24": "https://www.linkedin.com/in/nitinpatelsatvasoftech/",
+  "C24": "mailto:nitinp@live.co.uk",
+  "C25": "mailto:david.hathiramani@gmail.com",
+  "B26": "https://www.linkedin.com/in/christos-christou-5b747a143/",
+  "C26": "mailto:christosx132@gmail.com",
+  "B27": "https://www.linkedin.com/in/svenalhamad/",
+  "C27": "mailto:sven@webiny.com",
+  "B28": "https://www.linkedin.com/in/mikerosanje/",
+  "C28": "mailto:mike@cashbuddy.ng",
+  "C29": "mailto:cto@wappdev.com",
+  "C31": "mailto:ahmed.ajmi@omi.om",
+  "B32": "https://www.linkedin.com/in/khalil-harfouche-99a3361/",
+  "C32": "mailto:khalilharfouche@hotmail.com",
+  "B33": "https://www.linkedin.com/in/john-lyons-00329a8a/",
+  "C33": "mailto:john@espace.ae",
+  "C34": "mailto:alshakri.h@gmail.com",
+  "C35": "mailto:goharali16@hotmail.com",
+  "B36": "https://www.linkedin.com/in/muhammad-umar-b599953a8/",
+  "C36": "mailto:info@fiieve.com",
+  "B37": "https://www.linkedin.com/in/usama-aziz/",
+  "C37": "mailto:themasterpeice@gmail.com",
+  "C38": "mailto:egalanis@euroaccess.org",
+  "B39": "https://www.linkedin.com/in/maneeshmanmadan/",
+  "C39": "mailto:maneeshm49@gmail.com",
+  "B40": "https://www.linkedin.com/in/zakirdaud/",
+  "C40": "mailto:zak@eazi-business.com",
+  "C41": "mailto:thong.education@gmail.com",
+  "B42": "https://www.linkedin.com/in/vladdubuque/",
+  "C42": "mailto:dubuque@usintech.com",
+  "B43": "https://www.linkedin.com/in/thebenz/",
+  "C43": "mailto:benzheng@6ixcore.com",
+  "B44": "https://www.linkedin.com/in/amets-lanchas-1a0258328/",
+  "C44": "mailto:ametslanchas@gmail.com",
+  "B45": "https://www.linkedin.com/in/westatters/",
+  "C45": "mailto:wtatters@live.com.au",
+  "C47": "mailto:krunicmilan@yahoo.com",
+  "C48": "mailto:mohamad.alhaskeh@gmail.com",
+  "B49": "https://www.linkedin.com/in/amir-zarifnia/",
+  "C49": "mailto:amir@kixy.com",
+  "B50": "https://www.linkedin.com/in/s-shridhar-9a8388/",
+  "C50": "mailto:xhridhar@hotmail.com",
+  "C51": "mailto:barbonrodriguezpablo@gmail.com",
+  "B52": "https://www.linkedin.com/in/pablo-furque/",
+  "C52": "mailto:pablo.furque4536@gmail.com",
+  "C53": "mailto:seda@immersia.eu",
+  "B54": "https://www.linkedin.com/in/muhammad-zk-alizai-80653a220/",
+  "C54": "mailto:Azasco.uae@gmail.com",
+  "B55": "https://www.linkedin.com/in/manolislabovas/",
+  "C55": "mailto:labovas@gmail.com",
+  "C56": "mailto:soud_kazkaz@yahoo.com",
+  "C57": "mailto:dubaibrain@gmail.com",
+  "C59": "mailto:malikhamzariax@gmail.com",
+  "B60": "https://www.linkedin.com/in/saurabh-bhatt-834b3131/",
+  "C60": "mailto:iwillneverloose@yahoo.co.in",
+  "B61": "https://www.linkedin.com/in/abshah15/",
+  "C61": "mailto:ab.shah15@gmail.com",
+  "C62": "mailto:info@eduflare.com.au",
+  "B63": "https://www.linkedin.com/in/adnan-khan-43415513/",
+  "C63": "mailto:adkhan20@hotmail.com",
+  "B64": "https://www.linkedin.com/in/jeevan-aryal/",
+  "B65": "https://www.linkedin.com/in/darrellking/",
+  "C65": "mailto:darrell.king@polarseven.com",
+  "B66": "https://www.linkedin.com/in/adam-centorrino/",
+  "C66": "mailto:acentorrino@ct.com.au",
+  "C67": "mailto:caocanh007@gmail.com",
+  "B68": "https://www.linkedin.com/in/tarik-voirin-16a0841a/?locale=en",
+  "C68": "mailto:tarikvoirin@gmail.com",
+  "B69": "https://www.linkedin.com/in/laz-angelovski-78b9913b/",
+  "C69": "mailto:info@facitech.com.au",
+  "B70": "https://www.linkedin.com/in/flurinisler/",
+  "C70": "mailto:flurin.isler@butcherfinch.com",
+  "C71": "mailto:tonironayne@me.com",
+  "B73": "https://www.linkedin.com/in/frank-josu%C3%A9-vigil-vega/",
+  "C73": "mailto:fjvigil89@gmail.com",
+  "B74": "https://www.linkedin.com/in/jeremy-ravouna-34676015/",
+  "C74": "mailto:jravouna@gmail.com",
+  "C75": "mailto:sachinthananayakkara2@gmail.com",
+  "C76": "mailto:marketing.inspiretechnology@gmail.com",
+  "B77": "https://www.linkedin.com/in/dainu/",
+  "C77": "mailto:dainudavid@outlook.com",
+  "B78": "https://www.linkedin.com/in/mirza-hassan-9b1810174/",
+  "C78": "mailto:operations@impressive-tech.com",
+  "C79": "mailto:umar@marquis.education",
+  "B80": "https://www.linkedin.com/in/imranmirza2008/",
+  "C80": "mailto:mirza.imran@gmail.com",
+  "B81": "https://www.linkedin.com/in/omar-zuaiter-467a8050/",
+  "C81": "mailto:dento_one@yahoo.com",
+  "B82": "https://www.linkedin.com/in/kirolus-ghattas/",
+  "C82": "mailto:kirolus.ghattas@hotmail.co.uk",
+  "B84": "https://www.linkedin.com/in/antoniopayanblanco/",
+  "C84": "mailto:dir.gestion@eseorenovables.com",
+  "B85": "https://www.linkedin.com/in/michaelhazilias/",
+  "C85": "mailto:michael@breakoutsolutions.com",
+  "B86": "https://www.linkedin.com/in/sunny-bhatnagar/",
+  "B87": "https://www.linkedin.com/in/christiaan-esmeijer/",
+  "C87": "mailto:christiaan.esmeijer@processmind.com",
+  "C89": "mailto:abhi123sharma789@gmail.com",
+  "B90": "https://www.linkedin.com/in/dbelkie/",
+  "C90": "mailto:dbelkie@toadfire.com",
+  "B91": "https://www.linkedin.com/in/sherifgemayel/",
+  "C91": "mailto:sherif.g@trufla.com",
+  "C92": "mailto:rizwansaieed@gmail.com",
+  "B93": "https://www.linkedin.com/in/surjeet-singh-9669545b/",
+  "C93": "mailto:ersurjeetsingh1@gmail.com",
+  "B94": "https://www.linkedin.com/in/bilal-ahmad-91a9a32/",
+  "C94": "mailto:bilal.ahmad@alumni.stanford.edu",
+  "B95": "https://www.linkedin.com/in/amir-azimi-525336213/",
+  "C95": "mailto:amir@digitalmobilityinc.com",
+  "B96": "https://www.linkedin.com/in/jared-e-kahn/",
+  "C96": "mailto:jared.kahn@techeasy.ca",
+  "B97": "https://www.linkedin.com/in/kamaljeet-singh-sidhu/",
+  "C97": "mailto:sidhuboys000@gmail.com",
+  "B98": "https://www.linkedin.com/in/joaogubolin/",
+  "C98": "mailto:joao@gubolinco.com",
+  "B99": "https://www.linkedin.com/in/kazihasnain/",
+  "C99": "mailto:contact@reformedtech.ca",
+  "C100": "mailto:engineer.elshimy@gmail.com",
+  "C101": "mailto:mazafrilla@gmail.com"
+ },
+ "rows": [
+  {
+   "row": 1,
+   "cells": {
+    "A": "                             Tech company's CEO/Founders Emails and Phone No's"
+   }
+  },
+  {
+   "row": 2,
+   "cells": {
+    "A": "#",
+    "B": "Lead's Name",
+    "C": "Emails",
+    "D": "Message Status",
+    "E": "Email Status"
+   }
+  },
+  {
+   "row": 3,
+   "cells": {
+    "A": "                                                                         Friday, 18th September 2026"
+   }
+  },
+  {
+   "row": 4,
+   "cells": {
+    "A": 1,
+    "B": "Marco Slavecki",
+    "C": "marko@conceptbranch.co.uk",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 5,
+   "cells": {
+    "A": 2,
+    "B": "Hamza Ishaq",
+    "C": "chaudhryhamza68@gmail.com",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 6,
+   "cells": {
+    "A": 3,
+    "B": "Taimoor Sikander",
+    "C": "support@codingwitht.com",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 7,
+   "cells": {
+    "A": "                                                                         Saturday, 19th Sepetember 2026"
+   }
+  },
+  {
+   "row": 8,
+   "cells": {
+    "A": 4,
+    "B": "Kifayat Khan",
+    "C": "kifayat@outlook.com",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 9,
+   "cells": {
+    "A": 5,
+    "B": "Vassilis Seferidis",
+    "C": "vassilis@teo.com",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 10,
+   "cells": {
+    "A": 6,
+    "B": "Richard Betts",
+    "C": "rbetts10@gmail.com",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 11,
+   "cells": {
+    "A": 7,
+    "B": "Andy Ramgobin",
+    "C": "a.ramgobin@btopenworld.com",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 12,
+   "cells": {
+    "A": 8,
+    "B": "Geno Jose",
+    "C": "genojose@gmail.com",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 13,
+   "cells": {
+    "A": 9,
+    "B": "Andrew Powers",
+    "C": "arpowers@gmail.com",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 14,
+   "cells": {
+    "A": 10,
+    "B": "Shaseevan Ganeshananthan",
+    "C": "shaseevan@gmail.com",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 15,
+   "cells": {
+    "A": 11,
+    "B": "Emmanuel Quarm",
+    "C": "emmanuel.quarm@tek-inc.co.uk",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 16,
+   "cells": {
+    "A": "                                                                          Sunday, 20th September 2026"
+   }
+  },
+  {
+   "row": 17,
+   "cells": {
+    "A": 12,
+    "B": "Mahmood Nasir",
+    "C": "mahmood.ahmad@ebitlogix.com",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 18,
+   "cells": {
+    "A": 13,
+    "B": "Ayaan Raza",
+    "C": "ceo@premiumtechs.uk",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 19,
+   "cells": {
+    "A": 14,
+    "B": "Christopher Burgess",
+    "C": "chris@futuretechip.co.uk",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 20,
+   "cells": {
+    "A": 15,
+    "B": "Masum Shamjad",
+    "C": "mshamjad@outlook.com",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 21,
+   "cells": {
+    "A": 16,
+    "B": "Marek Ręglewski",
+    "C": "billing@netrix.ltd",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 22,
+   "cells": {
+    "A": 17,
+    "B": "Mohammad Issa",
+    "C": "m.issa.700@gmail.com",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 23,
+   "cells": {
+    "A": 18,
+    "B": "Bobby Singh",
+    "C": "bobby@connect4comms.co.uk",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 24,
+   "cells": {
+    "A": 19,
+    "B": "Nitin Patel",
+    "C": "nitinp@live.co.uk",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 25,
+   "cells": {
+    "A": 20,
+    "B": "David Hathiramani",
+    "C": "david.hathiramani@gmail.com",
+    "D": "Replied to message",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 26,
+   "cells": {
+    "A": 21,
+    "B": "christos christou",
+    "C": "christosx132@gmail.com",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 27,
+   "cells": {
+    "A": 22,
+    "B": "Sven Al Hamad",
+    "C": "sven@webiny.com",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 28,
+   "cells": {
+    "A": 23,
+    "B": "Mike Rosanje",
+    "C": "mike@cashbuddy.ng",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 29,
+   "cells": {
+    "A": 24,
+    "B": "Khaled Doulami]",
+    "C": "cto@wappdev.com",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 30,
+   "cells": {
+    "A": "                                                                          Monday, 21st September 2026"
+   }
+  },
+  {
+   "row": 31,
+   "cells": {
+    "A": 25,
+    "B": "Ahmed (Al Qassab) Al Ajmi",
+    "C": "ahmed.ajmi@omi.om",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 32,
+   "cells": {
+    "A": 26,
+    "B": "Khalil Harfouche",
+    "C": "khalilharfouche@hotmail.com",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 33,
+   "cells": {
+    "A": 27,
+    "B": "John Lyons",
+    "C": "john@espace.ae",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 34,
+   "cells": {
+    "A": 28,
+    "B": "Hussain Alshakri",
+    "C": "alshakri.h@gmail.com",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 35,
+   "cells": {
+    "A": 29,
+    "B": "Gohar Ali",
+    "C": "goharali16@hotmail.com",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 36,
+   "cells": {
+    "A": 30,
+    "B": "Muhammad Umar",
+    "C": "info@fiieve.com",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 37,
+   "cells": {
+    "A": 31,
+    "B": "Usama Aziz",
+    "C": "themasterpeice@gmail.com",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 38,
+   "cells": {
+    "B": "Lester Galanis",
+    "C": "egalanis@euroaccess.org",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 39,
+   "cells": {
+    "A": 32,
+    "B": "Maneesh Manmadan",
+    "C": "maneeshm49@gmail.com",
+    "D": "Replied to message",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 40,
+   "cells": {
+    "A": 33,
+    "B": "Zakir Daud",
+    "C": "zak@eazi-business.com",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 41,
+   "cells": {
+    "A": 34,
+    "B": "Ley Kamthong",
+    "C": "thong.education@gmail.com",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 42,
+   "cells": {
+    "A": 35,
+    "B": "Vlad Dubuque",
+    "C": "dubuque@usintech.com",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 43,
+   "cells": {
+    "A": 36,
+    "B": "Ben Zheng",
+    "C": "benzheng@6ixcore.com",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 44,
+   "cells": {
+    "A": 37,
+    "B": "Amets Lanchas",
+    "C": "ametslanchas@gmail.com",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 45,
+   "cells": {
+    "A": 38,
+    "B": "Wes Tatters",
+    "C": "wtatters@live.com.au",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 46,
+   "cells": {
+    "A": "                                                                          Tuesday, 22nd September 2026"
+   }
+  },
+  {
+   "row": 47,
+   "cells": {
+    "A": 39,
+    "B": "Milan Krunic",
+    "C": "krunicmilan@yahoo.com",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 48,
+   "cells": {
+    "A": 40,
+    "B": "mohamad alhaskeh",
+    "C": "mohamad.alhaskeh@gmail.com",
+    "D": "Replied to message",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 49,
+   "cells": {
+    "A": 41,
+    "B": "Amir Zarifnia",
+    "C": "amir@kixy.com",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 50,
+   "cells": {
+    "A": 42,
+    "B": "S Shridhar",
+    "C": "xhridhar@hotmail.com",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 51,
+   "cells": {
+    "A": 43,
+    "B": "Pablo Barbón Rodríguez",
+    "C": "barbonrodriguezpablo@gmail.com",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 52,
+   "cells": {
+    "A": 44,
+    "B": "Pablo Furque Baigorria",
+    "C": "pablo.furque4536@gmail.com",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 53,
+   "cells": {
+    "A": 45,
+    "B": "Seda Tosun",
+    "C": "seda@immersia.eu",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 54,
+   "cells": {
+    "A": 46,
+    "B": "Muhammad ZK Alizai",
+    "C": "Azasco.uae@gmail.com",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 55,
+   "cells": {
+    "A": 47,
+    "B": "Manolis Labovas",
+    "C": "labovas@gmail.com",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 56,
+   "cells": {
+    "A": 48,
+    "B": "Assad Kazkaz",
+    "C": "soud_kazkaz@yahoo.com",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 57,
+   "cells": {
+    "A": 49,
+    "B": "Shankar Subramoniam",
+    "C": "dubaibrain@gmail.com",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 58,
+   "cells": {
+    "A": "                                                                           Wednesday, 23rd September 2026\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t"
+   }
+  },
+  {
+   "row": 59,
+   "cells": {
+    "A": 50,
+    "B": "Malik Hamza Riaz",
+    "C": "malikhamzariax@gmail.com",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 60,
+   "cells": {
+    "B": "Saurabh Bhatt",
+    "C": "iwillneverloose@yahoo.co.in",
+    "D": "Message sent, not replied",
+    "E": "Not Sent",
+    "F": "Phone No Also available"
+   }
+  },
+  {
+   "row": 61,
+   "cells": {
+    "A": 51,
+    "B": "Abhishek Shah",
+    "C": "ab.shah15@gmail.com",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 62,
+   "cells": {
+    "A": 52,
+    "B": "Sathish Subramanian",
+    "C": "info@eduflare.com.au",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 63,
+   "cells": {
+    "A": 53,
+    "B": "Adnan Khan",
+    "C": "adkhan20@hotmail.com",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 64,
+   "cells": {
+    "A": 54,
+    "B": "Jeevan Aryal",
+    "C": "jiwanaryal2050@gmail.com",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 65,
+   "cells": {
+    "B": "Darrell King",
+    "C": "darrell.king@polarseven.com",
+    "D": "Message sent, not replied",
+    "E": "Not Sent",
+    "F": "Phone No Also available"
+   }
+  },
+  {
+   "row": 66,
+   "cells": {
+    "A": 55,
+    "B": "Adam Centorrino",
+    "C": "acentorrino@ct.com.au",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 67,
+   "cells": {
+    "A": 56,
+    "B": "Thomas Cao",
+    "C": "caocanh007@gmail.com",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 68,
+   "cells": {
+    "A": 57,
+    "B": "Tarik Voirin",
+    "C": "tarikvoirin@gmail.com",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 69,
+   "cells": {
+    "A": 58,
+    "B": "Laz Angelovski",
+    "C": "info@facitech.com.au",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 70,
+   "cells": {
+    "A": 59,
+    "B": "Flurin Isler",
+    "C": "flurin.isler@butcherfinch.com",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 71,
+   "cells": {
+    "A": 60,
+    "B": "Toni Ronayne",
+    "C": "tonironayne@me.com",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 72,
+   "cells": {
+    "A": "                                                                           Thursday, 24th September 2026"
+   }
+  },
+  {
+   "row": 73,
+   "cells": {
+    "A": 61,
+    "B": "Frank Josué Vigil Vega",
+    "C": "fjvigil89@gmail.com",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 74,
+   "cells": {
+    "A": 62,
+    "B": "Jeremy RAVOUNA",
+    "C": "jravouna@gmail.com",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 75,
+   "cells": {
+    "A": 63,
+    "B": "Sachintha Nanayakkara",
+    "C": "sachinthananayakkara2@gmail.com",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 76,
+   "cells": {
+    "A": 64,
+    "B": "Hasnain Haider",
+    "C": "marketing.inspiretechnology@gmail.com",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 77,
+   "cells": {
+    "A": 65,
+    "B": "Dainu Devis",
+    "C": "dainudavid@outlook.com",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 78,
+   "cells": {
+    "A": 66,
+    "B": "Mirza Hassan",
+    "C": "operations@impressive-tech.com",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 79,
+   "cells": {
+    "A": 67,
+    "B": "Umar Syed",
+    "C": "umar@marquis.education",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 80,
+   "cells": {
+    "A": 68,
+    "B": "Imran Mirza",
+    "C": "mirza.imran@gmail.com",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 81,
+   "cells": {
+    "A": 69,
+    "B": "Omar Zuaiter",
+    "C": "dento_one@yahoo.com",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 82,
+   "cells": {
+    "A": 70,
+    "B": "Kirolus Ghattas",
+    "C": "kirolus.ghattas@hotmail.co.uk",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 83,
+   "cells": {
+    "A": "                                                                            Friday, 25th September 2026"
+   }
+  },
+  {
+   "row": 84,
+   "cells": {
+    "A": 71,
+    "B": "Antonio Payan Blanco",
+    "C": "dir.gestion@eseorenovables.com",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 85,
+   "cells": {
+    "A": 72,
+    "B": "Michael Hazilias",
+    "C": "michael@breakoutsolutions.com",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 86,
+   "cells": {
+    "A": 73,
+    "B": "Sunny Bhatnagar",
+    "C": "sunny.bhatnagar@gmail.com",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 87,
+   "cells": {
+    "A": 74,
+    "B": "Christiaan Esmeijer",
+    "C": "christiaan.esmeijer@processmind.com",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 88,
+   "cells": {
+    "A": "                                                                            Saturday, 26th September 2026      "
+   }
+  },
+  {
+   "row": 89,
+   "cells": {
+    "A": 75,
+    "B": "Abhishek Sharma",
+    "C": "abhi123sharma789@gmail.com",
+    "D": "Message sent, not replied",
+    "E": "Not Sent",
+    "F": "Phone No Also available"
+   }
+  },
+  {
+   "row": 90,
+   "cells": {
+    "A": 76,
+    "B": "Dan Belkie",
+    "C": "dbelkie@toadfire.com",
+    "D": "Message sent, not replied",
+    "E": "Not Sent",
+    "F": "Phone No Also available"
+   }
+  },
+  {
+   "row": 91,
+   "cells": {
+    "A": 77,
+    "B": "Sherif Gemayel",
+    "C": "sherif.g@trufla.com",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 92,
+   "cells": {
+    "A": 78,
+    "B": "Rizwan Mohammed Saieed",
+    "C": "rizwansaieed@gmail.com",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 93,
+   "cells": {
+    "A": 79,
+    "B": "Surjeet Singh",
+    "C": "ersurjeetsingh1@gmail.com",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 94,
+   "cells": {
+    "A": 80,
+    "B": "Bilal Ahmad",
+    "C": "bilal.ahmad@alumni.stanford.edu",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 95,
+   "cells": {
+    "A": 81,
+    "B": "Amir Azimi",
+    "C": "amir@digitalmobilityinc.com",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 96,
+   "cells": {
+    "A": 82,
+    "B": "Jared Kahn",
+    "C": "jared.kahn@techeasy.ca",
+    "D": "Message sent, not replied",
+    "E": "Not Sent",
+    "F": "Phone No Also available"
+   }
+  },
+  {
+   "row": 97,
+   "cells": {
+    "A": 83,
+    "B": "Kamaljeet Singh Sidhu",
+    "C": "sidhuboys000@gmail.com",
+    "D": "Message sent, not replied",
+    "E": "Not Sent",
+    "F": "Phone No Also available"
+   }
+  },
+  {
+   "row": 98,
+   "cells": {
+    "A": 84,
+    "B": "João Gubolin",
+    "C": "joao@gubolinco.com",
+    "D": "Message sent, not replied",
+    "E": "Not Sent",
+    "F": "Phone No Also available"
+   }
+  },
+  {
+   "row": 99,
+   "cells": {
+    "A": 85,
+    "B": "Kazi Hasnain",
+    "C": "contact@reformedtech.ca",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 100,
+   "cells": {
+    "A": 86,
+    "B": "Mahmoud Elshimy",
+    "C": "engineer.elshimy@gmail.com",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  },
+  {
+   "row": 101,
+   "cells": {
+    "A": 87,
+    "B": "Miguel Angel Zafrilla",
+    "C": "mazafrilla@gmail.com",
+    "D": "Message sent, not replied",
+    "E": "Not Sent"
+   }
+  }
+ ]
+}

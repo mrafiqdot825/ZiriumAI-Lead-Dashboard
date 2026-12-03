@@ -1,0 +1,57 @@
+{
+ "source_file": "edtech_outreach_list_v2.xlsx",
+ "sheet": "Settings",
+ "md5": "d071b0b15dfc8283fc95bb14dbbdf94a",
+ "row_count_nonblank": 7,
+ "max_row": 8,
+ "note": "cells keyed by Excel column letter; blank cells omitted; 'row' is the Excel row number",
+ "formulas": {},
+ "hyperlink_targets": {},
+ "rows": [
+  {
+   "row": 1,
+   "cells": {
+    "A": "Settings (used by the message formulas on 'Outreach list')"
+   }
+  },
+  {
+   "row": 2,
+   "cells": {
+    "A": "Your first name",
+    "B": "Haseeb"
+   }
+  },
+  {
+   "row": 3,
+   "cells": {
+    "A": "Company",
+    "B": "ZiriumAI"
+   }
+  },
+  {
+   "row": 4,
+   "cells": {
+    "A": "One-line descriptor",
+    "B": "custom software & AI"
+   }
+  },
+  {
+   "row": 5,
+   "cells": {
+    "A": "Portfolio / case study link (optional)"
+   }
+  },
+  {
+   "row": 6,
+   "cells": {
+    "A": "Booking link, e.g. Calendly (optional)"
+   }
+  },
+  {
+   "row": 8,
+   "cells": {
+    "A": "Yellow cells are yours to edit. Leave the two link cells blank and the follow-up message simply omits them."
+   }
+  }
+ ]
+}

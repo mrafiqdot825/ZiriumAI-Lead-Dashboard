@@ -1,0 +1,773 @@
+{
+ "total_rows_after_mapping": 2365,
+ "unique_by_strong_key": 2088,
+ "conflicts": [
+  {
+   "lead_ids": [
+    "ld_c55c72fe1b5d",
+    "ld_a045ecd8adb6"
+   ],
+   "slugs": [
+    "fabian-fallmann",
+    "harald-nitschinger-88488280"
+   ],
+   "names": [
+    "fabianfallmann",
+    "haraldnitschinger"
+   ],
+   "reason": "shared key but different people - kept separate, needs human review"
+  },
+  {
+   "lead_ids": [
+    "ld_f0c3f676a659",
+    "ld_06ea705a39ee"
+   ],
+   "slugs": [
+    "norbert-haslacher"
+   ],
+   "names": [
+    "norberthaslacher",
+    "patrickratheiser"
+   ],
+   "reason": "shared key but different people - kept separate, needs human review"
+  },
+  {
+   "lead_ids": [
+    "ld_72ae593823f8",
+    "ld_498532ce8817",
+    "ld_40736c6d9b2c"
+   ],
+   "slugs": [
+    "tariq-tailakh-29a871100",
+    "tariq-tayliakh"
+   ],
+   "names": [
+    "tariqtailakh",
+    "tariqtayliakh"
+   ],
+   "reason": "shared key but different people - kept separate, needs human review"
+  }
+ ],
+ "name_only_review_candidates": 36,
+ "review_list": [
+  {
+   "name": "Asad Khan",
+   "candidates": [
+    {
+     "lead_id": "ld_b04603739803",
+     "mapping": "dubai.dubai_companies",
+     "row": 12,
+     "has_linkedin": true,
+     "email": "info@trudocgroup.com"
+    },
+    {
+     "lead_id": "ld_252aeb8f3301",
+     "mapping": "shagufta.hamza_linkedin",
+     "row": 85,
+     "has_linkedin": true,
+     "email": null
+    }
+   ]
+  },
+  {
+   "name": "Marco Slavecki",
+   "candidates": [
+    {
+     "lead_id": "ld_b2a95c68953f",
+     "mapping": "emails_ceos.sheet1",
+     "row": 4,
+     "has_linkedin": false,
+     "email": "marko@conceptbranch.co.uk"
+    },
+    {
+     "lead_id": "ld_cf199b8f0d3d",
+     "mapping": "shagufta.wahaj_linkedin",
+     "row": 4,
+     "has_linkedin": true,
+     "email": null
+    }
+   ]
+  },
+  {
+   "name": "Hamza Ishaq",
+   "candidates": [
+    {
+     "lead_id": "ld_47f4f0eddd34",
+     "mapping": "emails_ceos.sheet1",
+     "row": 5,
+     "has_linkedin": false,
+     "email": "chaudhryhamza68@gmail.com"
+    },
+    {
+     "lead_id": "ld_07892b600979",
+     "mapping": "shagufta.wahaj_linkedin",
+     "row": 5,
+     "has_linkedin": true,
+     "email": null
+    }
+   ]
+  },
+  {
+   "name": "Taimoor Sikander",
+   "candidates": [
+    {
+     "lead_id": "ld_0b30f49330c4",
+     "mapping": "emails_ceos.sheet1",
+     "row": 6,
+     "has_linkedin": false,
+     "email": "support@codingwitht.com"
+    },
+    {
+     "lead_id": "ld_672bd7c23a84",
+     "mapping": "shagufta.emails",
+     "row": 6,
+     "has_linkedin": false,
+     "email": "support@codingwitht.com"
+    },
+    {
+     "lead_id": "ld_82600df91c51",
+     "mapping": "shagufta.wahaj_linkedin",
+     "row": 6,
+     "has_linkedin": true,
+     "email": null
+    }
+   ]
+  },
+  {
+   "name": "Kifayat Khan",
+   "candidates": [
+    {
+     "lead_id": "ld_02857f1bcc68",
+     "mapping": "emails_ceos.sheet1",
+     "row": 8,
+     "has_linkedin": false,
+     "email": "kifayat@outlook.com"
+    },
+    {
+     "lead_id": "ld_d48f675e5cd2",
+     "mapping": "shagufta.wahaj_linkedin",
+     "row": 8,
+     "has_linkedin": true,
+     "email": null
+    }
+   ]
+  },
+  {
+   "name": "Vassilis Seferidis",
+   "candidates": [
+    {
+     "lead_id": "ld_5093cc76ba0c",
+     "mapping": "emails_ceos.sheet1",
+     "row": 9,
+     "has_linkedin": false,
+     "email": "vassilis@teo.com"
+    },
+    {
+     "lead_id": "ld_00e51874af0e",
+     "mapping": "shagufta.wahaj_linkedin",
+     "row": 10,
+     "has_linkedin": true,
+     "email": null
+    }
+   ]
+  },
+  {
+   "name": "Richard Betts",
+   "candidates": [
+    {
+     "lead_id": "ld_3d7153fbb15d",
+     "mapping": "emails_ceos.sheet1",
+     "row": 10,
+     "has_linkedin": false,
+     "email": "rbetts10@gmail.com"
+    },
+    {
+     "lead_id": "ld_1d11e101cf69",
+     "mapping": "shagufta.wahaj_linkedin",
+     "row": 11,
+     "has_linkedin": true,
+     "email": null
+    }
+   ]
+  },
+  {
+   "name": "Andy Ramgobin",
+   "candidates": [
+    {
+     "lead_id": "ld_09bc82252b83",
+     "mapping": "emails_ceos.sheet1",
+     "row": 11,
+     "has_linkedin": false,
+     "email": "a.ramgobin@btopenworld.com"
+    },
+    {
+     "lead_id": "ld_ec4aeaabee80",
+     "mapping": "shagufta.wahaj_linkedin",
+     "row": 12,
+     "has_linkedin": true,
+     "email": null
+    }
+   ]
+  },
+  {
+   "name": "Geno Jose",
+   "candidates": [
+    {
+     "lead_id": "ld_87446d218a6b",
+     "mapping": "emails_ceos.sheet1",
+     "row": 12,
+     "has_linkedin": false,
+     "email": "genojose@gmail.com"
+    },
+    {
+     "lead_id": "ld_58354ee22032",
+     "mapping": "shagufta.wahaj_linkedin",
+     "row": 16,
+     "has_linkedin": true,
+     "email": null
+    }
+   ]
+  },
+  {
+   "name": "Andrew Powers",
+   "candidates": [
+    {
+     "lead_id": "ld_674e2a96c4a2",
+     "mapping": "emails_ceos.sheet1",
+     "row": 13,
+     "has_linkedin": false,
+     "email": "arpowers@gmail.com"
+    },
+    {
+     "lead_id": "ld_03d1807d512e",
+     "mapping": "shagufta.wahaj_linkedin",
+     "row": 17,
+     "has_linkedin": true,
+     "email": null
+    }
+   ]
+  },
+  {
+   "name": "Shaseevan Ganeshananthan",
+   "candidates": [
+    {
+     "lead_id": "ld_2b818ad42cd2",
+     "mapping": "emails_ceos.sheet1",
+     "row": 14,
+     "has_linkedin": false,
+     "email": "shaseevan@gmail.com"
+    },
+    {
+     "lead_id": "ld_2d4a20c07037",
+     "mapping": "shagufta.wahaj_linkedin",
+     "row": 18,
+     "has_linkedin": true,
+     "email": null
+    }
+   ]
+  },
+  {
+   "name": "Emmanuel Quarm",
+   "candidates": [
+    {
+     "lead_id": "ld_ffe7882ff862",
+     "mapping": "emails_ceos.sheet1",
+     "row": 15,
+     "has_linkedin": false,
+     "email": "emmanuel.quarm@tek-inc.co.uk"
+    },
+    {
+     "lead_id": "ld_9db0cc7eb130",
+     "mapping": "shagufta.wahaj_linkedin",
+     "row": 22,
+     "has_linkedin": true,
+     "email": null
+    }
+   ]
+  },
+  {
+   "name": "Muhammad Umar",
+   "candidates": [
+    {
+     "lead_id": "ld_ae3d6f643c1a",
+     "mapping": "emails_ceos.sheet1",
+     "row": 36,
+     "has_linkedin": false,
+     "email": "info@fiieve.com"
+    },
+    {
+     "lead_id": "ld_e5116f2af37f",
+     "mapping": "shagufta.emails",
+     "row": 38,
+     "has_linkedin": false,
+     "email": "info@fiieve.com"
+    },
+    {
+     "lead_id": "ld_a6da5ad15212",
+     "mapping": "shagufta.wahaj_linkedin",
+     "row": 94,
+     "has_linkedin": true,
+     "email": "info@fiieve.com"
+    }
+   ]
+  },
+  {
+   "name": "Wes Tatters",
+   "candidates": [
+    {
+     "lead_id": "ld_e91dbdd66645",
+     "mapping": "emails_ceos.sheet1",
+     "row": 45,
+     "has_linkedin": false,
+     "email": "wtatters@live.com.au"
+    },
+    {
+     "lead_id": "ld_647005d79979",
+     "mapping": "shagufta.phone_nos",
+     "row": 4,
+     "has_linkedin": false,
+     "email": null
+    }
+   ]
+  },
+  {
+   "name": "Pablo Barbón Rodríguez",
+   "candidates": [
+    {
+     "lead_id": "ld_1b5609e5b46f",
+     "mapping": "emails_ceos.sheet1",
+     "row": 51,
+     "has_linkedin": false,
+     "email": "barbonrodriguezpablo@gmail.com"
+    },
+    {
+     "lead_id": "ld_b12cc2d9451a",
+     "mapping": "shagufta.phone_nos",
+     "row": 5,
+     "has_linkedin": false,
+     "email": null
+    }
+   ]
+  },
+  {
+   "name": "Shankar Subramoniam",
+   "candidates": [
+    {
+     "lead_id": "ld_6d3ffd4db0d7",
+     "mapping": "emails_ceos.sheet1",
+     "row": 57,
+     "has_linkedin": false,
+     "email": "dubaibrain@gmail.com"
+    },
+    {
+     "lead_id": "ld_23bee788def9",
+     "mapping": "shagufta.phone_nos",
+     "row": 8,
+     "has_linkedin": false,
+     "email": null
+    }
+   ]
+  },
+  {
+   "name": "Abhishek Shah",
+   "candidates": [
+    {
+     "lead_id": "ld_38460404b237",
+     "mapping": "emails_ceos.sheet1",
+     "row": 61,
+     "has_linkedin": false,
+     "email": "ab.shah15@gmail.com"
+    },
+    {
+     "lead_id": "ld_050f9bf1ecf9",
+     "mapping": "shagufta.phone_nos",
+     "row": 9,
+     "has_linkedin": false,
+     "email": null
+    }
+   ]
+  },
+  {
+   "name": "Sathish Subramanian",
+   "candidates": [
+    {
+     "lead_id": "ld_4e12617fa133",
+     "mapping": "emails_ceos.sheet1",
+     "row": 62,
+     "has_linkedin": false,
+     "email": "info@eduflare.com.au"
+    },
+    {
+     "lead_id": "ld_336b2c226ab9",
+     "mapping": "shagufta.emails",
+     "row": 64,
+     "has_linkedin": false,
+     "email": "info@eduflare.com.au"
+    }
+   ]
+  },
+  {
+   "name": "Laz Angelovski",
+   "candidates": [
+    {
+     "lead_id": "ld_45b28a09ae72",
+     "mapping": "emails_ceos.sheet1",
+     "row": 69,
+     "has_linkedin": false,
+     "email": "info@facitech.com.au"
+    },
+    {
+     "lead_id": "ld_cdaecb9d99f6",
+     "mapping": "shagufta.emails",
+     "row": 71,
+     "has_linkedin": false,
+     "email": "info@facitech.com.au"
+    },
+    {
+     "lead_id": "ld_71b6ad84b7c0",
+     "mapping": "shagufta.phone_nos",
+     "row": 14,
+     "has_linkedin": false,
+     "email": null
+    },
+    {
+     "lead_id": "ld_a7564203d7da",
+     "mapping": "shagufta.wahaj_linkedin",
+     "row": 185,
+     "has_linkedin": true,
+     "email": "info@facitech.com.au"
+    }
+   ]
+  },
+  {
+   "name": "Hasnain Haider",
+   "candidates": [
+    {
+     "lead_id": "ld_a027be253166",
+     "mapping": "emails_ceos.sheet1",
+     "row": 76,
+     "has_linkedin": false,
+     "email": "marketing.inspiretechnology@gmail.com"
+    },
+    {
+     "lead_id": "ld_8ef195e7a364",
+     "mapping": "shagufta.phone_nos",
+     "row": 17,
+     "has_linkedin": false,
+     "email": null
+    }
+   ]
+  },
+  {
+   "name": "Kazi Hasnain",
+   "candidates": [
+    {
+     "lead_id": "ld_ac98cdbc441d",
+     "mapping": "emails_ceos.sheet1",
+     "row": 99,
+     "has_linkedin": false,
+     "email": "contact@reformedtech.ca"
+    },
+    {
+     "lead_id": "ld_8b2405542c51",
+     "mapping": "shagufta.emails",
+     "row": 101,
+     "has_linkedin": false,
+     "email": "contact@reformedtech.ca"
+    },
+    {
+     "lead_id": "ld_de355347b6f1",
+     "mapping": "shagufta.wahaj_linkedin",
+     "row": 287,
+     "has_linkedin": true,
+     "email": "contact@reformedtech.ca"
+    }
+   ]
+  },
+  {
+   "name": "Julian Reusing",
+   "candidates": [
+    {
+     "lead_id": "ld_e6aba3f24e87",
+     "mapping": "shagufta.emails",
+     "row": 110,
+     "has_linkedin": false,
+     "email": "info@julianreusing.com"
+    },
+    {
+     "lead_id": "ld_2f95b9bd6274",
+     "mapping": "shagufta.wahaj_linkedin",
+     "row": 341,
+     "has_linkedin": true,
+     "email": "info@julianreusing.com"
+    }
+   ]
+  },
+  {
+   "name": "Minhaz Lokhandwala",
+   "candidates": [
+    {
+     "lead_id": "ld_fb6360519ecd",
+     "mapping": "shagufta.emails",
+     "row": 115,
+     "has_linkedin": false,
+     "email": "inquiry@novosol.biz"
+    },
+    {
+     "lead_id": "ld_a61e5b83fbea",
+     "mapping": "shagufta.wahaj_linkedin",
+     "row": 355,
+     "has_linkedin": true,
+     "email": "inquiry@novosol.biz"
+    }
+   ]
+  },
+  {
+   "name": "Christopher Lim",
+   "candidates": [
+    {
+     "lead_id": "ld_ea2b97a9afe7",
+     "mapping": "shagufta.emails",
+     "row": 116,
+     "has_linkedin": false,
+     "email": "info@gleematic.com"
+    },
+    {
+     "lead_id": "ld_ecaf20b18b9e",
+     "mapping": "shagufta.wahaj_linkedin",
+     "row": 356,
+     "has_linkedin": true,
+     "email": "info@gleematic.com"
+    }
+   ]
+  },
+  {
+   "name": "Abhii Dabas",
+   "candidates": [
+    {
+     "lead_id": "ld_38194be850cb",
+     "mapping": "shagufta.emails",
+     "row": 119,
+     "has_linkedin": false,
+     "email": "contact@webpuppies.com.sg"
+    },
+    {
+     "lead_id": "ld_8c7dda31b6b1",
+     "mapping": "shagufta.wahaj_linkedin",
+     "row": 359,
+     "has_linkedin": true,
+     "email": "contact@webpuppies.com.sg"
+    }
+   ]
+  },
+  {
+   "name": "Rudro R.",
+   "candidates": [
+    {
+     "lead_id": "ld_fcd6482daef6",
+     "mapping": "shagufta.emails",
+     "row": 130,
+     "has_linkedin": false,
+     "email": "hello@visileo.com"
+    },
+    {
+     "lead_id": "ld_14ca183eef1b",
+     "mapping": "shagufta.wahaj_linkedin",
+     "row": 382,
+     "has_linkedin": true,
+     "email": "hello@visileo.com"
+    }
+   ]
+  },
+  {
+   "name": "Omar Al-Omari",
+   "candidates": [
+    {
+     "lead_id": "ld_e85b07cec75e",
+     "mapping": "shagufta.emails",
+     "row": 138,
+     "has_linkedin": false,
+     "email": "info@better-digital.com"
+    },
+    {
+     "lead_id": "ld_2a60aba520fa",
+     "mapping": "shagufta.wahaj_linkedin",
+     "row": 415,
+     "has_linkedin": true,
+     "email": "info@better-digital.com"
+    }
+   ]
+  },
+  {
+   "name": "Tariq Tailakh",
+   "candidates": [
+    {
+     "lead_id": "ld_72ae593823f8",
+     "mapping": "shagufta.emails",
+     "row": 153,
+     "has_linkedin": false,
+     "email": "tarekadv7@gmail.com"
+    },
+    {
+     "lead_id": "ld_40736c6d9b2c",
+     "mapping": "shagufta.wahaj_linkedin",
+     "row": 459,
+     "has_linkedin": true,
+     "email": "tarekadv7@gmail.com"
+    }
+   ]
+  },
+  {
+   "name": "Jachin R.",
+   "candidates": [
+    {
+     "lead_id": "ld_48920c287819",
+     "mapping": "shagufta.phone_nos",
+     "row": 3,
+     "has_linkedin": false,
+     "email": null
+    },
+    {
+     "lead_id": "ld_3d2193f43640",
+     "mapping": "shagufta.wahaj_linkedin",
+     "row": 104,
+     "has_linkedin": true,
+     "email": null
+    }
+   ]
+  },
+  {
+   "name": "Aliasgar Rassiwala",
+   "candidates": [
+    {
+     "lead_id": "ld_e75e64e5c7ba",
+     "mapping": "shagufta.phone_nos",
+     "row": 12,
+     "has_linkedin": false,
+     "email": null
+    },
+    {
+     "lead_id": "ld_8b7e0ac00c37",
+     "mapping": "shagufta.wahaj_linkedin",
+     "row": 178,
+     "has_linkedin": true,
+     "email": null
+    }
+   ]
+  },
+  {
+   "name": "Tim Morris",
+   "candidates": [
+    {
+     "lead_id": "ld_ba526fb0f4f9",
+     "mapping": "shagufta.wahaj_linkedin",
+     "row": 235,
+     "has_linkedin": true,
+     "email": null
+    },
+    {
+     "lead_id": "ld_5c789957db59",
+     "mapping": "shagufta.wahaj_linkedin",
+     "row": 243,
+     "has_linkedin": true,
+     "email": null
+    }
+   ]
+  },
+  {
+   "name": "Michael Wong",
+   "candidates": [
+    {
+     "lead_id": "ld_357fcbb1acf1",
+     "mapping": "shagufta.wahaj_linkedin",
+     "row": 363,
+     "has_linkedin": true,
+     "email": null
+    },
+    {
+     "lead_id": "ld_5754c9c4888d",
+     "mapping": "tracker.wahaj_linkedin",
+     "row": 8,
+     "has_linkedin": false,
+     "email": null
+    }
+   ]
+  },
+  {
+   "name": "Karim Elsaka",
+   "candidates": [
+    {
+     "lead_id": "ld_932937e17145",
+     "mapping": "shagufta.wahaj_linkedin",
+     "row": 496,
+     "has_linkedin": true,
+     "email": null
+    },
+    {
+     "lead_id": "ld_873b6a062c0d",
+     "mapping": "tracker.wahaj_linkedin",
+     "row": 10,
+     "has_linkedin": false,
+     "email": null
+    }
+   ]
+  },
+  {
+   "name": "T I , PhD - Multi-Mastered",
+   "candidates": [
+    {
+     "lead_id": "ld_0f992e4f9dbc",
+     "mapping": "shagufta.wahaj_linkedin",
+     "row": 588,
+     "has_linkedin": true,
+     "email": null
+    },
+    {
+     "lead_id": "ld_658edb54f35a",
+     "mapping": "tracker.wahaj_linkedin",
+     "row": 2,
+     "has_linkedin": false,
+     "email": null
+    }
+   ]
+  },
+  {
+   "name": "Chris Robinson",
+   "candidates": [
+    {
+     "lead_id": "ld_915b054e74c1",
+     "mapping": "shagufta.wahaj_linkedin",
+     "row": 626,
+     "has_linkedin": true,
+     "email": "chris@aigurusgroup.com"
+    },
+    {
+     "lead_id": "ld_ad983471d1d6",
+     "mapping": "tracker.wahaj_linkedin",
+     "row": 4,
+     "has_linkedin": false,
+     "email": null
+    }
+   ]
+  },
+  {
+   "name": "umar mirza",
+   "candidates": [
+    {
+     "lead_id": "ld_2b00b34ccb94",
+     "mapping": "tracker.wahaj_linkedin",
+     "row": 11,
+     "has_linkedin": false,
+     "email": null
+    },
+    {
+     "lead_id": "ld_a8c7f1e66901",
+     "mapping": "tracker.wahaj_linkedin",
+     "row": 14,
+     "has_linkedin": false,
+     "email": null
+    }
+   ]
+  }
+ ]
+}

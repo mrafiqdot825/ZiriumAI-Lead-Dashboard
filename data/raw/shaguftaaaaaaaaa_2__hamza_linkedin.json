@@ -1,0 +1,2038 @@
+{
+ "source_file": "Shaguftaaaaaaaaa_2.xlsx",
+ "sheet": "Hamza LinkedIn",
+ "md5": "a4fb61226a79a1b898bd2b8e439ba4f0",
+ "row_count_nonblank": 185,
+ "max_row": 185,
+ "note": "cells keyed by Excel column letter; blank cells omitted; 'row' is the Excel row number",
+ "formulas": {},
+ "hyperlink_targets": {
+  "C3": "https://www.linkedin.com/in/gabrijela-radi%C4%87-584b8171/",
+  "C4": "https://www.linkedin.com/in/armin-mazlumi-14395117b/",
+  "C5": "https://www.linkedin.com/in/ahmed-taha-536b75181/",
+  "B7": "https://www.linkedin.com/in/syed-muhammad-razi-4693354a/?skipRedirect=true",
+  "C7": "https://www.linkedin.com/in/syed-muhammad-razi-4693354a/?skipRedirect=true",
+  "C8": "https://www.linkedin.com/in/abdullah-almuqayyid-2115001b/",
+  "C9": "https://www.linkedin.com/in/ashraf-zaitoun-b29b6818/",
+  "C11": "https://www.linkedin.com/in/salman-ali-sheikh-0768901aa/",
+  "B12": "https://www.linkedin.com/in/muhammadyasiriqbal/",
+  "C12": "https://www.linkedin.com/in/muhammadyasiriqbal/",
+  "C13": "https://www.linkedin.com/in/mabubakars/",
+  "C14": "https://www.linkedin.com/in/mohamed-atif-626b177a/",
+  "C15": "https://www.linkedin.com/in/abdul-qadir-sheikh-a950b51b5/",
+  "B16": "https://www.linkedin.com/in/jover-de-la-cruz-306a83176/",
+  "C16": "https://www.linkedin.com/in/jover-de-la-cruz-306a83176/",
+  "C17": "https://www.linkedin.com/in/deep-shikha-m/",
+  "C18": "https://www.linkedin.com/in/bakhtawar-naz/",
+  "C19": "https://www.linkedin.com/in/joy-beisser-a33921295/",
+  "C20": "https://www.linkedin.com/in/faiza-alawadhi-57a12541/",
+  "C21": "https://www.linkedin.com/in/ola-qodmani-0400a2114/",
+  "C22": "https://www.linkedin.com/in/emad-alnajaar-47775a228/",
+  "C23": "https://www.linkedin.com/in/osama-naim-7684a0167/",
+  "C24": "https://www.linkedin.com/in/riccardo-bisutti-ab4895a3/",
+  "C25": "https://www.linkedin.com/in/raja-adeel-abid-95223561/",
+  "C26": "https://www.linkedin.com/in/salem-albreiki-0b99741a0/",
+  "C27": "https://www.linkedin.com/in/yazan-madanat-81937b8/",
+  "C28": "https://www.linkedin.com/in/abdul-haq-50778167/",
+  "C29": "https://www.linkedin.com/in/john-lyons-00329a8a/",
+  "C31": "https://www.linkedin.com/in/muhammad-zk-alizai-80653a220/",
+  "C32": "https://www.linkedin.com/in/ciaranrusselldevcon/",
+  "C33": "https://www.linkedin.com/in/nirajmasand/",
+  "C34": "https://www.linkedin.com/in/salah-naji-551246a2/",
+  "C35": "https://www.linkedin.com/in/mohamed-shabeer-pilakott-34b000263/",
+  "C36": "https://www.linkedin.com/in/tariqzaman7/",
+  "C37": "https://www.linkedin.com/in/sam-brownrigg-26896611/",
+  "C38": "https://www.linkedin.com/in/hamza-butt-31639a179/",
+  "C39": "https://www.linkedin.com/in/hussain-alshakri-4a547031/",
+  "C40": "https://www.linkedin.com/in/ali-r-2045019a/",
+  "C41": "https://www.linkedin.com/in/ashikshussain/",
+  "C42": "https://www.linkedin.com/in/yousuf-al-hashimi-884abb53/",
+  "C43": "https://www.linkedin.com/in/vikramtah/",
+  "B44": "https://www.linkedin.com/in/vipulpandya/",
+  "C44": "https://www.linkedin.com/in/vipulpandya/",
+  "B46": "https://www.linkedin.com/in/khalil-ebraheim-98260187/",
+  "C46": "https://www.linkedin.com/in/khalil-ebraheim-98260187/",
+  "C47": "https://www.linkedin.com/in/seyed-ali-ashraf-460545154/",
+  "C48": "https://www.linkedin.com/in/vinita-kakkar/",
+  "C49": "https://www.linkedin.com/in/mahmadzafar/",
+  "C50": "https://www.linkedin.com/in/payal-jagasia-467b6283/",
+  "C51": "https://www.linkedin.com/in/lekshmi-v-83441090/",
+  "C52": "https://www.linkedin.com/in/jenifer-m-a18a70222/",
+  "C53": "https://www.linkedin.com/in/masoud-mohammed-7a389a1b1/",
+  "C54": "https://www.linkedin.com/in/shebin-kandoth-85b1269b/",
+  "C55": "https://www.linkedin.com/in/mahmoudghubn/",
+  "C56": "https://www.linkedin.com/in/vinish-faizal-ibrahim-3a732326b/",
+  "C57": "https://www.linkedin.com/in/waseem-kazi-33349b5b/",
+  "C58": "https://www.linkedin.com/in/anton-chinthaka-a5384412a/",
+  "C59": "https://www.linkedin.com/in/abir-zaqui-103a29134/",
+  "C60": "https://www.linkedin.com/in/gireesan-pillai-815982294/",
+  "C61": "https://www.linkedin.com/in/khalid-musharbash-a0496737/",
+  "C62": "https://www.linkedin.com/in/rajab-al-ja-abari-4269a549/",
+  "C63": "https://www.linkedin.com/in/salman-ahamed-kabeer-387940a9/",
+  "C64": "https://www.linkedin.com/in/besher-zarnaji-1834461b3/",
+  "C65": "https://www.linkedin.com/in/ranish-khan-48924519/",
+  "C67": "https://www.linkedin.com/in/aymen-gharbi-mba-a6704a88/",
+  "C68": "https://www.linkedin.com/in/taj-eddin-alsadeq-011241223/",
+  "C69": "https://www.linkedin.com/in/mohammed-ali-al-khelaifi-42a46062/",
+  "C70": "https://www.linkedin.com/in/houssam-chaalan-b7ab8637/",
+  "C71": "https://www.linkedin.com/in/amrit-kaur-a670aa279/",
+  "C72": "https://www.linkedin.com/in/nancieche/",
+  "C73": "https://www.linkedin.com/in/safwat-kelada-87ba85139/",
+  "C74": "https://www.linkedin.com/in/hakkeem-arukadan-38981548/",
+  "C75": "https://www.linkedin.com/in/mohammed-ahmed-hadis-ansari-64675a324/",
+  "C76": "https://www.linkedin.com/in/intekhab-shaikh-a0285721/",
+  "C77": "https://www.linkedin.com/in/moazzam-malik-68967296/",
+  "C78": "https://www.linkedin.com/in/omar-alrawe-mba-3a069196/",
+  "C79": "https://www.linkedin.com/in/mahesh-harangi-62435432/",
+  "C80": "https://www.linkedin.com/in/abdalla-fayad-9686bb162/",
+  "C81": "https://www.linkedin.com/in/bd-trading-contracting-and-services-w-l-l-b068a0268/",
+  "C83": "https://www.linkedin.com/in/manal-fawaz-13b092b3/",
+  "C84": "https://www.linkedin.com/in/justin-h-murray/",
+  "C85": "https://www.linkedin.com/in/asadkhan07/",
+  "B86": "https://www.linkedin.com/in/mohamed-ali-seashore-qatar/",
+  "C86": "https://www.linkedin.com/in/mohamed-ali-seashore-qatar/",
+  "C87": "https://www.linkedin.com/in/al-alwan-contracting-llc-b24b8919b/",
+  "C88": "https://www.linkedin.com/in/aamer-shahzad-5671303a/",
+  "C89": "https://www.linkedin.com/in/matar-albanaqi-b85b851bb/",
+  "C90": "https://www.linkedin.com/in/thomas-olakkattu-05331363/",
+  "C91": "https://www.linkedin.com/in/mbarak-al-araimi-70937371/",
+  "C92": "https://www.linkedin.com/in/ashfaque-ahmed-89a040196/",
+  "C93": "https://www.linkedin.com/in/ahmedajmi/",
+  "C94": "https://www.linkedin.com/in/seju-george-834575385/",
+  "C96": "https://www.linkedin.com/in/anwar-baabood-b6b51380/",
+  "C97": "https://www.linkedin.com/in/robiulhosenb/",
+  "C98": "https://www.linkedin.com/in/khalid-albalushi-49b555123/",
+  "C99": "https://www.linkedin.com/in/shammy-oommen-5b4517207/",
+  "C100": "https://www.linkedin.com/in/akha-sree-57740741/",
+  "C101": "https://www.linkedin.com/in/suhail-batooq-783a2884/",
+  "B102": "https://www.linkedin.com/in/thomas-demant-6b617618/",
+  "C102": "https://www.linkedin.com/in/thomas-demant-6b617618/",
+  "C103": "https://www.linkedin.com/in/jason-turner-72b642177/",
+  "B104": "https://www.linkedin.com/in/irhasanmolla/",
+  "C104": "https://www.linkedin.com/in/irhasanmolla/",
+  "C105": "https://www.linkedin.com/in/hussain-alshidi-4b775841/",
+  "C106": "https://www.linkedin.com/in/akheel-mohammed-486673191/",
+  "C107": "https://www.linkedin.com/in/nayif-abdulghani-al-kathiri-msc-in-projects-management-lssgb-lssbb-iosh-34a4712a/",
+  "C108": "https://www.linkedin.com/in/maimunahshebani/",
+  "C109": "https://www.linkedin.com/in/yaqoob-al-hattali-7b08a896/",
+  "C110": "https://www.linkedin.com/in/badar-hamood-saud-al-said-9125ba39/",
+  "C111": "https://www.linkedin.com/in/abdulaziz-aljabri-2373421b9/",
+  "B112": "https://www.linkedin.com/in/talha-hameed/",
+  "C112": "https://www.linkedin.com/in/talha-hameed/",
+  "C113": "https://www.linkedin.com/in/sunil-bhat-7b9bbb14/",
+  "C114": "https://www.linkedin.com/in/said-ibrahim-dad-al-bulushi-3780ab19b/",
+  "C115": "https://www.linkedin.com/in/emran-ahmad2530/",
+  "C116": "https://www.linkedin.com/in/pradeesh-ps-1977a58/",
+  "C117": "https://www.linkedin.com/in/mohammadazmat1/",
+  "B118": "https://www.linkedin.com/in/nicholas-fang-67097a6a/",
+  "C118": "https://www.linkedin.com/in/nicholas-fang-67097a6a/",
+  "B119": "https://www.linkedin.com/in/yuji-kita-ba8859276/",
+  "C119": "https://www.linkedin.com/in/yuji-kita-ba8859276/",
+  "C120": "https://www.linkedin.com/in/ccychoy/",
+  "B121": "https://www.linkedin.com/in/mohammednoor-khalifah-221808211/",
+  "C121": "https://www.linkedin.com/in/mohammednoor-khalifah-221808211/",
+  "C122": "https://www.linkedin.com/in/mihael-%C4%87u%C5%BEe-312714238/",
+  "C124": "https://www.linkedin.com/in/moses-wong-b80b7818/",
+  "C125": "https://www.linkedin.com/in/thomas-ong-73264969/",
+  "B126": "https://www.linkedin.com/in/sudha-thiagarajan-a824261ba/",
+  "C126": "https://www.linkedin.com/in/sudha-thiagarajan-a824261ba/",
+  "C127": "https://www.linkedin.com/in/amr-kourayem-cma-15830490/",
+  "C128": "https://www.linkedin.com/in/ahmedalmazeedi/?skipRedirect=true",
+  "C129": "https://www.linkedin.com/in/shlash-haif-al-hajraf-440a8735/",
+  "C130": "https://www.linkedin.com/in/fahad-al-roomi-67bb4830/",
+  "C131": "https://www.linkedin.com/in/nasser-alhassawi-9a3b06161/",
+  "B132": "https://www.linkedin.com/in/hassanalmosawi/",
+  "C132": "https://www.linkedin.com/in/hassanalmosawi/",
+  "C133": "https://www.linkedin.com/in/tariqalali/",
+  "B134": "https://www.linkedin.com/in/fawaz-buqammaz/",
+  "C134": "https://www.linkedin.com/in/fawaz-buqammaz/",
+  "C135": "https://www.linkedin.com/in/jenan-meelad-96745b199/",
+  "C136": "https://www.linkedin.com/in/abdullah-al-zanki-36707b34/",
+  "B137": "https://www.linkedin.com/in/alahnomi/",
+  "C137": "https://www.linkedin.com/in/alahnomi/",
+  "C138": "https://www.linkedin.com/in/taha-bin-yousaf-418ba324b/",
+  "B140": "https://www.linkedin.com/in/bashayeralzayed/",
+  "C140": "https://www.linkedin.com/in/bashayeralzayed/",
+  "C141": "https://www.linkedin.com/in/abdutayyib/",
+  "C142": "https://www.linkedin.com/in/abdulrahman-rahmani-0100835/",
+  "B143": "https://www.linkedin.com/in/amr-khaled/",
+  "C143": "https://www.linkedin.com/in/amr-khaled/",
+  "B144": "https://www.linkedin.com/in/abdulaziz-y-al-dhubaib-0a8b7b17/",
+  "C144": "https://www.linkedin.com/in/abdulaziz-y-al-dhubaib-0a8b7b17/",
+  "B145": "https://www.linkedin.com/in/ibrahimalkhaldi/",
+  "C145": "https://www.linkedin.com/in/ibrahimalkhaldi/",
+  "B146": "https://www.linkedin.com/in/khaled-jamil-44727a43/",
+  "C146": "https://www.linkedin.com/in/khaled-jamil-44727a43/",
+  "B147": "https://www.linkedin.com/in/humoud-almunawer/",
+  "C147": "https://www.linkedin.com/in/humoud-almunawer/",
+  "C148": "https://www.linkedin.com/in/muslim-galiakot/",
+  "B149": "https://www.linkedin.com/in/karan-joshi-33020319/",
+  "C149": "https://www.linkedin.com/in/karan-joshi-33020319/",
+  "B150": "https://www.linkedin.com/in/hmalhindal/",
+  "C150": "https://www.linkedin.com/in/hmalhindal/",
+  "B151": "https://www.linkedin.com/in/abdullahalshalabi/",
+  "C151": "https://www.linkedin.com/in/abdullahalshalabi/",
+  "C152": "https://www.linkedin.com/in/ahmed-jaafar-a7b1a8b0/",
+  "B153": "https://www.linkedin.com/in/oalmadani/",
+  "C153": "https://www.linkedin.com/in/oalmadani/",
+  "C154": "https://www.linkedin.com/in/hagopmoumojian/",
+  "C155": "https://www.linkedin.com/in/abdullah-al-khabbaz-a95a3b3b/",
+  "C156": "https://www.linkedin.com/in/waelhimself/",
+  "C157": "https://www.linkedin.com/in/shankarsubramoniam/",
+  "B158": "https://www.linkedin.com/in/igor-krezic/",
+  "C158": "https://www.linkedin.com/in/igor-krezic/",
+  "C159": "https://www.linkedin.com/in/mohammad-osama-562098170/",
+  "C160": "https://www.linkedin.com/in/yazeed-al-farraj-64285563/",
+  "C161": "https://www.linkedin.com/in/osmanmasud/",
+  "C162": "https://www.linkedin.com/in/ashwinrameshpolisync/",
+  "C163": "https://www.linkedin.com/in/guy-shtaigman-49a20b67/",
+  "C164": "https://www.linkedin.com/in/amirakbarirad/",
+  "B166": "https://www.linkedin.com/in/hbahurudeen/",
+  "C166": "https://www.linkedin.com/in/hbahurudeen/",
+  "C167": "https://www.linkedin.com/in/devendra-patel-it/",
+  "B168": "https://www.linkedin.com/in/hannan-nozari/",
+  "C168": "https://www.linkedin.com/in/hannan-nozari/",
+  "C169": "https://www.linkedin.com/in/muhammad-faraz-3111bb22a/",
+  "B170": "https://www.linkedin.com/in/mohamad-alghabra/",
+  "C170": "https://www.linkedin.com/in/mohamad-alghabra/",
+  "C171": "https://www.linkedin.com/in/huzaifa-rasheed-tech/",
+  "C172": "https://www.linkedin.com/in/balajig1/",
+  "B173": "https://www.linkedin.com/in/chandrakantr62/",
+  "C173": "https://www.linkedin.com/in/chandrakantr62/",
+  "C174": "https://www.linkedin.com/in/sijeena-m-a1a540202/",
+  "B175": "https://www.linkedin.com/in/hassan-emam-b2b53a32a/",
+  "C175": "https://www.linkedin.com/in/hassan-emam-b2b53a32a/",
+  "C176": "https://www.linkedin.com/in/hassan-khan-ai/",
+  "C177": "https://www.linkedin.com/in/omran-alassad/",
+  "C178": "https://www.linkedin.com/in/mohamad-haskeh/",
+  "C179": "https://www.linkedin.com/in/tarekmali/",
+  "C181": "https://www.linkedin.com/in/shakz-saha-048ba71a0/",
+  "C182": "https://www.linkedin.com/in/mukesh-bathija/"
+ },
+ "rows": [
+  {
+   "row": 1,
+   "cells": {
+    "A": "#",
+    "B": "Lead's Name",
+    "C": "Profile Link",
+    "D": "Region",
+    "E": "Status",
+    "F": "Company",
+    "G": "Comments"
+   }
+  },
+  {
+   "row": 2,
+   "cells": {
+    "B": "                                                                               7th September 2026"
+   }
+  },
+  {
+   "row": 3,
+   "cells": {
+    "A": 1.0,
+    "B": "Gabrijela Radić",
+    "C": "https://www.linkedin.com/in/gabrijela-radi%C4%87-584b8171/",
+    "D": "Croatia",
+    "E": "Seen"
+   }
+  },
+  {
+   "row": 4,
+   "cells": {
+    "A": 2.0,
+    "B": "Armin Mazlumi",
+    "C": "https://www.linkedin.com/in/armin-mazlumi-14395117b/",
+    "D": "UAE",
+    "E": "Message Sent"
+   }
+  },
+  {
+   "row": 5,
+   "cells": {
+    "A": 3.0,
+    "B": "Ahmed Taha",
+    "C": "https://www.linkedin.com/in/ahmed-taha-536b75181/",
+    "D": "Qatar",
+    "E": "Message Sent",
+    "F": "FANZAT INC",
+    "G": "Company is non active, but lead: active, "
+   }
+  },
+  {
+   "row": 6,
+   "cells": {
+    "A": "                                                                                     8th September 2026"
+   }
+  },
+  {
+   "row": 7,
+   "cells": {
+    "A": 1.0,
+    "B": "Syed Muhammad Razi",
+    "C": "https://www.linkedin.com/in/syed-muhammad-razi-4693354a/?skipRedirect=true",
+    "D": "Saudi Arabia",
+    "E": "Connection Request",
+    "F": "SMR Tech Consulting",
+    "G": "Company+Lead both active, >50 employees"
+   }
+  },
+  {
+   "row": 8,
+   "cells": {
+    "A": 2.0,
+    "B": "ABDULLAH ALMUQAYYID",
+    "C": "https://www.linkedin.com/in/abdullah-almuqayyid-2115001b/",
+    "D": "Saudi Arabia",
+    "E": "Connection Request",
+    "F": "Golden Electron InfoTech",
+    "G": "2015 founded, 50 employees,"
+   }
+  },
+  {
+   "row": 9,
+   "cells": {
+    "A": 3.0,
+    "B": "Ashraf Zaitoun",
+    "C": "https://www.linkedin.com/in/ashraf-zaitoun-b29b6818/",
+    "D": "Saudi Arabia",
+    "E": "Connection Request",
+    "F": "Bayt Almaloumat Alarabiya For Information Technology (BTECH)"
+   }
+  },
+  {
+   "row": 10,
+   "cells": {
+    "A": "                                                                                            9th Sepetember 2026"
+   }
+  },
+  {
+   "row": 11,
+   "cells": {
+    "A": 1.0,
+    "B": "Salman Ali Sheikh",
+    "C": "https://www.linkedin.com/in/salman-ali-sheikh-0768901aa/",
+    "D": "UAE",
+    "E": "Message Sent",
+    "F": "Evon Intelligence",
+    "G": "Lead and Company both active."
+   }
+  },
+  {
+   "row": 12,
+   "cells": {
+    "A": 2.0,
+    "B": "Muhammad Yasir",
+    "C": "https://www.linkedin.com/in/muhammadyasiriqbal/",
+    "D": "UAE",
+    "E": "Message Sent"
+   }
+  },
+  {
+   "row": 13,
+   "cells": {
+    "A": 3.0,
+    "C": "https://www.linkedin.com/in/mabubakars/",
+    "D": "UAE",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 14,
+   "cells": {
+    "A": 4.0,
+    "C": "https://www.linkedin.com/in/mohamed-atif-626b177a/",
+    "D": "UAE",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 15,
+   "cells": {
+    "A": 5.0,
+    "C": "https://www.linkedin.com/in/abdul-qadir-sheikh-a950b51b5/",
+    "D": "UAE",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 16,
+   "cells": {
+    "A": 6.0,
+    "B": "Jover De la Cruz",
+    "C": "https://www.linkedin.com/in/jover-de-la-cruz-306a83176/",
+    "D": "UAE",
+    "E": "Message Sent"
+   }
+  },
+  {
+   "row": 17,
+   "cells": {
+    "A": 7.0,
+    "C": "https://www.linkedin.com/in/deep-shikha-m/",
+    "D": "UAE",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 18,
+   "cells": {
+    "A": 8.0,
+    "B": "Bakhtawar Naz",
+    "C": "https://www.linkedin.com/in/bakhtawar-naz/",
+    "D": "UAE",
+    "E": "Message Sent"
+   }
+  },
+  {
+   "row": 19,
+   "cells": {
+    "A": 9.0,
+    "C": "https://www.linkedin.com/in/joy-beisser-a33921295/",
+    "D": "UAE",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 20,
+   "cells": {
+    "A": 10.0,
+    "C": "https://www.linkedin.com/in/faiza-alawadhi-57a12541/",
+    "D": "UAE",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 21,
+   "cells": {
+    "A": 11.0,
+    "C": "https://www.linkedin.com/in/ola-qodmani-0400a2114/",
+    "D": "UAE",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 22,
+   "cells": {
+    "A": 12.0,
+    "C": "https://www.linkedin.com/in/emad-alnajaar-47775a228/",
+    "D": "UAE",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 23,
+   "cells": {
+    "A": 13.0,
+    "B": "Osama Naim",
+    "C": "https://www.linkedin.com/in/osama-naim-7684a0167/",
+    "D": "UAE",
+    "E": "Message Sent"
+   }
+  },
+  {
+   "row": 24,
+   "cells": {
+    "A": 14.0,
+    "C": "https://www.linkedin.com/in/riccardo-bisutti-ab4895a3/",
+    "D": "UAE",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 25,
+   "cells": {
+    "A": 15.0,
+    "C": "https://www.linkedin.com/in/raja-adeel-abid-95223561/",
+    "D": "UAE",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 26,
+   "cells": {
+    "A": 16.0,
+    "C": "https://www.linkedin.com/in/salem-albreiki-0b99741a0/",
+    "D": "UAE",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 27,
+   "cells": {
+    "A": 17.0,
+    "C": "https://www.linkedin.com/in/yazan-madanat-81937b8/",
+    "D": "UAE",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 28,
+   "cells": {
+    "A": 18.0,
+    "B": "Abdul Haq",
+    "C": "https://www.linkedin.com/in/abdul-haq-50778167/",
+    "D": "UAE",
+    "E": "Message Sent"
+   }
+  },
+  {
+   "row": 29,
+   "cells": {
+    "A": 19.0,
+    "C": "https://www.linkedin.com/in/john-lyons-00329a8a/",
+    "D": "UAE",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 30,
+   "cells": {
+    "A": "                                                                                10th September 2026"
+   }
+  },
+  {
+   "row": 31,
+   "cells": {
+    "A": 1.0,
+    "C": "https://www.linkedin.com/in/muhammad-zk-alizai-80653a220/",
+    "D": "UAE",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 32,
+   "cells": {
+    "A": 2.0,
+    "C": "https://www.linkedin.com/in/ciaranrusselldevcon/",
+    "D": "UAE",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 33,
+   "cells": {
+    "A": 3.0,
+    "C": "https://www.linkedin.com/in/nirajmasand/",
+    "D": "UAE",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 34,
+   "cells": {
+    "A": 4.0,
+    "C": "https://www.linkedin.com/in/salah-naji-551246a2/",
+    "D": "UAE",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 35,
+   "cells": {
+    "A": 5.0,
+    "C": "https://www.linkedin.com/in/mohamed-shabeer-pilakott-34b000263/",
+    "D": "UAE",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 36,
+   "cells": {
+    "A": 6.0,
+    "C": "https://www.linkedin.com/in/tariqzaman7/",
+    "D": "UAE",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 37,
+   "cells": {
+    "A": 7.0,
+    "C": "https://www.linkedin.com/in/sam-brownrigg-26896611/",
+    "D": "UAE",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 38,
+   "cells": {
+    "A": 8.0,
+    "C": "https://www.linkedin.com/in/hamza-butt-31639a179/",
+    "D": "UAE",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 39,
+   "cells": {
+    "A": 9.0,
+    "C": "https://www.linkedin.com/in/hussain-alshakri-4a547031/",
+    "D": "UAE",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 40,
+   "cells": {
+    "A": 10.0,
+    "B": "Ali R.",
+    "C": "https://www.linkedin.com/in/ali-r-2045019a/",
+    "D": "UAE",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 41,
+   "cells": {
+    "A": 11.0,
+    "B": "Ashik S Hussain",
+    "C": "https://www.linkedin.com/in/ashikshussain/",
+    "D": "UAE",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 42,
+   "cells": {
+    "A": 12.0,
+    "B": "Yousuf Al Hashimi",
+    "C": "https://www.linkedin.com/in/yousuf-al-hashimi-884abb53/",
+    "D": "UAE",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 43,
+   "cells": {
+    "A": 13.0,
+    "B": "Vikram Tah",
+    "C": "https://www.linkedin.com/in/vikramtah/",
+    "D": "UAE",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 44,
+   "cells": {
+    "A": 14.0,
+    "B": "Vipul Pandya",
+    "C": "https://www.linkedin.com/in/vipulpandya/",
+    "D": "UAE",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 45,
+   "cells": {
+    "A": "                                                                                 11th September 2026"
+   }
+  },
+  {
+   "row": 46,
+   "cells": {
+    "A": 1.0,
+    "B": "Khalil Ebraheim",
+    "C": "https://www.linkedin.com/in/khalil-ebraheim-98260187/",
+    "D": "UAE",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 47,
+   "cells": {
+    "A": 2.0,
+    "B": "Seyed Ali Ashraf",
+    "C": "https://www.linkedin.com/in/seyed-ali-ashraf-460545154/",
+    "D": "UAE",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 48,
+   "cells": {
+    "A": 3.0,
+    "B": "Vinita Madhur Kakkar",
+    "C": "https://www.linkedin.com/in/vinita-kakkar/",
+    "D": "UAE",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 49,
+   "cells": {
+    "A": 4.0,
+    "B": "Muhammad Ahmad Zafar",
+    "C": "https://www.linkedin.com/in/mahmadzafar/",
+    "D": "UAE",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 50,
+   "cells": {
+    "A": 5.0,
+    "B": "Payal Jagasia",
+    "C": "https://www.linkedin.com/in/payal-jagasia-467b6283/",
+    "D": "UAE",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 51,
+   "cells": {
+    "A": 6.0,
+    "B": "Lekshmi V",
+    "C": "https://www.linkedin.com/in/lekshmi-v-83441090/",
+    "D": "UAE",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 52,
+   "cells": {
+    "A": 7.0,
+    "B": "Jenifer M.",
+    "C": "https://www.linkedin.com/in/jenifer-m-a18a70222/",
+    "D": "Qatar",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 53,
+   "cells": {
+    "A": 8.0,
+    "B": "Masoud Mohammed",
+    "C": "https://www.linkedin.com/in/masoud-mohammed-7a389a1b1/",
+    "D": "Qatar",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 54,
+   "cells": {
+    "A": 9.0,
+    "B": "SHEBIN KANDOTH",
+    "C": "https://www.linkedin.com/in/shebin-kandoth-85b1269b/",
+    "D": "Qatar",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 55,
+   "cells": {
+    "A": 10.0,
+    "B": "Mahmoud Ghubn",
+    "C": "https://www.linkedin.com/in/mahmoudghubn/",
+    "D": "Qatar",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 56,
+   "cells": {
+    "A": 11.0,
+    "B": "Vinish Faizal Ibrahim",
+    "C": "https://www.linkedin.com/in/vinish-faizal-ibrahim-3a732326b/",
+    "D": "Qatar",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 57,
+   "cells": {
+    "A": 12.0,
+    "B": "Waseem Kazi",
+    "C": "https://www.linkedin.com/in/waseem-kazi-33349b5b/",
+    "D": "Qatar",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 58,
+   "cells": {
+    "A": 13.0,
+    "B": "Anton Chinthaka",
+    "C": "https://www.linkedin.com/in/anton-chinthaka-a5384412a/",
+    "D": "Qatar",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 59,
+   "cells": {
+    "A": 14.0,
+    "B": "Abir ZAQUI",
+    "C": "https://www.linkedin.com/in/abir-zaqui-103a29134/",
+    "D": "Qatar",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 60,
+   "cells": {
+    "A": 15.0,
+    "B": "Gireesan Pillai",
+    "C": "https://www.linkedin.com/in/gireesan-pillai-815982294/",
+    "D": "Qatar",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 61,
+   "cells": {
+    "A": 16.0,
+    "B": "Khalid Musharbash",
+    "C": "https://www.linkedin.com/in/khalid-musharbash-a0496737/",
+    "D": "Qatar",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 62,
+   "cells": {
+    "A": 17.0,
+    "B": "Rajab Al Ja'abari",
+    "C": "https://www.linkedin.com/in/rajab-al-ja-abari-4269a549/",
+    "D": "Qatar",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 63,
+   "cells": {
+    "A": 18.0,
+    "B": "Salman Ahamed Kabeer",
+    "C": "https://www.linkedin.com/in/salman-ahamed-kabeer-387940a9/",
+    "D": "Qatar",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 64,
+   "cells": {
+    "A": 19.0,
+    "B": "Besher Zarnaji",
+    "C": "https://www.linkedin.com/in/besher-zarnaji-1834461b3/",
+    "D": "Qatar",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 65,
+   "cells": {
+    "A": 20.0,
+    "B": "Ranish khan",
+    "C": "https://www.linkedin.com/in/ranish-khan-48924519/",
+    "D": "Qatar",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 66,
+   "cells": {
+    "A": "                                                                                12th September 2026"
+   }
+  },
+  {
+   "row": 67,
+   "cells": {
+    "A": 1.0,
+    "B": "Aymen Gharbi (_) MBA",
+    "C": "https://www.linkedin.com/in/aymen-gharbi-mba-a6704a88/",
+    "D": "Qatar",
+    "E": "Connection Request",
+    "F": "Step In Property WLL"
+   }
+  },
+  {
+   "row": 68,
+   "cells": {
+    "A": 2.0,
+    "B": "Taj Eddin AlSadeq",
+    "C": "https://www.linkedin.com/in/taj-eddin-alsadeq-011241223/",
+    "D": "Qatar",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 69,
+   "cells": {
+    "A": 3.0,
+    "B": "Mohammed Ali Al Khelaifi",
+    "C": "https://www.linkedin.com/in/mohammed-ali-al-khelaifi-42a46062/",
+    "D": "Qatar",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 70,
+   "cells": {
+    "A": 4.0,
+    "B": "Houssam Chaalan",
+    "C": "https://www.linkedin.com/in/houssam-chaalan-b7ab8637/",
+    "D": "Qatar",
+    "E": "Connection Request",
+    "F": "Smart Pro Trading & Contracting",
+    "G": "Wajeeha Profile"
+   }
+  },
+  {
+   "row": 71,
+   "cells": {
+    "A": 5.0,
+    "B": "Amrit Kaur",
+    "C": "https://www.linkedin.com/in/amrit-kaur-a670aa279/",
+    "D": "Qatar",
+    "E": "Connection Request",
+    "F": "AAFAT AN AGENCY",
+    "G": "Wajeeha Profile"
+   }
+  },
+  {
+   "row": 72,
+   "cells": {
+    "A": 6.0,
+    "B": "Nanci Echevarria",
+    "C": "https://www.linkedin.com/in/nancieche/",
+    "D": "Qatar",
+    "E": "Connection Request",
+    "F": "Trinity Talent Qatar"
+   }
+  },
+  {
+   "row": 73,
+   "cells": {
+    "A": 7.0,
+    "B": "Safwat Kelada",
+    "C": "https://www.linkedin.com/in/safwat-kelada-87ba85139/",
+    "D": "Qatar",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 74,
+   "cells": {
+    "A": 8.0,
+    "B": "Hakkeem Arukadan",
+    "C": "https://www.linkedin.com/in/hakkeem-arukadan-38981548/",
+    "D": "Qatar",
+    "E": "Connection Request",
+    "F": "Grace Qatar Trading & Contracting W.L.L"
+   }
+  },
+  {
+   "row": 75,
+   "cells": {
+    "A": 9.0,
+    "B": "MOHAMMED AHMED HADIS ANSARI",
+    "C": "https://www.linkedin.com/in/mohammed-ahmed-hadis-ansari-64675a324/",
+    "D": "Qatar",
+    "E": "Connection Request",
+    "F": "NICE MHASLA CONTRACTING AND SERVICES W.L.L."
+   }
+  },
+  {
+   "row": 76,
+   "cells": {
+    "A": 10.0,
+    "B": "Intekhab Shaikh",
+    "C": "https://www.linkedin.com/in/intekhab-shaikh-a0285721/",
+    "D": "Qatar",
+    "E": "Connection Request",
+    "F": "Ascentra"
+   }
+  },
+  {
+   "row": 77,
+   "cells": {
+    "A": 11.0,
+    "B": "Moazzam Malik",
+    "C": "https://www.linkedin.com/in/moazzam-malik-68967296/",
+    "D": "Qatar",
+    "E": "Connection Request",
+    "F": "Dynamite Trading and Contracting Services"
+   }
+  },
+  {
+   "row": 78,
+   "cells": {
+    "A": 12.0,
+    "B": "Omar AlRawe , MBA",
+    "C": "https://www.linkedin.com/in/omar-alrawe-mba-3a069196/",
+    "D": "Qatar",
+    "E": "Connection Request",
+    "F": "Spazio Middle East Trading and contracting"
+   }
+  },
+  {
+   "row": 79,
+   "cells": {
+    "A": 13.0,
+    "B": "Mahesh Harangi",
+    "C": "https://www.linkedin.com/in/mahesh-harangi-62435432/",
+    "D": "Qatar",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 80,
+   "cells": {
+    "A": 14.0,
+    "B": "Abdalla Fayad",
+    "C": "https://www.linkedin.com/in/abdalla-fayad-9686bb162/",
+    "D": "Qatar",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 81,
+   "cells": {
+    "A": 15.0,
+    "B": "BD Trading Contracting And Services W.L.L",
+    "C": "https://www.linkedin.com/in/bd-trading-contracting-and-services-w-l-l-b068a0268/",
+    "D": "Qatar",
+    "E": "Connection Request",
+    "F": "Lead's page is the company's page"
+   }
+  },
+  {
+   "row": 82,
+   "cells": {
+    "A": "                                                                                              13th September 2026                "
+   }
+  },
+  {
+   "row": 83,
+   "cells": {
+    "A": 1.0,
+    "B": "Manal Fawaz",
+    "C": "https://www.linkedin.com/in/manal-fawaz-13b092b3/",
+    "D": "Qatar",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 84,
+   "cells": {
+    "A": 2.0,
+    "B": "Justin Murray",
+    "C": "https://www.linkedin.com/in/justin-h-murray/",
+    "D": "Qatar",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 85,
+   "cells": {
+    "A": 3.0,
+    "B": "Asad Khan",
+    "C": "https://www.linkedin.com/in/asadkhan07/",
+    "D": "US",
+    "E": "Message Sent"
+   }
+  },
+  {
+   "row": 86,
+   "cells": {
+    "A": 4.0,
+    "B": "Mohamed Ali",
+    "C": "https://www.linkedin.com/in/mohamed-ali-seashore-qatar/",
+    "D": "Qatar",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 87,
+   "cells": {
+    "A": 5.0,
+    "B": "Al Alwan Contracting LLC",
+    "C": "https://www.linkedin.com/in/al-alwan-contracting-llc-b24b8919b/",
+    "D": "Qatar",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 88,
+   "cells": {
+    "A": 6.0,
+    "B": "Aamer Shahzad",
+    "C": "https://www.linkedin.com/in/aamer-shahzad-5671303a/",
+    "D": "Qatar",
+    "E": "Connection Request",
+    "F": "Blue Candle Trading & Contracting Co"
+   }
+  },
+  {
+   "row": 89,
+   "cells": {
+    "A": 7.0,
+    "B": "Matar Albanaqi",
+    "C": "https://www.linkedin.com/in/matar-albanaqi-b85b851bb/",
+    "D": "Saudi Arabia",
+    "E": "Message Sent"
+   }
+  },
+  {
+   "row": 90,
+   "cells": {
+    "A": 8.0,
+    "B": "Thomas Olakkattu",
+    "C": "https://www.linkedin.com/in/thomas-olakkattu-05331363/",
+    "D": "Qatar",
+    "E": "Connection Request",
+    "F": "Rational Trading & Contracting"
+   }
+  },
+  {
+   "row": 91,
+   "cells": {
+    "A": 9.0,
+    "B": "Mbarak Al Araimi",
+    "C": "https://www.linkedin.com/in/mbarak-al-araimi-70937371/",
+    "D": "Oman",
+    "E": "Message Sent",
+    "F": "CEPS"
+   }
+  },
+  {
+   "row": 92,
+   "cells": {
+    "A": 10.0,
+    "B": "Ashfaque Ahmed",
+    "C": "https://www.linkedin.com/in/ashfaque-ahmed-89a040196/",
+    "D": "Oman",
+    "E": "Connection Request",
+    "F": "Vision Innovative Technologies LLC"
+   }
+  },
+  {
+   "row": 93,
+   "cells": {
+    "A": 11.0,
+    "B": "Ahmed (Al Qassab) Al Ajmi",
+    "C": "https://www.linkedin.com/in/ahmedajmi/",
+    "D": "Oman",
+    "E": "Connection Request",
+    "F": "Oman Metal Industries & Contracting Co"
+   }
+  },
+  {
+   "row": 94,
+   "cells": {
+    "A": 12.0,
+    "B": "Seju George",
+    "C": "https://www.linkedin.com/in/seju-george-834575385/",
+    "D": "Oman",
+    "E": "Message Sent",
+    "F": "Golden Axis Advertising & Print Solutions"
+   }
+  },
+  {
+   "row": 95,
+   "cells": {
+    "A": "                                                                                              14th September 2026"
+   }
+  },
+  {
+   "row": 96,
+   "cells": {
+    "A": 1.0,
+    "B": "Anwar Baabood",
+    "C": "https://www.linkedin.com/in/anwar-baabood-b6b51380/",
+    "D": "Oman",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 97,
+   "cells": {
+    "A": 2.0,
+    "B": "Robiul Hosen",
+    "C": "https://www.linkedin.com/in/robiulhosenb/",
+    "D": "Oman",
+    "E": "Connection Request",
+    "F": "Reliance Global Pioneers"
+   }
+  },
+  {
+   "row": 98,
+   "cells": {
+    "A": 3.0,
+    "B": "Khalid albalushi",
+    "C": "https://www.linkedin.com/in/khalid-albalushi-49b555123/",
+    "D": "Oman",
+    "E": "Connection Request",
+    "F": "Jal Technology"
+   }
+  },
+  {
+   "row": 99,
+   "cells": {
+    "A": 4.0,
+    "B": "Shammy Oommen",
+    "C": "https://www.linkedin.com/in/shammy-oommen-5b4517207/",
+    "D": "Oman",
+    "E": "Connection Request",
+    "F": "Inspire Muscat Services"
+   }
+  },
+  {
+   "row": 100,
+   "cells": {
+    "A": 5.0,
+    "B": "Akha Sree",
+    "C": "https://www.linkedin.com/in/akha-sree-57740741/",
+    "D": "Oman",
+    "E": "Connection Request",
+    "F": "Chettikulangara Pravasi Trading & Contracting PVT Limited"
+   }
+  },
+  {
+   "row": 101,
+   "cells": {
+    "A": 6.0,
+    "B": "Suhail Batooq",
+    "C": "https://www.linkedin.com/in/suhail-batooq-783a2884/",
+    "D": "Oman",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 102,
+   "cells": {
+    "A": 7.0,
+    "B": "Thomas Demant",
+    "C": "https://www.linkedin.com/in/thomas-demant-6b617618/",
+    "D": "Oman",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 103,
+   "cells": {
+    "A": 8.0,
+    "B": "Jason Turner",
+    "C": "https://www.linkedin.com/in/jason-turner-72b642177/",
+    "D": "Qatar",
+    "E": "Connection Request",
+    "F": "First class cleaning hospitality contracting · Full-time",
+    "G": "Wajeeha Profile"
+   }
+  },
+  {
+   "row": 104,
+   "cells": {
+    "A": 9.0,
+    "B": "Md Hasan Molla",
+    "C": "https://www.linkedin.com/in/irhasanmolla/",
+    "D": "Malaysia",
+    "E": "Message Sent"
+   }
+  },
+  {
+   "row": 105,
+   "cells": {
+    "A": 10.0,
+    "B": "hussain alshidi",
+    "C": "https://www.linkedin.com/in/hussain-alshidi-4b775841/",
+    "D": "Oman",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 106,
+   "cells": {
+    "A": 11.0,
+    "B": "Akheel Mohammed",
+    "C": "https://www.linkedin.com/in/akheel-mohammed-486673191/",
+    "D": "Oman",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 107,
+   "cells": {
+    "A": 12.0,
+    "B": "Nayif Abdulghani",
+    "C": "https://www.linkedin.com/in/nayif-abdulghani-al-kathiri-msc-in-projects-management-lssgb-lssbb-iosh-34a4712a/",
+    "D": "Oman",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 108,
+   "cells": {
+    "A": 13.0,
+    "B": "Maimunah Al Shebani, MBA",
+    "C": "https://www.linkedin.com/in/maimunahshebani/",
+    "D": "Oman",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 109,
+   "cells": {
+    "A": 14.0,
+    "B": "Yaqoob Al-Hattali",
+    "C": "https://www.linkedin.com/in/yaqoob-al-hattali-7b08a896/",
+    "D": "Oman",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 110,
+   "cells": {
+    "A": 15.0,
+    "B": "Badar Hamood Saud Al-said",
+    "C": "https://www.linkedin.com/in/badar-hamood-saud-al-said-9125ba39/",
+    "D": "Oman",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 111,
+   "cells": {
+    "A": 16.0,
+    "B": "Abdulaziz Aljabri",
+    "C": "https://www.linkedin.com/in/abdulaziz-aljabri-2373421b9/",
+    "D": "Saudi Arabia",
+    "E": "Message Sent"
+   }
+  },
+  {
+   "row": 112,
+   "cells": {
+    "A": 17.0,
+    "B": "Talha Hameed",
+    "C": "https://www.linkedin.com/in/talha-hameed/",
+    "D": "Saudi Arabia",
+    "E": "Message Sent"
+   }
+  },
+  {
+   "row": 113,
+   "cells": {
+    "A": 18.0,
+    "B": "Sunil Bhat",
+    "C": "https://www.linkedin.com/in/sunil-bhat-7b9bbb14/",
+    "D": "Oman",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 114,
+   "cells": {
+    "A": 19.0,
+    "B": "Said Ibrahim Dad Al Bulushi",
+    "C": "https://www.linkedin.com/in/said-ibrahim-dad-al-bulushi-3780ab19b/",
+    "D": "Oman",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 115,
+   "cells": {
+    "A": 20.0,
+    "B": "Imran Ahmad",
+    "C": "https://www.linkedin.com/in/emran-ahmad2530/",
+    "D": "Saudi Arabia",
+    "E": "Message Sent"
+   }
+  },
+  {
+   "row": 116,
+   "cells": {
+    "A": 21.0,
+    "B": "Pradeesh PS",
+    "C": "https://www.linkedin.com/in/pradeesh-ps-1977a58/",
+    "D": "Oman",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 117,
+   "cells": {
+    "A": 22.0,
+    "B": "MOHAMMAD AZMAT",
+    "C": "https://www.linkedin.com/in/mohammadazmat1/",
+    "D": "Oman",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 118,
+   "cells": {
+    "A": 23.0,
+    "B": "Nicholas Fang",
+    "C": "https://www.linkedin.com/in/nicholas-fang-67097a6a/",
+    "D": "Singapore",
+    "E": "Connection Request",
+    "F": "Black Dot Pte Ltd"
+   }
+  },
+  {
+   "row": 119,
+   "cells": {
+    "A": 24.0,
+    "B": "Yuji Kita",
+    "C": "https://www.linkedin.com/in/yuji-kita-ba8859276/",
+    "D": "Singapore",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 120,
+   "cells": {
+    "A": 25.0,
+    "B": "CY Choy",
+    "C": "https://www.linkedin.com/in/ccychoy/",
+    "D": "Singapore",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 121,
+   "cells": {
+    "A": 26.0,
+    "B": "MOHAMMEDNOOR KHALIFAH",
+    "C": "https://www.linkedin.com/in/mohammednoor-khalifah-221808211/",
+    "D": "Saudi Arabia",
+    "E": "Message Sent"
+   }
+  },
+  {
+   "row": 122,
+   "cells": {
+    "A": 27.0,
+    "B": "Mihael Ćuže",
+    "C": "https://www.linkedin.com/in/mihael-%C4%87u%C5%BEe-312714238/",
+    "D": "Croatia",
+    "E": "Message Sent"
+   }
+  },
+  {
+   "row": 123,
+   "cells": {
+    "A": "                                                                                                          15th September 2026"
+   }
+  },
+  {
+   "row": 124,
+   "cells": {
+    "A": 1.0,
+    "B": "Moses Wong",
+    "C": "https://www.linkedin.com/in/moses-wong-b80b7818/",
+    "D": "Singapore",
+    "E": "Connection Request",
+    "F": "Kasturi Technology Pte Ltd (An Activeo Company)"
+   }
+  },
+  {
+   "row": 125,
+   "cells": {
+    "A": 2.0,
+    "B": "Thomas Ong",
+    "C": "https://www.linkedin.com/in/thomas-ong-73264969/",
+    "D": "Singapore",
+    "E": "Connection Request",
+    "F": "Shuga"
+   }
+  },
+  {
+   "row": 126,
+   "cells": {
+    "A": 3.0,
+    "B": "Sudha Thiagarajan",
+    "C": "https://www.linkedin.com/in/sudha-thiagarajan-a824261ba/",
+    "D": "Singapore",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 127,
+   "cells": {
+    "A": 4.0,
+    "B": "Amr Kourayem ,CMA",
+    "C": "https://www.linkedin.com/in/amr-kourayem-cma-15830490/",
+    "D": "Kuwait",
+    "E": "Connection Request",
+    "F": "Elegir Trading Co."
+   }
+  },
+  {
+   "row": 128,
+   "cells": {
+    "A": 5.0,
+    "B": "Ahmed Almazeedi",
+    "C": "https://www.linkedin.com/in/ahmedalmazeedi/?skipRedirect=true",
+    "D": "Kuwait",
+    "E": "Connection Request",
+    "F": "Pencilvent"
+   }
+  },
+  {
+   "row": 129,
+   "cells": {
+    "A": 6.0,
+    "B": "Shlash Haif Al-Hajraf",
+    "C": "https://www.linkedin.com/in/shlash-haif-al-hajraf-440a8735/",
+    "D": "Kuwait",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 130,
+   "cells": {
+    "A": 7.0,
+    "B": "Fahad Al Roomi",
+    "C": "https://www.linkedin.com/in/fahad-al-roomi-67bb4830/",
+    "D": "Kuwait",
+    "E": "Connection Request",
+    "F": "Alzubda | الزبدة"
+   }
+  },
+  {
+   "row": 131,
+   "cells": {
+    "A": 8.0,
+    "B": "Nasser Alhassawi",
+    "C": "https://www.linkedin.com/in/nasser-alhassawi-9a3b06161/",
+    "D": "Kuwait",
+    "E": "Connection Request",
+    "F": "Raybal Group"
+   }
+  },
+  {
+   "row": 132,
+   "cells": {
+    "A": 9.0,
+    "B": "Hassan Fayyad A.",
+    "C": "https://www.linkedin.com/in/hassanalmosawi/",
+    "D": "Kuwait",
+    "E": "Message Sent",
+    "F": "Tech Lumen Company"
+   }
+  },
+  {
+   "row": 133,
+   "cells": {
+    "A": 10.0,
+    "B": "Tariq AlAli",
+    "C": "https://www.linkedin.com/in/tariqalali/",
+    "D": "Kuwait",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 134,
+   "cells": {
+    "A": 11.0,
+    "B": "Fawaz Buqammaz",
+    "C": "https://www.linkedin.com/in/fawaz-buqammaz/",
+    "D": "Kuwait",
+    "E": "Connection Request",
+    "F": "Soor"
+   }
+  },
+  {
+   "row": 135,
+   "cells": {
+    "A": 12.0,
+    "B": "Jenan Meelad",
+    "C": "https://www.linkedin.com/in/jenan-meelad-96745b199/",
+    "D": "Kuwait",
+    "E": "Request Accepted"
+   }
+  },
+  {
+   "row": 136,
+   "cells": {
+    "A": 13.0,
+    "B": "Abdullah Al-Zanki",
+    "C": "https://www.linkedin.com/in/abdullah-al-zanki-36707b34/",
+    "D": "Kuwait",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 137,
+   "cells": {
+    "A": 14.0,
+    "B": "Ayman Al Ahnomi",
+    "C": "https://www.linkedin.com/in/alahnomi/",
+    "D": "Kuwait",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 138,
+   "cells": {
+    "A": 15.0,
+    "B": "Taha Bin Yousaf",
+    "C": "https://www.linkedin.com/in/taha-bin-yousaf-418ba324b/",
+    "D": "Kuwait",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 139,
+   "cells": {
+    "A": "                                                                                        16th September 2026"
+   }
+  },
+  {
+   "row": 140,
+   "cells": {
+    "A": 1.0,
+    "B": "Bashayer Al Zayed",
+    "C": "https://www.linkedin.com/in/bashayeralzayed/",
+    "D": "Kuwait",
+    "E": "Connection Request",
+    "F": "The Leona Co"
+   }
+  },
+  {
+   "row": 141,
+   "cells": {
+    "A": 2.0,
+    "B": "Abdu Tayyib",
+    "C": "https://www.linkedin.com/in/abdutayyib/",
+    "D": "Kuwait",
+    "E": "Message Sent",
+    "F": "XOTI"
+   }
+  },
+  {
+   "row": 142,
+   "cells": {
+    "A": 3.0,
+    "B": "Abdulrahman Rahmani",
+    "C": "https://www.linkedin.com/in/abdulrahman-rahmani-0100835/",
+    "D": "Kuwait",
+    "E": "Connection Request",
+    "F": "APEX United General Trading Co."
+   }
+  },
+  {
+   "row": 143,
+   "cells": {
+    "A": 4.0,
+    "B": "Amr khaled",
+    "C": "https://www.linkedin.com/in/amr-khaled/",
+    "D": "Kuwait",
+    "E": "Connection Request",
+    "F": "Gavan Tech"
+   }
+  },
+  {
+   "row": 144,
+   "cells": {
+    "A": 5.0,
+    "B": "Abdulaziz Y. Al-Dhubaib",
+    "C": "https://www.linkedin.com/in/abdulaziz-y-al-dhubaib-0a8b7b17/",
+    "D": "Kuwait",
+    "E": "Connection Request",
+    "F": "nizek"
+   }
+  },
+  {
+   "row": 145,
+   "cells": {
+    "A": 6.0,
+    "B": "Ibrahim Al-Khaldey",
+    "C": "https://www.linkedin.com/in/ibrahimalkhaldi/",
+    "D": "Kuwait",
+    "E": "Connection Request",
+    "F": "Sagest Tech"
+   }
+  },
+  {
+   "row": 146,
+   "cells": {
+    "A": 7.0,
+    "B": "Khaled Jamil",
+    "C": "https://www.linkedin.com/in/khaled-jamil-44727a43/",
+    "D": "Kuwait",
+    "E": "Connection Request",
+    "F": "Code Inc."
+   }
+  },
+  {
+   "row": 147,
+   "cells": {
+    "A": 8.0,
+    "B": "Humoud Almunawer",
+    "C": "https://www.linkedin.com/in/humoud-almunawer/",
+    "D": "Kuwait",
+    "E": "Connection Request",
+    "F": "Ventram Tech"
+   }
+  },
+  {
+   "row": 148,
+   "cells": {
+    "A": 9.0,
+    "B": "Muslim Galiakot",
+    "C": "https://www.linkedin.com/in/muslim-galiakot/",
+    "D": "Kuwait",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 149,
+   "cells": {
+    "A": 10.0,
+    "B": "Karan Joshi",
+    "C": "https://www.linkedin.com/in/karan-joshi-33020319/",
+    "D": "Kuwait",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 150,
+   "cells": {
+    "A": 11.0,
+    "B": "Haytham Mubarak AlHindal",
+    "C": "https://www.linkedin.com/in/hmalhindal/",
+    "D": "Kuwait",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 151,
+   "cells": {
+    "A": 12.0,
+    "B": "Abdullah Alshalabi",
+    "C": "https://www.linkedin.com/in/abdullahalshalabi/",
+    "D": "Kuwait",
+    "E": "Connection Request",
+    "F": "V-Thru"
+   }
+  },
+  {
+   "row": 152,
+   "cells": {
+    "A": 13.0,
+    "B": "Ahmed Jaafar",
+    "C": "https://www.linkedin.com/in/ahmed-jaafar-a7b1a8b0/",
+    "D": "Kuwait",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 153,
+   "cells": {
+    "A": 14.0,
+    "B": "Omar Almadani",
+    "C": "https://www.linkedin.com/in/oalmadani/",
+    "D": "Kuwait",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 154,
+   "cells": {
+    "A": 15.0,
+    "B": "Hagop Moumojian",
+    "C": "https://www.linkedin.com/in/hagopmoumojian/",
+    "D": "Kuwait",
+    "E": "Connection Request",
+    "F": "Silent Vox Productions"
+   }
+  },
+  {
+   "row": 155,
+   "cells": {
+    "A": 16.0,
+    "B": "Abdullah Al Khabbaz",
+    "C": "https://www.linkedin.com/in/abdullah-al-khabbaz-a95a3b3b/",
+    "D": "Kuwait",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 156,
+   "cells": {
+    "A": 17.0,
+    "B": "Wael Al-Ahmady",
+    "C": "https://www.linkedin.com/in/waelhimself/",
+    "D": "Kuwait",
+    "E": "Connection Request",
+    "F": "Takhaial"
+   }
+  },
+  {
+   "row": 157,
+   "cells": {
+    "A": 18.0,
+    "B": "Shankar Subramoniam",
+    "C": "https://www.linkedin.com/in/shankarsubramoniam/",
+    "D": "UAE",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 158,
+   "cells": {
+    "A": 19.0,
+    "B": "Igor Krezić",
+    "C": "https://www.linkedin.com/in/igor-krezic/",
+    "D": "UAE",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 159,
+   "cells": {
+    "A": 20.0,
+    "B": "mohammad osama",
+    "C": "https://www.linkedin.com/in/mohammad-osama-562098170/",
+    "D": "UAE",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 160,
+   "cells": {
+    "A": 21.0,
+    "B": "Yazeed Al-Farraj",
+    "C": "https://www.linkedin.com/in/yazeed-al-farraj-64285563/",
+    "D": "UAE",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 161,
+   "cells": {
+    "A": 22.0,
+    "B": "Osman Masud",
+    "C": "https://www.linkedin.com/in/osmanmasud/",
+    "D": "UAE",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 162,
+   "cells": {
+    "A": 23.0,
+    "B": "Ashwin Ramesh",
+    "C": "https://www.linkedin.com/in/ashwinrameshpolisync/",
+    "D": "UAE",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 163,
+   "cells": {
+    "A": 24.0,
+    "B": "Guy Shtaigman",
+    "C": "https://www.linkedin.com/in/guy-shtaigman-49a20b67/",
+    "D": "UAE",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 164,
+   "cells": {
+    "A": 25.0,
+    "B": "Amir Akbari Rad",
+    "C": "https://www.linkedin.com/in/amirakbarirad/",
+    "D": "UAE",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 165,
+   "cells": {
+    "A": "                                                                                                             17th September 2026"
+   }
+  },
+  {
+   "row": 166,
+   "cells": {
+    "A": 1.0,
+    "B": "Bahurudeen Ali Ahamed",
+    "C": "https://www.linkedin.com/in/hbahurudeen/",
+    "D": "UAE",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 167,
+   "cells": {
+    "A": 2.0,
+    "B": "Devendra Patel",
+    "C": "https://www.linkedin.com/in/devendra-patel-it/",
+    "D": "UAE",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 168,
+   "cells": {
+    "A": 3.0,
+    "B": "Hannan Nozari",
+    "C": "https://www.linkedin.com/in/hannan-nozari/",
+    "D": "UAE",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 169,
+   "cells": {
+    "A": 4.0,
+    "B": "Muhammad Faraz",
+    "C": "https://www.linkedin.com/in/muhammad-faraz-3111bb22a/",
+    "D": "UAE",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 170,
+   "cells": {
+    "A": 5.0,
+    "B": "Mohamad AlGhabra",
+    "C": "https://www.linkedin.com/in/mohamad-alghabra/",
+    "D": "UAE",
+    "E": "Connection Request",
+    "F": "BizCentric ERP"
+   }
+  },
+  {
+   "row": 171,
+   "cells": {
+    "A": 6.0,
+    "B": "Huzaifa Rasheed",
+    "C": "https://www.linkedin.com/in/huzaifa-rasheed-tech/",
+    "D": "UAE",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 172,
+   "cells": {
+    "A": 7.0,
+    "B": "Balaji Gunasekaran",
+    "C": "https://www.linkedin.com/in/balajig1/",
+    "D": "UAE",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 173,
+   "cells": {
+    "A": 8.0,
+    "B": "Chandrakaant Singh",
+    "C": "https://www.linkedin.com/in/chandrakantr62/",
+    "D": "UAE",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 174,
+   "cells": {
+    "A": 9.0,
+    "B": "Sijeena M",
+    "C": "https://www.linkedin.com/in/sijeena-m-a1a540202/",
+    "D": "UAE",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 175,
+   "cells": {
+    "A": 10.0,
+    "B": "Hassan Emam",
+    "C": "https://www.linkedin.com/in/hassan-emam-b2b53a32a/",
+    "D": "UAE",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 176,
+   "cells": {
+    "A": 11.0,
+    "B": "Hassan Khan",
+    "C": "https://www.linkedin.com/in/hassan-khan-ai/",
+    "D": "UAE",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 177,
+   "cells": {
+    "A": 12.0,
+    "B": "Omran Al-Assad",
+    "C": "https://www.linkedin.com/in/omran-alassad/",
+    "D": "UAE",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 178,
+   "cells": {
+    "A": 13.0,
+    "B": "mohamad alhaskeh",
+    "C": "https://www.linkedin.com/in/mohamad-haskeh/",
+    "D": "UAE",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 179,
+   "cells": {
+    "A": 14.0,
+    "B": "Tarek Mohamed Ali",
+    "C": "https://www.linkedin.com/in/tarekmali/",
+    "D": "UAE",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 180,
+   "cells": {
+    "A": "                                                                                           18th September 2026"
+   }
+  },
+  {
+   "row": 181,
+   "cells": {
+    "A": 1.0,
+    "B": "Shakz Saha",
+    "C": "https://www.linkedin.com/in/shakz-saha-048ba71a0/",
+    "D": "UAE",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 182,
+   "cells": {
+    "A": 2.0,
+    "B": "Mukesh Bathija",
+    "C": "https://www.linkedin.com/in/mukesh-bathija/",
+    "D": "UAE",
+    "E": "Connection Request"
+   }
+  },
+  {
+   "row": 183,
+   "cells": {
+    "A": 3.0
+   }
+  },
+  {
+   "row": 184,
+   "cells": {
+    "A": 4.0
+   }
+  },
+  {
+   "row": 185,
+   "cells": {
+    "A": 5.0
+   }
+  }
+ ]
+}

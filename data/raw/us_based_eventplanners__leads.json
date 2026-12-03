@@ -1,0 +1,4926 @@
+{
+ "source_file": "US_Based_EventPlanners.xlsx",
+ "sheet": "Leads",
+ "md5": "bcfa0b1f4e0dce71555a17dc307293ca",
+ "row_count_nonblank": 273,
+ "max_row": 273,
+ "note": "cells keyed by Excel column letter; blank cells omitted; 'row' is the Excel row number",
+ "formulas": {
+  "H2": "=IF(G2=\"\",\"Check\",IF(G2>=30000,\"C - Large\",IF(G2>=2000,\"A - Strong\",\"B - Small\")))",
+  "H3": "=IF(G3=\"\",\"Check\",IF(G3>=30000,\"C - Large\",IF(G3>=2000,\"A - Strong\",\"B - Small\")))",
+  "H4": "=IF(G4=\"\",\"Check\",IF(G4>=30000,\"C - Large\",IF(G4>=2000,\"A - Strong\",\"B - Small\")))",
+  "H5": "=IF(G5=\"\",\"Check\",IF(G5>=30000,\"C - Large\",IF(G5>=2000,\"A - Strong\",\"B - Small\")))",
+  "H6": "=IF(G6=\"\",\"Check\",IF(G6>=30000,\"C - Large\",IF(G6>=2000,\"A - Strong\",\"B - Small\")))",
+  "H7": "=IF(G7=\"\",\"Check\",IF(G7>=30000,\"C - Large\",IF(G7>=2000,\"A - Strong\",\"B - Small\")))",
+  "H8": "=IF(G8=\"\",\"Check\",IF(G8>=30000,\"C - Large\",IF(G8>=2000,\"A - Strong\",\"B - Small\")))",
+  "H9": "=IF(G9=\"\",\"Check\",IF(G9>=30000,\"C - Large\",IF(G9>=2000,\"A - Strong\",\"B - Small\")))",
+  "H10": "=IF(G10=\"\",\"Check\",IF(G10>=30000,\"C - Large\",IF(G10>=2000,\"A - Strong\",\"B - Small\")))",
+  "H11": "=IF(G11=\"\",\"Check\",IF(G11>=30000,\"C - Large\",IF(G11>=2000,\"A - Strong\",\"B - Small\")))",
+  "H12": "=IF(G12=\"\",\"Check\",IF(G12>=30000,\"C - Large\",IF(G12>=2000,\"A - Strong\",\"B - Small\")))",
+  "H13": "=IF(G13=\"\",\"Check\",IF(G13>=30000,\"C - Large\",IF(G13>=2000,\"A - Strong\",\"B - Small\")))",
+  "H14": "=IF(G14=\"\",\"Check\",IF(G14>=30000,\"C - Large\",IF(G14>=2000,\"A - Strong\",\"B - Small\")))",
+  "H15": "=IF(G15=\"\",\"Check\",IF(G15>=30000,\"C - Large\",IF(G15>=2000,\"A - Strong\",\"B - Small\")))",
+  "H16": "=IF(G16=\"\",\"Check\",IF(G16>=30000,\"C - Large\",IF(G16>=2000,\"A - Strong\",\"B - Small\")))",
+  "H17": "=IF(G17=\"\",\"Check\",IF(G17>=30000,\"C - Large\",IF(G17>=2000,\"A - Strong\",\"B - Small\")))",
+  "H18": "=IF(G18=\"\",\"Check\",IF(G18>=30000,\"C - Large\",IF(G18>=2000,\"A - Strong\",\"B - Small\")))",
+  "H19": "=IF(G19=\"\",\"Check\",IF(G19>=30000,\"C - Large\",IF(G19>=2000,\"A - Strong\",\"B - Small\")))",
+  "H20": "=IF(G20=\"\",\"Check\",IF(G20>=30000,\"C - Large\",IF(G20>=2000,\"A - Strong\",\"B - Small\")))",
+  "H21": "=IF(G21=\"\",\"Check\",IF(G21>=30000,\"C - Large\",IF(G21>=2000,\"A - Strong\",\"B - Small\")))",
+  "H22": "=IF(G22=\"\",\"Check\",IF(G22>=30000,\"C - Large\",IF(G22>=2000,\"A - Strong\",\"B - Small\")))",
+  "H23": "=IF(G23=\"\",\"Check\",IF(G23>=30000,\"C - Large\",IF(G23>=2000,\"A - Strong\",\"B - Small\")))",
+  "H24": "=IF(G24=\"\",\"Check\",IF(G24>=30000,\"C - Large\",IF(G24>=2000,\"A - Strong\",\"B - Small\")))",
+  "H25": "=IF(G25=\"\",\"Check\",IF(G25>=30000,\"C - Large\",IF(G25>=2000,\"A - Strong\",\"B - Small\")))",
+  "H26": "=IF(G26=\"\",\"Check\",IF(G26>=30000,\"C - Large\",IF(G26>=2000,\"A - Strong\",\"B - Small\")))",
+  "H27": "=IF(G27=\"\",\"Check\",IF(G27>=30000,\"C - Large\",IF(G27>=2000,\"A - Strong\",\"B - Small\")))",
+  "H28": "=IF(G28=\"\",\"Check\",IF(G28>=30000,\"C - Large\",IF(G28>=2000,\"A - Strong\",\"B - Small\")))",
+  "H29": "=IF(G29=\"\",\"Check\",IF(G29>=30000,\"C - Large\",IF(G29>=2000,\"A - Strong\",\"B - Small\")))",
+  "H30": "=IF(G30=\"\",\"Check\",IF(G30>=30000,\"C - Large\",IF(G30>=2000,\"A - Strong\",\"B - Small\")))",
+  "H31": "=IF(G31=\"\",\"Check\",IF(G31>=30000,\"C - Large\",IF(G31>=2000,\"A - Strong\",\"B - Small\")))",
+  "H32": "=IF(G32=\"\",\"Check\",IF(G32>=30000,\"C - Large\",IF(G32>=2000,\"A - Strong\",\"B - Small\")))",
+  "H33": "=IF(G33=\"\",\"Check\",IF(G33>=30000,\"C - Large\",IF(G33>=2000,\"A - Strong\",\"B - Small\")))",
+  "H34": "=IF(G34=\"\",\"Check\",IF(G34>=30000,\"C - Large\",IF(G34>=2000,\"A - Strong\",\"B - Small\")))",
+  "H35": "=IF(G35=\"\",\"Check\",IF(G35>=30000,\"C - Large\",IF(G35>=2000,\"A - Strong\",\"B - Small\")))",
+  "H36": "=IF(G36=\"\",\"Check\",IF(G36>=30000,\"C - Large\",IF(G36>=2000,\"A - Strong\",\"B - Small\")))",
+  "H37": "=IF(G37=\"\",\"Check\",IF(G37>=30000,\"C - Large\",IF(G37>=2000,\"A - Strong\",\"B - Small\")))",
+  "H38": "=IF(G38=\"\",\"Check\",IF(G38>=30000,\"C - Large\",IF(G38>=2000,\"A - Strong\",\"B - Small\")))",
+  "H39": "=IF(G39=\"\",\"Check\",IF(G39>=30000,\"C - Large\",IF(G39>=2000,\"A - Strong\",\"B - Small\")))",
+  "H40": "=IF(G40=\"\",\"Check\",IF(G40>=30000,\"C - Large\",IF(G40>=2000,\"A - Strong\",\"B - Small\")))",
+  "H41": "=IF(G41=\"\",\"Check\",IF(G41>=30000,\"C - Large\",IF(G41>=2000,\"A - Strong\",\"B - Small\")))",
+  "H42": "=IF(G42=\"\",\"Check\",IF(G42>=30000,\"C - Large\",IF(G42>=2000,\"A - Strong\",\"B - Small\")))",
+  "H43": "=IF(G43=\"\",\"Check\",IF(G43>=30000,\"C - Large\",IF(G43>=2000,\"A - Strong\",\"B - Small\")))",
+  "H44": "=IF(G44=\"\",\"Check\",IF(G44>=30000,\"C - Large\",IF(G44>=2000,\"A - Strong\",\"B - Small\")))",
+  "H45": "=IF(G45=\"\",\"Check\",IF(G45>=30000,\"C - Large\",IF(G45>=2000,\"A - Strong\",\"B - Small\")))",
+  "H46": "=IF(G46=\"\",\"Check\",IF(G46>=30000,\"C - Large\",IF(G46>=2000,\"A - Strong\",\"B - Small\")))",
+  "H47": "=IF(G47=\"\",\"Check\",IF(G47>=30000,\"C - Large\",IF(G47>=2000,\"A - Strong\",\"B - Small\")))",
+  "H48": "=IF(G48=\"\",\"Check\",IF(G48>=30000,\"C - Large\",IF(G48>=2000,\"A - Strong\",\"B - Small\")))",
+  "H49": "=IF(G49=\"\",\"Check\",IF(G49>=30000,\"C - Large\",IF(G49>=2000,\"A - Strong\",\"B - Small\")))",
+  "H50": "=IF(G50=\"\",\"Check\",IF(G50>=30000,\"C - Large\",IF(G50>=2000,\"A - Strong\",\"B - Small\")))",
+  "H51": "=IF(G51=\"\",\"Check\",IF(G51>=30000,\"C - Large\",IF(G51>=2000,\"A - Strong\",\"B - Small\")))",
+  "H52": "=IF(G52=\"\",\"Check\",IF(G52>=30000,\"C - Large\",IF(G52>=2000,\"A - Strong\",\"B - Small\")))",
+  "H53": "=IF(G53=\"\",\"Check\",IF(G53>=30000,\"C - Large\",IF(G53>=2000,\"A - Strong\",\"B - Small\")))",
+  "H54": "=IF(G54=\"\",\"Check\",IF(G54>=30000,\"C - Large\",IF(G54>=2000,\"A - Strong\",\"B - Small\")))",
+  "H55": "=IF(G55=\"\",\"Check\",IF(G55>=30000,\"C - Large\",IF(G55>=2000,\"A - Strong\",\"B - Small\")))",
+  "H56": "=IF(G56=\"\",\"Check\",IF(G56>=30000,\"C - Large\",IF(G56>=2000,\"A - Strong\",\"B - Small\")))",
+  "H57": "=IF(G57=\"\",\"Check\",IF(G57>=30000,\"C - Large\",IF(G57>=2000,\"A - Strong\",\"B - Small\")))",
+  "H58": "=IF(G58=\"\",\"Check\",IF(G58>=30000,\"C - Large\",IF(G58>=2000,\"A - Strong\",\"B - Small\")))",
+  "H59": "=IF(G59=\"\",\"Check\",IF(G59>=30000,\"C - Large\",IF(G59>=2000,\"A - Strong\",\"B - Small\")))",
+  "H60": "=IF(G60=\"\",\"Check\",IF(G60>=30000,\"C - Large\",IF(G60>=2000,\"A - Strong\",\"B - Small\")))",
+  "H61": "=IF(G61=\"\",\"Check\",IF(G61>=30000,\"C - Large\",IF(G61>=2000,\"A - Strong\",\"B - Small\")))",
+  "H62": "=IF(G62=\"\",\"Check\",IF(G62>=30000,\"C - Large\",IF(G62>=2000,\"A - Strong\",\"B - Small\")))",
+  "H63": "=IF(G63=\"\",\"Check\",IF(G63>=30000,\"C - Large\",IF(G63>=2000,\"A - Strong\",\"B - Small\")))",
+  "H64": "=IF(G64=\"\",\"Check\",IF(G64>=30000,\"C - Large\",IF(G64>=2000,\"A - Strong\",\"B - Small\")))",
+  "H65": "=IF(G65=\"\",\"Check\",IF(G65>=30000,\"C - Large\",IF(G65>=2000,\"A - Strong\",\"B - Small\")))",
+  "H66": "=IF(G66=\"\",\"Check\",IF(G66>=30000,\"C - Large\",IF(G66>=2000,\"A - Strong\",\"B - Small\")))",
+  "H67": "=IF(G67=\"\",\"Check\",IF(G67>=30000,\"C - Large\",IF(G67>=2000,\"A - Strong\",\"B - Small\")))",
+  "H68": "=IF(G68=\"\",\"Check\",IF(G68>=30000,\"C - Large\",IF(G68>=2000,\"A - Strong\",\"B - Small\")))",
+  "H69": "=IF(G69=\"\",\"Check\",IF(G69>=30000,\"C - Large\",IF(G69>=2000,\"A - Strong\",\"B - Small\")))",
+  "H70": "=IF(G70=\"\",\"Check\",IF(G70>=30000,\"C - Large\",IF(G70>=2000,\"A - Strong\",\"B - Small\")))",
+  "H71": "=IF(G71=\"\",\"Check\",IF(G71>=30000,\"C - Large\",IF(G71>=2000,\"A - Strong\",\"B - Small\")))",
+  "H72": "=IF(G72=\"\",\"Check\",IF(G72>=30000,\"C - Large\",IF(G72>=2000,\"A - Strong\",\"B - Small\")))",
+  "H73": "=IF(G73=\"\",\"Check\",IF(G73>=30000,\"C - Large\",IF(G73>=2000,\"A - Strong\",\"B - Small\")))",
+  "H74": "=IF(G74=\"\",\"Check\",IF(G74>=30000,\"C - Large\",IF(G74>=2000,\"A - Strong\",\"B - Small\")))",
+  "H75": "=IF(G75=\"\",\"Check\",IF(G75>=30000,\"C - Large\",IF(G75>=2000,\"A - Strong\",\"B - Small\")))",
+  "H76": "=IF(G76=\"\",\"Check\",IF(G76>=30000,\"C - Large\",IF(G76>=2000,\"A - Strong\",\"B - Small\")))",
+  "H77": "=IF(G77=\"\",\"Check\",IF(G77>=30000,\"C - Large\",IF(G77>=2000,\"A - Strong\",\"B - Small\")))",
+  "H78": "=IF(G78=\"\",\"Check\",IF(G78>=30000,\"C - Large\",IF(G78>=2000,\"A - Strong\",\"B - Small\")))",
+  "H79": "=IF(G79=\"\",\"Check\",IF(G79>=30000,\"C - Large\",IF(G79>=2000,\"A - Strong\",\"B - Small\")))",
+  "H80": "=IF(G80=\"\",\"Check\",IF(G80>=30000,\"C - Large\",IF(G80>=2000,\"A - Strong\",\"B - Small\")))",
+  "H81": "=IF(G81=\"\",\"Check\",IF(G81>=30000,\"C - Large\",IF(G81>=2000,\"A - Strong\",\"B - Small\")))",
+  "H82": "=IF(G82=\"\",\"Check\",IF(G82>=30000,\"C - Large\",IF(G82>=2000,\"A - Strong\",\"B - Small\")))",
+  "H83": "=IF(G83=\"\",\"Check\",IF(G83>=30000,\"C - Large\",IF(G83>=2000,\"A - Strong\",\"B - Small\")))",
+  "H84": "=IF(G84=\"\",\"Check\",IF(G84>=30000,\"C - Large\",IF(G84>=2000,\"A - Strong\",\"B - Small\")))",
+  "H85": "=IF(G85=\"\",\"Check\",IF(G85>=30000,\"C - Large\",IF(G85>=2000,\"A - Strong\",\"B - Small\")))",
+  "H86": "=IF(G86=\"\",\"Check\",IF(G86>=30000,\"C - Large\",IF(G86>=2000,\"A - Strong\",\"B - Small\")))",
+  "H87": "=IF(G87=\"\",\"Check\",IF(G87>=30000,\"C - Large\",IF(G87>=2000,\"A - Strong\",\"B - Small\")))",
+  "H88": "=IF(G88=\"\",\"Check\",IF(G88>=30000,\"C - Large\",IF(G88>=2000,\"A - Strong\",\"B - Small\")))",
+  "H89": "=IF(G89=\"\",\"Check\",IF(G89>=30000,\"C - Large\",IF(G89>=2000,\"A - Strong\",\"B - Small\")))",
+  "H90": "=IF(G90=\"\",\"Check\",IF(G90>=30000,\"C - Large\",IF(G90>=2000,\"A - Strong\",\"B - Small\")))",
+  "H91": "=IF(G91=\"\",\"Check\",IF(G91>=30000,\"C - Large\",IF(G91>=2000,\"A - Strong\",\"B - Small\")))",
+  "H92": "=IF(G92=\"\",\"Check\",IF(G92>=30000,\"C - Large\",IF(G92>=2000,\"A - Strong\",\"B - Small\")))",
+  "H93": "=IF(G93=\"\",\"Check\",IF(G93>=30000,\"C - Large\",IF(G93>=2000,\"A - Strong\",\"B - Small\")))",
+  "H94": "=IF(G94=\"\",\"Check\",IF(G94>=30000,\"C - Large\",IF(G94>=2000,\"A - Strong\",\"B - Small\")))",
+  "H95": "=IF(G95=\"\",\"Check\",IF(G95>=30000,\"C - Large\",IF(G95>=2000,\"A - Strong\",\"B - Small\")))",
+  "H96": "=IF(G96=\"\",\"Check\",IF(G96>=30000,\"C - Large\",IF(G96>=2000,\"A - Strong\",\"B - Small\")))",
+  "H97": "=IF(G97=\"\",\"Check\",IF(G97>=30000,\"C - Large\",IF(G97>=2000,\"A - Strong\",\"B - Small\")))",
+  "H98": "=IF(G98=\"\",\"Check\",IF(G98>=30000,\"C - Large\",IF(G98>=2000,\"A - Strong\",\"B - Small\")))",
+  "H99": "=IF(G99=\"\",\"Check\",IF(G99>=30000,\"C - Large\",IF(G99>=2000,\"A - Strong\",\"B - Small\")))",
+  "H100": "=IF(G100=\"\",\"Check\",IF(G100>=30000,\"C - Large\",IF(G100>=2000,\"A - Strong\",\"B - Small\")))",
+  "H101": "=IF(G101=\"\",\"Check\",IF(G101>=30000,\"C - Large\",IF(G101>=2000,\"A - Strong\",\"B - Small\")))",
+  "H102": "=IF(G102=\"\",\"Check\",IF(G102>=30000,\"C - Large\",IF(G102>=2000,\"A - Strong\",\"B - Small\")))",
+  "H103": "=IF(G103=\"\",\"Check\",IF(G103>=30000,\"C - Large\",IF(G103>=2000,\"A - Strong\",\"B - Small\")))",
+  "H104": "=IF(G104=\"\",\"Check\",IF(G104>=30000,\"C - Large\",IF(G104>=2000,\"A - Strong\",\"B - Small\")))",
+  "H105": "=IF(G105=\"\",\"Check\",IF(G105>=30000,\"C - Large\",IF(G105>=2000,\"A - Strong\",\"B - Small\")))",
+  "H106": "=IF(G106=\"\",\"Check\",IF(G106>=30000,\"C - Large\",IF(G106>=2000,\"A - Strong\",\"B - Small\")))",
+  "H107": "=IF(G107=\"\",\"Check\",IF(G107>=30000,\"C - Large\",IF(G107>=2000,\"A - Strong\",\"B - Small\")))",
+  "H108": "=IF(G108=\"\",\"Check\",IF(G108>=30000,\"C - Large\",IF(G108>=2000,\"A - Strong\",\"B - Small\")))",
+  "H109": "=IF(G109=\"\",\"Check\",IF(G109>=30000,\"C - Large\",IF(G109>=2000,\"A - Strong\",\"B - Small\")))",
+  "H110": "=IF(G110=\"\",\"Check\",IF(G110>=30000,\"C - Large\",IF(G110>=2000,\"A - Strong\",\"B - Small\")))",
+  "H111": "=IF(G111=\"\",\"Check\",IF(G111>=30000,\"C - Large\",IF(G111>=2000,\"A - Strong\",\"B - Small\")))",
+  "H112": "=IF(G112=\"\",\"Check\",IF(G112>=30000,\"C - Large\",IF(G112>=2000,\"A - Strong\",\"B - Small\")))",
+  "H113": "=IF(G113=\"\",\"Check\",IF(G113>=30000,\"C - Large\",IF(G113>=2000,\"A - Strong\",\"B - Small\")))",
+  "H114": "=IF(G114=\"\",\"Check\",IF(G114>=30000,\"C - Large\",IF(G114>=2000,\"A - Strong\",\"B - Small\")))",
+  "H115": "=IF(G115=\"\",\"Check\",IF(G115>=30000,\"C - Large\",IF(G115>=2000,\"A - Strong\",\"B - Small\")))",
+  "H116": "=IF(G116=\"\",\"Check\",IF(G116>=30000,\"C - Large\",IF(G116>=2000,\"A - Strong\",\"B - Small\")))",
+  "H117": "=IF(G117=\"\",\"Check\",IF(G117>=30000,\"C - Large\",IF(G117>=2000,\"A - Strong\",\"B - Small\")))",
+  "H118": "=IF(G118=\"\",\"Check\",IF(G118>=30000,\"C - Large\",IF(G118>=2000,\"A - Strong\",\"B - Small\")))",
+  "H119": "=IF(G119=\"\",\"Check\",IF(G119>=30000,\"C - Large\",IF(G119>=2000,\"A - Strong\",\"B - Small\")))",
+  "H120": "=IF(G120=\"\",\"Check\",IF(G120>=30000,\"C - Large\",IF(G120>=2000,\"A - Strong\",\"B - Small\")))",
+  "H121": "=IF(G121=\"\",\"Check\",IF(G121>=30000,\"C - Large\",IF(G121>=2000,\"A - Strong\",\"B - Small\")))",
+  "H122": "=IF(G122=\"\",\"Check\",IF(G122>=30000,\"C - Large\",IF(G122>=2000,\"A - Strong\",\"B - Small\")))",
+  "H123": "=IF(G123=\"\",\"Check\",IF(G123>=30000,\"C - Large\",IF(G123>=2000,\"A - Strong\",\"B - Small\")))",
+  "H124": "=IF(G124=\"\",\"Check\",IF(G124>=30000,\"C - Large\",IF(G124>=2000,\"A - Strong\",\"B - Small\")))",
+  "H125": "=IF(G125=\"\",\"Check\",IF(G125>=30000,\"C - Large\",IF(G125>=2000,\"A - Strong\",\"B - Small\")))",
+  "H126": "=IF(G126=\"\",\"Check\",IF(G126>=30000,\"C - Large\",IF(G126>=2000,\"A - Strong\",\"B - Small\")))",
+  "H127": "=IF(G127=\"\",\"Check\",IF(G127>=30000,\"C - Large\",IF(G127>=2000,\"A - Strong\",\"B - Small\")))",
+  "H128": "=IF(G128=\"\",\"Check\",IF(G128>=30000,\"C - Large\",IF(G128>=2000,\"A - Strong\",\"B - Small\")))",
+  "H129": "=IF(G129=\"\",\"Check\",IF(G129>=30000,\"C - Large\",IF(G129>=2000,\"A - Strong\",\"B - Small\")))",
+  "H130": "=IF(G130=\"\",\"Check\",IF(G130>=30000,\"C - Large\",IF(G130>=2000,\"A - Strong\",\"B - Small\")))",
+  "H131": "=IF(G131=\"\",\"Check\",IF(G131>=30000,\"C - Large\",IF(G131>=2000,\"A - Strong\",\"B - Small\")))",
+  "H132": "=IF(G132=\"\",\"Check\",IF(G132>=30000,\"C - Large\",IF(G132>=2000,\"A - Strong\",\"B - Small\")))",
+  "H133": "=IF(G133=\"\",\"Check\",IF(G133>=30000,\"C - Large\",IF(G133>=2000,\"A - Strong\",\"B - Small\")))",
+  "H134": "=IF(G134=\"\",\"Check\",IF(G134>=30000,\"C - Large\",IF(G134>=2000,\"A - Strong\",\"B - Small\")))",
+  "H135": "=IF(G135=\"\",\"Check\",IF(G135>=30000,\"C - Large\",IF(G135>=2000,\"A - Strong\",\"B - Small\")))",
+  "H136": "=IF(G136=\"\",\"Check\",IF(G136>=30000,\"C - Large\",IF(G136>=2000,\"A - Strong\",\"B - Small\")))",
+  "H137": "=IF(G137=\"\",\"Check\",IF(G137>=30000,\"C - Large\",IF(G137>=2000,\"A - Strong\",\"B - Small\")))",
+  "H138": "=IF(G138=\"\",\"Check\",IF(G138>=30000,\"C - Large\",IF(G138>=2000,\"A - Strong\",\"B - Small\")))",
+  "H139": "=IF(G139=\"\",\"Check\",IF(G139>=30000,\"C - Large\",IF(G139>=2000,\"A - Strong\",\"B - Small\")))",
+  "H140": "=IF(G140=\"\",\"Check\",IF(G140>=30000,\"C - Large\",IF(G140>=2000,\"A - Strong\",\"B - Small\")))",
+  "H141": "=IF(G141=\"\",\"Check\",IF(G141>=30000,\"C - Large\",IF(G141>=2000,\"A - Strong\",\"B - Small\")))",
+  "H142": "=IF(G142=\"\",\"Check\",IF(G142>=30000,\"C - Large\",IF(G142>=2000,\"A - Strong\",\"B - Small\")))",
+  "H143": "=IF(G143=\"\",\"Check\",IF(G143>=30000,\"C - Large\",IF(G143>=2000,\"A - Strong\",\"B - Small\")))",
+  "H144": "=IF(G144=\"\",\"Check\",IF(G144>=30000,\"C - Large\",IF(G144>=2000,\"A - Strong\",\"B - Small\")))",
+  "H145": "=IF(G145=\"\",\"Check\",IF(G145>=30000,\"C - Large\",IF(G145>=2000,\"A - Strong\",\"B - Small\")))",
+  "H146": "=IF(G146=\"\",\"Check\",IF(G146>=30000,\"C - Large\",IF(G146>=2000,\"A - Strong\",\"B - Small\")))",
+  "H147": "=IF(G147=\"\",\"Check\",IF(G147>=30000,\"C - Large\",IF(G147>=2000,\"A - Strong\",\"B - Small\")))",
+  "H148": "=IF(G148=\"\",\"Check\",IF(G148>=30000,\"C - Large\",IF(G148>=2000,\"A - Strong\",\"B - Small\")))",
+  "H149": "=IF(G149=\"\",\"Check\",IF(G149>=30000,\"C - Large\",IF(G149>=2000,\"A - Strong\",\"B - Small\")))",
+  "H150": "=IF(G150=\"\",\"Check\",IF(G150>=30000,\"C - Large\",IF(G150>=2000,\"A - Strong\",\"B - Small\")))",
+  "H151": "=IF(G151=\"\",\"Check\",IF(G151>=30000,\"C - Large\",IF(G151>=2000,\"A - Strong\",\"B - Small\")))",
+  "H152": "=IF(G152=\"\",\"Check\",IF(G152>=30000,\"C - Large\",IF(G152>=2000,\"A - Strong\",\"B - Small\")))",
+  "H153": "=IF(G153=\"\",\"Check\",IF(G153>=30000,\"C - Large\",IF(G153>=2000,\"A - Strong\",\"B - Small\")))",
+  "H154": "=IF(G154=\"\",\"Check\",IF(G154>=30000,\"C - Large\",IF(G154>=2000,\"A - Strong\",\"B - Small\")))",
+  "H155": "=IF(G155=\"\",\"Check\",IF(G155>=30000,\"C - Large\",IF(G155>=2000,\"A - Strong\",\"B - Small\")))",
+  "H156": "=IF(G156=\"\",\"Check\",IF(G156>=30000,\"C - Large\",IF(G156>=2000,\"A - Strong\",\"B - Small\")))",
+  "H157": "=IF(G157=\"\",\"Check\",IF(G157>=30000,\"C - Large\",IF(G157>=2000,\"A - Strong\",\"B - Small\")))",
+  "H158": "=IF(G158=\"\",\"Check\",IF(G158>=30000,\"C - Large\",IF(G158>=2000,\"A - Strong\",\"B - Small\")))",
+  "H159": "=IF(G159=\"\",\"Check\",IF(G159>=30000,\"C - Large\",IF(G159>=2000,\"A - Strong\",\"B - Small\")))",
+  "H160": "=IF(G160=\"\",\"Check\",IF(G160>=30000,\"C - Large\",IF(G160>=2000,\"A - Strong\",\"B - Small\")))",
+  "H161": "=IF(G161=\"\",\"Check\",IF(G161>=30000,\"C - Large\",IF(G161>=2000,\"A - Strong\",\"B - Small\")))",
+  "H162": "=IF(G162=\"\",\"Check\",IF(G162>=30000,\"C - Large\",IF(G162>=2000,\"A - Strong\",\"B - Small\")))",
+  "H163": "=IF(G163=\"\",\"Check\",IF(G163>=30000,\"C - Large\",IF(G163>=2000,\"A - Strong\",\"B - Small\")))",
+  "H164": "=IF(G164=\"\",\"Check\",IF(G164>=30000,\"C - Large\",IF(G164>=2000,\"A - Strong\",\"B - Small\")))",
+  "H165": "=IF(G165=\"\",\"Check\",IF(G165>=30000,\"C - Large\",IF(G165>=2000,\"A - Strong\",\"B - Small\")))",
+  "H166": "=IF(G166=\"\",\"Check\",IF(G166>=30000,\"C - Large\",IF(G166>=2000,\"A - Strong\",\"B - Small\")))",
+  "H167": "=IF(G167=\"\",\"Check\",IF(G167>=30000,\"C - Large\",IF(G167>=2000,\"A - Strong\",\"B - Small\")))",
+  "H168": "=IF(G168=\"\",\"Check\",IF(G168>=30000,\"C - Large\",IF(G168>=2000,\"A - Strong\",\"B - Small\")))",
+  "H169": "=IF(G169=\"\",\"Check\",IF(G169>=30000,\"C - Large\",IF(G169>=2000,\"A - Strong\",\"B - Small\")))",
+  "H170": "=IF(G170=\"\",\"Check\",IF(G170>=30000,\"C - Large\",IF(G170>=2000,\"A - Strong\",\"B - Small\")))",
+  "H171": "=IF(G171=\"\",\"Check\",IF(G171>=30000,\"C - Large\",IF(G171>=2000,\"A - Strong\",\"B - Small\")))",
+  "H172": "=IF(G172=\"\",\"Check\",IF(G172>=30000,\"C - Large\",IF(G172>=2000,\"A - Strong\",\"B - Small\")))",
+  "H173": "=IF(G173=\"\",\"Check\",IF(G173>=30000,\"C - Large\",IF(G173>=2000,\"A - Strong\",\"B - Small\")))",
+  "H174": "=IF(G174=\"\",\"Check\",IF(G174>=30000,\"C - Large\",IF(G174>=2000,\"A - Strong\",\"B - Small\")))",
+  "H175": "=IF(G175=\"\",\"Check\",IF(G175>=30000,\"C - Large\",IF(G175>=2000,\"A - Strong\",\"B - Small\")))",
+  "H176": "=IF(G176=\"\",\"Check\",IF(G176>=30000,\"C - Large\",IF(G176>=2000,\"A - Strong\",\"B - Small\")))",
+  "H177": "=IF(G177=\"\",\"Check\",IF(G177>=30000,\"C - Large\",IF(G177>=2000,\"A - Strong\",\"B - Small\")))",
+  "H178": "=IF(G178=\"\",\"Check\",IF(G178>=30000,\"C - Large\",IF(G178>=2000,\"A - Strong\",\"B - Small\")))",
+  "H179": "=IF(G179=\"\",\"Check\",IF(G179>=30000,\"C - Large\",IF(G179>=2000,\"A - Strong\",\"B - Small\")))",
+  "H180": "=IF(G180=\"\",\"Check\",IF(G180>=30000,\"C - Large\",IF(G180>=2000,\"A - Strong\",\"B - Small\")))",
+  "H181": "=IF(G181=\"\",\"Check\",IF(G181>=30000,\"C - Large\",IF(G181>=2000,\"A - Strong\",\"B - Small\")))",
+  "H182": "=IF(G182=\"\",\"Check\",IF(G182>=30000,\"C - Large\",IF(G182>=2000,\"A - Strong\",\"B - Small\")))",
+  "H183": "=IF(G183=\"\",\"Check\",IF(G183>=30000,\"C - Large\",IF(G183>=2000,\"A - Strong\",\"B - Small\")))",
+  "H184": "=IF(G184=\"\",\"Check\",IF(G184>=30000,\"C - Large\",IF(G184>=2000,\"A - Strong\",\"B - Small\")))",
+  "H185": "=IF(G185=\"\",\"Check\",IF(G185>=30000,\"C - Large\",IF(G185>=2000,\"A - Strong\",\"B - Small\")))",
+  "H186": "=IF(G186=\"\",\"Check\",IF(G186>=30000,\"C - Large\",IF(G186>=2000,\"A - Strong\",\"B - Small\")))",
+  "H187": "=IF(G187=\"\",\"Check\",IF(G187>=30000,\"C - Large\",IF(G187>=2000,\"A - Strong\",\"B - Small\")))",
+  "H188": "=IF(G188=\"\",\"Check\",IF(G188>=30000,\"C - Large\",IF(G188>=2000,\"A - Strong\",\"B - Small\")))",
+  "H189": "=IF(G189=\"\",\"Check\",IF(G189>=30000,\"C - Large\",IF(G189>=2000,\"A - Strong\",\"B - Small\")))",
+  "H190": "=IF(G190=\"\",\"Check\",IF(G190>=30000,\"C - Large\",IF(G190>=2000,\"A - Strong\",\"B - Small\")))",
+  "H191": "=IF(G191=\"\",\"Check\",IF(G191>=30000,\"C - Large\",IF(G191>=2000,\"A - Strong\",\"B - Small\")))",
+  "H192": "=IF(G192=\"\",\"Check\",IF(G192>=30000,\"C - Large\",IF(G192>=2000,\"A - Strong\",\"B - Small\")))",
+  "H193": "=IF(G193=\"\",\"Check\",IF(G193>=30000,\"C - Large\",IF(G193>=2000,\"A - Strong\",\"B - Small\")))",
+  "H194": "=IF(G194=\"\",\"Check\",IF(G194>=30000,\"C - Large\",IF(G194>=2000,\"A - Strong\",\"B - Small\")))",
+  "H195": "=IF(G195=\"\",\"Check\",IF(G195>=30000,\"C - Large\",IF(G195>=2000,\"A - Strong\",\"B - Small\")))",
+  "H196": "=IF(G196=\"\",\"Check\",IF(G196>=30000,\"C - Large\",IF(G196>=2000,\"A - Strong\",\"B - Small\")))",
+  "H197": "=IF(G197=\"\",\"Check\",IF(G197>=30000,\"C - Large\",IF(G197>=2000,\"A - Strong\",\"B - Small\")))",
+  "H198": "=IF(G198=\"\",\"Check\",IF(G198>=30000,\"C - Large\",IF(G198>=2000,\"A - Strong\",\"B - Small\")))",
+  "H199": "=IF(G199=\"\",\"Check\",IF(G199>=30000,\"C - Large\",IF(G199>=2000,\"A - Strong\",\"B - Small\")))",
+  "H200": "=IF(G200=\"\",\"Check\",IF(G200>=30000,\"C - Large\",IF(G200>=2000,\"A - Strong\",\"B - Small\")))",
+  "H201": "=IF(G201=\"\",\"Check\",IF(G201>=30000,\"C - Large\",IF(G201>=2000,\"A - Strong\",\"B - Small\")))",
+  "H202": "=IF(G202=\"\",\"Check\",IF(G202>=30000,\"C - Large\",IF(G202>=2000,\"A - Strong\",\"B - Small\")))",
+  "H203": "=IF(G203=\"\",\"Check\",IF(G203>=30000,\"C - Large\",IF(G203>=2000,\"A - Strong\",\"B - Small\")))",
+  "H204": "=IF(G204=\"\",\"Check\",IF(G204>=30000,\"C - Large\",IF(G204>=2000,\"A - Strong\",\"B - Small\")))",
+  "H205": "=IF(G205=\"\",\"Check\",IF(G205>=30000,\"C - Large\",IF(G205>=2000,\"A - Strong\",\"B - Small\")))",
+  "H206": "=IF(G206=\"\",\"Check\",IF(G206>=30000,\"C - Large\",IF(G206>=2000,\"A - Strong\",\"B - Small\")))",
+  "H207": "=IF(G207=\"\",\"Check\",IF(G207>=30000,\"C - Large\",IF(G207>=2000,\"A - Strong\",\"B - Small\")))",
+  "H208": "=IF(G208=\"\",\"Check\",IF(G208>=30000,\"C - Large\",IF(G208>=2000,\"A - Strong\",\"B - Small\")))",
+  "H209": "=IF(G209=\"\",\"Check\",IF(G209>=30000,\"C - Large\",IF(G209>=2000,\"A - Strong\",\"B - Small\")))",
+  "H210": "=IF(G210=\"\",\"Check\",IF(G210>=30000,\"C - Large\",IF(G210>=2000,\"A - Strong\",\"B - Small\")))",
+  "H211": "=IF(G211=\"\",\"Check\",IF(G211>=30000,\"C - Large\",IF(G211>=2000,\"A - Strong\",\"B - Small\")))",
+  "H212": "=IF(G212=\"\",\"Check\",IF(G212>=30000,\"C - Large\",IF(G212>=2000,\"A - Strong\",\"B - Small\")))",
+  "H213": "=IF(G213=\"\",\"Check\",IF(G213>=30000,\"C - Large\",IF(G213>=2000,\"A - Strong\",\"B - Small\")))",
+  "H214": "=IF(G214=\"\",\"Check\",IF(G214>=30000,\"C - Large\",IF(G214>=2000,\"A - Strong\",\"B - Small\")))",
+  "H215": "=IF(G215=\"\",\"Check\",IF(G215>=30000,\"C - Large\",IF(G215>=2000,\"A - Strong\",\"B - Small\")))",
+  "H216": "=IF(G216=\"\",\"Check\",IF(G216>=30000,\"C - Large\",IF(G216>=2000,\"A - Strong\",\"B - Small\")))",
+  "H217": "=IF(G217=\"\",\"Check\",IF(G217>=30000,\"C - Large\",IF(G217>=2000,\"A - Strong\",\"B - Small\")))",
+  "H218": "=IF(G218=\"\",\"Check\",IF(G218>=30000,\"C - Large\",IF(G218>=2000,\"A - Strong\",\"B - Small\")))",
+  "H219": "=IF(G219=\"\",\"Check\",IF(G219>=30000,\"C - Large\",IF(G219>=2000,\"A - Strong\",\"B - Small\")))",
+  "H220": "=IF(G220=\"\",\"Check\",IF(G220>=30000,\"C - Large\",IF(G220>=2000,\"A - Strong\",\"B - Small\")))",
+  "H221": "=IF(G221=\"\",\"Check\",IF(G221>=30000,\"C - Large\",IF(G221>=2000,\"A - Strong\",\"B - Small\")))",
+  "H222": "=IF(G222=\"\",\"Check\",IF(G222>=30000,\"C - Large\",IF(G222>=2000,\"A - Strong\",\"B - Small\")))",
+  "H223": "=IF(G223=\"\",\"Check\",IF(G223>=30000,\"C - Large\",IF(G223>=2000,\"A - Strong\",\"B - Small\")))",
+  "H224": "=IF(G224=\"\",\"Check\",IF(G224>=30000,\"C - Large\",IF(G224>=2000,\"A - Strong\",\"B - Small\")))",
+  "H225": "=IF(G225=\"\",\"Check\",IF(G225>=30000,\"C - Large\",IF(G225>=2000,\"A - Strong\",\"B - Small\")))",
+  "H226": "=IF(G226=\"\",\"Check\",IF(G226>=30000,\"C - Large\",IF(G226>=2000,\"A - Strong\",\"B - Small\")))",
+  "H227": "=IF(G227=\"\",\"Check\",IF(G227>=30000,\"C - Large\",IF(G227>=2000,\"A - Strong\",\"B - Small\")))",
+  "H228": "=IF(G228=\"\",\"Check\",IF(G228>=30000,\"C - Large\",IF(G228>=2000,\"A - Strong\",\"B - Small\")))",
+  "H229": "=IF(G229=\"\",\"Check\",IF(G229>=30000,\"C - Large\",IF(G229>=2000,\"A - Strong\",\"B - Small\")))",
+  "H230": "=IF(G230=\"\",\"Check\",IF(G230>=30000,\"C - Large\",IF(G230>=2000,\"A - Strong\",\"B - Small\")))",
+  "H231": "=IF(G231=\"\",\"Check\",IF(G231>=30000,\"C - Large\",IF(G231>=2000,\"A - Strong\",\"B - Small\")))",
+  "H232": "=IF(G232=\"\",\"Check\",IF(G232>=30000,\"C - Large\",IF(G232>=2000,\"A - Strong\",\"B - Small\")))",
+  "H233": "=IF(G233=\"\",\"Check\",IF(G233>=30000,\"C - Large\",IF(G233>=2000,\"A - Strong\",\"B - Small\")))",
+  "H234": "=IF(G234=\"\",\"Check\",IF(G234>=30000,\"C - Large\",IF(G234>=2000,\"A - Strong\",\"B - Small\")))",
+  "H235": "=IF(G235=\"\",\"Check\",IF(G235>=30000,\"C - Large\",IF(G235>=2000,\"A - Strong\",\"B - Small\")))",
+  "H236": "=IF(G236=\"\",\"Check\",IF(G236>=30000,\"C - Large\",IF(G236>=2000,\"A - Strong\",\"B - Small\")))",
+  "H237": "=IF(G237=\"\",\"Check\",IF(G237>=30000,\"C - Large\",IF(G237>=2000,\"A - Strong\",\"B - Small\")))",
+  "H238": "=IF(G238=\"\",\"Check\",IF(G238>=30000,\"C - Large\",IF(G238>=2000,\"A - Strong\",\"B - Small\")))",
+  "H239": "=IF(G239=\"\",\"Check\",IF(G239>=30000,\"C - Large\",IF(G239>=2000,\"A - Strong\",\"B - Small\")))",
+  "H240": "=IF(G240=\"\",\"Check\",IF(G240>=30000,\"C - Large\",IF(G240>=2000,\"A - Strong\",\"B - Small\")))",
+  "H241": "=IF(G241=\"\",\"Check\",IF(G241>=30000,\"C - Large\",IF(G241>=2000,\"A - Strong\",\"B - Small\")))",
+  "H242": "=IF(G242=\"\",\"Check\",IF(G242>=30000,\"C - Large\",IF(G242>=2000,\"A - Strong\",\"B - Small\")))",
+  "H243": "=IF(G243=\"\",\"Check\",IF(G243>=30000,\"C - Large\",IF(G243>=2000,\"A - Strong\",\"B - Small\")))",
+  "H244": "=IF(G244=\"\",\"Check\",IF(G244>=30000,\"C - Large\",IF(G244>=2000,\"A - Strong\",\"B - Small\")))",
+  "H245": "=IF(G245=\"\",\"Check\",IF(G245>=30000,\"C - Large\",IF(G245>=2000,\"A - Strong\",\"B - Small\")))",
+  "H246": "=IF(G246=\"\",\"Check\",IF(G246>=30000,\"C - Large\",IF(G246>=2000,\"A - Strong\",\"B - Small\")))",
+  "H247": "=IF(G247=\"\",\"Check\",IF(G247>=30000,\"C - Large\",IF(G247>=2000,\"A - Strong\",\"B - Small\")))",
+  "H248": "=IF(G248=\"\",\"Check\",IF(G248>=30000,\"C - Large\",IF(G248>=2000,\"A - Strong\",\"B - Small\")))",
+  "H249": "=IF(G249=\"\",\"Check\",IF(G249>=30000,\"C - Large\",IF(G249>=2000,\"A - Strong\",\"B - Small\")))",
+  "H250": "=IF(G250=\"\",\"Check\",IF(G250>=30000,\"C - Large\",IF(G250>=2000,\"A - Strong\",\"B - Small\")))",
+  "H251": "=IF(G251=\"\",\"Check\",IF(G251>=30000,\"C - Large\",IF(G251>=2000,\"A - Strong\",\"B - Small\")))",
+  "H252": "=IF(G252=\"\",\"Check\",IF(G252>=30000,\"C - Large\",IF(G252>=2000,\"A - Strong\",\"B - Small\")))",
+  "H253": "=IF(G253=\"\",\"Check\",IF(G253>=30000,\"C - Large\",IF(G253>=2000,\"A - Strong\",\"B - Small\")))",
+  "H254": "=IF(G254=\"\",\"Check\",IF(G254>=30000,\"C - Large\",IF(G254>=2000,\"A - Strong\",\"B - Small\")))",
+  "H255": "=IF(G255=\"\",\"Check\",IF(G255>=30000,\"C - Large\",IF(G255>=2000,\"A - Strong\",\"B - Small\")))",
+  "H256": "=IF(G256=\"\",\"Check\",IF(G256>=30000,\"C - Large\",IF(G256>=2000,\"A - Strong\",\"B - Small\")))",
+  "H257": "=IF(G257=\"\",\"Check\",IF(G257>=30000,\"C - Large\",IF(G257>=2000,\"A - Strong\",\"B - Small\")))",
+  "H258": "=IF(G258=\"\",\"Check\",IF(G258>=30000,\"C - Large\",IF(G258>=2000,\"A - Strong\",\"B - Small\")))",
+  "H259": "=IF(G259=\"\",\"Check\",IF(G259>=30000,\"C - Large\",IF(G259>=2000,\"A - Strong\",\"B - Small\")))",
+  "H260": "=IF(G260=\"\",\"Check\",IF(G260>=30000,\"C - Large\",IF(G260>=2000,\"A - Strong\",\"B - Small\")))",
+  "H261": "=IF(G261=\"\",\"Check\",IF(G261>=30000,\"C - Large\",IF(G261>=2000,\"A - Strong\",\"B - Small\")))",
+  "H262": "=IF(G262=\"\",\"Check\",IF(G262>=30000,\"C - Large\",IF(G262>=2000,\"A - Strong\",\"B - Small\")))",
+  "H263": "=IF(G263=\"\",\"Check\",IF(G263>=30000,\"C - Large\",IF(G263>=2000,\"A - Strong\",\"B - Small\")))",
+  "H264": "=IF(G264=\"\",\"Check\",IF(G264>=30000,\"C - Large\",IF(G264>=2000,\"A - Strong\",\"B - Small\")))",
+  "H265": "=IF(G265=\"\",\"Check\",IF(G265>=30000,\"C - Large\",IF(G265>=2000,\"A - Strong\",\"B - Small\")))",
+  "H266": "=IF(G266=\"\",\"Check\",IF(G266>=30000,\"C - Large\",IF(G266>=2000,\"A - Strong\",\"B - Small\")))",
+  "H267": "=IF(G267=\"\",\"Check\",IF(G267>=30000,\"C - Large\",IF(G267>=2000,\"A - Strong\",\"B - Small\")))",
+  "H268": "=IF(G268=\"\",\"Check\",IF(G268>=30000,\"C - Large\",IF(G268>=2000,\"A - Strong\",\"B - Small\")))",
+  "H269": "=IF(G269=\"\",\"Check\",IF(G269>=30000,\"C - Large\",IF(G269>=2000,\"A - Strong\",\"B - Small\")))",
+  "H270": "=IF(G270=\"\",\"Check\",IF(G270>=30000,\"C - Large\",IF(G270>=2000,\"A - Strong\",\"B - Small\")))",
+  "H271": "=IF(G271=\"\",\"Check\",IF(G271>=30000,\"C - Large\",IF(G271>=2000,\"A - Strong\",\"B - Small\")))",
+  "H272": "=IF(G272=\"\",\"Check\",IF(G272>=30000,\"C - Large\",IF(G272>=2000,\"A - Strong\",\"B - Small\")))",
+  "H273": "=IF(G273=\"\",\"Check\",IF(G273>=30000,\"C - Large\",IF(G273>=2000,\"A - Strong\",\"B - Small\")))"
+ },
+ "hyperlink_targets": {
+  "D2": "https://www.instagram.com/forbesfunctions",
+  "D3": "https://www.instagram.com/va.day",
+  "D4": "https://www.instagram.com/sunday__gathering",
+  "D5": "https://www.instagram.com/thepreppyhostess",
+  "D6": "https://www.instagram.com/bustleevents",
+  "D7": "https://www.instagram.com/favoredbyyodit",
+  "D8": "https://www.instagram.com/royalexperiencecollective1",
+  "D9": "https://www.instagram.com/images_lighting",
+  "D10": "https://www.instagram.com/runawayindie",
+  "D11": "https://www.instagram.com/partiesbythesea.la",
+  "D12": "https://www.instagram.com/bastonishedevents",
+  "D13": "https://www.instagram.com/daughterofdesign",
+  "D14": "https://www.instagram.com/poshpartygal",
+  "D15": "https://www.instagram.com/simonelennonevents",
+  "D16": "https://www.instagram.com/gayaevent",
+  "D17": "https://www.instagram.com/keely.thorne.events",
+  "D18": "https://www.instagram.com/azfeastivals",
+  "D19": "https://www.instagram.com/gianevents",
+  "D20": "https://www.instagram.com/bubble_decors",
+  "D21": "https://www.instagram.com/delfinevents",
+  "D22": "https://www.instagram.com/prc_cloud_nine",
+  "D23": "https://www.instagram.com/spellevents",
+  "D24": "https://www.instagram.com/eventblvdla",
+  "D25": "https://www.instagram.com/annwhittingtonevents",
+  "D26": "https://www.instagram.com/causewecanevents",
+  "D27": "https://www.instagram.com/masievents",
+  "D28": "https://www.instagram.com/eventsby_elle",
+  "D29": "https://www.instagram.com/eventsbykristin",
+  "D30": "https://www.instagram.com/eventsbyshaunrajah",
+  "D31": "https://www.instagram.com/fabulousfete",
+  "D32": "https://www.instagram.com/sequoiaproductions",
+  "D33": "https://www.instagram.com/chrisweinbergevents",
+  "D34": "https://www.instagram.com/kellykennedyweddingsandevents",
+  "D35": "https://www.instagram.com/lucideventdesign",
+  "D36": "https://www.instagram.com/stokedweddings",
+  "D37": "https://www.instagram.com/cveventplanner",
+  "D38": "https://www.instagram.com/britt.jones.co",
+  "D39": "https://www.instagram.com/hautecouture_events",
+  "D40": "https://www.instagram.com/milischentsevents",
+  "D41": "https://www.instagram.com/detailschi",
+  "D42": "https://www.instagram.com/lolaeventpros",
+  "D43": "https://www.instagram.com/jolie.planning",
+  "D44": "https://www.instagram.com/milibabes",
+  "D45": "https://www.instagram.com/aliphillips",
+  "D46": "https://www.instagram.com/kccloudevents",
+  "D47": "https://www.instagram.com/swiftevents",
+  "D48": "https://www.instagram.com/ohmyoccasions",
+  "D49": "https://www.instagram.com/bloomandgrowevents",
+  "D50": "https://www.instagram.com/my.event.angels",
+  "D51": "https://www.instagram.com/rashadesignhouse",
+  "D52": "https://www.instagram.com/anyvent_eventplanning",
+  "D53": "https://www.instagram.com/shannonroseevents",
+  "D54": "https://www.instagram.com/forurevents",
+  "D55": "https://www.instagram.com/scarletroseevents",
+  "D56": "https://www.instagram.com/weddingsbygillian",
+  "D57": "https://www.instagram.com/jilliannicoleevents",
+  "D58": "https://www.instagram.com/adominickevents",
+  "D59": "https://www.instagram.com/ideal.events.weddings",
+  "D60": "https://www.instagram.com/wedding_planner_miami",
+  "D61": "https://www.instagram.com/eventmastery_byromina",
+  "D62": "https://www.instagram.com/astylishsoireedallas",
+  "D63": "https://www.instagram.com/blueskiesevents",
+  "D64": "https://www.instagram.com/aevents.co",
+  "D65": "https://www.instagram.com/wildermindevents",
+  "D66": "https://www.instagram.com/yogueiriscreations",
+  "D67": "https://www.instagram.com/lovelyeventco",
+  "D68": "https://www.instagram.com/rachelwillisevents",
+  "D69": "https://www.instagram.com/24westevents",
+  "D70": "https://www.instagram.com/vowandvoyage",
+  "D71": "https://www.instagram.com/sienaco_events",
+  "D72": "https://www.instagram.com/sweetpeateam",
+  "D73": "https://www.instagram.com/kissandsayido",
+  "D74": "https://www.instagram.com/aliciaandcoevents",
+  "D75": "https://www.instagram.com/simplemente_ileana.events",
+  "D76": "https://www.instagram.com/radiantloveevents",
+  "D77": "https://www.instagram.com/krislavender1",
+  "D78": "https://www.instagram.com/michellephuevents",
+  "D79": "https://www.instagram.com/eventsbyjuna",
+  "D80": "https://www.instagram.com/anticipationevents",
+  "D81": "https://www.instagram.com/dpressmanevents",
+  "D82": "https://www.instagram.com/lechatroses",
+  "D83": "https://www.instagram.com/moonstruckeventstx",
+  "D84": "https://www.instagram.com/brittanybauerevents",
+  "D85": "https://www.instagram.com/event_shoppe_chi",
+  "D86": "https://www.instagram.com/harmonycreative",
+  "D87": "https://www.instagram.com/houston_soiree",
+  "D88": "https://www.instagram.com/tahirahjalievents",
+  "D89": "https://www.instagram.com/agapeweddingco",
+  "D90": "https://www.instagram.com/citygirlevents",
+  "D91": "https://www.instagram.com/lionheartedevents",
+  "D92": "https://www.instagram.com/tintedevents",
+  "D93": "https://www.instagram.com/breyandco",
+  "D94": "https://www.instagram.com/khloejackson.co",
+  "D95": "https://www.instagram.com/losdetallesdecristina",
+  "D96": "https://www.instagram.com/amararoseevents",
+  "D97": "https://www.instagram.com/bettycrmarcelin",
+  "D98": "https://www.instagram.com/happilybyhayley",
+  "D99": "https://www.instagram.com/everlastingevents.tx",
+  "D100": "https://www.instagram.com/partyoneventsoc",
+  "D101": "https://www.instagram.com/northwestweddings",
+  "D102": "https://www.instagram.com/rosannacoweddings",
+  "D103": "https://www.instagram.com/ariannagiselleevents",
+  "D104": "https://www.instagram.com/bluepoppyeventstx",
+  "D105": "https://www.instagram.com/eventswithambiance",
+  "D106": "https://www.instagram.com/jessicafosterplanning",
+  "D107": "https://www.instagram.com/somethingborrowedeventco",
+  "D108": "https://www.instagram.com/weddingsbyblanca",
+  "D109": "https://www.instagram.com/bweddingschicago",
+  "D110": "https://www.instagram.com/chantillychiccelebrations",
+  "D111": "https://www.instagram.com/nothingbutloveweddingandevents",
+  "D112": "https://www.instagram.com/christinaloganevents",
+  "D113": "https://www.instagram.com/thecreativeplanners",
+  "D114": "https://www.instagram.com/crystalpevents",
+  "D115": "https://www.instagram.com/haylaneventsandweddings",
+  "D116": "https://www.instagram.com/jessicadeltoroweddings",
+  "D117": "https://www.instagram.com/sama_eventplanner",
+  "D118": "https://www.instagram.com/setinstonehtx",
+  "D119": "https://www.instagram.com/stohree_events",
+  "D120": "https://www.instagram.com/unique_wed",
+  "D121": "https://www.instagram.com/chicagoweddingplanner",
+  "D122": "https://www.instagram.com/eviemorganevents",
+  "D123": "https://www.instagram.com/houseof__shannon",
+  "D124": "https://www.instagram.com/1finedayevents",
+  "D125": "https://www.instagram.com/opheliaeventaffairs",
+  "D126": "https://www.instagram.com/creatingjoyeventsco",
+  "D127": "https://www.instagram.com/eprisevents",
+  "D128": "https://www.instagram.com/kindredwedevents",
+  "D129": "https://www.instagram.com/mitchelleventplanning",
+  "D130": "https://www.instagram.com/timeless_rose_events",
+  "D131": "https://www.instagram.com/jokayevents",
+  "D132": "https://www.instagram.com/eventistryweddings",
+  "D133": "https://www.instagram.com/stelloccasions",
+  "D134": "https://www.instagram.com/bwstudio_events",
+  "D135": "https://www.instagram.com/dallasandcoevents",
+  "D136": "https://www.instagram.com/rtomaswed",
+  "D137": "https://www.instagram.com/southwind.events",
+  "D138": "https://www.instagram.com/themodernbrideconcierge",
+  "D139": "https://www.instagram.com/eleventenevents",
+  "D140": "https://www.instagram.com/saepevents",
+  "D141": "https://www.instagram.com/allureeventhaus",
+  "D142": "https://www.instagram.com/baylaurelevents",
+  "D143": "https://www.instagram.com/bustleandbloomweddings",
+  "D144": "https://www.instagram.com/mocharevents_tampa",
+  "D145": "https://www.instagram.com/olena.zakharchenko_",
+  "D146": "https://www.instagram.com/ebeweddings",
+  "D147": "https://www.instagram.com/lilliejanedesigns",
+  "D148": "https://www.instagram.com/breezinweddings",
+  "D149": "https://www.instagram.com/evafloresevents_",
+  "D150": "https://www.instagram.com/preeeventsla",
+  "D151": "https://www.instagram.com/watsonweddings",
+  "D152": "https://www.instagram.com/aeeweddings.events",
+  "D153": "https://www.instagram.com/jennamarie.events",
+  "D154": "https://www.instagram.com/mirwoodtn",
+  "D155": "https://www.instagram.com/stressfreeeventsandweddings",
+  "D156": "https://www.instagram.com/sweetlana.kruglova",
+  "D157": "https://www.instagram.com/enricheventsanddesigns",
+  "D158": "https://www.instagram.com/eventsbyannya",
+  "D159": "https://www.instagram.com/stephanievothevents",
+  "D160": "https://www.instagram.com/mischellerayne",
+  "D161": "https://www.instagram.com/hinesmarkaffairs",
+  "D162": "https://www.instagram.com/inviteonlyeventsco",
+  "D163": "https://www.instagram.com/pasticheeventsla",
+  "D164": "https://www.instagram.com/weddingsbyshauna",
+  "D165": "https://www.instagram.com/awhiteweddings",
+  "D166": "https://www.instagram.com/eventsbymarykate",
+  "D167": "https://www.instagram.com/caylacoastal",
+  "D168": "https://www.instagram.com/jessicabencomoevents",
+  "D169": "https://www.instagram.com/ashliemullercelebrations",
+  "D170": "https://www.instagram.com/asils.occasions",
+  "D171": "https://www.instagram.com/thecexperience",
+  "D172": "https://www.instagram.com/bgoldenevents",
+  "D173": "https://www.instagram.com/beclecticeventz",
+  "D174": "https://www.instagram.com/red_roseevents",
+  "D175": "https://www.instagram.com/danamccollum",
+  "D176": "https://www.instagram.com/nashvilleweddingsbyrachel",
+  "D177": "https://www.instagram.com/raeraydesign",
+  "D178": "https://www.instagram.com/thechosendetail",
+  "D179": "https://www.instagram.com/amandaparaevents",
+  "D180": "https://www.instagram.com/crystalmejiaevents",
+  "D181": "https://www.instagram.com/teagradaevents",
+  "D182": "https://www.instagram.com/touchebymary",
+  "D183": "https://www.instagram.com/raeco.weddings",
+  "D184": "https://www.instagram.com/philocalistdesigns",
+  "D185": "https://www.instagram.com/loiscarternashville",
+  "D186": "https://www.instagram.com/brittanyeventsco",
+  "D187": "https://www.instagram.com/stellarayweddings",
+  "D188": "https://www.instagram.com/nashville_indian_wedding",
+  "D189": "https://www.instagram.com/mindyweiss",
+  "D190": "https://www.instagram.com/anaisevents",
+  "D191": "https://www.instagram.com/christinamandrell",
+  "D192": "https://www.instagram.com/partyoftwogroup",
+  "D193": "https://www.instagram.com/bircheventdesign",
+  "D194": "https://www.instagram.com/prettyposhparties",
+  "D195": "https://www.instagram.com/sacks_productions",
+  "D196": "https://www.instagram.com/pep_ent",
+  "D197": "https://www.instagram.com/alianaevents",
+  "D198": "https://www.instagram.com/bookboundevents",
+  "D199": "https://www.instagram.com/houseofbashatl",
+  "D200": "https://www.instagram.com/llgevents",
+  "D201": "https://www.instagram.com/marcyblum",
+  "D202": "https://www.instagram.com/frantasticevents",
+  "D203": "https://www.instagram.com/xquisiteevents",
+  "D204": "https://www.instagram.com/helloprettyevents",
+  "D205": "https://www.instagram.com/wifeoftheparty",
+  "D206": "https://www.instagram.com/amaryllisinc",
+  "D207": "https://www.instagram.com/bajolaluna_events",
+  "D208": "https://www.instagram.com/prettysweetdeets",
+  "D209": "https://www.instagram.com/keshevents",
+  "D210": "https://www.instagram.com/katsaenzproductions",
+  "D211": "https://www.instagram.com/genderrevealmiami",
+  "D212": "https://www.instagram.com/katminassievents",
+  "D213": "https://www.instagram.com/gritandgraceinc",
+  "D214": "https://www.instagram.com/bambinisoiree",
+  "D215": "https://www.instagram.com/oneinspiredparty",
+  "D216": "https://www.instagram.com/wild_heart_events",
+  "D217": "https://www.instagram.com/less.stress.events",
+  "D218": "https://www.instagram.com/bachtobasic",
+  "D219": "https://www.instagram.com/picnicsinthecity",
+  "D220": "https://www.instagram.com/mirrormirrordesigns",
+  "D221": "https://www.instagram.com/thecenapproach",
+  "D222": "https://www.instagram.com/normacohenproductions",
+  "D223": "https://www.instagram.com/spectrumfitnessproductions",
+  "D224": "https://www.instagram.com/deveilopeevents",
+  "D225": "https://www.instagram.com/nxlevel",
+  "D226": "https://www.instagram.com/stay.goldendesign",
+  "D227": "https://www.instagram.com/valleyandco",
+  "D228": "https://www.instagram.com/jacinfitzgerald",
+  "D229": "https://www.instagram.com/fabledfantasyevents",
+  "D230": "https://www.instagram.com/thevowweddings",
+  "D231": "https://www.instagram.com/bachboss_",
+  "D232": "https://www.instagram.com/lisalaffertyevents",
+  "D233": "https://www.instagram.com/designsbyahnnyc",
+  "D234": "https://www.instagram.com/tracytaylorward",
+  "D235": "https://www.instagram.com/austin_moments_balloons",
+  "D236": "https://www.instagram.com/themequeens_",
+  "D237": "https://www.instagram.com/sweetandfancyevents",
+  "D238": "https://www.instagram.com/sarareneeevents",
+  "D239": "https://www.instagram.com/gotyourbash",
+  "D240": "https://www.instagram.com/lemiga",
+  "D241": "https://www.instagram.com/adineplanstheparty",
+  "D242": "https://www.instagram.com/annielcampbell",
+  "D243": "https://www.instagram.com/aparticularevent",
+  "D244": "https://www.instagram.com/amtopmplanners",
+  "D245": "https://www.instagram.com/amandagrahamevents",
+  "D246": "https://www.instagram.com/amuseeventco",
+  "D247": "https://www.instagram.com/bashify.co",
+  "D248": "https://www.instagram.com/biancanichole_andco",
+  "D249": "https://www.instagram.com/emrgmedia",
+  "D250": "https://www.instagram.com/eventsbynya",
+  "D251": "https://www.instagram.com/eventsinacrunch",
+  "D252": "https://www.instagram.com/ininkweddings",
+  "D253": "https://www.instagram.com/kateedmondsevents",
+  "D254": "https://www.instagram.com/kontourevents",
+  "D255": "https://www.instagram.com/lennsfestevents",
+  "D256": "https://www.instagram.com/lorettalesterpartyplanning",
+  "D257": "https://www.instagram.com/lotuseventstx",
+  "D258": "https://www.instagram.com/lushcoutureevents",
+  "D259": "https://www.instagram.com/michiganavenueevents",
+  "D260": "https://www.instagram.com/next_chapter_weddings",
+  "D261": "https://www.instagram.com/onreserveevents",
+  "D262": "https://www.instagram.com/perfectweddingnyc",
+  "D263": "https://www.instagram.com/pplevents",
+  "D264": "https://www.instagram.com/sbeventsandco",
+  "D265": "https://www.instagram.com/sequenceevents",
+  "D266": "https://www.instagram.com/shimmernyc",
+  "D267": "https://www.instagram.com/simplyxoevents",
+  "D268": "https://www.instagram.com/sweetchicevents",
+  "D269": "https://www.instagram.com/teresablumbergevents",
+  "D270": "https://www.instagram.com/thevowfactorevents",
+  "D271": "https://www.instagram.com/touch_of_jewel",
+  "D272": "https://www.instagram.com/trifectaem",
+  "D273": "https://www.instagram.com/weddingerah"
+ },
+ "rows": [
+  {
+   "row": 1,
+   "cells": {
+    "A": "#",
+    "B": "Business / Planner",
+    "C": "Instagram Handle",
+    "D": "Instagram Link",
+    "E": "City",
+    "F": "State",
+    "G": "Followers",
+    "H": "Fit Tier",
+    "I": "Specialty / Niche (detailed)",
+    "J": "Suggested Pitch / Digital Product",
+    "K": "Outreach Status",
+    "L": "Date Contacted",
+    "M": "Follow-up Date",
+    "N": "Response",
+    "O": "Your Notes"
+   }
+  },
+  {
+   "row": 2,
+   "cells": {
+    "A": 1,
+    "B": "Forbes Functions",
+    "C": "@forbesfunctions",
+    "D": "instagram.com/forbesfunctions",
+    "E": "NY / Hamptons",
+    "F": "United States",
+    "G": 29200,
+    "H": "A - Strong",
+    "I": "General events account; specific niche not captured, check the bio before pitching. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Branded invitation + RSVP microsite + event information page",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 3,
+   "cells": {
+    "A": 2,
+    "B": "V.A. DAY",
+    "C": "@va.day",
+    "D": "instagram.com/va.day",
+    "E": "Not specified",
+    "F": "United States",
+    "G": 24900,
+    "H": "A - Strong",
+    "I": "Focus: wedding planning. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Luxury digital invitation + RSVP + wedding/event website",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 4,
+   "cells": {
+    "A": 3,
+    "B": "Sunday Gathering",
+    "C": "@sunday__gathering",
+    "D": "instagram.com/sunday__gathering",
+    "E": "Not specified",
+    "F": "United States",
+    "G": 29700,
+    "H": "A - Strong",
+    "I": "General events account; specific niche not captured, check the bio before pitching. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Branded invitation + RSVP microsite + event information page",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 5,
+   "cells": {
+    "A": 4,
+    "B": "The Preppy Hostess",
+    "C": "@thepreppyhostess",
+    "D": "instagram.com/thepreppyhostess",
+    "E": "Not specified",
+    "F": "United States",
+    "G": 28300,
+    "H": "A - Strong",
+    "I": "Focus: party planning. Frequent smaller social events; quick-turn digital invites suit them.",
+    "J": "Interactive digital invite + RSVP + event details",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 6,
+   "cells": {
+    "A": 5,
+    "B": "Bustle Events",
+    "C": "@bustleevents",
+    "D": "instagram.com/bustleevents",
+    "E": "Not specified",
+    "F": "United States",
+    "G": 30300,
+    "H": "C - Large",
+    "I": "Focus: destination weddings. Guests often travel, so a digital invite with itinerary/travel info adds real value.",
+    "J": "Luxury digital invitation + RSVP + wedding/event website",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 7,
+   "cells": {
+    "A": 6,
+    "B": "Favored by Yodit",
+    "C": "@favoredbyyodit",
+    "D": "instagram.com/favoredbyyodit",
+    "E": "Not specified",
+    "F": "United States",
+    "G": 25800,
+    "H": "A - Strong",
+    "I": "Focus: event planning. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Branded invitation + RSVP microsite + event information page",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 8,
+   "cells": {
+    "A": 7,
+    "B": "Royal Experience Collective",
+    "C": "@royalexperiencecollective1",
+    "D": "instagram.com/royalexperiencecollective1",
+    "E": "Not specified",
+    "F": "United States",
+    "G": 25800,
+    "H": "A - Strong",
+    "I": "Focus: event experiences. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Branded invitation + RSVP microsite + event information page",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 9,
+   "cells": {
+    "A": 8,
+    "B": "Images by Lighting",
+    "C": "@images_lighting",
+    "D": "instagram.com/images_lighting",
+    "E": "Not specified",
+    "F": "United States",
+    "G": 25300,
+    "H": "A - Strong",
+    "I": "Focus: event / wedding lighting. Strongly visual brand; invites that match their design style are an easy upsell.",
+    "J": "Luxury digital invitation + RSVP + wedding/event website",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 10,
+   "cells": {
+    "A": 9,
+    "B": "Runaway Indie",
+    "C": "@runawayindie",
+    "D": "instagram.com/runawayindie",
+    "E": "Not specified",
+    "F": "United States",
+    "G": 25300,
+    "H": "A - Strong",
+    "I": "General events account; specific niche not captured, check the bio before pitching. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Branded invitation + RSVP microsite + event information page",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 11,
+   "cells": {
+    "A": 10,
+    "B": "Parties By The Sea LA",
+    "C": "@partiesbythesea.la",
+    "D": "instagram.com/partiesbythesea.la",
+    "E": "Los Angeles",
+    "F": "California",
+    "G": 23000,
+    "H": "A - Strong",
+    "I": "Focus: party planning. Frequent smaller social events; quick-turn digital invites suit them.",
+    "J": "Interactive digital invite + RSVP + event details",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 12,
+   "cells": {
+    "A": 11,
+    "B": "B Astonished Events",
+    "C": "@bastonishedevents",
+    "D": "instagram.com/bastonishedevents",
+    "E": "Not specified",
+    "F": "United States",
+    "G": 22900,
+    "H": "A - Strong",
+    "I": "Focus: event planning. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Branded invitation + RSVP microsite + event information page",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 13,
+   "cells": {
+    "A": 12,
+    "B": "Annie Lee / Daughter of Design",
+    "C": "@daughterofdesign",
+    "D": "instagram.com/daughterofdesign",
+    "E": "Not specified",
+    "F": "United States",
+    "G": 22800,
+    "H": "A - Strong",
+    "I": "Focus: event design. Strongly visual brand; invites that match their design style are an easy upsell.",
+    "J": "Digital lookbook + interactive invite + package/booking page",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 14,
+   "cells": {
+    "A": 13,
+    "B": "Posh Party Gal",
+    "C": "@poshpartygal",
+    "D": "instagram.com/poshpartygal",
+    "E": "Not specified",
+    "F": "United States",
+    "G": 22600,
+    "H": "A - Strong",
+    "I": "Focus: party planning. Frequent smaller social events; quick-turn digital invites suit them.",
+    "J": "Interactive digital invite + RSVP + event details",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 15,
+   "cells": {
+    "A": 14,
+    "B": "Simone Lennon Events",
+    "C": "@simonelennonevents",
+    "D": "instagram.com/simonelennonevents",
+    "E": "Not specified",
+    "F": "United States",
+    "G": 22200,
+    "H": "A - Strong",
+    "I": "Focus: wedding planning. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Luxury digital invitation + RSVP + wedding/event website",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 16,
+   "cells": {
+    "A": 15,
+    "B": "Gaya Events",
+    "C": "@gayaevent",
+    "D": "instagram.com/gayaevent",
+    "E": "Not specified",
+    "F": "United States",
+    "G": 21900,
+    "H": "A - Strong",
+    "I": "Focus: event planning. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Branded invitation + RSVP microsite + event information page",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 17,
+   "cells": {
+    "A": 16,
+    "B": "Keely Thorne Events",
+    "C": "@keely.thorne.events",
+    "D": "instagram.com/keely.thorne.events",
+    "E": "Not specified",
+    "F": "United States",
+    "G": 21300,
+    "H": "A - Strong",
+    "I": "Focus: event planning. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Branded invitation + RSVP microsite + event information page",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 18,
+   "cells": {
+    "A": 17,
+    "B": "AZ Feastivals",
+    "C": "@azfeastivals",
+    "D": "instagram.com/azfeastivals",
+    "E": "Not specified",
+    "F": "Arizona",
+    "G": 21100,
+    "H": "A - Strong",
+    "I": "Focus: events / catering. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Branded invitation + RSVP microsite + event information page",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 19,
+   "cells": {
+    "A": 18,
+    "B": "GIAN Events",
+    "C": "@gianevents",
+    "D": "instagram.com/gianevents",
+    "E": "Seattle / LA / SF",
+    "G": 18900,
+    "H": "A - Strong",
+    "I": "Focus: luxury wedding / corporate. Attendees need registration/RSVP and agenda info; a branded event page fits. Premium positioning; pitch bespoke, polished digital invites.",
+    "J": "Branded event microsite + registration + attendee guide",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 20,
+   "cells": {
+    "A": 19,
+    "B": "Bubble Decors",
+    "C": "@bubble_decors",
+    "D": "instagram.com/bubble_decors",
+    "E": "Not specified",
+    "F": "New York / New Jersey",
+    "G": 16015,
+    "H": "A - Strong",
+    "I": "Focus: party planning / balloons / florals. Strongly visual brand; invites that match their design style are an easy upsell. Frequent smaller social events; quick-turn digital invites suit them.",
+    "J": "Interactive digital invite + RSVP + event details",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 21,
+   "cells": {
+    "A": 20,
+    "B": "Delfin Events (Carmen)",
+    "C": "@delfinevents",
+    "D": "instagram.com/delfinevents",
+    "E": "Miami",
+    "F": "Florida",
+    "G": 14400,
+    "H": "A - Strong",
+    "I": "Certified wedding planner, bilingual. Certified planner; WeddingWire award winner; produces ExpoBodas Miami. Attendees need registration/RSVP and agenda info; a branded event page fits. Bilingual audience; offer English/Spanish invites.",
+    "J": "Bilingual (EN/ES) digital invites + RSVP",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 22,
+   "cells": {
+    "A": 21,
+    "B": "Cloud Nine Events",
+    "C": "@prc_cloud_nine",
+    "D": "instagram.com/prc_cloud_nine",
+    "E": "Miami",
+    "F": "Florida",
+    "G": 13900,
+    "H": "A - Strong",
+    "I": "Proposals + weddings, Florida. Proposal and wedding planner; decor via @miami.elopement. Strongly visual brand; invites that match their design style are an easy upsell. Small guest lists; simple digital invites or announcement pages fit.",
+    "J": "Simple digital invites / elopement announcement pages",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 23,
+   "cells": {
+    "A": 22,
+    "B": "Spell Events",
+    "C": "@spellevents",
+    "D": "instagram.com/spellevents",
+    "E": "Houston",
+    "F": "Texas",
+    "G": 13600,
+    "H": "A - Strong",
+    "I": "Weddings, planning since 2016. Calm, joyful planning team serving Houston and beyond since 2016. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 24,
+   "cells": {
+    "A": 23,
+    "B": "Event Blvd (Christina Behesnilian)",
+    "C": "@eventblvdla",
+    "D": "instagram.com/eventblvdla",
+    "E": "Los Angeles",
+    "F": "California",
+    "G": 13500,
+    "H": "A - Strong",
+    "I": "Planning, design, production, coordination. Attendees need registration/RSVP and agenda info; a branded event page fits. Strongly visual brand; invites that match their design style are an easy upsell.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 25,
+   "cells": {
+    "A": 24,
+    "B": "Ann Whittington Events",
+    "C": "@annwhittingtonevents",
+    "D": "instagram.com/annwhittingtonevents",
+    "E": "Houston",
+    "F": "Texas",
+    "G": 13000,
+    "H": "A - Strong",
+    "I": "Luxury weddings + events, 28+ years. Luxury planner with 28+ years in business; featured in Inside Weddings. Premium positioning; pitch bespoke, polished digital invites.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 26,
+   "cells": {
+    "A": 25,
+    "B": "Cause We Can Events",
+    "C": "@causewecanevents",
+    "D": "instagram.com/causewecanevents",
+    "E": "Nashville",
+    "F": "Tennessee",
+    "G": 12900,
+    "H": "A - Strong",
+    "I": "Full-weekend weddings + events, worldwide. Full-weekend weddings with elevated dinner-party vibes; all welcome. Multiple events per wedding; one digital link covering every ceremony is a strong selling point. Frequent smaller social events; quick-turn digital invites suit them.",
+    "J": "Multi-event digital invite (one link for all ceremonies)",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 27,
+   "cells": {
+    "A": 26,
+    "B": "Masi Events",
+    "C": "@masievents",
+    "D": "instagram.com/masievents",
+    "E": "Miami",
+    "F": "Florida",
+    "G": 12800,
+    "H": "A - Strong",
+    "I": "Weddings, Miami + Palm Beach. Named a top planner by Over the Moon; serves Miami and Palm Beach. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 28,
+   "cells": {
+    "A": 27,
+    "B": "Events by Elle",
+    "C": "@eventsby_elle",
+    "D": "instagram.com/eventsby_elle",
+    "E": "Miami",
+    "F": "Florida",
+    "G": 12400,
+    "H": "A - Strong",
+    "I": "Luxury coordination + design, industry consulting. Featured in Vogue, British Vogue, Brides and Martha Stewart Weddings; offers industry consulting. Strongly visual brand; invites that match their design style are an easy upsell. Premium positioning; pitch bespoke, polished digital invites.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 29,
+   "cells": {
+    "A": 28,
+    "B": "Events by Kristin (Kristin Mullen)",
+    "C": "@eventsbykristin",
+    "D": "instagram.com/eventsbykristin",
+    "E": "Dallas",
+    "F": "Texas",
+    "G": 11900,
+    "H": "A - Strong",
+    "I": "Wedding + event planning. Featured in People, Martha Stewart Weddings and Style Me Pretty; on Loverly best-planner list. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 30,
+   "cells": {
+    "A": 29,
+    "B": "Events by Shaun Rajah",
+    "C": "@eventsbyshaunrajah",
+    "D": "instagram.com/eventsbyshaunrajah",
+    "E": "Chicago",
+    "F": "Illinois",
+    "G": 11900,
+    "H": "A - Strong",
+    "I": "Weddings, parties, worldwide. Featured in People; Loverly Top Planner 2025/26. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 31,
+   "cells": {
+    "A": 30,
+    "B": "Fabulous Fete (Kristin Butler)",
+    "C": "@fabulousfete",
+    "D": "instagram.com/fabulousfete",
+    "E": "Dallas",
+    "F": "Texas",
+    "G": 11900,
+    "H": "A - Strong",
+    "I": "Weddings, 17th year, Dallas + destination. 17 years in business; faith-forward; Dallas and destination. Guests often travel, so a digital invite with itinerary/travel info adds real value.",
+    "J": "Digital save-the-dates + guest travel/itinerary page",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 32,
+   "cells": {
+    "A": 31,
+    "B": "Sequoia Productions",
+    "C": "@sequoiaproductions",
+    "D": "instagram.com/sequoiaproductions",
+    "E": "Los Angeles",
+    "F": "California",
+    "G": 11000,
+    "H": "A - Strong",
+    "I": "Focus: award shows / galas / weddings / corporate. Attendees need registration/RSVP and agenda info; a branded event page fits.",
+    "J": "Branded event microsite + registration + attendee guide",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 33,
+   "cells": {
+    "A": 32,
+    "B": "Chris Weinberg Events",
+    "C": "@chrisweinbergevents",
+    "D": "instagram.com/chrisweinbergevents",
+    "E": "Miami",
+    "F": "Florida",
+    "G": 10700,
+    "H": "A - Strong",
+    "I": "Weddings + events, Miami. Also produces The Event Summit (@theeventsummit). Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Luxury digital invitation + RSVP + wedding/event website",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 34,
+   "cells": {
+    "A": 33,
+    "B": "Kelly Kennedy Weddings & Events",
+    "C": "@kellykennedyweddingsandevents",
+    "D": "instagram.com/kellykennedyweddingsandevents",
+    "E": "Tampa",
+    "F": "Florida",
+    "G": 10600,
+    "H": "A - Strong",
+    "I": "Weddings, Tampa/Sarasota/St Pete. Logistics and details specialist covering Tampa, Sarasota and St Pete. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 35,
+   "cells": {
+    "A": 34,
+    "B": "Lucid Event Design",
+    "C": "@lucideventdesign",
+    "D": "instagram.com/lucideventdesign",
+    "E": "Miami",
+    "F": "Florida",
+    "G": 10300,
+    "H": "A - Strong",
+    "I": "Weddings, destination. CBS News best planner; The Knot Hall of Fame; Zola Best of 2023-26. Guests often travel, so a digital invite with itinerary/travel info adds real value. Strongly visual brand; invites that match their design style are an easy upsell.",
+    "J": "Digital save-the-dates + guest travel/itinerary page",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 36,
+   "cells": {
+    "A": 35,
+    "B": "Stoked Weddings",
+    "C": "@stokedweddings",
+    "D": "instagram.com/stokedweddings",
+    "E": "Dallas",
+    "F": "Texas",
+    "G": 10100,
+    "H": "A - Strong",
+    "I": "Curated weddings, plus @stokedevents_ for non-wedding. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 37,
+   "cells": {
+    "A": 36,
+    "B": "CV Event Planner (Marienne Pradella)",
+    "C": "@cveventplanner",
+    "D": "instagram.com/cveventplanner",
+    "E": "Houston",
+    "F": "Texas",
+    "G": 9900,
+    "H": "A - Strong",
+    "I": "Luxury Latina weddings (bodas), bilingual. Spanish-language luxury planner serving Latina couples. Bilingual audience; offer English/Spanish invites. Premium positioning; pitch bespoke, polished digital invites.",
+    "J": "Bilingual (EN/ES) digital invites + RSVP",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 38,
+   "cells": {
+    "A": 37,
+    "B": "Britt Jones Co",
+    "C": "@britt.jones.co",
+    "D": "instagram.com/britt.jones.co",
+    "E": "Dallas",
+    "F": "Texas",
+    "G": 9700,
+    "H": "A - Strong",
+    "I": "Destination weddings, Dallas + NYC, workshops. Dallas + NYC; featured in Vogue, Over the Moon and Style Me Pretty; runs workshops. Guests often travel, so a digital invite with itinerary/travel info adds real value.",
+    "J": "Digital save-the-dates + guest travel/itinerary page",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 39,
+   "cells": {
+    "A": 38,
+    "B": "Haute Couture Events",
+    "C": "@hautecouture_events",
+    "D": "instagram.com/hautecouture_events",
+    "E": "Miami",
+    "F": "Florida",
+    "G": 9600,
+    "H": "A - Strong",
+    "I": "Wedding planning + design firm. Strongly visual brand; invites that match their design style are an easy upsell.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 40,
+   "cells": {
+    "A": 39,
+    "B": "Milischent's Events",
+    "C": "@milischentsevents",
+    "D": "instagram.com/milischentsevents",
+    "E": "Houston",
+    "F": "Texas",
+    "G": 9500,
+    "H": "A - Strong",
+    "I": "Focus: wedding / event planning. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Luxury digital invitation + RSVP + wedding/event website",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 41,
+   "cells": {
+    "A": 40,
+    "B": "Details Chicago (Sahr Khan)",
+    "C": "@detailschi",
+    "D": "instagram.com/detailschi",
+    "E": "Chicago",
+    "F": "Illinois",
+    "G": 9100,
+    "H": "A - Strong",
+    "I": "Weddings, events, brand activations, destination. Also does brand activations; design-forward and LGBTQ+ friendly. Guests often travel, so a digital invite with itinerary/travel info adds real value. Attendees need registration/RSVP and agenda info; a branded event page fits.",
+    "J": "Digital save-the-dates + guest travel/itinerary page",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 42,
+   "cells": {
+    "A": 41,
+    "B": "LOLA Event Productions",
+    "C": "@lolaeventpros",
+    "D": "instagram.com/lolaeventpros",
+    "E": "Chicago",
+    "F": "Illinois",
+    "G": 9100,
+    "H": "A - Strong",
+    "I": "Weddings + events. Listed by Brides and Vogue among best planners. Attendees need registration/RSVP and agenda info; a branded event page fits.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 43,
+   "cells": {
+    "A": 42,
+    "B": "Jolie Planning",
+    "C": "@jolie.planning",
+    "D": "instagram.com/jolie.planning",
+    "E": "Houston",
+    "F": "Texas",
+    "G": 8900,
+    "H": "A - Strong",
+    "I": "Heartfelt, timeless weddings. Heartfelt, timeless weddings for the intentional bride. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 44,
+   "cells": {
+    "A": 43,
+    "B": "Mili | Houston Event Planner",
+    "C": "@milibabes",
+    "D": "instagram.com/milibabes",
+    "E": "Houston",
+    "F": "Texas",
+    "G": 8800,
+    "H": "A - Strong",
+    "I": "Weddings + events (also runs a venue). Also owns an event venue (@thecasacuore) and runs @milischentsevents. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 45,
+   "cells": {
+    "A": 44,
+    "B": "Ali Phillips Events",
+    "C": "@aliphillips",
+    "D": "instagram.com/aliphillips",
+    "E": "Chicago",
+    "F": "Illinois",
+    "G": 8400,
+    "H": "A - Strong",
+    "I": "Destination weddings + events. Destination planner based in Chicago. Guests often travel, so a digital invite with itinerary/travel info adds real value.",
+    "J": "Digital save-the-dates + guest travel/itinerary page",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 46,
+   "cells": {
+    "A": 45,
+    "B": "KC Cloud Events",
+    "C": "@kccloudevents",
+    "D": "instagram.com/kccloudevents",
+    "E": "Dallas",
+    "F": "Texas",
+    "G": 7900,
+    "H": "A - Strong",
+    "I": "Wedding + event planning, DFW. Calm, seamless execution; all love welcome; serves DFW. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Luxury digital invitation + RSVP + wedding/event website",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 47,
+   "cells": {
+    "A": 46,
+    "B": "Swift + Company Events",
+    "C": "@swiftevents",
+    "D": "instagram.com/swiftevents",
+    "E": "Houston",
+    "F": "Texas",
+    "G": 7480,
+    "H": "A - Strong",
+    "I": "Focus: events / catering / flowers. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Branded invitation + RSVP microsite + event information page",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 48,
+   "cells": {
+    "A": 47,
+    "B": "Oh My Occasions",
+    "C": "@ohmyoccasions",
+    "D": "instagram.com/ohmyoccasions",
+    "E": "Tampa",
+    "F": "Florida",
+    "G": 7400,
+    "H": "A - Strong",
+    "I": "Weddings, parties, corporate, FL-wide. 15+ years; published and award-winning; also works Sarasota, Naples and Miami. Attendees need registration/RSVP and agenda info; a branded event page fits.",
+    "J": "Digital invites + RSVP pages for corporate/social events",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 49,
+   "cells": {
+    "A": 48,
+    "B": "Bloom & Grow Events (Kelsey Brown)",
+    "C": "@bloomandgrowevents",
+    "D": "instagram.com/bloomandgrowevents",
+    "E": "Tampa",
+    "F": "Florida",
+    "G": 7000,
+    "H": "A - Strong",
+    "I": "Bespoke weddings. Bespoke planner featured in Brides, Style Me Pretty, The Wed and Loverly. Premium positioning; pitch bespoke, polished digital invites.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 50,
+   "cells": {
+    "A": 49,
+    "B": "My Event Angels",
+    "C": "@my.event.angels",
+    "D": "instagram.com/my.event.angels",
+    "E": "Houston",
+    "F": "Texas",
+    "G": 7000,
+    "H": "A - Strong",
+    "I": "Boutique planning, decor, floral, furniture. Boutique planner with in-house decor, floral and furniture (@bellahouseeventdecor); featured in Weddings in Houston. Strongly visual brand; invites that match their design style are an easy upsell.",
+    "J": "Digital invites matched to their floral/decor styling",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 51,
+   "cells": {
+    "A": 50,
+    "B": "Rasha Design House",
+    "C": "@rashadesignhouse",
+    "D": "instagram.com/rashadesignhouse",
+    "E": "Houston",
+    "F": "Texas",
+    "G": 7000,
+    "H": "A - Strong",
+    "I": "Weddings + events, US and Egypt, destination. Available in the US and Egypt; also does social media marketing. Guests often travel, so a digital invite with itinerary/travel info adds real value. Strongly visual brand; invites that match their design style are an easy upsell.",
+    "J": "Luxury digital invitation + RSVP + wedding/event website",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 52,
+   "cells": {
+    "A": 51,
+    "B": "Anyvent Event Planning",
+    "C": "@anyvent_eventplanning",
+    "D": "instagram.com/anyvent_eventplanning",
+    "E": "Chicago",
+    "F": "Illinois",
+    "G": 6600,
+    "H": "A - Strong",
+    "I": "Weddings, Chicago / DC / Charlottesville. Also runs day-of coordination in Charlottesville and educates other planners. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 53,
+   "cells": {
+    "A": 52,
+    "B": "Shannon Rose Events",
+    "C": "@shannonroseevents",
+    "D": "instagram.com/shannonroseevents",
+    "E": "Not specified",
+    "F": "Texas",
+    "G": 6600,
+    "H": "A - Strong",
+    "I": "Focus: wedding / event planning. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Luxury digital invitation + RSVP + wedding/event website",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 54,
+   "cells": {
+    "A": 53,
+    "B": "Forur Events",
+    "C": "@forurevents",
+    "D": "instagram.com/forurevents",
+    "E": "Chicago",
+    "F": "Illinois",
+    "G": 6500,
+    "H": "A - Strong",
+    "I": "Indian wedding planners, cultural celebrations. Culturally rich Indian weddings; booking 2026. Multiple events per wedding; one digital link covering every ceremony is a strong selling point.",
+    "J": "Multi-event digital invite (one link for all ceremonies)",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 55,
+   "cells": {
+    "A": 54,
+    "B": "Scarlet Rose Events",
+    "C": "@scarletroseevents",
+    "D": "instagram.com/scarletroseevents",
+    "E": "Not specified",
+    "F": "Texas",
+    "G": 6500,
+    "H": "A - Strong",
+    "I": "Focus: wedding / event planning. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Luxury digital invitation + RSVP + wedding/event website",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 56,
+   "cells": {
+    "A": 55,
+    "B": "Weddings by Gillian",
+    "C": "@weddingsbygillian",
+    "D": "instagram.com/weddingsbygillian",
+    "E": "Dallas",
+    "F": "Texas",
+    "G": 6100,
+    "H": "A - Strong",
+    "I": "Boutique wedding planner. Boutique planner featured in Style Me Pretty, Magnolia Rouge and Southern Bride. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Luxury digital invitation + RSVP + wedding/event website",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 57,
+   "cells": {
+    "A": 56,
+    "B": "Jillian Nicole Events",
+    "C": "@jilliannicoleevents",
+    "D": "instagram.com/jilliannicoleevents",
+    "E": "Los Angeles",
+    "F": "California",
+    "G": 6000,
+    "H": "A - Strong",
+    "I": "Weddings, corporate, social, OC + LA. Luxury full-service; weddings, corporate and social; featured by Wedding Chicks and Brides. Attendees need registration/RSVP and agenda info; a branded event page fits. Frequent smaller social events; quick-turn digital invites suit them.",
+    "J": "Digital invites + RSVP pages for corporate/social events",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 58,
+   "cells": {
+    "A": 57,
+    "B": "A. Dominick Events",
+    "C": "@adominickevents",
+    "D": "instagram.com/adominickevents",
+    "E": "Washington",
+    "F": "District of Columbia",
+    "G": 5800,
+    "H": "A - Strong",
+    "I": "Focus: weddings / private / corporate. Attendees need registration/RSVP and agenda info; a branded event page fits. Frequent smaller social events; quick-turn digital invites suit them.",
+    "J": "Branded event microsite + registration + attendee guide",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 59,
+   "cells": {
+    "A": 58,
+    "B": "Ideal Events",
+    "C": "@ideal.events.weddings",
+    "D": "instagram.com/ideal.events.weddings",
+    "E": "Miami",
+    "F": "Florida",
+    "G": 5800,
+    "H": "A - Strong",
+    "I": "Weddings, Miami to Jensen Beach, 300+ events. Best of Zola 2026; 300+ events; office in Stuart, FL. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 60,
+   "cells": {
+    "A": 59,
+    "B": "Miami Wedding Planner",
+    "C": "@wedding_planner_miami",
+    "D": "instagram.com/wedding_planner_miami",
+    "E": "Miami",
+    "F": "Florida",
+    "G": 5800,
+    "H": "A - Strong",
+    "I": "Certified planner, luxury design, events producer. Strongly visual brand; invites that match their design style are an easy upsell. Premium positioning; pitch bespoke, polished digital invites.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 61,
+   "cells": {
+    "A": 60,
+    "B": "Event Mastery by Romina",
+    "C": "@eventmastery_byromina",
+    "D": "instagram.com/eventmastery_byromina",
+    "E": "Miami",
+    "F": "Florida",
+    "G": 5700,
+    "H": "A - Strong",
+    "I": "Luxury weddings, bar/bat mitzvahs, corporate. Attendees need registration/RSVP and agenda info; a branded event page fits. Premium positioning; pitch bespoke, polished digital invites.",
+    "J": "Digital invites + RSVP pages for corporate/social events",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 62,
+   "cells": {
+    "A": 61,
+    "B": "A Stylish Soiree Dallas",
+    "C": "@astylishsoireedallas",
+    "D": "instagram.com/astylishsoireedallas",
+    "E": "Dallas",
+    "F": "Texas",
+    "G": 5600,
+    "H": "A - Strong",
+    "I": "Weddings, 20 years. 20 years in business with hundreds of five-star reviews. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 63,
+   "cells": {
+    "A": 62,
+    "B": "Blue Skies Events",
+    "C": "@blueskiesevents",
+    "D": "instagram.com/blueskiesevents",
+    "E": "Tampa",
+    "F": "Florida",
+    "G": 5600,
+    "H": "A - Strong",
+    "I": "Luxury weddings, 15 years. 15 years in business; booking 2026/27. Premium positioning; pitch bespoke, polished digital invites.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 64,
+   "cells": {
+    "A": 63,
+    "B": "A Events",
+    "C": "@aevents.co",
+    "D": "instagram.com/aevents.co",
+    "E": "Miami",
+    "F": "Florida",
+    "G": 5500,
+    "H": "A - Strong",
+    "I": "Planning, design, production, travel. Planning, design and production firm; featured in Style Me Pretty, Inside Weddings. Guests often travel, so a digital invite with itinerary/travel info adds real value. Attendees need registration/RSVP and agenda info; a branded event page fits.",
+    "J": "Digital save-the-dates + guest travel/itinerary page",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 65,
+   "cells": {
+    "A": 64,
+    "B": "Wilder Mind Events",
+    "C": "@wildermindevents",
+    "D": "instagram.com/wildermindevents",
+    "E": "Tampa",
+    "F": "Florida",
+    "G": 5500,
+    "H": "A - Strong",
+    "I": "Offbeat, inclusive weddings, travel. Bold, offbeat and inclusive; featured in Green Wedding Shoes and Wedding Chicks. Guests often travel, so a digital invite with itinerary/travel info adds real value.",
+    "J": "Digital save-the-dates + guest travel/itinerary page",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 66,
+   "cells": {
+    "A": 65,
+    "B": "Yoyo (Yogueiris Creations)",
+    "C": "@yogueiriscreations",
+    "D": "instagram.com/yogueiriscreations",
+    "E": "Tampa",
+    "F": "Florida",
+    "G": 5500,
+    "H": "A - Strong",
+    "I": "Social gatherings to weddings, day-of, content creator. Faith-first; also a content creator. Frequent smaller social events; quick-turn digital invites suit them.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 67,
+   "cells": {
+    "A": 66,
+    "B": "Lovely Event Co",
+    "C": "@lovelyeventco",
+    "D": "instagram.com/lovelyeventco",
+    "E": "Dallas",
+    "F": "Texas",
+    "G": 5400,
+    "H": "A - Strong",
+    "I": "Weddings, DFW (formerly RK Weddings & Events). Featured in Style Me Pretty, D Weddings and Wed Society (formerly RK Weddings & Events). Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 68,
+   "cells": {
+    "A": 67,
+    "B": "Rachel Willis Events",
+    "C": "@rachelwillisevents",
+    "D": "instagram.com/rachelwillisevents",
+    "E": "Dallas",
+    "F": "Texas",
+    "G": 5400,
+    "H": "A - Strong",
+    "I": "Unique weddings + fine affaires. Published and certified; all couples celebrated. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Luxury digital invitation + RSVP + wedding/event website",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 69,
+   "cells": {
+    "A": 68,
+    "B": "24 West Events",
+    "C": "@24westevents",
+    "D": "instagram.com/24westevents",
+    "E": "Miami",
+    "F": "Florida",
+    "G": 5300,
+    "H": "A - Strong",
+    "I": "Weddings + florist, Miami/Philly/NJ/DC, destination. Planner who is also a florist; works Miami, Philly, NJ, DC and destination. Guests often travel, so a digital invite with itinerary/travel info adds real value. Strongly visual brand; invites that match their design style are an easy upsell.",
+    "J": "Digital save-the-dates + guest travel/itinerary page",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 70,
+   "cells": {
+    "A": 69,
+    "B": "Vow & Voyage",
+    "C": "@vowandvoyage",
+    "D": "instagram.com/vowandvoyage",
+    "E": "Houston",
+    "F": "Texas",
+    "G": 5300,
+    "H": "A - Strong",
+    "I": "Wedding + travel planning, destination. Faith-led planner who also handles travel planning for couples. Guests often travel, so a digital invite with itinerary/travel info adds real value.",
+    "J": "Digital save-the-dates + guest travel/itinerary page",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 71,
+   "cells": {
+    "A": 70,
+    "B": "Siena & Co Events (Joanna Lewis)",
+    "C": "@sienaco_events",
+    "D": "instagram.com/sienaco_events",
+    "E": "Nashville",
+    "F": "Tennessee",
+    "G": 5200,
+    "H": "A - Strong",
+    "I": "Wedding planning + event design, TN/Italy. Simplicity-and-luxury style; works in TN, the US and Italy. Guests often travel, so a digital invite with itinerary/travel info adds real value. Strongly visual brand; invites that match their design style are an easy upsell.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 72,
+   "cells": {
+    "A": 71,
+    "B": "Sweet Pea Events",
+    "C": "@sweetpeateam",
+    "D": "instagram.com/sweetpeateam",
+    "E": "Dallas",
+    "F": "Texas",
+    "G": 5105,
+    "H": "A - Strong",
+    "I": "Focus: wedding / events. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Luxury digital invitation + RSVP + wedding/event website",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 73,
+   "cells": {
+    "A": 72,
+    "B": "Kiss & Say I Do Events",
+    "C": "@kissandsayido",
+    "D": "instagram.com/kissandsayido",
+    "E": "Los Angeles",
+    "F": "California",
+    "G": 5100,
+    "H": "A - Strong",
+    "I": "Weddings + social events, LA / Vero Beach. Sister company @kscoevents handles corporate and lifestyle events. Attendees need registration/RSVP and agenda info; a branded event page fits. Frequent smaller social events; quick-turn digital invites suit them.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 74,
+   "cells": {
+    "A": 73,
+    "B": "Alicia & Co Events",
+    "C": "@aliciaandcoevents",
+    "D": "instagram.com/aliciaandcoevents",
+    "E": "Los Angeles",
+    "F": "California",
+    "G": 5000,
+    "H": "A - Strong",
+    "I": "Weddings + events, CA / US / abroad, destination. 15 years in the industry; featured in Style Me Pretty. Guests often travel, so a digital invite with itinerary/travel info adds real value.",
+    "J": "Digital save-the-dates + guest travel/itinerary page",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 75,
+   "cells": {
+    "A": 74,
+    "B": "Simplemente Ileana Events",
+    "C": "@simplemente_ileana.events",
+    "D": "instagram.com/simplemente_ileana.events",
+    "E": "Miami",
+    "F": "Florida",
+    "G": 4900,
+    "H": "A - Strong",
+    "I": "Full planning, partial, day-of, bilingual. Bilingual audience; offer English/Spanish invites.",
+    "J": "Bilingual (EN/ES) digital invites + RSVP",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 76,
+   "cells": {
+    "A": 75,
+    "B": "Radiant Love Events",
+    "C": "@radiantloveevents",
+    "D": "instagram.com/radiantloveevents",
+    "E": "Los Angeles",
+    "F": "California",
+    "G": 4800,
+    "H": "A - Strong",
+    "I": "Weddings, OC + LA. Seen on Anti-Bride, Bride & Breakfast and NYT. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 77,
+   "cells": {
+    "A": 76,
+    "B": "Kris Lavender Event Planning",
+    "C": "@krislavender1",
+    "D": "instagram.com/krislavender1",
+    "E": "Atlanta",
+    "F": "Georgia",
+    "G": 4600,
+    "H": "A - Strong",
+    "I": "Planning + design, wedding mentor. Also mentors other wedding planners; featured in WeddingWire and Munaluchi Bride. Strongly visual brand; invites that match their design style are an easy upsell.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 78,
+   "cells": {
+    "A": 77,
+    "B": "Michelle Phu Events",
+    "C": "@michellephuevents",
+    "D": "instagram.com/michellephuevents",
+    "E": "Dallas",
+    "F": "Texas",
+    "G": 4600,
+    "H": "A - Strong",
+    "I": "Timeless weddings, destination. Design inspired by organic textures and global cultures; faith-based. Guests often travel, so a digital invite with itinerary/travel info adds real value. Strongly visual brand; invites that match their design style are an easy upsell.",
+    "J": "Digital save-the-dates + guest travel/itinerary page",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 79,
+   "cells": {
+    "A": 78,
+    "B": "Events by Juna",
+    "C": "@eventsbyjuna",
+    "D": "instagram.com/eventsbyjuna",
+    "E": "Seattle",
+    "F": "Washington",
+    "G": 4400,
+    "H": "A - Strong",
+    "I": "Focus: wedding / corporate / design. Attendees need registration/RSVP and agenda info; a branded event page fits. Strongly visual brand; invites that match their design style are an easy upsell.",
+    "J": "Branded event microsite + registration + attendee guide",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 80,
+   "cells": {
+    "A": 79,
+    "B": "Anticipation Events",
+    "C": "@anticipationevents",
+    "D": "instagram.com/anticipationevents",
+    "E": "Chicago",
+    "F": "Illinois",
+    "G": 4300,
+    "H": "A - Strong",
+    "I": "Luxe fun weddings (bio says no DM inquiries, use website). Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 81,
+   "cells": {
+    "A": 80,
+    "B": "David Pressman Events",
+    "C": "@dpressmanevents",
+    "D": "instagram.com/dpressmanevents",
+    "E": "Los Angeles",
+    "F": "California",
+    "G": 4300,
+    "H": "A - Strong",
+    "I": "Quiet-luxury weddings + events, worldwide. Quiet-luxury weddings from beaches to ballrooms. Premium positioning; pitch bespoke, polished digital invites.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 82,
+   "cells": {
+    "A": 81,
+    "B": "Le Chat Roses",
+    "C": "@lechatroses",
+    "D": "instagram.com/lechatroses",
+    "E": "Miami",
+    "F": "Florida",
+    "G": 4300,
+    "H": "A - Strong",
+    "I": "Florist + certified wedding planner. Florist and certified planner (NYC Institute of Art + Design); featured in Florists Review. Strongly visual brand; invites that match their design style are an easy upsell.",
+    "J": "Digital invites matched to their floral/decor styling",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 83,
+   "cells": {
+    "A": 82,
+    "B": "Moonstruck Events TX",
+    "C": "@moonstruckeventstx",
+    "D": "instagram.com/moonstruckeventstx",
+    "E": "Houston",
+    "F": "Texas",
+    "G": 4300,
+    "H": "A - Strong",
+    "I": "Weddings, LGBTQ+ inclusive. LGBTQ+ inclusive, \"wedding planning bestie\" style brand. Attendees need registration/RSVP and agenda info; a branded event page fits.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 84,
+   "cells": {
+    "A": 83,
+    "B": "Brittany Bauer Events",
+    "C": "@brittanybauerevents",
+    "D": "instagram.com/brittanybauerevents",
+    "E": "Tampa",
+    "F": "Florida",
+    "G": 4200,
+    "H": "A - Strong",
+    "I": "Weddings, inclusive. Organized, fun and inclusive planning. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 85,
+   "cells": {
+    "A": 84,
+    "B": "Event Shoppe Chicago",
+    "C": "@event_shoppe_chi",
+    "D": "instagram.com/event_shoppe_chi",
+    "E": "Chicago",
+    "F": "Illinois",
+    "G": 4200,
+    "H": "A - Strong",
+    "I": "Design-driven weddings. Strongly visual brand; invites that match their design style are an easy upsell.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 86,
+   "cells": {
+    "A": 85,
+    "B": "Harmony Creative (Margaux)",
+    "C": "@harmonycreative",
+    "D": "instagram.com/harmonycreative",
+    "E": "Los Angeles",
+    "F": "California",
+    "G": 4200,
+    "H": "A - Strong",
+    "I": "Weddings, industry educator, SoCal. Wedding industry educator hosting @weddingsummitseries; booking 2027. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 87,
+   "cells": {
+    "A": 86,
+    "B": "Houston Soiree",
+    "C": "@houston_soiree",
+    "D": "instagram.com/houston_soiree",
+    "E": "Houston",
+    "F": "Texas",
+    "G": 4200,
+    "H": "A - Strong",
+    "I": "Weddings + events, Houston and Austin. Logistics-driven, design-forward; serves Houston and Austin. Strongly visual brand; invites that match their design style are an easy upsell.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 88,
+   "cells": {
+    "A": 87,
+    "B": "Tahirah J. Ali Events",
+    "C": "@tahirahjalievents",
+    "D": "instagram.com/tahirahjalievents",
+    "E": "Multi-state",
+    "F": "New Jersey / New York / Pennsylvania / Texas",
+    "G": 4200,
+    "H": "A - Strong",
+    "I": "Wedding planning + design, NJ/NY/PA/TX. Event visionary working across NJ, NY, PA and TX. Strongly visual brand; invites that match their design style are an easy upsell.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 89,
+   "cells": {
+    "A": 88,
+    "B": "Agape Wedding Co",
+    "C": "@agapeweddingco",
+    "D": "instagram.com/agapeweddingco",
+    "E": "Houston",
+    "F": "Texas",
+    "G": 4100,
+    "H": "A - Strong",
+    "I": "Weddings. Pitches calm, clear planning for stressed couples. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 90,
+   "cells": {
+    "A": 89,
+    "B": "City Girl Events",
+    "C": "@citygirlevents",
+    "D": "instagram.com/citygirlevents",
+    "E": "Chicago",
+    "F": "Illinois",
+    "G": 4100,
+    "H": "A - Strong",
+    "I": "Weddings + events, hospitality. Featured in NYT and People; hospitality-driven. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 91,
+   "cells": {
+    "A": 90,
+    "B": "Lionhearted Events",
+    "C": "@lionheartedevents",
+    "D": "instagram.com/lionheartedevents",
+    "E": "Chicago",
+    "F": "Illinois",
+    "G": 4100,
+    "H": "A - Strong",
+    "I": "Weddings, Chicago + Milwaukee. The Knot Hall of Fame; philanthropic; since 2015; also Milwaukee. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 92,
+   "cells": {
+    "A": 91,
+    "B": "Tinted Events (Jacqueline Vizcaino)",
+    "C": "@tintedevents",
+    "D": "instagram.com/tintedevents",
+    "E": "Atlanta",
+    "F": "Georgia",
+    "G": 4000,
+    "H": "A - Strong",
+    "I": "High-touch planning, producer. Latina-owned; Top 50 Wedding Pros; national president of WIPA. Bilingual audience; offer English/Spanish invites.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 93,
+   "cells": {
+    "A": 92,
+    "B": "Brey & Co",
+    "C": "@breyandco",
+    "D": "instagram.com/breyandco",
+    "E": "Houston",
+    "F": "Texas",
+    "G": 3900,
+    "H": "A - Strong",
+    "I": "All-inclusive wedding packages. Sells curated all-inclusive packages; claims 100+ five-star reviews. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 94,
+   "cells": {
+    "A": 93,
+    "B": "Khloe Jackson Co (Nashville + Atlanta)",
+    "C": "@khloejackson.co",
+    "D": "instagram.com/khloejackson.co",
+    "E": "Atlanta",
+    "F": "Georgia",
+    "G": 3900,
+    "H": "A - Strong",
+    "I": "Wedding designer, Nashville/Atlanta/Chattanooga. Wedding designer who also designs Airbnbs; serves Nashville, Atlanta and Chattanooga. Strongly visual brand; invites that match their design style are an easy upsell.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 95,
+   "cells": {
+    "A": 94,
+    "B": "Los Detalles de Cristina",
+    "C": "@losdetallesdecristina",
+    "D": "instagram.com/losdetallesdecristina",
+    "E": "Los Angeles",
+    "F": "California",
+    "G": 3900,
+    "H": "A - Strong",
+    "I": "Weddings + events since 2013, Spanish-language. Bilingual audience; offer English/Spanish invites.",
+    "J": "Bilingual (EN/ES) digital invites + RSVP",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 96,
+   "cells": {
+    "A": 95,
+    "B": "Amara Rose Events",
+    "C": "@amararoseevents",
+    "D": "instagram.com/amararoseevents",
+    "E": "Miami",
+    "F": "Florida",
+    "G": 3800,
+    "H": "A - Strong",
+    "I": "Planning + design, Miami/Italy, destination. Planning and design studio for stylish celebrations; also Italy. Guests often travel, so a digital invite with itinerary/travel info adds real value. Strongly visual brand; invites that match their design style are an easy upsell.",
+    "J": "Digital save-the-dates + guest travel/itinerary page",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 97,
+   "cells": {
+    "A": 96,
+    "B": "Betty Marcelin",
+    "C": "@bettycrmarcelin",
+    "D": "instagram.com/bettycrmarcelin",
+    "E": "Miami",
+    "F": "Florida",
+    "G": 3800,
+    "H": "A - Strong",
+    "I": "Luxury planning, party rentals, favors. Also offers party rentals and custom accessories/favors. Frequent smaller social events; quick-turn digital invites suit them. Premium positioning; pitch bespoke, polished digital invites.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 98,
+   "cells": {
+    "A": 97,
+    "B": "Happily by Hayley",
+    "C": "@happilybyhayley",
+    "D": "instagram.com/happilybyhayley",
+    "E": "Houston",
+    "F": "Texas",
+    "G": 3800,
+    "H": "A - Strong",
+    "I": "Weddings, travel-ready, destination. Solo-brand planner, travel-ready. Guests often travel, so a digital invite with itinerary/travel info adds real value. Attendees need registration/RSVP and agenda info; a branded event page fits.",
+    "J": "Digital save-the-dates + guest travel/itinerary page",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 99,
+   "cells": {
+    "A": 98,
+    "B": "Everlasting Events TX",
+    "C": "@everlastingevents.tx",
+    "D": "instagram.com/everlastingevents.tx",
+    "E": "Not specified",
+    "F": "Texas",
+    "G": 3700,
+    "H": "A - Strong",
+    "I": "Focus: wedding planning / design. Strongly visual brand; invites that match their design style are an easy upsell.",
+    "J": "Luxury digital invitation + RSVP + wedding/event website",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 100,
+   "cells": {
+    "A": 99,
+    "B": "Party On Events (Kari Vosseler)",
+    "C": "@partyoneventsoc",
+    "D": "instagram.com/partyoneventsoc",
+    "E": "Los Angeles",
+    "F": "California",
+    "G": 3600,
+    "H": "A - Strong",
+    "I": "Weddings, OC + LA. Love-story driven, never cookie-cutter; booking 2026-27. Frequent smaller social events; quick-turn digital invites suit them.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 101,
+   "cells": {
+    "A": 100,
+    "B": "Northwest Weddings",
+    "C": "@northwestweddings",
+    "D": "instagram.com/northwestweddings",
+    "E": "Chicago",
+    "F": "Illinois",
+    "G": 3500,
+    "H": "A - Strong",
+    "I": "Design + coordination. Chicagoland design and coordination; booking 2026 and 2027. Strongly visual brand; invites that match their design style are an easy upsell.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 102,
+   "cells": {
+    "A": 101,
+    "B": "Rosanna & Co Weddings",
+    "C": "@rosannacoweddings",
+    "D": "instagram.com/rosannacoweddings",
+    "E": "Chicago",
+    "F": "Illinois",
+    "G": 3500,
+    "H": "A - Strong",
+    "I": "Planning + coordination. Presence-focused planning; booking 2027. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 103,
+   "cells": {
+    "A": 102,
+    "B": "Arianna Giselle Events",
+    "C": "@ariannagiselleevents",
+    "D": "instagram.com/ariannagiselleevents",
+    "E": "Houston",
+    "F": "Texas",
+    "G": 3400,
+    "H": "A - Strong",
+    "I": "Weddings + events, bilingual. Bilingual, faith-based planner and designer. Strongly visual brand; invites that match their design style are an easy upsell. Bilingual audience; offer English/Spanish invites.",
+    "J": "Bilingual (EN/ES) digital invites + RSVP",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 104,
+   "cells": {
+    "A": 103,
+    "B": "Blue Poppy Events TX",
+    "C": "@bluepoppyeventstx",
+    "D": "instagram.com/bluepoppyeventstx",
+    "E": "Houston",
+    "F": "Texas",
+    "G": 3400,
+    "H": "A - Strong",
+    "I": "Timeless weddings, destination (Austin, Cabo). Featured in Wed Society and Weddings in Houston; expanding to Austin and Cabo. Guests often travel, so a digital invite with itinerary/travel info adds real value.",
+    "J": "Digital save-the-dates + guest travel/itinerary page",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 105,
+   "cells": {
+    "A": 104,
+    "B": "Events with Ambiance (Amber)",
+    "C": "@eventswithambiance",
+    "D": "instagram.com/eventswithambiance",
+    "E": "Chicago",
+    "F": "Illinois",
+    "G": 3400,
+    "H": "A - Strong",
+    "I": "Coordination, destination. \"Full-service feel\" coordination for couples who want to be present. Guests often travel, so a digital invite with itinerary/travel info adds real value.",
+    "J": "Digital save-the-dates + guest travel/itinerary page",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 106,
+   "cells": {
+    "A": 105,
+    "B": "Jessica Foster Planning",
+    "C": "@jessicafosterplanning",
+    "D": "instagram.com/jessicafosterplanning",
+    "E": "Los Angeles",
+    "F": "California",
+    "G": 3400,
+    "H": "A - Strong",
+    "I": "Weddings, LGBTQ+ friendly. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 107,
+   "cells": {
+    "A": 106,
+    "B": "Something Borrowed Event Co",
+    "C": "@somethingborrowedeventco",
+    "D": "instagram.com/somethingborrowedeventco",
+    "E": "Dallas",
+    "F": "Texas",
+    "G": 3400,
+    "H": "A - Strong",
+    "I": "Luxury weddings, Texas + destination (Italy). Luxury planning and design; expanding into Italy. Guests often travel, so a digital invite with itinerary/travel info adds real value. Strongly visual brand; invites that match their design style are an easy upsell.",
+    "J": "Luxury digital invitation + RSVP + wedding/event website",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 108,
+   "cells": {
+    "A": 107,
+    "B": "Weddings by Blanca",
+    "C": "@weddingsbyblanca",
+    "D": "instagram.com/weddingsbyblanca",
+    "E": "Miami",
+    "F": "Florida",
+    "G": 3400,
+    "H": "A - Strong",
+    "I": "Full planning + day-of. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 109,
+   "cells": {
+    "A": 108,
+    "B": "BWeddings Chicago",
+    "C": "@bweddingschicago",
+    "D": "instagram.com/bweddingschicago",
+    "E": "Chicago",
+    "F": "Illinois",
+    "G": 3300,
+    "H": "A - Strong",
+    "I": "Certified planner, Chicago + Italy, destination. Top-5 certified full-service planner in Chicago and Italy. Guests often travel, so a digital invite with itinerary/travel info adds real value.",
+    "J": "Digital save-the-dates + guest travel/itinerary page",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 110,
+   "cells": {
+    "A": 109,
+    "B": "Chantilly Chic Celebrations",
+    "C": "@chantillychiccelebrations",
+    "D": "instagram.com/chantillychiccelebrations",
+    "E": "Tampa",
+    "F": "Florida",
+    "G": 3300,
+    "H": "A - Strong",
+    "I": "Intimate + large weddings, elopements, proposals. Small guest lists; simple digital invites or announcement pages fit.",
+    "J": "Simple digital invites / elopement announcement pages",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 111,
+   "cells": {
+    "A": 110,
+    "B": "Nothing But Love Weddings & Events (Jacilyn)",
+    "C": "@nothingbutloveweddingandevents",
+    "D": "instagram.com/nothingbutloveweddingandevents",
+    "E": "Dallas",
+    "F": "Texas",
+    "G": 3300,
+    "H": "A - Strong",
+    "I": "Weddings + events, DFW. Detail-driven planner for larger-than-life celebrations. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 112,
+   "cells": {
+    "A": 111,
+    "B": "Christina Logan Events",
+    "C": "@christinaloganevents",
+    "D": "instagram.com/christinaloganevents",
+    "E": "Nashville",
+    "F": "Tennessee",
+    "G": 3200,
+    "H": "A - Strong",
+    "I": "Luxury wedding + event planner. Luxury planner with a warm, family-oriented brand voice. Attendees need registration/RSVP and agenda info; a branded event page fits. Premium positioning; pitch bespoke, polished digital invites.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 113,
+   "cells": {
+    "A": 112,
+    "B": "The Creative Planners",
+    "C": "@thecreativeplanners",
+    "D": "instagram.com/thecreativeplanners",
+    "E": "Chicago",
+    "F": "Illinois",
+    "G": 3200,
+    "H": "A - Strong",
+    "I": "Full-service weddings, North Shore. Featured in Brides and Inside Weddings; North Shore. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 114,
+   "cells": {
+    "A": 113,
+    "B": "Crystal P Events",
+    "C": "@crystalpevents",
+    "D": "instagram.com/crystalpevents",
+    "E": "Atlanta",
+    "F": "Georgia",
+    "G": 3100,
+    "H": "A - Strong",
+    "I": "Weddings + events. Targets stylish, chic clients with design-led events. Strongly visual brand; invites that match their design style are an easy upsell.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 115,
+   "cells": {
+    "A": 114,
+    "B": "Haylan Events & Weddings",
+    "C": "@haylaneventsandweddings",
+    "D": "instagram.com/haylaneventsandweddings",
+    "E": "Atlanta",
+    "F": "Georgia",
+    "G": 3000,
+    "H": "A - Strong",
+    "I": "Curated events. Featured in Carats & Cake, Munaluchi Bride and Ever After. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 116,
+   "cells": {
+    "A": 115,
+    "B": "Jessica Del Toro Weddings",
+    "C": "@jessicadeltoroweddings",
+    "D": "instagram.com/jessicadeltoroweddings",
+    "E": "Dallas",
+    "F": "Texas",
+    "G": 3000,
+    "H": "A - Strong",
+    "I": "Weddings, 9+ years. 9+ years planning in Dallas. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 117,
+   "cells": {
+    "A": 116,
+    "B": "Sama Event Planner",
+    "C": "@sama_eventplanner",
+    "D": "instagram.com/sama_eventplanner",
+    "E": "Houston",
+    "F": "Texas",
+    "G": 3000,
+    "H": "A - Strong",
+    "I": "Luxury South Asian, multi-day 300+ guest weddings. Multiple events per wedding; one digital link covering every ceremony is a strong selling point. Premium positioning; pitch bespoke, polished digital invites.",
+    "J": "Multi-event digital invite (one link for all ceremonies)",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 118,
+   "cells": {
+    "A": 117,
+    "B": "Set in Stone Houston (Julia Stone)",
+    "C": "@setinstonehtx",
+    "D": "instagram.com/setinstonehtx",
+    "E": "Houston",
+    "F": "Texas",
+    "G": 3000,
+    "H": "A - Strong",
+    "I": "Coordination + planning, Houston and Galveston. Best of Weddings 2019-2025; LGBTQ+ friendly; booking 2026-27. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Luxury digital invitation + RSVP + wedding/event website",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 119,
+   "cells": {
+    "A": 118,
+    "B": "Stohree Events (Reytheda Jackson)",
+    "C": "@stohree_events",
+    "D": "instagram.com/stohree_events",
+    "E": "Dallas",
+    "F": "Texas",
+    "G": 3000,
+    "H": "A - Strong",
+    "I": "Destination weddings, Chic Network founder. Guests often travel, so a digital invite with itinerary/travel info adds real value.",
+    "J": "Digital save-the-dates + guest travel/itinerary page",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 120,
+   "cells": {
+    "A": 119,
+    "B": "UNIQUE Weddings + Events",
+    "C": "@unique_wed",
+    "D": "instagram.com/unique_wed",
+    "E": "Tampa",
+    "F": "Florida",
+    "G": 3000,
+    "H": "A - Strong",
+    "I": "Design-led weddings. Design-led, non-cookie-cutter weddings; booking 2026-27. Strongly visual brand; invites that match their design style are an easy upsell.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 121,
+   "cells": {
+    "A": 120,
+    "B": "Chicago Wedding Planner (Sandy)",
+    "C": "@chicagoweddingplanner",
+    "D": "instagram.com/chicagoweddingplanner",
+    "E": "Chicago",
+    "F": "Illinois",
+    "G": 2900,
+    "H": "A - Strong",
+    "I": "Planning, management, coordination. Helps city couples plan and design. Attendees need registration/RSVP and agenda info; a branded event page fits. Strongly visual brand; invites that match their design style are an easy upsell.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 122,
+   "cells": {
+    "A": 121,
+    "B": "Evie Morgan Events",
+    "C": "@eviemorganevents",
+    "D": "instagram.com/eviemorganevents",
+    "E": "Dallas",
+    "F": "Texas",
+    "G": 2900,
+    "H": "A - Strong",
+    "I": "Weddings, social, corporate events. Serves North Texas with weddings, social and corporate events. Attendees need registration/RSVP and agenda info; a branded event page fits. Frequent smaller social events; quick-turn digital invites suit them.",
+    "J": "Digital invites + RSVP pages for corporate/social events",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 123,
+   "cells": {
+    "A": 122,
+    "B": "House of Shannon",
+    "C": "@houseof__shannon",
+    "D": "instagram.com/houseof__shannon",
+    "E": "Nashville",
+    "F": "Tennessee",
+    "G": 2900,
+    "H": "A - Strong",
+    "I": "Private estate + tented weddings. Private-estate and tented wedding expert; modern, intimate style. Frequent smaller social events; quick-turn digital invites suit them. Small guest lists; simple digital invites or announcement pages fit.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 124,
+   "cells": {
+    "A": 123,
+    "B": "One Fine Day Events",
+    "C": "@1finedayevents",
+    "D": "instagram.com/1finedayevents",
+    "E": "Chicago",
+    "F": "Illinois",
+    "G": 2900,
+    "H": "A - Strong",
+    "I": "Planning + day-of, 24 years. 24 years of experience; fun, hands-on approach. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 125,
+   "cells": {
+    "A": 124,
+    "B": "Ophelia Event Affairs",
+    "C": "@opheliaeventaffairs",
+    "D": "instagram.com/opheliaeventaffairs",
+    "E": "Dallas",
+    "F": "Texas",
+    "G": 2900,
+    "H": "A - Strong",
+    "I": "Weddings, corporate, private events, worldwide. Strategic planning and design with a \"precision in execution\" pitch; works worldwide. Attendees need registration/RSVP and agenda info; a branded event page fits. Strongly visual brand; invites that match their design style are an easy upsell.",
+    "J": "Digital invites + RSVP pages for corporate/social events",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 126,
+   "cells": {
+    "A": 125,
+    "B": "Creating Joy Events Co",
+    "C": "@creatingjoyeventsco",
+    "D": "instagram.com/creatingjoyeventsco",
+    "E": "Atlanta",
+    "F": "Georgia",
+    "G": 2800,
+    "H": "A - Strong",
+    "I": "Weddings + events. Elevated weddings and events rooted in \"joy\". Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 127,
+   "cells": {
+    "A": 126,
+    "B": "Epris Events",
+    "C": "@eprisevents",
+    "D": "instagram.com/eprisevents",
+    "E": "Houston",
+    "F": "Texas",
+    "G": 2800,
+    "H": "A - Strong",
+    "I": "Weddings + events, US and UK. Serves US and UK; bio says only one 2026 date left. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 128,
+   "cells": {
+    "A": 127,
+    "B": "Kindred Wed Events (Sarah B)",
+    "C": "@kindredwedevents",
+    "D": "instagram.com/kindredwedevents",
+    "E": "Los Angeles",
+    "F": "California",
+    "G": 2800,
+    "H": "A - Strong",
+    "I": "Intimate small weddings, SoCal. Certified by Planner Life Academy; intimate-wedding focus. Small guest lists; simple digital invites or announcement pages fit.",
+    "J": "Simple digital invites / elopement announcement pages",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 129,
+   "cells": {
+    "A": 128,
+    "B": "Mitchell Event Planning",
+    "C": "@mitchelleventplanning",
+    "D": "instagram.com/mitchelleventplanning",
+    "E": "Atlanta",
+    "F": "Georgia",
+    "G": 2800,
+    "H": "A - Strong",
+    "I": "Weddings. Linked brands: @therealmattmitchell and @theeventledger. Attendees need registration/RSVP and agenda info; a branded event page fits.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 130,
+   "cells": {
+    "A": 129,
+    "B": "Timeless Rose Events (Keri Lugo)",
+    "C": "@timeless_rose_events",
+    "D": "instagram.com/timeless_rose_events",
+    "E": "Houston",
+    "F": "Texas",
+    "G": 2800,
+    "H": "A - Strong",
+    "I": "Weddings, Houston / Austin / Tampa. Also runs a content brand and a rentals brand; serves Houston, Austin and Tampa. Attendees need registration/RSVP and agenda info; a branded event page fits.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 131,
+   "cells": {
+    "A": 130,
+    "B": "Jokay Events (Jojo)",
+    "C": "@jokayevents",
+    "D": "instagram.com/jokayevents",
+    "E": "Chicago",
+    "F": "Illinois",
+    "G": 2700,
+    "H": "A - Strong",
+    "I": "Weddings, milestone, corporate, destination. Guests often travel, so a digital invite with itinerary/travel info adds real value. Attendees need registration/RSVP and agenda info; a branded event page fits.",
+    "J": "Digital save-the-dates + guest travel/itinerary page",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 132,
+   "cells": {
+    "A": 131,
+    "B": "Eventistry Weddings (Vanessa De Los Santos)",
+    "C": "@eventistryweddings",
+    "D": "instagram.com/eventistryweddings",
+    "E": "Los Angeles",
+    "F": "California",
+    "G": 2600,
+    "H": "A - Strong",
+    "I": "Luxury weddings, CT / NY / Newport, destination. Featured in Style Me Pretty, Magnolia Rouge, Carats & Cake. Guests often travel, so a digital invite with itinerary/travel info adds real value. Premium positioning; pitch bespoke, polished digital invites.",
+    "J": "Digital save-the-dates + guest travel/itinerary page",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 133,
+   "cells": {
+    "A": 132,
+    "B": "Stell Occasions",
+    "C": "@stelloccasions",
+    "D": "instagram.com/stelloccasions",
+    "E": "Tampa",
+    "F": "Florida",
+    "G": 2600,
+    "H": "A - Strong",
+    "I": "Weddings, Tampa/St Pete/Orlando/Sarasota. Featured on Marry Me Tampa Bay and Wed Society. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 134,
+   "cells": {
+    "A": 133,
+    "B": "BW Studio + Events",
+    "C": "@bwstudio_events",
+    "D": "instagram.com/bwstudio_events",
+    "E": "Chicago",
+    "F": "Illinois",
+    "G": 2500,
+    "H": "A - Strong",
+    "I": "Custom events, nationwide parties. Midwest-based, plans parties nationwide. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Branded event microsite + registration + attendee guide",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 135,
+   "cells": {
+    "A": 134,
+    "B": "Dallas & Co Events",
+    "C": "@dallasandcoevents",
+    "D": "instagram.com/dallasandcoevents",
+    "E": "Dallas",
+    "F": "Texas",
+    "G": 2500,
+    "H": "A - Strong",
+    "I": "Luxury + VIP events and weddings. Full-service production for luxury, celebrity and VIP events. Attendees need registration/RSVP and agenda info; a branded event page fits. Premium positioning; pitch bespoke, polished digital invites.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 136,
+   "cells": {
+    "A": 135,
+    "B": "Ricardo Tomas Weddings",
+    "C": "@rtomaswed",
+    "D": "instagram.com/rtomaswed",
+    "E": "Dallas",
+    "F": "Texas",
+    "G": 2500,
+    "H": "A - Strong",
+    "I": "LGBTQ+ weddings, destination. LGBTQ+ and destination wedding planner. Guests often travel, so a digital invite with itinerary/travel info adds real value.",
+    "J": "Digital save-the-dates + guest travel/itinerary page",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 137,
+   "cells": {
+    "A": 136,
+    "B": "SouthWind Events",
+    "C": "@southwind.events",
+    "D": "instagram.com/southwind.events",
+    "E": "Chicago",
+    "F": "Illinois",
+    "G": 2500,
+    "H": "A - Strong",
+    "I": "Luxury + cultural weddings, Chicago/NW Indiana. Multiple events per wedding; one digital link covering every ceremony is a strong selling point. Premium positioning; pitch bespoke, polished digital invites.",
+    "J": "Multi-event digital invite (one link for all ceremonies)",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 138,
+   "cells": {
+    "A": 137,
+    "B": "The Modern Bride Concierge",
+    "C": "@themodernbrideconcierge",
+    "D": "instagram.com/themodernbrideconcierge",
+    "E": "Los Angeles",
+    "F": "California",
+    "G": 2500,
+    "H": "A - Strong",
+    "I": "High-end design + planning, LA/OC. Strongly visual brand; invites that match their design style are an easy upsell. Premium positioning; pitch bespoke, polished digital invites.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 139,
+   "cells": {
+    "A": 138,
+    "B": "Eleven Ten Events (Amanda Wrinkle)",
+    "C": "@eleventenevents",
+    "D": "instagram.com/eleventenevents",
+    "E": "Nashville",
+    "F": "Tennessee",
+    "G": 2400,
+    "H": "A - Strong",
+    "I": "Coordination, planning, decor, florals. Offers decor and florals alongside planning; love for all. Strongly visual brand; invites that match their design style are an easy upsell.",
+    "J": "Digital invites matched to their floral/decor styling",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 140,
+   "cells": {
+    "A": 139,
+    "B": "SAEP Events",
+    "C": "@saepevents",
+    "D": "instagram.com/saepevents",
+    "E": "Tampa",
+    "F": "Florida",
+    "G": 2400,
+    "H": "A - Strong",
+    "I": "Weddings, Best of Zola 2026. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 141,
+   "cells": {
+    "A": 140,
+    "B": "Allure Event Haus",
+    "C": "@allureeventhaus",
+    "D": "instagram.com/allureeventhaus",
+    "E": "Atlanta",
+    "F": "Georgia",
+    "G": 2300,
+    "H": "A - Strong",
+    "I": "Weddings, corporate, luxury picnics, event styling. Also offers luxury picnics, balloons and a beverage cart (@pourd_atl). Attendees need registration/RSVP and agenda info; a branded event page fits. Strongly visual brand; invites that match their design style are an easy upsell.",
+    "J": "Digital invites + RSVP pages for corporate/social events",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 142,
+   "cells": {
+    "A": 141,
+    "B": "Bay Laurel Events",
+    "C": "@baylaurelevents",
+    "D": "instagram.com/baylaurelevents",
+    "E": "Not specified",
+    "F": "Texas",
+    "G": 2300,
+    "H": "A - Strong",
+    "I": "Focus: wedding / event planning. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Luxury digital invitation + RSVP + wedding/event website",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 143,
+   "cells": {
+    "A": 142,
+    "B": "Bustle and Bloom Weddings",
+    "C": "@bustleandbloomweddings",
+    "D": "instagram.com/bustleandbloomweddings",
+    "E": "Tampa",
+    "F": "Florida",
+    "G": 2300,
+    "H": "A - Strong",
+    "I": "Planning + floral design. Offers full planning plus floral design and content creation. Strongly visual brand; invites that match their design style are an easy upsell.",
+    "J": "Digital invites matched to their floral/decor styling",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 144,
+   "cells": {
+    "A": 143,
+    "B": "Mochar Events",
+    "C": "@mocharevents_tampa",
+    "D": "instagram.com/mocharevents_tampa",
+    "E": "Tampa",
+    "F": "Florida",
+    "G": 2300,
+    "H": "A - Strong",
+    "I": "Weddings, corporate, private, destination. Published; weddings, corporate and private events with custom designs. Guests often travel, so a digital invite with itinerary/travel info adds real value. Attendees need registration/RSVP and agenda info; a branded event page fits.",
+    "J": "Digital save-the-dates + guest travel/itinerary page",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 145,
+   "cells": {
+    "A": 144,
+    "B": "Olena Zakharchenko (Maison of Events)",
+    "C": "@olena.zakharchenko_",
+    "D": "instagram.com/olena.zakharchenko_",
+    "E": "Los Angeles",
+    "F": "California",
+    "G": 2300,
+    "H": "A - Strong",
+    "I": "Weddings + events, LA / Las Vegas / Bay Area. Founder of Maison of Events; builds a planner education brand. Attendees need registration/RSVP and agenda info; a branded event page fits.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 146,
+   "cells": {
+    "A": 145,
+    "B": "Events by Emily",
+    "C": "@ebeweddings",
+    "D": "instagram.com/ebeweddings",
+    "E": "Los Angeles",
+    "F": "California",
+    "G": 2200,
+    "H": "A - Strong",
+    "I": "Weddings, OC + LA, 12+ years. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 147,
+   "cells": {
+    "A": 146,
+    "B": "Lillie Jane Designs",
+    "C": "@lilliejanedesigns",
+    "D": "instagram.com/lilliejanedesigns",
+    "E": "Not specified",
+    "F": "Texas",
+    "G": 2200,
+    "H": "A - Strong",
+    "I": "Focus: event planning / design. Strongly visual brand; invites that match their design style are an easy upsell.",
+    "J": "Digital lookbook + interactive invite + package/booking page",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 148,
+   "cells": {
+    "A": 147,
+    "B": "Breezin Weddings",
+    "C": "@breezinweddings",
+    "D": "instagram.com/breezinweddings",
+    "E": "Tampa",
+    "F": "Florida",
+    "G": 2100,
+    "H": "A - Strong",
+    "I": "Weddings, 35+ years. 35+ years in the industry; sister brand @breezinentertainment. Attendees need registration/RSVP and agenda info; a branded event page fits.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 149,
+   "cells": {
+    "A": 148,
+    "B": "Eva Flores Events (Toronto + Miami)",
+    "C": "@evafloresevents_",
+    "D": "instagram.com/evafloresevents_",
+    "E": "Miami",
+    "F": "Florida",
+    "G": 2100,
+    "H": "A - Strong",
+    "I": "Weddings, corporate, social events. Splits time between Toronto and Miami. Attendees need registration/RSVP and agenda info; a branded event page fits. Frequent smaller social events; quick-turn digital invites suit them.",
+    "J": "Digital invites + RSVP pages for corporate/social events",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 150,
+   "cells": {
+    "A": 149,
+    "B": "Pree Events LA (Purvee Patel)",
+    "C": "@preeeventsla",
+    "D": "instagram.com/preeeventsla",
+    "E": "Los Angeles",
+    "F": "California",
+    "G": 2100,
+    "H": "A - Strong",
+    "I": "Weddings + events, OC + LA. Heart-centered creative and planner. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 151,
+   "cells": {
+    "A": 150,
+    "B": "Watson Weddings",
+    "C": "@watsonweddings",
+    "D": "instagram.com/watsonweddings",
+    "E": "Not specified",
+    "F": "Texas",
+    "G": 2100,
+    "H": "A - Strong",
+    "I": "Focus: wedding / floral design. Strongly visual brand; invites that match their design style are an easy upsell.",
+    "J": "Luxury digital invitation + RSVP + wedding/event website",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 152,
+   "cells": {
+    "A": 151,
+    "B": "AEE Weddings & Events",
+    "C": "@aeeweddings.events",
+    "D": "instagram.com/aeeweddings.events",
+    "E": "Los Angeles",
+    "F": "California",
+    "G": 2000,
+    "H": "A - Strong",
+    "I": "Coordination, day-of, LA/OC/Inland Empire. 250+ weddings and 10+ years of timeline coordination. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 153,
+   "cells": {
+    "A": 152,
+    "B": "Jenna Marie Events",
+    "C": "@jennamarie.events",
+    "D": "instagram.com/jennamarie.events",
+    "E": "Dallas",
+    "F": "Texas",
+    "G": 2000,
+    "H": "A - Strong",
+    "I": "Weddings, Texas + Georgia. Serves couples in Texas and Georgia; modern, \"stress-less\" celebrations. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 154,
+   "cells": {
+    "A": 153,
+    "B": "MirWood Events",
+    "C": "@mirwoodtn",
+    "D": "instagram.com/mirwoodtn",
+    "E": "Nashville",
+    "F": "Tennessee",
+    "G": 2000,
+    "H": "A - Strong",
+    "I": "Wedding + event coordination. Booking 2026 and 2027. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 155,
+   "cells": {
+    "A": 154,
+    "B": "Stress Free Events & Weddings",
+    "C": "@stressfreeeventsandweddings",
+    "D": "instagram.com/stressfreeeventsandweddings",
+    "E": "Dallas",
+    "F": "Texas",
+    "G": 2000,
+    "H": "A - Strong",
+    "I": "DFW weddings. Positions around a stress-free engagement. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 156,
+   "cells": {
+    "A": 155,
+    "B": "Sweetlana Kruglova",
+    "C": "@sweetlana.kruglova",
+    "D": "instagram.com/sweetlana.kruglova",
+    "E": "Miami",
+    "F": "Florida",
+    "G": 2000,
+    "H": "A - Strong",
+    "I": "Wedding + elopement planner, Miami to Vero Beach. Linked to Ideal Events; also floral design and retreats. Strongly visual brand; invites that match their design style are an easy upsell. Small guest lists; simple digital invites or announcement pages fit.",
+    "J": "Simple digital invites / elopement announcement pages",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 157,
+   "cells": {
+    "A": 156,
+    "B": "Enrich Events & Designs (Cassie Payton)",
+    "C": "@enricheventsanddesigns",
+    "D": "instagram.com/enricheventsanddesigns",
+    "E": "Atlanta",
+    "F": "Georgia",
+    "G": 1900,
+    "H": "B - Small",
+    "I": "Wedding planning, production, design, ATL/NY/CA. Modern, guest-first events across Atlanta, New York and California. Attendees need registration/RSVP and agenda info; a branded event page fits. Strongly visual brand; invites that match their design style are an easy upsell.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 158,
+   "cells": {
+    "A": 157,
+    "B": "Events by Annya",
+    "C": "@eventsbyannya",
+    "D": "instagram.com/eventsbyannya",
+    "E": "Miami",
+    "F": "Florida",
+    "G": 1900,
+    "H": "B - Small",
+    "I": "Wedding + event planner, officiants, MC. Also officiates weddings and serves as formal MC; Spanish spoken. Bilingual audience; offer English/Spanish invites.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 159,
+   "cells": {
+    "A": 158,
+    "B": "Stephanie Voth Events",
+    "C": "@stephanievothevents",
+    "D": "instagram.com/stephanievothevents",
+    "E": "Tampa",
+    "F": "Florida",
+    "G": 1900,
+    "H": "B - Small",
+    "I": "Planning + floral design. Strongly visual brand; invites that match their design style are an easy upsell.",
+    "J": "Digital invites matched to their floral/decor styling",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 160,
+   "cells": {
+    "A": 159,
+    "B": "For Her Weddings & Events (Rachel Michelle)",
+    "C": "@mischellerayne",
+    "D": "instagram.com/mischellerayne",
+    "E": "Atlanta",
+    "F": "Georgia",
+    "G": 1800,
+    "H": "B - Small",
+    "I": "Wedding + event planner. Planner who is also a bridal stylist. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 161,
+   "cells": {
+    "A": 160,
+    "B": "Hinesmark Affairs",
+    "C": "@hinesmarkaffairs",
+    "D": "instagram.com/hinesmarkaffairs",
+    "E": "Atlanta",
+    "F": "Georgia",
+    "G": 1800,
+    "H": "B - Small",
+    "I": "Wedding + destination planning. Certified, licensed, insured and minority-owned; featured in Essence, People and Southern Bride. Guests often travel, so a digital invite with itinerary/travel info adds real value.",
+    "J": "Digital save-the-dates + guest travel/itinerary page",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 162,
+   "cells": {
+    "A": 161,
+    "B": "Invite Only Events Co",
+    "C": "@inviteonlyeventsco",
+    "D": "instagram.com/inviteonlyeventsco",
+    "E": "Los Angeles",
+    "F": "California",
+    "G": 1800,
+    "H": "B - Small",
+    "I": "Luxury design-forward weddings, social, corporate. Attendees need registration/RSVP and agenda info; a branded event page fits. Strongly visual brand; invites that match their design style are an easy upsell.",
+    "J": "Digital invites + RSVP pages for corporate/social events",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 163,
+   "cells": {
+    "A": 162,
+    "B": "Pastiche Events LA (Mia Kartsonis)",
+    "C": "@pasticheeventsla",
+    "D": "instagram.com/pasticheeventsla",
+    "E": "Los Angeles",
+    "F": "California",
+    "G": 1800,
+    "H": "B - Small",
+    "I": "Bespoke destination weddings + events. Bespoke destination planning; separate account for social and corporate. Guests often travel, so a digital invite with itinerary/travel info adds real value. Attendees need registration/RSVP and agenda info; a branded event page fits.",
+    "J": "Digital save-the-dates + guest travel/itinerary page",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 164,
+   "cells": {
+    "A": 163,
+    "B": "Weddings by Shauna",
+    "C": "@weddingsbyshauna",
+    "D": "instagram.com/weddingsbyshauna",
+    "E": "Not specified",
+    "F": "Texas",
+    "G": 1800,
+    "H": "B - Small",
+    "I": "Focus: luxury wedding planning. Premium positioning; pitch bespoke, polished digital invites.",
+    "J": "Luxury digital invitation + RSVP + wedding/event website",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 165,
+   "cells": {
+    "A": 164,
+    "B": "A White Weddings",
+    "C": "@awhiteweddings",
+    "D": "instagram.com/awhiteweddings",
+    "E": "Nashville",
+    "F": "Tennessee",
+    "G": 1700,
+    "H": "B - Small",
+    "I": "Middle Tennessee weddings. Five-star rated in every review, per bio; serves Middle Tennessee. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 166,
+   "cells": {
+    "A": 165,
+    "B": "Events by Mary Kate",
+    "C": "@eventsbymarykate",
+    "D": "instagram.com/eventsbymarykate",
+    "E": "Tampa",
+    "F": "Florida",
+    "G": 1700,
+    "H": "B - Small",
+    "I": "Florida weddings. Shares expert wedding tips and advice on social. Frequent smaller social events; quick-turn digital invites suit them.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 167,
+   "cells": {
+    "A": 166,
+    "B": "Cayla Coastal",
+    "C": "@caylacoastal",
+    "D": "instagram.com/caylacoastal",
+    "E": "Tampa",
+    "F": "Florida",
+    "G": 1600,
+    "H": "B - Small",
+    "I": "Weddings, St Pete/Tampa. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 168,
+   "cells": {
+    "A": 167,
+    "B": "Jessica Bencomo Events",
+    "C": "@jessicabencomoevents",
+    "D": "instagram.com/jessicabencomoevents",
+    "E": "Atlanta",
+    "F": "Georgia",
+    "G": 1600,
+    "H": "B - Small",
+    "I": "Luxury weddings, destination. Award-winning luxury planner. Guests often travel, so a digital invite with itinerary/travel info adds real value. Attendees need registration/RSVP and agenda info; a branded event page fits.",
+    "J": "Digital save-the-dates + guest travel/itinerary page",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 169,
+   "cells": {
+    "A": 168,
+    "B": "Ashlie Muller Celebrations",
+    "C": "@ashliemullercelebrations",
+    "D": "instagram.com/ashliemullercelebrations",
+    "E": "Atlanta",
+    "F": "Georgia",
+    "G": 1500,
+    "H": "B - Small",
+    "I": "Design-forward weddings. Design-forward weddings built around guest experience. Strongly visual brand; invites that match their design style are an easy upsell.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 170,
+   "cells": {
+    "A": 169,
+    "B": "Asils Occasions (Lisa Royes)",
+    "C": "@asils.occasions",
+    "D": "instagram.com/asils.occasions",
+    "E": "Atlanta",
+    "F": "Georgia",
+    "G": 1500,
+    "H": "B - Small",
+    "I": "Luxury event design + production. Luxury event design; also runs @aoplannerscollective for other planners. Attendees need registration/RSVP and agenda info; a branded event page fits. Strongly visual brand; invites that match their design style are an easy upsell.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 171,
+   "cells": {
+    "A": 170,
+    "B": "The C Experience",
+    "C": "@thecexperience",
+    "D": "instagram.com/thecexperience",
+    "E": "Atlanta",
+    "F": "Georgia",
+    "G": 1500,
+    "H": "B - Small",
+    "I": "Weddings, limited 2026/27 dates. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 172,
+   "cells": {
+    "A": 171,
+    "B": "B Golden Events",
+    "C": "@bgoldenevents",
+    "D": "instagram.com/bgoldenevents",
+    "E": "Nashville",
+    "F": "Tennessee",
+    "G": 1400,
+    "H": "B - Small",
+    "I": "Weddings. Elegant, exotic, \"classy\" brand voice. Attendees need registration/RSVP and agenda info; a branded event page fits.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 173,
+   "cells": {
+    "A": 172,
+    "B": "Beclectic Eventz",
+    "C": "@beclecticeventz",
+    "D": "instagram.com/beclecticeventz",
+    "E": "Atlanta",
+    "F": "Georgia",
+    "G": 1400,
+    "H": "B - Small",
+    "I": "Intimate weddings + elopements. Helps couples plan \"their way\"; intimate weddings and elopements. Small guest lists; simple digital invites or announcement pages fit.",
+    "J": "Simple digital invites / elopement announcement pages",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 174,
+   "cells": {
+    "A": 173,
+    "B": "Red Rose Events",
+    "C": "@red_roseevents",
+    "D": "instagram.com/red_roseevents",
+    "E": "Tampa",
+    "F": "Florida",
+    "G": 1400,
+    "H": "B - Small",
+    "I": "Wedding planner + coordinator. Florida-based, travels. Guests often travel, so a digital invite with itinerary/travel info adds real value.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 175,
+   "cells": {
+    "A": 174,
+    "B": "Dana McCollum Events",
+    "C": "@danamccollum",
+    "D": "instagram.com/danamccollum",
+    "E": "Nashville",
+    "F": "Tennessee",
+    "G": 1200,
+    "H": "B - Small",
+    "I": "Wedding + event planner, 20+ years. 20+ years designing events; board member of WIPA Nashville. Strongly visual brand; invites that match their design style are an easy upsell.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 176,
+   "cells": {
+    "A": 175,
+    "B": "Nashville Weddings by Rachel",
+    "C": "@nashvilleweddingsbyrachel",
+    "D": "instagram.com/nashvilleweddingsbyrachel",
+    "E": "Nashville",
+    "F": "Tennessee",
+    "G": 1200,
+    "H": "B - Small",
+    "I": "Budget-friendly weddings. \"Bougie on a budget\" positioning; booking 2026 and 2027. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 177,
+   "cells": {
+    "A": 176,
+    "B": "Rae Ray Design",
+    "C": "@raeraydesign",
+    "D": "instagram.com/raeraydesign",
+    "E": "Dallas",
+    "F": "Texas",
+    "G": 1200,
+    "H": "B - Small",
+    "I": "Focus: wedding planning / design. Strongly visual brand; invites that match their design style are an easy upsell.",
+    "J": "Luxury digital invitation + RSVP + wedding/event website",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 178,
+   "cells": {
+    "A": 177,
+    "B": "The Chosen Detail",
+    "C": "@thechosendetail",
+    "D": "instagram.com/thechosendetail",
+    "E": "Tampa",
+    "F": "Florida",
+    "G": 1200,
+    "H": "B - Small",
+    "I": "Wedding + event planning and design. Strongly visual brand; invites that match their design style are an easy upsell.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 179,
+   "cells": {
+    "A": 178,
+    "B": "Amanda Para Events",
+    "C": "@amandaparaevents",
+    "D": "instagram.com/amandaparaevents",
+    "E": "Austin",
+    "F": "Texas",
+    "G": 1190,
+    "H": "B - Small",
+    "I": "Private, corporate + social events, design + management. Attendees need registration/RSVP and agenda info; a branded event page fits. Strongly visual brand; invites that match their design style are an easy upsell.",
+    "J": "Digital invites + RSVP pages for corporate/social events",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 180,
+   "cells": {
+    "A": 179,
+    "B": "Crystal Mejia Events",
+    "C": "@crystalmejiaevents",
+    "D": "instagram.com/crystalmejiaevents",
+    "E": "Nashville",
+    "F": "Tennessee",
+    "G": 1100,
+    "H": "B - Small",
+    "I": "Modern weddings. Modern, chic couples; booking 2026. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 181,
+   "cells": {
+    "A": 180,
+    "B": "Teagrada Events (Jessica Teagardin-Estrada)",
+    "C": "@teagradaevents",
+    "D": "instagram.com/teagradaevents",
+    "E": "Atlanta",
+    "F": "Georgia",
+    "G": 1100,
+    "H": "B - Small",
+    "I": "Luxury full-service weddings, worldwide. Seen in Vogue Weddings, British Vogue and Over the Moon. Premium positioning; pitch bespoke, polished digital invites.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 182,
+   "cells": {
+    "A": 181,
+    "B": "Touche by Mary",
+    "C": "@touchebymary",
+    "D": "instagram.com/touchebymary",
+    "E": "Atlanta",
+    "F": "Georgia",
+    "G": 1100,
+    "H": "B - Small",
+    "I": "Faith-based partial + full planning. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 183,
+   "cells": {
+    "A": 182,
+    "B": "Rae & Co Weddings",
+    "C": "@raeco.weddings",
+    "D": "instagram.com/raeco.weddings",
+    "E": "Nashville",
+    "F": "Tennessee",
+    "G": 1000,
+    "H": "B - Small",
+    "I": "Weddings, TN + worldwide. Intentionally designed, \"unique as your love story\" events. Strongly visual brand; invites that match their design style are an easy upsell.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 184,
+   "cells": {
+    "A": 183,
+    "B": "Philocalist Designs",
+    "C": "@philocalistdesigns",
+    "D": "instagram.com/philocalistdesigns",
+    "E": "Nashville",
+    "F": "Tennessee",
+    "G": 989,
+    "H": "B - Small",
+    "I": "Wedding planning + design, Nashville + UK. Planning plus design; works Nashville and UK; booking 2027. Strongly visual brand; invites that match their design style are an easy upsell.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 185,
+   "cells": {
+    "A": 184,
+    "B": "Lois Carter Weddings",
+    "C": "@loiscarternashville",
+    "D": "instagram.com/loiscarternashville",
+    "E": "Nashville",
+    "F": "Tennessee",
+    "G": 786,
+    "H": "B - Small",
+    "I": "Weddings + events, TN + destination. Guests often travel, so a digital invite with itinerary/travel info adds real value.",
+    "J": "Digital save-the-dates + guest travel/itinerary page",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 186,
+   "cells": {
+    "A": 185,
+    "B": "Brittany Events Co",
+    "C": "@brittanyeventsco",
+    "D": "instagram.com/brittanyeventsco",
+    "E": "Nashville",
+    "F": "Tennessee",
+    "G": 737,
+    "H": "B - Small",
+    "I": "Weddings + events, dinner parties. Also does dinner parties; floor-plan and design focused. Strongly visual brand; invites that match their design style are an easy upsell.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 187,
+   "cells": {
+    "A": 186,
+    "B": "Stellaray Weddings",
+    "C": "@stellarayweddings",
+    "D": "instagram.com/stellarayweddings",
+    "E": "Nashville",
+    "F": "Tennessee",
+    "G": 712,
+    "H": "B - Small",
+    "I": "Full planning + coordination, Nashville + Minneapolis. Based in Minneapolis and Nashville; booking 2027. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 188,
+   "cells": {
+    "A": 187,
+    "B": "Sage Nines Event Production",
+    "C": "@nashville_indian_wedding",
+    "D": "instagram.com/nashville_indian_wedding",
+    "E": "Nashville",
+    "F": "Tennessee",
+    "G": 646,
+    "H": "B - Small",
+    "I": "Indian wedding planner / designer / decorator. Multiple events per wedding; one digital link covering every ceremony is a strong selling point. Attendees need registration/RSVP and agenda info; a branded event page fits.",
+    "J": "Multi-event digital invite (one link for all ceremonies)",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 189,
+   "cells": {
+    "A": 188,
+    "B": "Mindy Weiss",
+    "C": "@mindyweiss",
+    "D": "instagram.com/mindyweiss",
+    "E": "Los Angeles",
+    "F": "California",
+    "G": 801800,
+    "H": "C - Large",
+    "I": "Focus: luxury weddings / events. Premium positioning; pitch bespoke, polished digital invites.",
+    "J": "Luxury digital invitation + RSVP + wedding/event website",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 190,
+   "cells": {
+    "A": 189,
+    "B": "Amrit Dhillon-Bains / Anais Events",
+    "C": "@anaisevents",
+    "D": "instagram.com/anaisevents",
+    "E": "Not specified",
+    "F": "California",
+    "G": 263600,
+    "H": "C - Large",
+    "I": "Focus: luxury weddings / events. Premium positioning; pitch bespoke, polished digital invites.",
+    "J": "Luxury digital invitation + RSVP + wedding/event website",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 191,
+   "cells": {
+    "A": 190,
+    "B": "CHRISTINA MANDRELL",
+    "C": "@christinamandrell",
+    "D": "instagram.com/christinamandrell",
+    "E": "Not specified",
+    "F": "United States",
+    "G": 197500,
+    "H": "C - Large",
+    "I": "General events account; specific niche not captured, check the bio before pitching. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Branded invitation + RSVP microsite + event information page",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 192,
+   "cells": {
+    "A": 191,
+    "B": "Proposal Planners",
+    "C": "@partyoftwogroup",
+    "D": "instagram.com/partyoftwogroup",
+    "E": "Not specified",
+    "F": "United States",
+    "G": 151400,
+    "H": "C - Large",
+    "I": "Focus: luxury proposals / events. Small guest lists; simple digital invites or announcement pages fit. Premium positioning; pitch bespoke, polished digital invites.",
+    "J": "Luxury digital invitation + RSVP + wedding/event website",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 193,
+   "cells": {
+    "A": 192,
+    "B": "Birch Event Design",
+    "C": "@bircheventdesign",
+    "D": "instagram.com/bircheventdesign",
+    "E": "Not specified",
+    "F": "United States",
+    "G": 131700,
+    "H": "C - Large",
+    "I": "Focus: event design. Strongly visual brand; invites that match their design style are an easy upsell.",
+    "J": "Digital lookbook + interactive invite + package/booking page",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 194,
+   "cells": {
+    "A": 193,
+    "B": "Pretty Posh Parties",
+    "C": "@prettyposhparties",
+    "D": "instagram.com/prettyposhparties",
+    "E": "Not specified",
+    "F": "United States",
+    "G": 130000,
+    "H": "C - Large",
+    "I": "Focus: party planning. Frequent smaller social events; quick-turn digital invites suit them.",
+    "J": "Interactive digital invite + RSVP + event details",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 195,
+   "cells": {
+    "A": 194,
+    "B": "Sacks Productions",
+    "C": "@sacks_productions",
+    "D": "instagram.com/sacks_productions",
+    "E": "Not specified",
+    "F": "United States",
+    "G": 121900,
+    "H": "C - Large",
+    "I": "Focus: event production. Attendees need registration/RSVP and agenda info; a branded event page fits.",
+    "J": "Branded event microsite + registration + attendee guide",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 196,
+   "cells": {
+    "A": 195,
+    "B": "Pep Productions",
+    "C": "@pep_ent",
+    "D": "instagram.com/pep_ent",
+    "E": "Not specified",
+    "F": "United States",
+    "G": 120900,
+    "H": "C - Large",
+    "I": "Focus: event production. Attendees need registration/RSVP and agenda info; a branded event page fits.",
+    "J": "Branded event microsite + registration + attendee guide",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 197,
+   "cells": {
+    "A": 196,
+    "B": "Aliana Events",
+    "C": "@alianaevents",
+    "D": "instagram.com/alianaevents",
+    "E": "Not specified",
+    "F": "United States",
+    "G": 120200,
+    "H": "C - Large",
+    "I": "Focus: wedding / event planning. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Luxury digital invitation + RSVP + wedding/event website",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 198,
+   "cells": {
+    "A": 197,
+    "B": "Book Bound Events",
+    "C": "@bookboundevents",
+    "D": "instagram.com/bookboundevents",
+    "E": "Not specified",
+    "F": "United States",
+    "G": 114700,
+    "H": "C - Large",
+    "I": "General events account; specific niche not captured, check the bio before pitching. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Branded invitation + RSVP microsite + event information page",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 199,
+   "cells": {
+    "A": 198,
+    "B": "House of Bash ATL",
+    "C": "@houseofbashatl",
+    "D": "instagram.com/houseofbashatl",
+    "E": "Atlanta",
+    "F": "Georgia",
+    "G": 111500,
+    "H": "C - Large",
+    "I": "Weddings + florist, Knot Hall of Fame. The Knot Hall of Fame; WeddingWire Best of Weddings since 2014; also a florist. Strongly visual brand; invites that match their design style are an easy upsell.",
+    "J": "Digital invites matched to their floral/decor styling",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 200,
+   "cells": {
+    "A": 199,
+    "B": "LLG Events",
+    "C": "@llgevents",
+    "D": "instagram.com/llgevents",
+    "E": "New York",
+    "F": "New York",
+    "G": 107800,
+    "H": "C - Large",
+    "I": "Focus: luxury weddings / events. Premium positioning; pitch bespoke, polished digital invites.",
+    "J": "Luxury digital invitation + RSVP + wedding/event website",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 201,
+   "cells": {
+    "A": 200,
+    "B": "Marcy Blum",
+    "C": "@marcyblum",
+    "D": "instagram.com/marcyblum",
+    "E": "New York",
+    "F": "New York",
+    "G": 105600,
+    "H": "C - Large",
+    "I": "Focus: luxury weddings / events. Premium positioning; pitch bespoke, polished digital invites.",
+    "J": "Luxury digital invitation + RSVP + wedding/event website",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 202,
+   "cells": {
+    "A": 201,
+    "B": "Frantastic Events",
+    "C": "@frantasticevents",
+    "D": "instagram.com/frantasticevents",
+    "E": "Not specified",
+    "F": "United States",
+    "G": 102400,
+    "H": "C - Large",
+    "I": "Focus: event planning. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Branded invitation + RSVP microsite + event information page",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 203,
+   "cells": {
+    "A": 202,
+    "B": "Exquisite Events",
+    "C": "@xquisiteevents",
+    "D": "instagram.com/xquisiteevents",
+    "E": "Not specified",
+    "F": "United States",
+    "G": 98800,
+    "H": "C - Large",
+    "I": "Focus: event planning. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Branded invitation + RSVP microsite + event information page",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 204,
+   "cells": {
+    "A": 203,
+    "B": "Hello Pretty Events",
+    "C": "@helloprettyevents",
+    "D": "instagram.com/helloprettyevents",
+    "E": "Not specified",
+    "F": "United States",
+    "G": 98600,
+    "H": "C - Large",
+    "I": "Focus: wedding / event planning. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Luxury digital invitation + RSVP + wedding/event website",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 205,
+   "cells": {
+    "A": 204,
+    "B": "Wife of the Party",
+    "C": "@wifeoftheparty",
+    "D": "instagram.com/wifeoftheparty",
+    "E": "Not specified",
+    "F": "United States",
+    "G": 85900,
+    "H": "C - Large",
+    "I": "Focus: event fabrication / design. Strongly visual brand; invites that match their design style are an easy upsell. Frequent smaller social events; quick-turn digital invites suit them.",
+    "J": "Digital lookbook + interactive invite + package/booking page",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 206,
+   "cells": {
+    "A": 205,
+    "B": "Amaryllis Inc.",
+    "C": "@amaryllisinc",
+    "D": "instagram.com/amaryllisinc",
+    "E": "Not specified",
+    "F": "United States",
+    "G": 84600,
+    "H": "C - Large",
+    "I": "Focus: event design. Strongly visual brand; invites that match their design style are an easy upsell.",
+    "J": "Digital lookbook + interactive invite + package/booking page",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 207,
+   "cells": {
+    "A": 206,
+    "B": "Bajo La Luna Events",
+    "C": "@bajolaluna_events",
+    "D": "instagram.com/bajolaluna_events",
+    "E": "Not specified",
+    "F": "United States",
+    "G": 83800,
+    "H": "C - Large",
+    "I": "Focus: proposals / elopements. Small guest lists; simple digital invites or announcement pages fit.",
+    "J": "Branded invitation + RSVP microsite + event information page",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 208,
+   "cells": {
+    "A": 207,
+    "B": "Pretty Sweet Deets",
+    "C": "@prettysweetdeets",
+    "D": "instagram.com/prettysweetdeets",
+    "E": "Not specified",
+    "F": "United States",
+    "G": 77600,
+    "H": "C - Large",
+    "I": "Focus: wedding / event planning. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Luxury digital invitation + RSVP + wedding/event website",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 209,
+   "cells": {
+    "A": 208,
+    "B": "Akeshi Akinseye",
+    "C": "@keshevents",
+    "D": "instagram.com/keshevents",
+    "E": "Not specified",
+    "F": "United States",
+    "G": 74700,
+    "H": "C - Large",
+    "I": "Focus: event planning. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Branded invitation + RSVP microsite + event information page",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 210,
+   "cells": {
+    "A": 209,
+    "B": "Kat Saenz Productions",
+    "C": "@katsaenzproductions",
+    "D": "instagram.com/katsaenzproductions",
+    "E": "Not specified",
+    "F": "United States",
+    "G": 74000,
+    "H": "C - Large",
+    "I": "Focus: experiential events. Attendees need registration/RSVP and agenda info; a branded event page fits.",
+    "J": "Branded event microsite + registration + attendee guide",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 211,
+   "cells": {
+    "A": 210,
+    "B": "Gender Reveal Miami",
+    "C": "@genderrevealmiami",
+    "D": "instagram.com/genderrevealmiami",
+    "E": "Miami",
+    "F": "Florida",
+    "G": 69800,
+    "H": "C - Large",
+    "I": "Focus: party / event planning. Frequent smaller social events; quick-turn digital invites suit them.",
+    "J": "Interactive digital invite + RSVP + event details",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 212,
+   "cells": {
+    "A": 211,
+    "B": "Kat Minassi Events & Design",
+    "C": "@katminassievents",
+    "D": "instagram.com/katminassievents",
+    "E": "Not specified",
+    "F": "United States",
+    "G": 69700,
+    "H": "C - Large",
+    "I": "Focus: event design. Strongly visual brand; invites that match their design style are an easy upsell.",
+    "J": "Digital lookbook + interactive invite + package/booking page",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 213,
+   "cells": {
+    "A": 212,
+    "B": "Laura Ritchie / Grit & Grace",
+    "C": "@gritandgraceinc",
+    "D": "instagram.com/gritandgraceinc",
+    "E": "Not specified",
+    "F": "United States",
+    "G": 68800,
+    "H": "C - Large",
+    "I": "Focus: event design. Strongly visual brand; invites that match their design style are an easy upsell.",
+    "J": "Digital lookbook + interactive invite + package/booking page",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 214,
+   "cells": {
+    "A": 213,
+    "B": "4 Chic Parties",
+    "C": "@bambinisoiree",
+    "D": "instagram.com/bambinisoiree",
+    "E": "Not specified",
+    "F": "United States",
+    "G": 67500,
+    "H": "C - Large",
+    "I": "Focus: party decor / planning. Strongly visual brand; invites that match their design style are an easy upsell. Frequent smaller social events; quick-turn digital invites suit them.",
+    "J": "Interactive digital invite + RSVP + event details",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 215,
+   "cells": {
+    "A": 214,
+    "B": "One Inspired Party",
+    "C": "@oneinspiredparty",
+    "D": "instagram.com/oneinspiredparty",
+    "E": "Miami",
+    "F": "Florida",
+    "G": 66300,
+    "H": "C - Large",
+    "I": "Focus: wedding / family / corporate. Attendees need registration/RSVP and agenda info; a branded event page fits. Frequent smaller social events; quick-turn digital invites suit them.",
+    "J": "Branded event microsite + registration + attendee guide",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 216,
+   "cells": {
+    "A": 215,
+    "B": "Wild Heart Events",
+    "C": "@wild_heart_events",
+    "D": "instagram.com/wild_heart_events",
+    "E": "Not specified",
+    "F": "United States",
+    "G": 58200,
+    "H": "C - Large",
+    "I": "Focus: event design / planning. Strongly visual brand; invites that match their design style are an easy upsell.",
+    "J": "Digital lookbook + interactive invite + package/booking page",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 217,
+   "cells": {
+    "A": 216,
+    "B": "Less Stress Events",
+    "C": "@less.stress.events",
+    "D": "instagram.com/less.stress.events",
+    "E": "Not specified",
+    "F": "United States",
+    "G": 55800,
+    "H": "C - Large",
+    "I": "Focus: wedding planning. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Luxury digital invitation + RSVP + wedding/event website",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 218,
+   "cells": {
+    "A": 217,
+    "B": "Bach to Basic",
+    "C": "@bachtobasic",
+    "D": "instagram.com/bachtobasic",
+    "E": "Not specified",
+    "F": "United States",
+    "G": 55700,
+    "H": "C - Large",
+    "I": "Focus: bachelorette planning. Frequent smaller social events; quick-turn digital invites suit them.",
+    "J": "Interactive digital invite + RSVP + event details",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 219,
+   "cells": {
+    "A": 218,
+    "B": "Picnics in the City",
+    "C": "@picnicsinthecity",
+    "D": "instagram.com/picnicsinthecity",
+    "E": "Not specified",
+    "F": "United States",
+    "G": 55500,
+    "H": "C - Large",
+    "I": "Focus: event design / production. Attendees need registration/RSVP and agenda info; a branded event page fits. Strongly visual brand; invites that match their design style are an easy upsell.",
+    "J": "Branded event microsite + registration + attendee guide",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 220,
+   "cells": {
+    "A": 219,
+    "B": "Mirror Mirror Events & Design",
+    "C": "@mirrormirrordesigns",
+    "D": "instagram.com/mirrormirrordesigns",
+    "E": "Not specified",
+    "F": "United States",
+    "G": 55000,
+    "H": "C - Large",
+    "I": "Focus: event design. Strongly visual brand; invites that match their design style are an easy upsell.",
+    "J": "Digital lookbook + interactive invite + package/booking page",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 221,
+   "cells": {
+    "A": 220,
+    "B": "The Cen Approach",
+    "C": "@thecenapproach",
+    "D": "instagram.com/thecenapproach",
+    "E": "TX / Atlanta / Birmingham",
+    "G": 51000,
+    "H": "C - Large",
+    "I": "Focus: luxury event decor. Strongly visual brand; invites that match their design style are an easy upsell. Premium positioning; pitch bespoke, polished digital invites.",
+    "J": "Luxury digital invitation + RSVP + wedding/event website",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 222,
+   "cells": {
+    "A": 221,
+    "B": "Norma Cohen Productions",
+    "C": "@normacohenproductions",
+    "D": "instagram.com/normacohenproductions",
+    "E": "Not specified",
+    "F": "United States",
+    "G": 50600,
+    "H": "C - Large",
+    "I": "Focus: event production. Attendees need registration/RSVP and agenda info; a branded event page fits.",
+    "J": "Branded event microsite + registration + attendee guide",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 223,
+   "cells": {
+    "A": 222,
+    "B": "Spectrum Fitness Productions",
+    "C": "@spectrumfitnessproductions",
+    "D": "instagram.com/spectrumfitnessproductions",
+    "E": "Not specified",
+    "F": "United States",
+    "G": 48700,
+    "H": "C - Large",
+    "I": "Focus: event production. Attendees need registration/RSVP and agenda info; a branded event page fits.",
+    "J": "Branded event microsite + registration + attendee guide",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 224,
+   "cells": {
+    "A": 223,
+    "B": "Deveilope Events",
+    "C": "@deveilopeevents",
+    "D": "instagram.com/deveilopeevents",
+    "E": "Not specified",
+    "F": "United States",
+    "G": 47400,
+    "H": "C - Large",
+    "I": "Focus: event planning / design. Strongly visual brand; invites that match their design style are an easy upsell.",
+    "J": "Digital lookbook + interactive invite + package/booking page",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 225,
+   "cells": {
+    "A": 224,
+    "B": "NX Level",
+    "C": "@nxlevel",
+    "D": "instagram.com/nxlevel",
+    "E": "Not specified",
+    "F": "United States",
+    "G": 45900,
+    "H": "C - Large",
+    "I": "General events account; specific niche not captured, check the bio before pitching. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Branded invitation + RSVP microsite + event information page",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 226,
+   "cells": {
+    "A": 225,
+    "B": "Stay Golden Design",
+    "C": "@stay.goldendesign",
+    "D": "instagram.com/stay.goldendesign",
+    "E": "Not specified",
+    "F": "United States",
+    "G": 44200,
+    "H": "C - Large",
+    "I": "Focus: event design. Strongly visual brand; invites that match their design style are an easy upsell.",
+    "J": "Digital lookbook + interactive invite + package/booking page",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 227,
+   "cells": {
+    "A": 226,
+    "B": "Valley & Company Events",
+    "C": "@valleyandco",
+    "D": "instagram.com/valleyandco",
+    "E": "Seattle",
+    "F": "Washington",
+    "G": 44000,
+    "H": "C - Large",
+    "I": "Focus: wedding / event planning. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Luxury digital invitation + RSVP + wedding/event website",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 228,
+   "cells": {
+    "A": 227,
+    "B": "Jacin Fitzgerald",
+    "C": "@jacinfitzgerald",
+    "D": "instagram.com/jacinfitzgerald",
+    "E": "Not specified",
+    "F": "United States",
+    "G": 42200,
+    "H": "C - Large",
+    "I": "Focus: event design. Strongly visual brand; invites that match their design style are an easy upsell.",
+    "J": "Digital lookbook + interactive invite + package/booking page",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 229,
+   "cells": {
+    "A": 228,
+    "B": "Fabled Fantasy Events",
+    "C": "@fabledfantasyevents",
+    "D": "instagram.com/fabledfantasyevents",
+    "E": "Not specified",
+    "F": "United States",
+    "G": 41800,
+    "H": "C - Large",
+    "I": "Focus: events / conventions. Attendees need registration/RSVP and agenda info; a branded event page fits.",
+    "J": "Branded invitation + RSVP microsite + event information page",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 230,
+   "cells": {
+    "A": 229,
+    "B": "The Vow Weddings",
+    "C": "@thevowweddings",
+    "D": "instagram.com/thevowweddings",
+    "E": "Not specified",
+    "F": "United States",
+    "G": 41300,
+    "H": "C - Large",
+    "I": "Focus: wedding planning. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Luxury digital invitation + RSVP + wedding/event website",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 231,
+   "cells": {
+    "A": 230,
+    "B": "BachBoss",
+    "C": "@bachboss_",
+    "D": "instagram.com/bachboss_",
+    "E": "Not specified",
+    "F": "United States",
+    "G": 41200,
+    "H": "C - Large",
+    "I": "Focus: luxury party planning. Frequent smaller social events; quick-turn digital invites suit them. Premium positioning; pitch bespoke, polished digital invites.",
+    "J": "Interactive digital invite + RSVP + event details",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 232,
+   "cells": {
+    "A": 231,
+    "B": "Lisa Lafferty Events",
+    "C": "@lisalaffertyevents",
+    "D": "instagram.com/lisalaffertyevents",
+    "E": "Not specified",
+    "F": "United States",
+    "G": 41000,
+    "H": "C - Large",
+    "I": "Focus: event planning. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Branded invitation + RSVP microsite + event information page",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 233,
+   "cells": {
+    "A": 232,
+    "B": "Designs by Ahn NYC",
+    "C": "@designsbyahnnyc",
+    "D": "instagram.com/designsbyahnnyc",
+    "E": "New York",
+    "F": "New York",
+    "G": 40000,
+    "H": "C - Large",
+    "I": "Focus: event design. Strongly visual brand; invites that match their design style are an easy upsell.",
+    "J": "Digital lookbook + interactive invite + package/booking page",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 234,
+   "cells": {
+    "A": 233,
+    "B": "Tracy Taylor Ward Design",
+    "C": "@tracytaylorward",
+    "D": "instagram.com/tracytaylorward",
+    "E": "New York",
+    "F": "New York",
+    "G": 37800,
+    "H": "C - Large",
+    "I": "Focus: event design / planning. Strongly visual brand; invites that match their design style are an easy upsell.",
+    "J": "Digital lookbook + interactive invite + package/booking page",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 235,
+   "cells": {
+    "A": 234,
+    "B": "Austin Moments Balloons",
+    "C": "@austin_moments_balloons",
+    "D": "instagram.com/austin_moments_balloons",
+    "E": "Austin",
+    "F": "Texas",
+    "G": 36800,
+    "H": "C - Large",
+    "I": "Focus: event styling. Strongly visual brand; invites that match their design style are an easy upsell.",
+    "J": "Branded invitation + RSVP microsite + event information page",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 236,
+   "cells": {
+    "A": 235,
+    "B": "Theme Queens",
+    "C": "@themequeens_",
+    "D": "instagram.com/themequeens_",
+    "E": "Not specified",
+    "F": "New York / New Jersey",
+    "G": 36400,
+    "H": "C - Large",
+    "I": "Focus: luxury event planning / design. Strongly visual brand; invites that match their design style are an easy upsell. Premium positioning; pitch bespoke, polished digital invites.",
+    "J": "Luxury digital invitation + RSVP + wedding/event website",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 237,
+   "cells": {
+    "A": 236,
+    "B": "Sweet & Fancy Events",
+    "C": "@sweetandfancyevents",
+    "D": "instagram.com/sweetandfancyevents",
+    "E": "Not specified",
+    "F": "United States",
+    "G": 34300,
+    "H": "C - Large",
+    "I": "Focus: event planning. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Branded invitation + RSVP microsite + event information page",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 238,
+   "cells": {
+    "A": 237,
+    "B": "Sara Renee Events",
+    "C": "@sarareneeevents",
+    "D": "instagram.com/sarareneeevents",
+    "E": "Not specified",
+    "F": "United States",
+    "G": 33200,
+    "H": "C - Large",
+    "I": "Focus: event planning. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Branded invitation + RSVP microsite + event information page",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 239,
+   "cells": {
+    "A": 238,
+    "B": "Got Your Bash",
+    "C": "@gotyourbash",
+    "D": "instagram.com/gotyourbash",
+    "E": "Not specified",
+    "F": "United States",
+    "G": 32800,
+    "H": "C - Large",
+    "I": "Focus: party planning. Frequent smaller social events; quick-turn digital invites suit them.",
+    "J": "Interactive digital invite + RSVP + event details",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 240,
+   "cells": {
+    "A": 239,
+    "B": "Michelle Gainey (Lemiga)",
+    "C": "@lemiga",
+    "D": "instagram.com/lemiga",
+    "E": "Atlanta",
+    "F": "Georgia",
+    "G": 31900,
+    "H": "C - Large",
+    "I": "Weddings, events, brands, masterclass. Also runs a planning masterclass (@lemigamethod) and lifestyle brand. Attendees need registration/RSVP and agenda info; a branded event page fits.",
+    "J": "Digital invites + RSVP pages for corporate/social events",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 241,
+   "cells": {
+    "A": 240,
+    "B": "Adine Plans the Party",
+    "C": "@adineplanstheparty",
+    "D": "instagram.com/adineplanstheparty",
+    "E": "Not specified",
+    "F": "United States",
+    "G": 31300,
+    "H": "C - Large",
+    "I": "Focus: party planning. Frequent smaller social events; quick-turn digital invites suit them.",
+    "J": "Interactive digital invite + RSVP + event details",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 242,
+   "cells": {
+    "A": 241,
+    "B": "Annie Campbell",
+    "C": "@annielcampbell",
+    "D": "instagram.com/annielcampbell",
+    "E": "Not specified",
+    "F": "United States",
+    "G": 30900,
+    "H": "C - Large",
+    "I": "Focus: event planning. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Branded invitation + RSVP microsite + event information page",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 243,
+   "cells": {
+    "A": 243,
+    "B": "A Particular Event",
+    "C": "@aparticularevent",
+    "D": "instagram.com/aparticularevent",
+    "E": "Houston",
+    "F": "Texas",
+    "G": 1139,
+    "H": "B - Small",
+    "I": "Focus: weddings / corporate / floral / decor. Attendees need registration/RSVP and agenda info; a branded event page fits. Strongly visual brand; invites that match their design style are an easy upsell.",
+    "J": "Branded event microsite + registration + attendee guide",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 244,
+   "cells": {
+    "A": 244,
+    "B": "AM to PM Planners",
+    "C": "@amtopmplanners",
+    "D": "instagram.com/amtopmplanners",
+    "E": "Atlanta",
+    "F": "Georgia",
+    "G": 289,
+    "H": "B - Small",
+    "I": "Focus: birthdays / showers / corporate. Attendees need registration/RSVP and agenda info; a branded event page fits. Frequent smaller social events; quick-turn digital invites suit them.",
+    "J": "Branded event microsite + registration + attendee guide",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 245,
+   "cells": {
+    "A": 245,
+    "B": "Amanda Graham Events",
+    "C": "@amandagrahamevents",
+    "D": "instagram.com/amandagrahamevents",
+    "E": "Miami",
+    "F": "Florida",
+    "G": 3692,
+    "H": "A - Strong",
+    "I": "Focus: weddings / celebrations / corporate. Attendees need registration/RSVP and agenda info; a branded event page fits.",
+    "J": "Branded event microsite + registration + attendee guide",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 246,
+   "cells": {
+    "A": 246,
+    "B": "Amuse Event Co",
+    "C": "@amuseeventco",
+    "D": "instagram.com/amuseeventco",
+    "E": "Austin",
+    "F": "Texas",
+    "G": 1168,
+    "H": "B - Small",
+    "I": "Weddings, Austin + Grand Rapids MI. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 247,
+   "cells": {
+    "A": 247,
+    "B": "Bashify",
+    "C": "@bashify.co",
+    "D": "instagram.com/bashify.co",
+    "E": "Dallas",
+    "F": "Texas",
+    "G": "116,00",
+    "H": "C - Large",
+    "I": "Focus: birthdays / showers / corporate. Attendees need registration/RSVP and agenda info; a branded event page fits. Frequent smaller social events; quick-turn digital invites suit them.",
+    "J": "Branded event microsite + registration + attendee guide",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 248,
+   "cells": {
+    "A": 248,
+    "B": "Bianca Nichole & Co",
+    "C": "@biancanichole_andco",
+    "D": "instagram.com/biancanichole_andco",
+    "E": "Austin",
+    "F": "Texas",
+    "G": 5890,
+    "H": "A - Strong",
+    "I": "Weddings + social events, Austin / Raleigh. Team of planners serving Austin and Raleigh; 22+ years of combined experience. Frequent smaller social events; quick-turn digital invites suit them.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 249,
+   "cells": {
+    "A": 249,
+    "B": "EMRG Media",
+    "C": "@emrgmedia",
+    "D": "instagram.com/emrgmedia",
+    "E": "New York",
+    "F": "New York",
+    "G": 38300,
+    "H": "C - Large",
+    "I": "Focus: corporate / experiential events. Attendees need registration/RSVP and agenda info; a branded event page fits.",
+    "J": "Branded event microsite + registration + attendee guide",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 250,
+   "cells": {
+    "A": 250,
+    "B": "Events by Nya",
+    "C": "@eventsbynya",
+    "D": "instagram.com/eventsbynya",
+    "E": "Chicago",
+    "F": "Illinois",
+    "G": 238,
+    "H": "B - Small",
+    "I": "Focus: wedding / corporate / nonprofit. Attendees need registration/RSVP and agenda info; a branded event page fits.",
+    "J": "Branded event microsite + registration + attendee guide",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 251,
+   "cells": {
+    "A": 251,
+    "B": "Events in a Crunch",
+    "C": "@eventsinacrunch",
+    "D": "instagram.com/eventsinacrunch",
+    "E": "Austin",
+    "F": "Texas",
+    "G": 1637,
+    "H": "B - Small",
+    "I": "Austin wedding planner. Month-of and last-minute coordination in Austin. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 252,
+   "cells": {
+    "A": 253,
+    "B": "In Ink Weddings + Events",
+    "C": "@ininkweddings",
+    "D": "instagram.com/ininkweddings",
+    "E": "Austin",
+    "F": "Texas",
+    "G": 2591,
+    "H": "A - Strong",
+    "I": "Design-forward weddings, destination. \"Messy luxury\" design style; planning since 2021. Guests often travel, so a digital invite with itinerary/travel info adds real value. Strongly visual brand; invites that match their design style are an easy upsell.",
+    "J": "Digital save-the-dates + guest travel/itinerary page",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 253,
+   "cells": {
+    "A": 255,
+    "B": "Kate Edmonds Events",
+    "C": "@kateedmondsevents",
+    "D": "instagram.com/kateedmondsevents",
+    "E": "New York",
+    "F": "New York",
+    "G": 3309,
+    "H": "A - Strong",
+    "I": "Focus: wedding / event planning. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Luxury digital invitation + RSVP + wedding/event website",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 254,
+   "cells": {
+    "A": 256,
+    "B": "Kontour Event Management",
+    "C": "@kontourevents",
+    "D": "instagram.com/kontourevents",
+    "E": "Atlanta",
+    "F": "Georgia",
+    "G": 689,
+    "H": "B - Small",
+    "I": "Focus: corporate / social / branded. Attendees need registration/RSVP and agenda info; a branded event page fits. Frequent smaller social events; quick-turn digital invites suit them.",
+    "J": "Branded event microsite + registration + attendee guide",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 255,
+   "cells": {
+    "A": 257,
+    "B": "LennsFest Events",
+    "C": "@lennsfestevents",
+    "D": "instagram.com/lennsfestevents",
+    "E": "Austin",
+    "F": "Texas",
+    "G": 237,
+    "H": "B - Small",
+    "I": "Sporting, corporate + social events. Full-service event planning and production for sporting, corporate and social events. Attendees need registration/RSVP and agenda info; a branded event page fits. Frequent smaller social events; quick-turn digital invites suit them.",
+    "J": "Digital invites + RSVP pages for corporate/social events",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 256,
+   "cells": {
+    "A": 258,
+    "B": "Loretta Lester Party Planning",
+    "C": "@lorettalesterpartyplanning",
+    "D": "instagram.com/lorettalesterpartyplanning",
+    "E": "New York",
+    "F": "New York",
+    "G": 832,
+    "H": "B - Small",
+    "I": "Focus: party planning. Frequent smaller social events; quick-turn digital invites suit them.",
+    "J": "Interactive digital invite + RSVP + event details",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 257,
+   "cells": {
+    "A": 259,
+    "B": "Lotus Events TX",
+    "C": "@lotuseventstx",
+    "D": "instagram.com/lotuseventstx",
+    "E": "Austin",
+    "F": "Texas",
+    "G": 2687,
+    "H": "A - Strong",
+    "I": "Weddings + events, 10+ years, nationwide. 10+ years; serves Texas and travels nationwide. Guests often travel, so a digital invite with itinerary/travel info adds real value.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 258,
+   "cells": {
+    "A": 260,
+    "B": "Lush Couture Events",
+    "C": "@lushcoutureevents",
+    "D": "instagram.com/lushcoutureevents",
+    "E": "Washington, DC Metro",
+    "G": 6657,
+    "H": "A - Strong",
+    "I": "Focus: luxury corporate / weddings. Attendees need registration/RSVP and agenda info; a branded event page fits. Premium positioning; pitch bespoke, polished digital invites.",
+    "J": "Branded event microsite + registration + attendee guide",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 259,
+   "cells": {
+    "A": 261,
+    "B": "Michigan Avenue Events",
+    "C": "@michiganavenueevents",
+    "D": "instagram.com/michiganavenueevents",
+    "E": "Chicago",
+    "F": "Illinois",
+    "G": 21400,
+    "H": "A - Strong",
+    "I": "Focus: luxury wedding / event planning. Premium positioning; pitch bespoke, polished digital invites.",
+    "J": "Luxury digital invitation + RSVP + wedding/event website",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 260,
+   "cells": {
+    "A": 263,
+    "B": "Next Chapter Weddings (Brandi Swanson)",
+    "C": "@next_chapter_weddings",
+    "D": "instagram.com/next_chapter_weddings",
+    "E": "Houston",
+    "F": "Texas",
+    "G": 2735,
+    "H": "A - Strong",
+    "I": "Full + partial planning, design, coordination, Houston/Austin/San Antonio. Attendees need registration/RSVP and agenda info; a branded event page fits. Strongly visual brand; invites that match their design style are an easy upsell.",
+    "J": "Digital invites + RSVP pages for corporate/social events",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 261,
+   "cells": {
+    "A": 264,
+    "B": "On Reserve Events",
+    "C": "@onreserveevents",
+    "D": "instagram.com/onreserveevents",
+    "E": "New York",
+    "F": "New York",
+    "G": 6332,
+    "H": "A - Strong",
+    "I": "Focus: weddings / private events. Frequent smaller social events; quick-turn digital invites suit them.",
+    "J": "Luxury digital invitation + RSVP + wedding/event website",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 262,
+   "cells": {
+    "A": 265,
+    "B": "Perfect Wedding NYC",
+    "C": "@perfectweddingnyc",
+    "D": "instagram.com/perfectweddingnyc",
+    "E": "New York",
+    "F": "New York",
+    "G": 5525,
+    "H": "A - Strong",
+    "I": "Focus: wedding planning. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Luxury digital invitation + RSVP + wedding/event website",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 263,
+   "cells": {
+    "A": 266,
+    "B": "PPL Events",
+    "C": "@pplevents",
+    "D": "instagram.com/pplevents",
+    "E": "New York",
+    "F": "New York",
+    "G": 1834,
+    "H": "B - Small",
+    "I": "Focus: event management. Attendees need registration/RSVP and agenda info; a branded event page fits.",
+    "J": "Branded event microsite + registration + attendee guide",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 264,
+   "cells": {
+    "A": 267,
+    "B": "SB Events Co.",
+    "C": "@sbeventsandco",
+    "D": "instagram.com/sbeventsandco",
+    "E": "Dallas",
+    "F": "Texas",
+    "G": 9415,
+    "H": "A - Strong",
+    "I": "Focus: weddings / multicultural / corporate. Multiple events per wedding; one digital link covering every ceremony is a strong selling point. Attendees need registration/RSVP and agenda info; a branded event page fits.",
+    "J": "Branded event microsite + registration + attendee guide",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 265,
+   "cells": {
+    "A": 268,
+    "B": "Sequence Events",
+    "C": "@sequenceevents",
+    "D": "instagram.com/sequenceevents",
+    "E": "New York",
+    "F": "New York",
+    "G": 5899,
+    "H": "A - Strong",
+    "I": "Focus: event management. Attendees need registration/RSVP and agenda info; a branded event page fits.",
+    "J": "Branded event microsite + registration + attendee guide",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 266,
+   "cells": {
+    "A": 269,
+    "B": "ShimmerNYC",
+    "D": "instagram.com/shimmernyc_events",
+    "E": "New York",
+    "F": "New York",
+    "G": 3880,
+    "H": "A - Strong",
+    "I": "Focus: event planning. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Branded invitation + RSVP microsite + event information page",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 267,
+   "cells": {
+    "A": 270,
+    "B": "Simply XO Events",
+    "C": "@simplyxoevents",
+    "D": "instagram.com/simplyxoevents",
+    "E": "Austin",
+    "F": "Texas",
+    "G": 9756,
+    "H": "A - Strong",
+    "I": "Month-of, planning + design. Month-of coordination, planning and design; memorable, sophisticated, stylish. Strongly visual brand; invites that match their design style are an easy upsell.",
+    "J": "Custom digital invite + RSVP / wedding website add-on",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 268,
+   "cells": {
+    "A": 271,
+    "B": "Sweetchic Events",
+    "C": "@sweetchicevents",
+    "D": "instagram.com/sweetchicevents",
+    "E": "Chicago",
+    "F": "Illinois",
+    "G": 3219,
+    "H": "A - Strong",
+    "I": "Focus: wedding / event planning. Couples/clients need invites and RSVP tracking; a digital invite or event page saves them time.",
+    "J": "Luxury digital invitation + RSVP + wedding/event website",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 269,
+   "cells": {
+    "A": 272,
+    "B": "Teresa Blumberg Events",
+    "C": "@teresablumbergevents",
+    "D": "instagram.com/teresablumbergevents",
+    "E": "Miami",
+    "F": "Florida",
+    "G": 3081,
+    "H": "A - Strong",
+    "I": "Focus: wedding / corporate / social. Attendees need registration/RSVP and agenda info; a branded event page fits. Frequent smaller social events; quick-turn digital invites suit them.",
+    "J": "Branded event microsite + registration + attendee guide",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 270,
+   "cells": {
+    "A": 273,
+    "B": "The Vow Factor Events",
+    "C": "@thevowfactorevents",
+    "D": "instagram.com/thevowfactorevents",
+    "E": "Chicago",
+    "F": "Illinois",
+    "G": 685,
+    "H": "B - Small",
+    "I": "Focus: luxury weddings / milestones / corporate. Attendees need registration/RSVP and agenda info; a branded event page fits. Premium positioning; pitch bespoke, polished digital invites.",
+    "J": "Branded event microsite + registration + attendee guide",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 271,
+   "cells": {
+    "A": 274,
+    "B": "Touch of Jewel Events & Designs",
+    "C": "@touch_of_jewel",
+    "D": "instagram.com/touch_of_jewel",
+    "E": "Dallas",
+    "F": "Texas",
+    "G": 17400,
+    "H": "A - Strong",
+    "I": "Focus: weddings / corporate / brand activations. Attendees need registration/RSVP and agenda info; a branded event page fits. Strongly visual brand; invites that match their design style are an easy upsell.",
+    "J": "Branded event microsite + registration + attendee guide",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 272,
+   "cells": {
+    "A": 275,
+    "B": "Trifecta Event Management",
+    "C": "@trifectaem",
+    "D": "instagram.com/trifectaem",
+    "E": "Dallas",
+    "F": "Texas",
+    "G": 1564,
+    "H": "B - Small",
+    "I": "Focus: corporate / social. Attendees need registration/RSVP and agenda info; a branded event page fits. Frequent smaller social events; quick-turn digital invites suit them.",
+    "J": "Branded event microsite + registration + attendee guide",
+    "K": "Not contacted"
+   }
+  },
+  {
+   "row": 273,
+   "cells": {
+    "A": 276,
+    "B": "Weddingerah",
+    "C": "@weddingerah",
+    "D": "instagram.com/weddingerah",
+    "E": "Dallas",
+    "F": "Texas",
+    "G": 66300,
+    "H": "C - Large",
+    "I": "Destination event planning + production, based in Dallas. Destination event planning, production and design; featured by The Wed and Loverly. Guests often travel, so a digital invite with itinerary/travel info adds real value. Attendees need registration/RSVP and agenda info; a branded event page fits.",
+    "J": "Digital save-the-dates + guest travel/itinerary page",
+    "K": "Not contacted"
+   }
+  }
+ ]
+}

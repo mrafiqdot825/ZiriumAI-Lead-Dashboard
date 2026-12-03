@@ -1,0 +1,383 @@
+{
+ "source_file": "Saudia_Outreach_Zirium_1.xlsx",
+ "sheet": "Leads",
+ "md5": "b67969113de397ce19b08e72203b39d0",
+ "row_count_nonblank": 21,
+ "max_row": 21,
+ "note": "cells keyed by Excel column letter; blank cells omitted; 'row' is the Excel row number",
+ "formulas": {
+  "I3": "=+966534775856",
+  "I4": "=966506030842",
+  "I8": "=+966507171234",
+  "I12": "=966 50 057 5802 |info@zivratech.com"
+ },
+ "hyperlink_targets": {
+  "D3": "https://www.linkedin.com/company/softwaretricks/",
+  "F3": "https://www.linkedin.com/in/ahmadabdu994/",
+  "H3": "https://software-tricks.com/",
+  "D4": "https://www.linkedin.com/company/araby-ai/",
+  "F4": "https://www.linkedin.com/in/ali-hammadi-1b9a3514a/",
+  "H4": "https://araby.ai",
+  "D5": "https://www.linkedin.com/company/hudhud-ai/",
+  "F5": "https://www.linkedin.com/in/talomaireeni/",
+  "H5": "https://www.hudhud.ai",
+  "D6": "https://www.linkedin.com/company/aielements/",
+  "F6": "https://www.linkedin.com/in/faiz-babgi-31b15110/",
+  "H6": "http://www.ai-elements.com",
+  "I6": "mailto:info@ai-elements.com",
+  "D7": "https://www.linkedin.com/company/intellaworld/",
+  "F7": "https://www.linkedin.com/in/nour-taher/",
+  "H7": "https://intella.me/en",
+  "D8": "https://www.linkedin.com/company/hubot-sa/",
+  "F8": "https://www.linkedin.com/in/khalid-alhamad-4424a326a/",
+  "H8": "https://hubot.sa",
+  "D9": "https://www.linkedin.com/company/braincellsa/",
+  "F9": "https://www.linkedin.com/in/dr-abdulhammed-khairalddin-bds-mph-pmp%C2%AE-90389717a/",
+  "H9": "https://www.braincell.sa",
+  "D10": "https://www.linkedin.com/company/creative-sols/",
+  "F10": "https://www.linkedin.com/in/tayyab-ur-rehman-tahir-987b3113a/",
+  "H10": "https://www.creative-sols.com",
+  "D11": "https://www.linkedin.com/company/ejad-digital-solutions/",
+  "F11": "https://www.linkedin.com/in/saad-al-saad-012045183/",
+  "H11": "https://ejad.sa",
+  "I11": "mailto:info@ejad.sa",
+  "D12": "https://www.linkedin.com/company/zivra-technologies/",
+  "F12": "https://www.linkedin.com/in/maharoof-poolamanna/",
+  "H12": "http://zivratech.com",
+  "D13": "https://www.linkedin.com/company/sahabyah/",
+  "F13": "https://www.linkedin.com/in/almadhimo/",
+  "H13": "http://www.sahabyah.com",
+  "D14": "https://www.linkedin.com/company/pennysoftware/",
+  "F14": "https://www.linkedin.com/in/majid-aldalooj-11350724/",
+  "H14": "http://www.penny.co",
+  "D15": "https://www.linkedin.com/company/glameraglobal/",
+  "F15": "https://www.linkedin.com/in/mohamdhasan2030/",
+  "H15": "https://business.glamera.com",
+  "D16": "https://www.linkedin.com/company/bwatech/",
+  "F16": "https://www.linkedin.com/in/rasha-a-al-oraini-171b01100/",
+  "H16": "https://www.bwatech.sa",
+  "D17": "https://www.linkedin.com/company/wazi-sa/",
+  "F17": "https://www.linkedin.com/in/moath-ali-5b9317105/",
+  "H17": "https://wazi.sa/YOZI33",
+  "D18": "https://www.linkedin.com/company/logistics-technology-services/",
+  "F18": "https://www.linkedin.com/in/bader-juwaied/",
+  "H18": "http://www.lts.sa",
+  "D19": "https://www.linkedin.com/company/retm/",
+  "F19": "https://www.linkedin.com/in/faris-b-004392192/",
+  "H19": "https://retm.com.sa",
+  "D20": "https://www.linkedin.com/company/saudi-digitalization-ict/",
+  "F20": "https://www.linkedin.com/in/yasser-badr-b7660919/",
+  "H20": "http://www.saudidict.com",
+  "D21": "https://www.linkedin.com/company/high-point-technology/",
+  "F21": "https://www.linkedin.com/in/ibrahim-el-melegy-a34037164/",
+  "H21": "http://www.hp-tech.com"
+ },
+ "rows": [
+  {
+   "row": 1,
+   "cells": {
+    "A": "#",
+    "B": "Company Name",
+    "C": "Country",
+    "D": " Company's Linkedin",
+    "E": "Ceo Name",
+    "F": " Linkedin",
+    "G": "Status",
+    "H": "Website",
+    "I": "Contact Details",
+    "J": "Date Contacted",
+    "K": "Follow-up Date",
+    "L": "About"
+   }
+  },
+  {
+   "row": 2,
+   "cells": {
+    "A": "Saudia Tech Companies"
+   }
+  },
+  {
+   "row": 3,
+   "cells": {
+    "A": 1.0,
+    "B": "Software Tricks",
+    "C": "Riyadh",
+    "D": "(8) Software Tricks: Overview | LinkedIn",
+    "E": "Ahmed Mohammad Abdu",
+    "F": "Ahmad Mohammad Abdu | LinkedIn",
+    "G": "Message sent",
+    "H": "https://software-tricks.com",
+    "I": 966534775856,
+    "L": "Software company based in Saudi Arabia (details not verified)."
+   }
+  },
+  {
+   "row": 4,
+   "cells": {
+    "A": 2.0,
+    "B": "Araby.AI",
+    "C": "Riyadh",
+    "D": "Araby.AI | LinkedIn",
+    "E": "Ali Hammadi",
+    "F": "Ali Hammadi | LinkedIn",
+    "G": "Request Sent",
+    "H": "https://araby.ai",
+    "I": 966506030842,
+    "L": "Arabic generative AI platform with tools for content, marketing and business."
+   }
+  },
+  {
+   "row": 5,
+   "cells": {
+    "A": 3.0,
+    "B": "Hudhud Conversational AI",
+    "C": "Riyadh",
+    "D": "Hudhud Conversational AI | LinkedIn",
+    "E": "Tariq Alomaireeni",
+    "F": "Tariq Alomaireeni | LinkedIn",
+    "G": "Request Sent",
+    "H": "https://www.hudhud.ai",
+    "L": "No-code Arabic-first chatbot platform for customer engagement, including WhatsApp."
+   }
+  },
+  {
+   "row": 6,
+   "cells": {
+    "A": 4.0,
+    "B": "AiElements",
+    "C": "Riyadh",
+    "D": "AiElements | LinkedIn",
+    "E": "Faiz Babgi",
+    "F": "Faiz Babgi | LinkedIn",
+    "G": "Request Sent",
+    "H": "http://www.ai-elements.com",
+    "I": "info@ai-elements.com",
+    "L": "AI and data analytics solutions provider turning business data into AI automation."
+   }
+  },
+  {
+   "row": 7,
+   "cells": {
+    "A": 5.0,
+    "B": "intella",
+    "C": "Riyadh",
+    "D": "intella | LinkedIn",
+    "E": "Nour Taher - Co-Founder",
+    "F": "Nour Taher | LinkedIn",
+    "G": "Message sent",
+    "H": "https://intella.me/en",
+    "L": "Arabic-first speech-to-text and voice intelligence across 25 Arabic dialects."
+   }
+  },
+  {
+   "row": 8,
+   "cells": {
+    "A": 6.0,
+    "B": "HuBot",
+    "C": "Riyadh",
+    "D": "HuBot | LinkedIn",
+    "E": "Khalid Alhamad",
+    "F": "Khalid Alhamad | LinkedIn",
+    "G": "Request Sent",
+    "H": "https://hubot.sa",
+    "I": 966507171234,
+    "L": "Data analytics, AI/BI, chatbot and dashboard solutions for businesses and government."
+   }
+  },
+  {
+   "row": 9,
+   "cells": {
+    "A": 7.0,
+    "B": "Braincell",
+    "C": "Riyadh",
+    "D": "Braincell | LinkedIn",
+    "E": "Abdulhammed - MD",
+    "F": "Dr Abdulhammed khairalddin,BDs MPH PMP® | LinkedIn",
+    "G": "Request Sent",
+    "H": "https://www.braincell.sa",
+    "I": "hello@bcmtech.io",
+    "L": "AI platform for decision-making and automation: command center, data analytics, workflows."
+   }
+  },
+  {
+   "row": 10,
+   "cells": {
+    "A": 8.0,
+    "B": "Creative Solutions",
+    "C": "Riyadh",
+    "D": "Creative Solutions | LinkedIn",
+    "E": "Tayyad ur Rehman ",
+    "F": "Tayyab ur Rehman Tahir | LinkedIn",
+    "G": "Request Sent",
+    "H": "https://www.creative-sols.com",
+    "I": "+966593453627 | sales@creative-sols.com",
+    "L": "Web, mobile app, e-commerce, attendance and digital signage software development."
+   }
+  },
+  {
+   "row": 11,
+   "cells": {
+    "A": 9.0,
+    "B": "EJAD Digital Solutions",
+    "C": "Riyadh",
+    "D": "EJAD Digital Solutions | LinkedIn",
+    "E": "Saad Al Saad",
+    "F": "Saad Al saad | LinkedIn",
+    "G": "Request Sent",
+    "H": "https://ejad.sa",
+    "I": "info@ejad.sa | 0556680031",
+    "L": "Saudi software provider (Jeddah) for Odoo ERP, mobile apps, websites, BPM and AI."
+   }
+  },
+  {
+   "row": 12,
+   "cells": {
+    "A": 10.0,
+    "B": "Zivra Technologies",
+    "C": "Riyadh",
+    "D": "Zivra Technologies | LinkedIn",
+    "E": "Maharoof Poolamanna",
+    "F": "Maharoof Poolamanna | LinkedIn",
+    "G": "Request Sent",
+    "H": "http://zivratech.com",
+    "I": "=966 50 057 5802 |info@zivratech.com",
+    "L": "IT consulting and custom software: managed IT, data analytics, AI/ML, IoT, cybersecurity."
+   }
+  },
+  {
+   "row": 13,
+   "cells": {
+    "A": 11.0,
+    "B": "Sahabyah",
+    "C": "Riyadh",
+    "D": "Sahabyah | LinkedIn",
+    "E": "Mohammed Almadhi",
+    "F": "Mohammed AlMadhi | LinkedIn",
+    "G": "Request Sent",
+    "H": "http://www.sahabyah.com",
+    "I": "1‑303‑893‑0552",
+    "L": "Cloud software vendor and distributor based in Al Khobar."
+   }
+  },
+  {
+   "row": 14,
+   "cells": {
+    "A": 12.0,
+    "B": "Penny Software",
+    "C": "Riyadh",
+    "D": "Penny Software | LinkedIn",
+    "E": "Majid Aldalooj",
+    "F": "Majid Aldalooj | LinkedIn",
+    "G": "Message sent",
+    "H": "http://www.penny.co",
+    "I": "info@penny.ai",
+    "L": "Procurement and sourcing SaaS (procure-to-pay, spend management)."
+   }
+  },
+  {
+   "row": 15,
+   "cells": {
+    "A": 13.0,
+    "B": "Glamera",
+    "C": "Riyadh",
+    "D": "Glamera | LinkedIn",
+    "E": "Mohamed Hijazi",
+    "F": "MOHAMED HIJAZI | LinkedIn",
+    "G": "Request Sent",
+    "H": "https://business.glamera.com",
+    "I": "sales@glamera.com",
+    "L": "Beauty-booking SaaS platform with a payments product (Glamera Pay) for MENA."
+   }
+  },
+  {
+   "row": 16,
+   "cells": {
+    "A": 14.0,
+    "B": "BwaTech",
+    "C": "Riyadh",
+    "D": "BwaTech | LinkedIn",
+    "E": "Rasha A.Al-Oraini",
+    "F": "Rasha A. Al-Oraini | LinkedIn",
+    "G": "Request Sent",
+    "H": "https://www.bwatech.sa",
+    "J": "partnership form filled",
+    "L": "Fintech/IT company testing innovative services in the Saudi Central Bank sandbox."
+   }
+  },
+  {
+   "row": 17,
+   "cells": {
+    "A": 15.0,
+    "B": "Wazi",
+    "C": "Riyadh",
+    "D": "Wazi | LinkedIn",
+    "E": "Moath Ali",
+    "F": "Moath Ali | LinkedIn",
+    "G": "Request Sent",
+    "H": "https://wazi.sa/YOZI33",
+    "I": 599160494.0,
+    "L": "Property management software that automates asset and transaction operations."
+   }
+  },
+  {
+   "row": 18,
+   "cells": {
+    "A": 16.0,
+    "B": "LTS",
+    "C": "Riyadh",
+    "D": "LTS | LinkedIn",
+    "E": "Bader Juwaied",
+    "F": "Bader Juwaied | LinkedIn",
+    "G": "Request Sent",
+    "H": "http://www.LTS.sa",
+    "I": "sales@LTS.sa | +966 50 446 6188\nSupport",
+    "L": "IoT and automation solutions for energy, utilities, transport and security."
+   }
+  },
+  {
+   "row": 19,
+   "cells": {
+    "A": 17.0,
+    "B": "RETM",
+    "C": "Riyadh",
+    "D": "RETM | LinkedIn",
+    "E": "Faris B.",
+    "F": "Faris B. | LinkedIn",
+    "G": "Request Sent",
+    "H": "https://retm.com.sa",
+    "I": "info@retm.com",
+    "L": "Point-of-sale software for restaurants, cafes and retail across the GCC."
+   }
+  },
+  {
+   "row": 20,
+   "cells": {
+    "A": 18.0,
+    "B": "Saudi Digitalization ICT",
+    "C": "Riyadh",
+    "D": "Saudi Digitalization ICT | LinkedIn",
+    "E": "Yaseer Badr",
+    "F": "Yasser Badr | LinkedIn",
+    "G": "Request Sent",
+    "H": "http://www.saudidict.com",
+    "I": "info@saudidict.com",
+    "L": "Cybersecurity, software, data protection and managed IT services."
+   }
+  },
+  {
+   "row": 21,
+   "cells": {
+    "A": 19.0,
+    "B": "High Point Technology",
+    "C": "Riyadh",
+    "D": "High Point Technology | LinkedIn",
+    "E": "Ibrahim El-Melegy",
+    "F": "Ibrahim El-Melegy | LinkedIn",
+    "G": "Request Sent",
+    "H": "http://www.hp-tech.com",
+    "I": "info@hp-tech.com",
+    "L": "IT infrastructure, system integration and security solutions since 1997."
+   }
+  }
+ ]
+}

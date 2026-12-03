@@ -1,0 +1,2878 @@
+[
+ {
+  "country_raw": "Austria",
+  "country_iso2": "AT",
+  "company_name": "Software Sources",
+  "company_linkedin_url": "https://www.linkedin.com/company/software-sources",
+  "full_name": "Chaim Ron",
+  "linkedin_slug": "chaim-ron-76a27a1",
+  "linkedin_url": "https://www.linkedin.com/in/chaim-ron-76a27a1",
+  "website_domain": "software-sources.com",
+  "website": "http://www.software-sources.com",
+  "about": "Software distribution, licensing, and IT consultancy services.",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection request sent",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-11-03"
+   }
+  },
+  "phones": [
+   {
+    "e164": "+4989255551497",
+    "raw": "+49 89 255551-497",
+    "label": null,
+    "region": "DE",
+    "is_whatsapp": false,
+    "normalization": "as_given"
+   }
+  ],
+  "emails": [
+   "info@software-sources.at"
+  ],
+  "email": "info@software-sources.at",
+  "first_name_guess": "Chaim",
+  "phone_e164": "+4989255551497",
+  "display_name": "Chaim Ron",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email",
+   "phone"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:chaim-ron-76a27a1",
+  "lead_id": "ld_4b0bb1a3488e",
+  "flags": [
+   "email_generic",
+   "phone_country_differs_from_lead_country",
+   "email_domain_differs_from_website"
+  ],
+  "provenance": {
+   "mapping_id": "austria.tech_companies",
+   "source_file": "120f1d76-Austria_Based_Companies_1.xlsx",
+   "source_sheet": "Tech Companies",
+   "source_row": 2,
+   "source_list": "Austria tech companies",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Austria",
+  "country_iso2": "AT",
+  "company_name": "Software Daten Service",
+  "company_linkedin_url": "https://www.linkedin.com/company/software-daten-service",
+  "full_name": "Alexander Strobl",
+  "linkedin_slug": "alexander-strobl-15068a7b",
+  "linkedin_url": "https://www.linkedin.com/in/alexander-strobl-15068a7b",
+  "website_domain": "sds.at",
+  "website": "http://www.sds.at",
+  "about": "Standard software solutions for financial processing and banking operations.",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection request sent",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-11-03"
+   }
+  },
+  "phones": [
+   {
+    "e164": "+431240560",
+    "raw": "+43 1 24056-0",
+    "label": null,
+    "region": "AT",
+    "is_whatsapp": false,
+    "normalization": "as_given"
+   }
+  ],
+  "emails": [
+   "info@sds.at"
+  ],
+  "email": "info@sds.at",
+  "first_name_guess": "Alexander",
+  "phone_e164": "+431240560",
+  "display_name": "Alexander Strobl",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email",
+   "phone"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:alexander-strobl-15068a7b",
+  "lead_id": "ld_ec97264b6ac6",
+  "flags": [
+   "email_generic"
+  ],
+  "provenance": {
+   "mapping_id": "austria.tech_companies",
+   "source_file": "120f1d76-Austria_Based_Companies_1.xlsx",
+   "source_sheet": "Tech Companies",
+   "source_row": 3,
+   "source_list": "Austria tech companies",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Austria",
+  "country_iso2": "AT",
+  "company_name": "Vosi",
+  "company_linkedin_url": "https://www.linkedin.com/company/softwareday",
+  "full_name": "Doris Lippert",
+  "linkedin_slug": "doris-lippert",
+  "linkedin_url": "https://www.linkedin.com/in/doris-lippert",
+  "website_domain": "voesi.or.at",
+  "website": "https://voesi.or.at",
+  "about": "IT, Software, Digitale Transformation, Konferenz, Innovation, Business, Technologie, and Digitalisierung.",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection request sent",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-11-03"
+   }
+  },
+  "phones": [
+   {
+    "e164": "+436504457695",
+    "raw": "+43 650 4457695",
+    "label": null,
+    "region": "AT",
+    "is_whatsapp": false,
+    "normalization": "as_given"
+   }
+  ],
+  "emails": [
+   "office@voesi.or.at"
+  ],
+  "email": "office@voesi.or.at",
+  "first_name_guess": "Doris",
+  "phone_e164": "+436504457695",
+  "display_name": "Doris Lippert",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email",
+   "phone"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:doris-lippert",
+  "lead_id": "ld_3b2f94e254f9",
+  "flags": [
+   "email_generic"
+  ],
+  "provenance": {
+   "mapping_id": "austria.tech_companies",
+   "source_file": "120f1d76-Austria_Based_Companies_1.xlsx",
+   "source_sheet": "Tech Companies",
+   "source_row": 4,
+   "source_list": "Austria tech companies",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Austria",
+  "country_iso2": "AT",
+  "company_name": "software architects gmbh",
+  "company_linkedin_url": "https://www.linkedin.com/company/software-architects-og",
+  "full_name": "Rainer Stropek",
+  "linkedin_slug": "rainerstropek",
+  "linkedin_url": "https://www.linkedin.com/in/rainerstropek",
+  "website_domain": "software-architects.at",
+  "website": "https://www.software-architects.at",
+  "about": "Software architects builds next generation data-driven business software.",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection request sent",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-11-03"
+   }
+  },
+  "phones": [
+   {
+    "e164": "+43732673575",
+    "raw": "+43 732 673575",
+    "label": null,
+    "region": "AT",
+    "is_whatsapp": false,
+    "normalization": "as_given"
+   }
+  ],
+  "emails": [
+   "support@software-architects.com"
+  ],
+  "email": "support@software-architects.com",
+  "first_name_guess": "Rainer",
+  "phone_e164": "+43732673575",
+  "display_name": "Rainer Stropek",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email",
+   "phone"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:rainerstropek",
+  "lead_id": "ld_da5639a5fbef",
+  "flags": [
+   "email_generic",
+   "email_domain_differs_from_website"
+  ],
+  "provenance": {
+   "mapping_id": "austria.tech_companies",
+   "source_file": "120f1d76-Austria_Based_Companies_1.xlsx",
+   "source_sheet": "Tech Companies",
+   "source_row": 5,
+   "source_list": "Austria tech companies",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Austria",
+  "country_iso2": "AT",
+  "company_name": "Software hagenberg",
+  "company_linkedin_url": "https://www.linkedin.com/showcase/softwarepark-hagenberg",
+  "full_name": "Stephan Wrinkler",
+  "linkedin_slug": "stephan-winkler-509b132b1",
+  "linkedin_url": "https://www.linkedin.com/in/stephan-winkler-509b132b1",
+  "website_domain": "softwarepark-hagenberg.com",
+  "website": "http://www.softwarepark-hagenberg.com",
+  "about": "Information Technology & Services and technology park ecosystem.",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection request sent",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-11-03"
+   }
+  },
+  "phones": [
+   {
+    "e164": "+435080422720",
+    "raw": "+43 5 0804 22720",
+    "label": null,
+    "region": "AT",
+    "is_whatsapp": false,
+    "normalization": "as_given"
+   }
+  ],
+  "emails": [
+   "office@softwarepark-hagenberg.com"
+  ],
+  "email": "office@softwarepark-hagenberg.com",
+  "first_name_guess": "Stephan",
+  "phone_e164": "+435080422720",
+  "display_name": "Stephan Wrinkler",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email",
+   "phone"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:stephan-winkler-509b132b1",
+  "lead_id": "ld_b54dabadf2fe",
+  "flags": [
+   "email_generic"
+  ],
+  "provenance": {
+   "mapping_id": "austria.tech_companies",
+   "source_file": "120f1d76-Austria_Based_Companies_1.xlsx",
+   "source_sheet": "Tech Companies",
+   "source_row": 6,
+   "source_list": "Austria tech companies",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Austria",
+  "country_iso2": "AT",
+  "company_name": "Software Moling",
+  "company_linkedin_url": "https://www.linkedin.com/company/ki-automatisierung-f%c3%bcr-kmu",
+  "full_name": "David Moling",
+  "linkedin_slug": "david-moling",
+  "linkedin_url": "https://www.linkedin.com/in/david-moling",
+  "website_domain": "software-moling.com",
+  "website": "https://www.software-moling.com",
+  "about": "We plan and build software and AI systems.",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection request sent",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-11-03"
+   }
+  },
+  "phones": [
+   {
+    "e164": "+436603812455",
+    "raw": "+43 660 3812455",
+    "label": null,
+    "region": "AT",
+    "is_whatsapp": false,
+    "normalization": "as_given"
+   }
+  ],
+  "emails": [
+   "mail@software-moling.com"
+  ],
+  "email": "mail@software-moling.com",
+  "first_name_guess": "David",
+  "phone_e164": "+436603812455",
+  "display_name": "David Moling",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email",
+   "phone"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:david-moling",
+  "lead_id": "ld_2b61072b5cae",
+  "flags": [
+   "email_generic"
+  ],
+  "provenance": {
+   "mapping_id": "austria.tech_companies",
+   "source_file": "120f1d76-Austria_Based_Companies_1.xlsx",
+   "source_sheet": "Tech Companies",
+   "source_row": 7,
+   "source_list": "Austria tech companies",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Austria",
+  "country_iso2": "AT",
+  "company_name": "PlanRadar",
+  "company_linkedin_url": "https://www.linkedin.com/company/planradar",
+  "full_name": "Ibrahim Imam",
+  "linkedin_slug": "ibrahim-imam",
+  "linkedin_url": "https://www.linkedin.com/in/ibrahim-imam",
+  "website_domain": "planradar.com",
+  "website": "https://www.planradar.com",
+  "about": "SaaS solution for digital documentation, task management, and defect tracking in construction.",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection request sent",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-11-04"
+   }
+  },
+  "phones": [
+   {
+    "e164": "+43720517135",
+    "raw": "+43 720 517 135",
+    "label": null,
+    "region": "AT",
+    "is_whatsapp": false,
+    "normalization": "as_given"
+   }
+  ],
+  "emails": [
+   "info@planradar.com"
+  ],
+  "email": "info@planradar.com",
+  "first_name_guess": "Ibrahim",
+  "phone_e164": "+43720517135",
+  "display_name": "Ibrahim Imam",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email",
+   "phone"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:ibrahim-imam",
+  "lead_id": "ld_4a40c46079e2",
+  "flags": [
+   "email_generic"
+  ],
+  "provenance": {
+   "mapping_id": "austria.tech_companies",
+   "source_file": "120f1d76-Austria_Based_Companies_1.xlsx",
+   "source_sheet": "Tech Companies",
+   "source_row": 8,
+   "source_list": "Austria tech companies",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Austria",
+  "country_iso2": "AT",
+  "company_name": "Storyblok",
+  "company_linkedin_url": "https://www.linkedin.com/company/storyblok",
+  "full_name": "Dominik Angerer",
+  "linkedin_slug": "dominikangerer",
+  "linkedin_url": "https://www.linkedin.com/in/dominikangerer",
+  "website_domain": "storyblok.com",
+  "website": "https://www.storyblok.com",
+  "about": "Headless Content Management System (CMS) empowering developers and content teams.",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection request sent",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-11-04"
+   }
+  },
+  "phones": [
+   {
+    "e164": "+436603145741",
+    "raw": "+43 660 3145741",
+    "label": null,
+    "region": "AT",
+    "is_whatsapp": false,
+    "normalization": "as_given"
+   }
+  ],
+  "first_name_guess": "Dominik",
+  "phone_e164": "+436603145741",
+  "display_name": "Dominik Angerer",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "phone"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:dominikangerer",
+  "lead_id": "ld_e5cef7e4a6bf",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "austria.tech_companies",
+   "source_file": "120f1d76-Austria_Based_Companies_1.xlsx",
+   "source_sheet": "Tech Companies",
+   "source_row": 9,
+   "source_list": "Austria tech companies",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Austria",
+  "country_iso2": "AT",
+  "company_name": "Kapsch TrafficCom",
+  "company_linkedin_url": "https://www.linkedin.com/company/kapsch-trafficcom-ag",
+  "full_name": "Georg Kapsch",
+  "linkedin_slug": "georg-kapsch-560398211",
+  "linkedin_url": "https://www.linkedin.com/in/georg-kapsch-560398211",
+  "website_domain": "kapsch.net",
+  "website": "https://www.kapsch.net",
+  "about": "Provider of intelligent transportation systems, tolling solutions, and smart mobility.",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection request sent",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-11-04"
+   }
+  },
+  "phones": [
+   {
+    "e164": "+43508110",
+    "raw": "+43 50 811 0",
+    "label": null,
+    "region": "AT",
+    "is_whatsapp": false,
+    "normalization": "as_given"
+   }
+  ],
+  "emails": [
+   "ktc.info@kapsch.net"
+  ],
+  "email": "ktc.info@kapsch.net",
+  "first_name_guess": "Georg",
+  "phone_e164": "+43508110",
+  "display_name": "Georg Kapsch",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email",
+   "phone"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:georg-kapsch-560398211",
+  "lead_id": "ld_f9bcfb47e627",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "austria.tech_companies",
+   "source_file": "120f1d76-Austria_Based_Companies_1.xlsx",
+   "source_sheet": "Tech Companies",
+   "source_row": 10,
+   "source_list": "Austria tech companies",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Austria",
+  "country_iso2": "AT",
+  "company_name": "TTTech Auto",
+  "company_linkedin_url": "https://www.linkedin.com/company/tttech-auto",
+  "full_name": "Dirk Linzmeier",
+  "linkedin_slug": "dr-dirk-linzmeier-b3530a4",
+  "linkedin_url": "https://www.linkedin.com/in/dr-dirk-linzmeier-b3530a4",
+  "website_domain": "tttech-auto.com",
+  "website": "https://www.tttech-auto.com",
+  "about": "Safety software platforms for automated driving and next-gen automotive architectures.",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection request sent",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-11-04"
+   }
+  },
+  "phones": [
+   {
+    "e164": "+43158534340",
+    "raw": "+43 1 585 34 34-0",
+    "label": null,
+    "region": "AT",
+    "is_whatsapp": false,
+    "normalization": "as_given"
+   }
+  ],
+  "emails": [
+   "office@tttech.com"
+  ],
+  "email": "office@tttech.com",
+  "first_name_guess": "Dirk",
+  "phone_e164": "+43158534340",
+  "display_name": "Dirk Linzmeier",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email",
+   "phone"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:dr-dirk-linzmeier-b3530a4",
+  "lead_id": "ld_1facf0f466b4",
+  "flags": [
+   "email_generic",
+   "email_domain_differs_from_website"
+  ],
+  "provenance": {
+   "mapping_id": "austria.tech_companies",
+   "source_file": "120f1d76-Austria_Based_Companies_1.xlsx",
+   "source_sheet": "Tech Companies",
+   "source_row": 11,
+   "source_list": "Austria tech companies",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Austria",
+  "country_iso2": "AT",
+  "company_name": "Nuki Home Solutions",
+  "company_linkedin_url": "https://www.linkedin.com/company/nuki-home-solutions-gmbh",
+  "full_name": "Martin Pansy",
+  "linkedin_slug": "martin-pansy",
+  "linkedin_url": "https://www.linkedin.com/in/martin-pansy",
+  "website_domain": "nuki.io",
+  "website": "https://nuki.io",
+  "about": "Smart home software and IoT access control systems.",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection request sent",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-11-04"
+   }
+  },
+  "phones": [
+   {
+    "e164": "+43316376115",
+    "raw": "+43 316 376 115",
+    "label": null,
+    "region": "AT",
+    "is_whatsapp": false,
+    "normalization": "as_given"
+   }
+  ],
+  "emails": [
+   "contact@nuki.io"
+  ],
+  "email": "contact@nuki.io",
+  "first_name_guess": "Martin",
+  "phone_e164": "+43316376115",
+  "display_name": "Martin Pansy",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email",
+   "phone"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:martin-pansy",
+  "lead_id": "ld_6944f77ad0d5",
+  "flags": [
+   "email_generic"
+  ],
+  "provenance": {
+   "mapping_id": "austria.tech_companies",
+   "source_file": "120f1d76-Austria_Based_Companies_1.xlsx",
+   "source_sheet": "Tech Companies",
+   "source_row": 12,
+   "source_list": "Austria tech companies",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Austria",
+  "country_iso2": "AT",
+  "company_name": "Prewave",
+  "company_linkedin_url": "https://www.linkedin.com/company/prewave",
+  "full_name": "Harald Nitschinger",
+  "linkedin_slug": "harald-nitschinger-88488280",
+  "linkedin_url": "https://www.linkedin.com/in/harald-nitschinger-88488280",
+  "website_domain": "prewave.ai",
+  "website": "https://www.prewave.ai",
+  "about": "AI risk intelligence and supply chain sustainability software.",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection request sent",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-11-04"
+   }
+  },
+  "phones": [
+   {
+    "e164": "+437326061620",
+    "raw": "+43 732 606162-0",
+    "label": null,
+    "region": "AT",
+    "is_whatsapp": false,
+    "normalization": "as_given"
+   }
+  ],
+  "emails": [
+   "office@fabasoft.com"
+  ],
+  "email": "office@fabasoft.com",
+  "first_name_guess": "Harald",
+  "phone_e164": "+437326061620",
+  "display_name": "Harald Nitschinger",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email",
+   "phone"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:harald-nitschinger-88488280",
+  "lead_id": "ld_c55c72fe1b5d",
+  "flags": [
+   "email_generic",
+   "email_domain_differs_from_website"
+  ],
+  "provenance": {
+   "mapping_id": "austria.tech_companies",
+   "source_file": "120f1d76-Austria_Based_Companies_1.xlsx",
+   "source_sheet": "Tech Companies",
+   "source_row": 13,
+   "source_list": "Austria tech companies",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Austria",
+  "country_iso2": "AT",
+  "company_name": "Fabasoft",
+  "company_linkedin_url": "https://www.linkedin.com/company/fabasoft",
+  "full_name": "Fabian Fallmann",
+  "linkedin_slug": "fabian-fallmann",
+  "linkedin_url": "https://www.linkedin.com/in/fabian-fallmann",
+  "website_domain": "fabasoft.com",
+  "website": "https://www.fabasoft.com",
+  "about": "Cloud software provider for digital document management, electronic records, and workflow automation.",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection request sent",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-11-04"
+   }
+  },
+  "phones": [
+   {
+    "e164": "+437326061620",
+    "raw": "+43 732 606162-0",
+    "label": null,
+    "region": "AT",
+    "is_whatsapp": false,
+    "normalization": "as_given"
+   }
+  ],
+  "emails": [
+   "office@fabasoft.com"
+  ],
+  "email": "office@fabasoft.com",
+  "first_name_guess": "Fabian",
+  "phone_e164": "+437326061620",
+  "display_name": "Fabian Fallmann",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email",
+   "phone"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:fabian-fallmann",
+  "lead_id": "ld_a045ecd8adb6",
+  "flags": [
+   "email_generic"
+  ],
+  "provenance": {
+   "mapping_id": "austria.tech_companies",
+   "source_file": "120f1d76-Austria_Based_Companies_1.xlsx",
+   "source_sheet": "Tech Companies",
+   "source_row": 14,
+   "source_list": "Austria tech companies",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Austria",
+  "country_iso2": "AT",
+  "company_name": "usermaven",
+  "company_linkedin_url": "https://www.linkedin.com/company/usermaven",
+  "full_name": "Waqar Azeem",
+  "linkedin_slug": "founder-waqar-azeem",
+  "linkedin_url": "https://www.linkedin.com/in/founder-waqar-azeem",
+  "website_domain": "usermaven.com",
+  "website": "https://usermaven.com",
+  "about": "Privacy-focused website analytics and product analytics platform.",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection request sent",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-11-04"
+   }
+  },
+  "emails": [
+   "marketing@usermaven.com"
+  ],
+  "email": "marketing@usermaven.com",
+  "first_name_guess": "Waqar",
+  "display_name": "Waqar Azeem",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:founder-waqar-azeem",
+  "lead_id": "ld_f8183a0ad33a",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "austria.tech_companies",
+   "source_file": "120f1d76-Austria_Based_Companies_1.xlsx",
+   "source_sheet": "Tech Companies",
+   "source_row": 15,
+   "source_list": "Austria tech companies",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Austria",
+  "country_iso2": "AT",
+  "company_name": "leftshift one",
+  "company_linkedin_url": "https://www.linkedin.com/company/leftshift-one",
+  "full_name": "Patrick Ratheiser",
+  "linkedin_slug": "norbert-haslacher",
+  "linkedin_url": "https://www.linkedin.com/in/norbert-haslacher",
+  "website_domain": "leftshiftone.com",
+  "website": "https://www.leftshiftone.com",
+  "about": "AI OS platform providing modular cognitive operating solutions for enterprises.",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection request sent",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-11-04"
+   }
+  },
+  "emails": [
+   "contact@leftshift.one"
+  ],
+  "email": "contact@leftshift.one",
+  "first_name_guess": "Patrick",
+  "display_name": "Patrick Ratheiser",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:norbert-haslacher",
+  "lead_id": "ld_f0c3f676a659",
+  "flags": [
+   "email_generic",
+   "email_domain_differs_from_website"
+  ],
+  "provenance": {
+   "mapping_id": "austria.tech_companies",
+   "source_file": "120f1d76-Austria_Based_Companies_1.xlsx",
+   "source_sheet": "Tech Companies",
+   "source_row": 16,
+   "source_list": "Austria tech companies",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Austria",
+  "country_iso2": "AT",
+  "company_name": "Rubicon Software Technology",
+  "company_linkedin_url": "https://www.linkedin.com/company/rubicon-it-gmbh",
+  "full_name": "Peter grassnigg",
+  "linkedin_slug": "peter-grassnigg-4a7598a3",
+  "linkedin_url": "https://www.linkedin.com/in/peter-grassnigg-4a7598a3",
+  "website_domain": "rubicon.eu",
+  "website": "https://www.rubicon.eu",
+  "about": "Enterprise software solutions, document management, and e-Government systems.",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection request sent",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-11-04"
+   }
+  },
+  "phones": [
+   {
+    "e164": "+43153325550",
+    "raw": "+43 1 5332555-0",
+    "label": null,
+    "region": "AT",
+    "is_whatsapp": false,
+    "normalization": "as_given"
+   }
+  ],
+  "emails": [
+   "office@rubicon.eu"
+  ],
+  "email": "office@rubicon.eu",
+  "first_name_guess": "Peter",
+  "phone_e164": "+43153325550",
+  "display_name": "Peter grassnigg",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email",
+   "phone"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:peter-grassnigg-4a7598a3",
+  "lead_id": "ld_f088acebabe6",
+  "flags": [
+   "email_generic"
+  ],
+  "provenance": {
+   "mapping_id": "austria.tech_companies",
+   "source_file": "120f1d76-Austria_Based_Companies_1.xlsx",
+   "source_sheet": "Tech Companies",
+   "source_row": 17,
+   "source_list": "Austria tech companies",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Austria",
+  "country_iso2": "AT",
+  "company_name": "Catalysts (Cloudflight)",
+  "company_linkedin_url": "https://www.linkedin.com/company/cloudflight",
+  "full_name": "Andre Holhozinskyj",
+  "linkedin_slug": "andr%c3%a9-holhozinskyj-631b3681",
+  "linkedin_url": "https://www.linkedin.com/in/andr%c3%a9-holhozinskyj-631b3681",
+  "website_domain": "cloudflight.io",
+  "website": "https://www.cloudflight.io",
+  "about": "Custom software development, digital transformation, and cloud solutions.",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Request Accepted",
+    "status_confidence": "high",
+    "status": "connected",
+    "date_contacted": "2026-11-04"
+   }
+  },
+  "phones": [
+   {
+    "e164": "+436606734309",
+    "raw": "+43 660 6734309",
+    "label": null,
+    "region": "AT",
+    "is_whatsapp": false,
+    "normalization": "as_given"
+   }
+  ],
+  "emails": [
+   "info@cloudflight.io"
+  ],
+  "email": "info@cloudflight.io",
+  "first_name_guess": "Andre",
+  "phone_e164": "+436606734309",
+  "display_name": "Andre Holhozinskyj",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email",
+   "phone"
+  ],
+  "overall_status": "connected",
+  "lead_key": "li:andr%c3%a9-holhozinskyj-631b3681",
+  "lead_id": "ld_1db72f20960c",
+  "flags": [
+   "email_generic"
+  ],
+  "provenance": {
+   "mapping_id": "austria.tech_companies",
+   "source_file": "120f1d76-Austria_Based_Companies_1.xlsx",
+   "source_sheet": "Tech Companies",
+   "source_row": 18,
+   "source_list": "Austria tech companies",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Austria",
+  "country_iso2": "AT",
+  "company_name": "Mindbreeze",
+  "company_linkedin_url": "https://www.linkedin.com/company/mindbreeze",
+  "full_name": "Daniel Fallon",
+  "linkedin_slug": "danielfallon",
+  "linkedin_url": "https://www.linkedin.com/in/danielfallon",
+  "website_domain": "mindbreeze.com",
+  "website": "https://www.mindbreeze.com",
+  "about": "Enterprise search, applied artificial intelligence, and deep learning knowledge management.",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection request sent",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-11-04"
+   }
+  },
+  "phones": [
+   {
+    "e164": "+43732606162620",
+    "raw": "+43 732 606162-620",
+    "label": null,
+    "region": "AT",
+    "is_whatsapp": false,
+    "normalization": "as_given"
+   }
+  ],
+  "emails": [
+   "office@mindbreeze.com"
+  ],
+  "email": "office@mindbreeze.com",
+  "first_name_guess": "Daniel",
+  "phone_e164": "+43732606162620",
+  "display_name": "Daniel Fallon",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email",
+   "phone"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:danielfallon",
+  "lead_id": "ld_2ba3f09fcba0",
+  "flags": [
+   "email_generic"
+  ],
+  "provenance": {
+   "mapping_id": "austria.tech_companies",
+   "source_file": "120f1d76-Austria_Based_Companies_1.xlsx",
+   "source_sheet": "Tech Companies",
+   "source_row": 19,
+   "source_list": "Austria tech companies",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Austria",
+  "country_iso2": "AT",
+  "company_name": "Frequentis",
+  "extra": {
+   "linkedin_label": "https://www.linkedin.com/search/results/companies/?keywords=Frequentis"
+  },
+  "full_name": "Norbert Haslacher",
+  "linkedin_slug": "norbert-haslacher",
+  "linkedin_url": "https://www.linkedin.com/in/norbert-haslacher",
+  "website_domain": "frequentis.com",
+  "website": "https://www.frequentis.com",
+  "about": "Communication and information systems for air traffic management and public safety.",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection request sent",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-11-04"
+   }
+  },
+  "phones": [
+   {
+    "e164": "+431811500",
+    "raw": "+43 1 81150-0",
+    "label": null,
+    "region": "AT",
+    "is_whatsapp": false,
+    "normalization": "as_given"
+   }
+  ],
+  "emails": [
+   "marketing@frequentis.com"
+  ],
+  "email": "marketing@frequentis.com",
+  "first_name_guess": "Norbert",
+  "phone_e164": "+431811500",
+  "display_name": "Norbert Haslacher",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email",
+   "phone"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:norbert-haslacher",
+  "lead_id": "ld_06ea705a39ee",
+  "flags": [
+   "linkedin_not_a_url"
+  ],
+  "provenance": {
+   "mapping_id": "austria.tech_companies",
+   "source_file": "120f1d76-Austria_Based_Companies_1.xlsx",
+   "source_sheet": "Tech Companies",
+   "source_row": 20,
+   "source_list": "Austria tech companies",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Austria",
+  "country_iso2": "AT",
+  "company_name": "Adverity",
+  "extra": {
+   "linkedin_label": "https://www.linkedin.com/search/results/companies/?keywords=Adverity"
+  },
+  "full_name": "Alexander Igelsböck",
+  "linkedin_slug": "aigelsboeck",
+  "linkedin_url": "https://www.linkedin.com/in/aigelsboeck",
+  "website_domain": "adverity.com",
+  "website": "https://www.adverity.com",
+  "about": "Marketing analytics and data integration platform.",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection request sent",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-11-04"
+   }
+  },
+  "phones": [
+   {
+    "e164": "+4318903155",
+    "raw": "+43 1 8903155",
+    "label": null,
+    "region": "AT",
+    "is_whatsapp": false,
+    "normalization": "as_given"
+   }
+  ],
+  "emails": [
+   "office@adverity.com"
+  ],
+  "email": "office@adverity.com",
+  "first_name_guess": "Alexander",
+  "phone_e164": "+4318903155",
+  "display_name": "Alexander Igelsböck",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email",
+   "phone"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:aigelsboeck",
+  "lead_id": "ld_816754a2a98c",
+  "flags": [
+   "linkedin_not_a_url",
+   "email_generic"
+  ],
+  "provenance": {
+   "mapping_id": "austria.tech_companies",
+   "source_file": "120f1d76-Austria_Based_Companies_1.xlsx",
+   "source_sheet": "Tech Companies",
+   "source_row": 21,
+   "source_list": "Austria tech companies",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Austria",
+  "country_iso2": "AT",
+  "company_name": "Anyline",
+  "extra": {
+   "linkedin_label": "https://www.linkedin.com/search/results/companies/?keywords=Anyline"
+  },
+  "full_name": "Lukas Kinigadner",
+  "linkedin_slug": "lukas-kinigadner",
+  "linkedin_url": "https://www.linkedin.com/in/lukas-kinigadner",
+  "website_domain": "anyline.com",
+  "website": "https://anyline.com",
+  "about": "Mobile OCR and scanning SDK for text, ID and meter reading.",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection request sent",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-11-04"
+   }
+  },
+  "phones": [
+   {
+    "e164": "+4319972856",
+    "raw": "+43 1 9972856",
+    "label": null,
+    "region": "AT",
+    "is_whatsapp": false,
+    "normalization": "as_given"
+   }
+  ],
+  "emails": [
+   "office@anyline.com"
+  ],
+  "email": "office@anyline.com",
+  "first_name_guess": "Lukas",
+  "phone_e164": "+4319972856",
+  "display_name": "Lukas Kinigadner",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email",
+   "phone"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:lukas-kinigadner",
+  "lead_id": "ld_02b106c380a0",
+  "flags": [
+   "linkedin_not_a_url",
+   "email_generic"
+  ],
+  "provenance": {
+   "mapping_id": "austria.tech_companies",
+   "source_file": "120f1d76-Austria_Based_Companies_1.xlsx",
+   "source_sheet": "Tech Companies",
+   "source_row": 22,
+   "source_list": "Austria tech companies",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Austria",
+  "country_iso2": "AT",
+  "company_name": "Bitmovin",
+  "extra": {
+   "linkedin_label": "https://www.linkedin.com/search/results/companies/?keywords=Bitmovin"
+  },
+  "full_name": "Stefan Lederer",
+  "linkedin_slug": "stefanlederer",
+  "linkedin_url": "https://www.linkedin.com/in/stefanlederer",
+  "website_domain": "bitmovin.com",
+  "website": "https://bitmovin.com",
+  "about": "Video streaming infrastructure and encoding software.",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection request sent",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-11-04"
+   }
+  },
+  "phones": [
+   {
+    "e164": "+43463203014",
+    "raw": "+43 463 203014",
+    "label": null,
+    "region": "AT",
+    "is_whatsapp": false,
+    "normalization": "as_given"
+   }
+  ],
+  "emails": [
+   "office@bitmovin.com"
+  ],
+  "email": "office@bitmovin.com",
+  "first_name_guess": "Stefan",
+  "phone_e164": "+43463203014",
+  "display_name": "Stefan Lederer",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email",
+   "phone"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:stefanlederer",
+  "lead_id": "ld_c98fc80255dd",
+  "flags": [
+   "linkedin_not_a_url",
+   "email_generic"
+  ],
+  "provenance": {
+   "mapping_id": "austria.tech_companies",
+   "source_file": "120f1d76-Austria_Based_Companies_1.xlsx",
+   "source_sheet": "Tech Companies",
+   "source_row": 23,
+   "source_list": "Austria tech companies",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Austria",
+  "country_iso2": "AT",
+  "company_name": "Anexia",
+  "extra": {
+   "linkedin_label": "https://www.linkedin.com/search/results/companies/?keywords=Anexia"
+  },
+  "full_name": "Alexander Windbichler",
+  "linkedin_slug": "alexanderwindbichler",
+  "linkedin_url": "https://www.linkedin.com/in/alexanderwindbichler",
+  "website_domain": "anexia.com",
+  "website": "https://anexia.com",
+  "about": "Cloud hosting, managed IT services and custom software development.",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection request sent",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-11-04"
+   }
+  },
+  "phones": [
+   {
+    "e164": "+4350556",
+    "raw": "+43 50 556",
+    "label": null,
+    "region": "AT",
+    "is_whatsapp": false,
+    "normalization": "as_given"
+   }
+  ],
+  "emails": [
+   "office@anexia.com"
+  ],
+  "email": "office@anexia.com",
+  "first_name_guess": "Alexander",
+  "phone_e164": "+4350556",
+  "display_name": "Alexander Windbichler",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email",
+   "phone"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:alexanderwindbichler",
+  "lead_id": "ld_139a3cf4d3b9",
+  "flags": [
+   "linkedin_not_a_url",
+   "email_generic"
+  ],
+  "provenance": {
+   "mapping_id": "austria.tech_companies",
+   "source_file": "120f1d76-Austria_Based_Companies_1.xlsx",
+   "source_sheet": "Tech Companies",
+   "source_row": 24,
+   "source_list": "Austria tech companies",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Austria",
+  "country_iso2": "AT",
+  "company_name": "Blockpit",
+  "extra": {
+   "linkedin_label": "https://www.linkedin.com/search/results/companies/?keywords=Blockpit"
+  },
+  "full_name": "Florian Wimmer",
+  "linkedin_slug": "florian-wimmer",
+  "linkedin_url": "https://www.linkedin.com/in/florian-wimmer",
+  "website_domain": "blockpit.io",
+  "website": "https://www.blockpit.io",
+  "about": "Crypto tax and portfolio tracking software.",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Connection request sent",
+    "status_confidence": "high",
+    "status": "requested",
+    "date_contacted": "2026-11-04"
+   }
+  },
+  "emails": [
+   "press@blockpit.io"
+  ],
+  "email": "press@blockpit.io",
+  "first_name_guess": "Florian",
+  "display_name": "Florian Wimmer",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:florian-wimmer",
+  "lead_id": "ld_f79a073e0d3a",
+  "flags": [
+   "linkedin_not_a_url"
+  ],
+  "provenance": {
+   "mapping_id": "austria.tech_companies",
+   "source_file": "120f1d76-Austria_Based_Companies_1.xlsx",
+   "source_sheet": "Tech Companies",
+   "source_row": 25,
+   "source_list": "Austria tech companies",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Austria",
+  "country_iso2": "AT",
+  "company_name": "COPA-DATA",
+  "company_linkedin_url": "https://www.linkedin.com/company/copa-data-headquarters",
+  "full_name": "Thomas Punzenberger",
+  "linkedin_slug": "thomas-punzenberger-51005016",
+  "linkedin_url": "https://www.linkedin.com/in/thomas-punzenberger-51005016",
+  "website_domain": "copadata.com",
+  "website": "https://www.copadata.com",
+  "about": "Industrial automation software developer specializing in zenon smart factory solutions.",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not Contacted",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "phones": [
+   {
+    "e164": "+436624310020",
+    "raw": "+43 662 431002-0",
+    "label": null,
+    "region": "AT",
+    "is_whatsapp": false,
+    "normalization": "as_given"
+   }
+  ],
+  "emails": [
+   "office@copadata.com"
+  ],
+  "email": "office@copadata.com",
+  "first_name_guess": "Thomas",
+  "phone_e164": "+436624310020",
+  "display_name": "Thomas Punzenberger",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email",
+   "phone"
+  ],
+  "overall_status": "new",
+  "lead_key": "li:thomas-punzenberger-51005016",
+  "lead_id": "ld_af209420416f",
+  "flags": [
+   "email_generic"
+  ],
+  "provenance": {
+   "mapping_id": "austria.tech_companies",
+   "source_file": "120f1d76-Austria_Based_Companies_1.xlsx",
+   "source_sheet": "Tech Companies",
+   "source_row": 26,
+   "source_list": "Austria tech companies",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Austria",
+  "country_iso2": "AT",
+  "company_name": "Porsche Informatik",
+  "company_linkedin_url": "https://www.linkedin.com/company/porsche-informatik-gmbh",
+  "full_name": "Rainer Trischak",
+  "linkedin_slug": "rainer-trischak-518a068a",
+  "linkedin_url": "https://www.linkedin.com/in/rainer-trischak-518a068a",
+  "website_domain": "porscheinformatik.at",
+  "website": "https://www.porscheinformatik.at",
+  "about": "Software development arm providing digital systems for automotive wholesale and retail.",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not Contacted",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "phones": [
+   {
+    "e164": "+4366246700",
+    "raw": "+43 662 4670-0",
+    "label": null,
+    "region": "AT",
+    "is_whatsapp": false,
+    "normalization": "as_given"
+   }
+  ],
+  "emails": [
+   "info@porscheinformatik.com"
+  ],
+  "email": "info@porscheinformatik.com",
+  "first_name_guess": "Rainer",
+  "phone_e164": "+4366246700",
+  "display_name": "Rainer Trischak",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email",
+   "phone"
+  ],
+  "overall_status": "new",
+  "lead_key": "li:rainer-trischak-518a068a",
+  "lead_id": "ld_c8d1fee9118a",
+  "flags": [
+   "email_generic",
+   "email_domain_differs_from_website"
+  ],
+  "provenance": {
+   "mapping_id": "austria.tech_companies",
+   "source_file": "120f1d76-Austria_Based_Companies_1.xlsx",
+   "source_sheet": "Tech Companies",
+   "source_row": 27,
+   "source_list": "Austria tech companies",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Austria",
+  "country_iso2": "AT",
+  "company_name": "Emarsys",
+  "company_linkedin_url": "https://www.linkedin.com/company/emarsys",
+  "full_name": "Joanna Milliken",
+  "linkedin_slug": "jomilliken",
+  "linkedin_url": "https://www.linkedin.com/in/jomilliken",
+  "website_domain": "emarsys.com",
+  "website": "https://emarsys.com",
+  "about": "Omnichannel customer engagement and cloud marketing automation platform.",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not Contacted",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "phones": [
+   {
+    "e164": "+4314782080",
+    "raw": "=43 1 4782080",
+    "label": null,
+    "region": "AT",
+    "is_whatsapp": false,
+    "normalization": "national_with_region"
+   }
+  ],
+  "first_name_guess": "Joanna",
+  "phone_e164": "+4314782080",
+  "display_name": "Joanna Milliken",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "phone"
+  ],
+  "overall_status": "new",
+  "lead_key": "li:jomilliken",
+  "lead_id": "ld_464d4019f0fb",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "austria.tech_companies",
+   "source_file": "120f1d76-Austria_Based_Companies_1.xlsx",
+   "source_sheet": "Tech Companies",
+   "source_row": 28,
+   "source_list": "Austria tech companies",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Austria",
+  "country_iso2": "AT",
+  "company_name": "Wavect GmbH",
+  "company_linkedin_url": "https://www.linkedin.com/company/wavect",
+  "full_name": "Kevin Riedl",
+  "linkedin_slug": "wsdt",
+  "linkedin_url": "https://www.linkedin.com/in/wsdt",
+  "website_domain": "wavect.io",
+  "website": "https://wavect.io",
+  "about": "Software development and AI consulting agency specializing in web & blockchain solutions.",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not Contacted",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "phones": [
+   {
+    "e164": "+436503056644",
+    "raw": "+43 650 30 566 44",
+    "label": null,
+    "region": "AT",
+    "is_whatsapp": false,
+    "normalization": "as_given"
+   }
+  ],
+  "emails": [
+   "office@wavect.io"
+  ],
+  "email": "office@wavect.io",
+  "first_name_guess": "Kevin",
+  "phone_e164": "+436503056644",
+  "display_name": "Kevin Riedl",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email",
+   "phone"
+  ],
+  "overall_status": "new",
+  "lead_key": "li:wsdt",
+  "lead_id": "ld_65f30c3dab60",
+  "flags": [
+   "email_generic"
+  ],
+  "provenance": {
+   "mapping_id": "austria.tech_companies",
+   "source_file": "120f1d76-Austria_Based_Companies_1.xlsx",
+   "source_sheet": "Tech Companies",
+   "source_row": 29,
+   "source_list": "Austria tech companies",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Austria",
+  "country_iso2": "AT",
+  "company_name": "Dotbite",
+  "company_linkedin_url": "https://www.linkedin.com/company/dotbite",
+  "full_name": "Christoph sprenger (CTO)",
+  "linkedin_slug": "christoph-sprenger",
+  "linkedin_url": "https://www.linkedin.com/in/christoph-sprenger",
+  "website_domain": "dotbite.at",
+  "website": "https://www.dotbite.at",
+  "about": "Digital studio developing custom software, AI applications, and UX/UI designs.",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not Contacted",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "phones": [
+   {
+    "e164": "+4369910688913",
+    "raw": "+43 699 10688913",
+    "label": null,
+    "region": "AT",
+    "is_whatsapp": false,
+    "normalization": "as_given"
+   }
+  ],
+  "emails": [
+   "hi@dotbite.at"
+  ],
+  "email": "hi@dotbite.at",
+  "first_name_guess": "Christoph",
+  "phone_e164": "+4369910688913",
+  "display_name": "Christoph sprenger (CTO)",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email",
+   "phone"
+  ],
+  "overall_status": "new",
+  "lead_key": "li:christoph-sprenger",
+  "lead_id": "ld_8f7003a2d71c",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "austria.tech_companies",
+   "source_file": "120f1d76-Austria_Based_Companies_1.xlsx",
+   "source_sheet": "Tech Companies",
+   "source_row": 30,
+   "source_list": "Austria tech companies",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Austria",
+  "country_iso2": "AT",
+  "company_name": "Margelo",
+  "company_linkedin_url": "https://www.linkedin.com/company/margelo",
+  "full_name": "Marc Rousavy",
+  "linkedin_slug": "mrousavy",
+  "linkedin_url": "https://www.linkedin.com/in/mrousavy",
+  "website_domain": "margelo.io",
+  "website": "https://margelo.io",
+  "about": "Specialized mobile application and high-performance React Native development agency.",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not Contacted",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "emails": [
+   "hello@margelo.com"
+  ],
+  "email": "hello@margelo.com",
+  "first_name_guess": "Marc",
+  "display_name": "Marc Rousavy",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "new",
+  "lead_key": "li:mrousavy",
+  "lead_id": "ld_961c47b5a963",
+  "flags": [
+   "email_generic",
+   "email_domain_differs_from_website"
+  ],
+  "provenance": {
+   "mapping_id": "austria.tech_companies",
+   "source_file": "120f1d76-Austria_Based_Companies_1.xlsx",
+   "source_sheet": "Tech Companies",
+   "source_row": 31,
+   "source_list": "Austria tech companies",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Austria",
+  "country_iso2": "AT",
+  "company_name": "Decidio GmbH",
+  "company_linkedin_url": "https://www.linkedin.com/company/decidio",
+  "full_name": "Fredrik Gutafsson",
+  "linkedin_slug": "fredrik-gustafsson",
+  "linkedin_url": "https://www.linkedin.com/in/fredrik-gustafsson",
+  "website_domain": "decidio.at",
+  "website": "https://www.decidio.at",
+  "about": "Custom software development, CRM integration, and enterprise IT consulting.",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not Contacted",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "phones": [
+   {
+    "e164": "+4319974231",
+    "raw": "+43 1 9974231",
+    "label": null,
+    "region": "AT",
+    "is_whatsapp": false,
+    "normalization": "as_given"
+   }
+  ],
+  "emails": [
+   "contact@decidio.cc"
+  ],
+  "email": "contact@decidio.cc",
+  "first_name_guess": "Fredrik",
+  "phone_e164": "+4319974231",
+  "display_name": "Fredrik Gutafsson",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email",
+   "phone"
+  ],
+  "overall_status": "new",
+  "lead_key": "li:fredrik-gustafsson",
+  "lead_id": "ld_55ea68b016e4",
+  "flags": [
+   "email_generic",
+   "email_domain_differs_from_website"
+  ],
+  "provenance": {
+   "mapping_id": "austria.tech_companies",
+   "source_file": "120f1d76-Austria_Based_Companies_1.xlsx",
+   "source_sheet": "Tech Companies",
+   "source_row": 32,
+   "source_list": "Austria tech companies",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Austria",
+  "country_iso2": "AT",
+  "company_name": "ContentReactor GmbH",
+  "company_linkedin_url": "https://www.linkedin.com/company/contentreactor",
+  "full_name": "Gardowsky",
+  "linkedin_slug": "gardowsky",
+  "linkedin_url": "https://www.linkedin.com/in/gardowsky",
+  "website_domain": "contentreactor.io",
+  "website": "https://www.contentreactor.io",
+  "about": "Web platform development, backend API architecture, and digital engineering.",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not Contacted",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "phones": [
+   {
+    "e164": "+436608072010",
+    "raw": "+43 660 8072010",
+    "label": null,
+    "region": "AT",
+    "is_whatsapp": false,
+    "normalization": "as_given"
+   }
+  ],
+  "emails": [
+   "support@contentreactor.com"
+  ],
+  "email": "support@contentreactor.com",
+  "phone_e164": "+436608072010",
+  "display_name": "Gardowsky",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email",
+   "phone"
+  ],
+  "overall_status": "new",
+  "lead_key": "li:gardowsky",
+  "lead_id": "ld_37fc8b5207bd",
+  "flags": [
+   "email_generic",
+   "email_domain_differs_from_website"
+  ],
+  "provenance": {
+   "mapping_id": "austria.tech_companies",
+   "source_file": "120f1d76-Austria_Based_Companies_1.xlsx",
+   "source_sheet": "Tech Companies",
+   "source_row": 33,
+   "source_list": "Austria tech companies",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Austria",
+  "country_iso2": "AT",
+  "company_name": "SF2 Systems",
+  "company_linkedin_url": "https://www.linkedin.com/company/cortical.io",
+  "full_name": "Francisco Webber",
+  "linkedin_slug": "franciscoeduardodesousawebber",
+  "linkedin_url": "https://www.linkedin.com/in/franciscoeduardodesousawebber",
+  "website_domain": "sf2systems.com",
+  "website": "http://sf2systems.com",
+  "about": "Software Development",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not Contacted",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "emails": [
+   "info@sf2systems.com"
+  ],
+  "email": "info@sf2systems.com",
+  "first_name_guess": "Francisco",
+  "display_name": "Francisco Webber",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "new",
+  "lead_key": "li:franciscoeduardodesousawebber",
+  "lead_id": "ld_8b6a8f73cb52",
+  "flags": [
+   "email_generic"
+  ],
+  "provenance": {
+   "mapping_id": "austria.tech_companies",
+   "source_file": "120f1d76-Austria_Based_Companies_1.xlsx",
+   "source_sheet": "Tech Companies",
+   "source_row": 34,
+   "source_list": "Austria tech companies",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Austria",
+  "country_iso2": "AT",
+  "company_name": "Semantic Web Company",
+  "company_linkedin_url": "https://www.linkedin.com/company/semantic-web-company",
+  "full_name": "Robert David (CIO)",
+  "linkedin_slug": "robert-david-39b47692",
+  "linkedin_url": "https://www.linkedin.com/in/robert-david-39b47692",
+  "website_domain": "semantic-web.com",
+  "website": "https://www.semantic-web.com",
+  "about": "Creators of PoolParty Semantic Suite, enterprise AI knowledge graphs and taxonomy software.",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not Contacted",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "phones": [
+   {
+    "e164": "+4314021235",
+    "raw": "+43 1 4021235",
+    "label": null,
+    "region": "AT",
+    "is_whatsapp": false,
+    "normalization": "as_given"
+   }
+  ],
+  "emails": [
+   "office@semantic-web.com"
+  ],
+  "email": "office@semantic-web.com",
+  "first_name_guess": "Robert",
+  "phone_e164": "+4314021235",
+  "display_name": "Robert David (CIO)",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email",
+   "phone"
+  ],
+  "overall_status": "new",
+  "lead_key": "li:robert-david-39b47692",
+  "lead_id": "ld_6f4d60952cf1",
+  "flags": [
+   "email_generic"
+  ],
+  "provenance": {
+   "mapping_id": "austria.tech_companies",
+   "source_file": "120f1d76-Austria_Based_Companies_1.xlsx",
+   "source_sheet": "Tech Companies",
+   "source_row": 35,
+   "source_list": "Austria tech companies",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Austria",
+  "country_iso2": "AT",
+  "company_name": "webLyzard technology",
+  "company_linkedin_url": "https://www.linkedin.com/company/weblyzard-technology",
+  "full_name": "Arno Scharl",
+  "linkedin_slug": "scharl",
+  "linkedin_url": "https://www.linkedin.com/in/scharl",
+  "website_domain": "weblyzard.com",
+  "website": "https://www.weblyzard.com",
+  "about": "Visual text analytics, AI sentiment engine, and big data visualization platforms.",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not Contacted",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "emails": [
+   "info@weblyzard.com"
+  ],
+  "email": "info@weblyzard.com",
+  "first_name_guess": "Arno",
+  "display_name": "Arno Scharl",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "new",
+  "lead_key": "li:scharl",
+  "lead_id": "ld_8be029f0b555",
+  "flags": [
+   "email_generic"
+  ],
+  "provenance": {
+   "mapping_id": "austria.tech_companies",
+   "source_file": "120f1d76-Austria_Based_Companies_1.xlsx",
+   "source_sheet": "Tech Companies",
+   "source_row": 36,
+   "source_list": "Austria tech companies",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Austria",
+  "country_iso2": "AT",
+  "company_name": "Sclable",
+  "company_linkedin_url": "https://www.linkedin.com/company/sclable",
+  "full_name": "Martin Nenning",
+  "linkedin_slug": "markus-nenning-abb5035",
+  "linkedin_url": "https://www.linkedin.com/in/markus-nenning-abb5035",
+  "website_domain": "sclable.com",
+  "website": "https://www.sclable.com",
+  "about": "Enterprise AI products, business process automation, and digital engineering platform.",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not Contacted",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "phones": [
+   {
+    "e164": "+4313489088",
+    "raw": "+43 1 3489088",
+    "label": null,
+    "region": "AT",
+    "is_whatsapp": false,
+    "normalization": "as_given"
+   }
+  ],
+  "emails": [
+   "office@sclable.com"
+  ],
+  "email": "office@sclable.com",
+  "first_name_guess": "Martin",
+  "phone_e164": "+4313489088",
+  "display_name": "Martin Nenning",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email",
+   "phone"
+  ],
+  "overall_status": "new",
+  "lead_key": "li:markus-nenning-abb5035",
+  "lead_id": "ld_662c2395a309",
+  "flags": [
+   "email_generic"
+  ],
+  "provenance": {
+   "mapping_id": "austria.tech_companies",
+   "source_file": "120f1d76-Austria_Based_Companies_1.xlsx",
+   "source_sheet": "Tech Companies",
+   "source_row": 37,
+   "source_list": "Austria tech companies",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Austria",
+  "country_iso2": "AT",
+  "company_name": "Datenvorsprung",
+  "company_linkedin_url": "https://www.linkedin.com/company/datenvorsprung",
+  "full_name": "Philipp Neubauer",
+  "linkedin_slug": "philipp-neubauer-777149329",
+  "linkedin_url": "https://www.linkedin.com/in/philipp-neubauer-777149329",
+  "website_domain": "datenvorsprung.at",
+  "website": "https://datenvorsprung.at",
+  "about": "Artificial intelligence software development, predictive analytics, and enterprise ML.",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not Contacted",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "phones": [
+   {
+    "e164": "+431513111185",
+    "raw": "+43 1 513111185",
+    "label": null,
+    "region": "AT",
+    "is_whatsapp": false,
+    "normalization": "as_given"
+   }
+  ],
+  "emails": [
+   "team@datenvorsprung.at"
+  ],
+  "email": "team@datenvorsprung.at",
+  "first_name_guess": "Philipp",
+  "phone_e164": "+431513111185",
+  "display_name": "Philipp Neubauer",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email",
+   "phone"
+  ],
+  "overall_status": "new",
+  "lead_key": "li:philipp-neubauer-777149329",
+  "lead_id": "ld_bdf16f82dfa0",
+  "flags": [
+   "email_generic"
+  ],
+  "provenance": {
+   "mapping_id": "austria.tech_companies",
+   "source_file": "120f1d76-Austria_Based_Companies_1.xlsx",
+   "source_sheet": "Tech Companies",
+   "source_row": 38,
+   "source_list": "Austria tech companies",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Austria",
+  "country_iso2": "AT",
+  "company_name": "Avataris",
+  "company_linkedin_url": "https://www.linkedin.com/company/avataris",
+  "full_name": "Daniel Holzner",
+  "linkedin_slug": "schoeggl",
+  "linkedin_url": "https://www.linkedin.com/in/schoeggl",
+  "website_domain": "avataris.io",
+  "website": "https://www.avataris.io",
+  "about": "Emotionally intelligent AI companion avatars and 3D human behavior simulation software.",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not Contacted",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "emails": [
+   "office@avataris.ai"
+  ],
+  "email": "office@avataris.ai",
+  "first_name_guess": "Daniel",
+  "display_name": "Daniel Holzner",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "new",
+  "lead_key": "li:schoeggl",
+  "lead_id": "ld_c24c052a5d27",
+  "flags": [
+   "email_generic",
+   "email_domain_differs_from_website"
+  ],
+  "provenance": {
+   "mapping_id": "austria.tech_companies",
+   "source_file": "120f1d76-Austria_Based_Companies_1.xlsx",
+   "source_sheet": "Tech Companies",
+   "source_row": 39,
+   "source_list": "Austria tech companies",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Austria",
+  "country_iso2": "AT",
+  "company_name": "ONTEC AG",
+  "company_linkedin_url": "https://www.linkedin.com/company/ontec-ag",
+  "full_name": "Peter Karney",
+  "linkedin_slug": "manfred-nowotny-2461562",
+  "linkedin_url": "https://www.linkedin.com/in/manfred-nowotny-2461562",
+  "website_domain": "ontec.at",
+  "website": "https://www.ontec.at",
+  "about": "Custom software development, enterprise AI integration, and cloud transformation.",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not Contacted",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "phones": [
+   {
+    "e164": "+4312055200",
+    "raw": "+43 1 20 55 20-0",
+    "label": null,
+    "region": "AT",
+    "is_whatsapp": false,
+    "normalization": "as_given"
+   }
+  ],
+  "emails": [
+   "info@ontec.ai"
+  ],
+  "email": "info@ontec.ai",
+  "first_name_guess": "Peter",
+  "phone_e164": "+4312055200",
+  "display_name": "Peter Karney",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email",
+   "phone"
+  ],
+  "overall_status": "new",
+  "lead_key": "li:manfred-nowotny-2461562",
+  "lead_id": "ld_b1897c0e9d31",
+  "flags": [
+   "email_generic",
+   "email_domain_differs_from_website"
+  ],
+  "provenance": {
+   "mapping_id": "austria.tech_companies",
+   "source_file": "120f1d76-Austria_Based_Companies_1.xlsx",
+   "source_sheet": "Tech Companies",
+   "source_row": 40,
+   "source_list": "Austria tech companies",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Austria",
+  "country_iso2": "AT",
+  "company_name": "Ahoi Kapptn!",
+  "company_linkedin_url": "https://www.linkedin.com/company/ahoi-kapptn",
+  "full_name": "Phillippjahoda",
+  "linkedin_slug": "philippjahoda",
+  "linkedin_url": "https://www.linkedin.com/in/philippjahoda",
+  "website_domain": "ahoikapptn.com",
+  "website": "https://www.ahoikapptn.com",
+  "about": "AI agents studio, digital product engineering, and intelligent web application development.",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not Contacted",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "phones": [
+   {
+    "e164": "+4367761279177",
+    "raw": "+43 677 612 791 77",
+    "label": null,
+    "region": "AT",
+    "is_whatsapp": false,
+    "normalization": "as_given"
+   }
+  ],
+  "emails": [
+   "ahoi@ahoikapptn.com"
+  ],
+  "email": "ahoi@ahoikapptn.com",
+  "phone_e164": "+4367761279177",
+  "display_name": "Phillippjahoda",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email",
+   "phone"
+  ],
+  "overall_status": "new",
+  "lead_key": "li:philippjahoda",
+  "lead_id": "ld_4ed447cfec65",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "austria.tech_companies",
+   "source_file": "120f1d76-Austria_Based_Companies_1.xlsx",
+   "source_sheet": "Tech Companies",
+   "source_row": 41,
+   "source_list": "Austria tech companies",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Austria",
+  "country_iso2": "AT",
+  "company_name": "Pixxel Solutions",
+  "company_linkedin_url": "https://www.linkedin.com/company/pixxel-solutions",
+  "full_name": "Mustafa Baris",
+  "linkedin_slug": "mustafabaris",
+  "linkedin_url": "https://www.linkedin.com/in/mustafabaris",
+  "website_domain": "pixxelsolutions.at",
+  "website": "https://pixxelsolutions.at",
+  "about": "Custom machine learning models, AI app integration, and web software development.",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not Contacted",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "emails": [
+   "office@pixxel.solutions"
+  ],
+  "email": "office@pixxel.solutions",
+  "first_name_guess": "Mustafa",
+  "display_name": "Mustafa Baris",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "new",
+  "lead_key": "li:mustafabaris",
+  "lead_id": "ld_041bc6c5cc27",
+  "flags": [
+   "email_generic",
+   "email_domain_differs_from_website"
+  ],
+  "provenance": {
+   "mapping_id": "austria.tech_companies",
+   "source_file": "120f1d76-Austria_Based_Companies_1.xlsx",
+   "source_sheet": "Tech Companies",
+   "source_row": 42,
+   "source_list": "Austria tech companies",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Austria",
+  "country_iso2": "AT",
+  "company_name": "Delphidata",
+  "company_linkedin_url": "https://www.linkedin.com/company/delphidata",
+  "full_name": "Lukas-stromeier",
+  "linkedin_slug": "lukas-strohmeier",
+  "linkedin_url": "https://www.linkedin.com/in/lukas-strohmeier",
+  "website_domain": "delphidata.io",
+  "website": "https://delphidata.io",
+  "about": "Big data analytics, AI business intelligence, and cloud data architecture.",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not Contacted",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "emails": [
+   "office@delphidata.com"
+  ],
+  "email": "office@delphidata.com",
+  "display_name": "Lukas-stromeier",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "new",
+  "lead_key": "li:lukas-strohmeier",
+  "lead_id": "ld_ffa4f643aaa6",
+  "flags": [
+   "email_generic",
+   "email_domain_differs_from_website"
+  ],
+  "provenance": {
+   "mapping_id": "austria.tech_companies",
+   "source_file": "120f1d76-Austria_Based_Companies_1.xlsx",
+   "source_sheet": "Tech Companies",
+   "source_row": 43,
+   "source_list": "Austria tech companies",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Austria",
+  "country_iso2": "AT",
+  "company_name": "Dowosoft",
+  "company_linkedin_url": "https://www.linkedin.com/company/dowosoft",
+  "full_name": "Philipp Wolschner",
+  "linkedin_slug": "philippwolschner",
+  "linkedin_url": "https://www.linkedin.com/in/philippwolschner",
+  "website_domain": "dowosoft.at",
+  "website": "https://dowosoft.at",
+  "about": "Artificial intelligence software engineering, computer vision, and AR/VR applications.",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not Contacted",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "phones": [
+   {
+    "e164": "+4368120822331",
+    "raw": "+43 681 20822331",
+    "label": null,
+    "region": "AT",
+    "is_whatsapp": false,
+    "normalization": "as_given"
+   }
+  ],
+  "emails": [
+   "info@dowosoft.com"
+  ],
+  "email": "info@dowosoft.com",
+  "first_name_guess": "Philipp",
+  "phone_e164": "+4368120822331",
+  "display_name": "Philipp Wolschner",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email",
+   "phone"
+  ],
+  "overall_status": "new",
+  "lead_key": "li:philippwolschner",
+  "lead_id": "ld_eecfbae7bbb9",
+  "flags": [
+   "email_generic",
+   "email_domain_differs_from_website"
+  ],
+  "provenance": {
+   "mapping_id": "austria.tech_companies",
+   "source_file": "120f1d76-Austria_Based_Companies_1.xlsx",
+   "source_sheet": "Tech Companies",
+   "source_row": 44,
+   "source_list": "Austria tech companies",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Austria",
+  "country_iso2": "AT",
+  "company_name": "Moonshiner",
+  "company_linkedin_url": "https://www.linkedin.com/company/moonshiner",
+  "full_name": "Gian Juerg",
+  "linkedin_slug": "gian-juerg-casanova",
+  "linkedin_url": "https://www.linkedin.com/in/gian-juerg-casanova",
+  "website_domain": "moonshiner.at",
+  "website": "https://moonshiner.at",
+  "about": "Boutique digital product development studio specializing in custom web and AI software.",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not Contacted",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "phones": [
+   {
+    "e164": "+4318901287",
+    "raw": "+43 1 8901287",
+    "label": null,
+    "region": "AT",
+    "is_whatsapp": false,
+    "normalization": "as_given"
+   }
+  ],
+  "emails": [
+   "office@moonshiner.at"
+  ],
+  "email": "office@moonshiner.at",
+  "first_name_guess": "Gian",
+  "phone_e164": "+4318901287",
+  "display_name": "Gian Juerg",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email",
+   "phone"
+  ],
+  "overall_status": "new",
+  "lead_key": "li:gian-juerg-casanova",
+  "lead_id": "ld_c1ce229404e7",
+  "flags": [
+   "email_generic"
+  ],
+  "provenance": {
+   "mapping_id": "austria.tech_companies",
+   "source_file": "120f1d76-Austria_Based_Companies_1.xlsx",
+   "source_sheet": "Tech Companies",
+   "source_row": 45,
+   "source_list": "Austria tech companies",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Austria",
+  "country_iso2": "AT",
+  "company_name": "Myna AI Solutions",
+  "company_linkedin_url": "https://www.linkedin.com/company/myna-ai",
+  "full_name": "Melvin jchris",
+  "linkedin_slug": "melvinjchris",
+  "linkedin_url": "https://www.linkedin.com/in/melvinjchris",
+  "website_domain": "myna.ai",
+  "website": "https://myna.ai",
+  "about": "AI agents platform, automated marketing algorithms, and intelligent workflow automation.",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not Contacted",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "emails": [
+   "contact@myna.cx"
+  ],
+  "email": "contact@myna.cx",
+  "first_name_guess": "Melvin",
+  "display_name": "Melvin jchris",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "new",
+  "lead_key": "li:melvinjchris",
+  "lead_id": "ld_71e724065a63",
+  "flags": [
+   "email_generic",
+   "email_domain_differs_from_website"
+  ],
+  "provenance": {
+   "mapping_id": "austria.tech_companies",
+   "source_file": "120f1d76-Austria_Based_Companies_1.xlsx",
+   "source_sheet": "Tech Companies",
+   "source_row": 46,
+   "source_list": "Austria tech companies",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Austria",
+  "country_iso2": "AT",
+  "company_name": "Qualysoft",
+  "company_linkedin_url": "https://www.linkedin.com/company/qualysoft",
+  "full_name": "Tamas Simon",
+  "linkedin_slug": "tam%c3%a1s-simon-74363b39",
+  "linkedin_url": "https://www.linkedin.com/in/tam%c3%a1s-simon-74363b39",
+  "website_domain": "qualysoft.com",
+  "website": "https://qualysoft.com",
+  "about": "Enterprise IT software services, digital transformation, and AI automation engineering.",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not Contacted",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "phones": [
+   {
+    "e164": "+4314095987",
+    "raw": "+43 1 409 59 87",
+    "label": null,
+    "region": "AT",
+    "is_whatsapp": false,
+    "normalization": "as_given"
+   }
+  ],
+  "emails": [
+   "office@qualysoft.at"
+  ],
+  "email": "office@qualysoft.at",
+  "first_name_guess": "Tamas",
+  "phone_e164": "+4314095987",
+  "display_name": "Tamas Simon",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email",
+   "phone"
+  ],
+  "overall_status": "new",
+  "lead_key": "li:tam%c3%a1s-simon-74363b39",
+  "lead_id": "ld_840c256b7436",
+  "flags": [
+   "email_generic",
+   "email_domain_differs_from_website"
+  ],
+  "provenance": {
+   "mapping_id": "austria.tech_companies",
+   "source_file": "120f1d76-Austria_Based_Companies_1.xlsx",
+   "source_sheet": "Tech Companies",
+   "source_row": 47,
+   "source_list": "Austria tech companies",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Austria",
+  "country_iso2": "AT",
+  "company_name": "KML Vision (IKOSA)",
+  "company_linkedin_url": "https://www.linkedin.com/company/kml-vision",
+  "full_name": "Philipp Kainz",
+  "linkedin_slug": "philipp-kainz",
+  "linkedin_url": "https://www.linkedin.com/in/philipp-kainz",
+  "website_domain": "kmlvision.com",
+  "website": "https://www.kmlvision.com",
+  "about": "Automated image analysis and computer vision platform powered by AI for life sciences and microscopy.",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not Contacted",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "emails": [
+   "office@kmlvision.com"
+  ],
+  "email": "office@kmlvision.com",
+  "first_name_guess": "Philipp",
+  "display_name": "Philipp Kainz",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "new",
+  "lead_key": "li:philipp-kainz",
+  "lead_id": "ld_54ab11814907",
+  "flags": [
+   "email_generic"
+  ],
+  "provenance": {
+   "mapping_id": "austria.tech_companies",
+   "source_file": "120f1d76-Austria_Based_Companies_1.xlsx",
+   "source_sheet": "Tech Companies",
+   "source_row": 48,
+   "source_list": "Austria tech companies",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Austria",
+  "country_iso2": "AT",
+  "company_name": "MetGIS",
+  "company_linkedin_url": "https://www.linkedin.com/company/metgis-gmbh",
+  "full_name": "Gerald Spreitzhofer",
+  "linkedin_slug": "dr-gerald-spreitzhofer-a3190113",
+  "linkedin_url": "https://www.linkedin.com/in/dr-gerald-spreitzhofer-a3190113",
+  "website_domain": "metgis.com",
+  "website": "https://www.metgis.com",
+  "about": "Ultra-high-resolution weather algorithms and geospatial AI software for terrain analysis.",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not Contacted",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "phones": [
+   {
+    "e164": "+4318909032",
+    "raw": "+43 1 890 90 32",
+    "label": null,
+    "region": "AT",
+    "is_whatsapp": false,
+    "normalization": "as_given"
+   }
+  ],
+  "emails": [
+   "office@metgis.com"
+  ],
+  "email": "office@metgis.com",
+  "first_name_guess": "Gerald",
+  "phone_e164": "+4318909032",
+  "display_name": "Gerald Spreitzhofer",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email",
+   "phone"
+  ],
+  "overall_status": "new",
+  "lead_key": "li:dr-gerald-spreitzhofer-a3190113",
+  "lead_id": "ld_98c14f398248",
+  "flags": [
+   "email_generic"
+  ],
+  "provenance": {
+   "mapping_id": "austria.tech_companies",
+   "source_file": "120f1d76-Austria_Based_Companies_1.xlsx",
+   "source_sheet": "Tech Companies",
+   "source_row": 49,
+   "source_list": "Austria tech companies",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Austria",
+  "country_iso2": "AT",
+  "company_name": "Sentry Austria",
+  "company_linkedin_url": "https://www.linkedin.com/company/sentry",
+  "full_name": "Millin Desai",
+  "linkedin_slug": "milin-desai-464757",
+  "linkedin_url": "https://www.linkedin.com/in/milin-desai-464757",
+  "website_domain": "sentry.io",
+  "website": "https://sentry.io",
+  "about": "Developer-first application performance monitoring and error tracking software platform.",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not Contacted",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "phones": [
+   {
+    "e164": "+4319974366",
+    "raw": "+43 1 997 43 66",
+    "label": null,
+    "region": "AT",
+    "is_whatsapp": false,
+    "normalization": "as_given"
+   }
+  ],
+  "emails": [
+   "nelly.strohmer@sentry.io"
+  ],
+  "email": "nelly.strohmer@sentry.io",
+  "first_name_guess": "Millin",
+  "phone_e164": "+4319974366",
+  "display_name": "Millin Desai",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email",
+   "phone"
+  ],
+  "overall_status": "new",
+  "lead_key": "li:milin-desai-464757",
+  "lead_id": "ld_1c0eb725500b",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "austria.tech_companies",
+   "source_file": "120f1d76-Austria_Based_Companies_1.xlsx",
+   "source_sheet": "Tech Companies",
+   "source_row": 50,
+   "source_list": "Austria tech companies",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Austria",
+  "country_iso2": "AT",
+  "company_name": "Usersnap",
+  "company_linkedin_url": "https://www.linkedin.com/company/usersnap",
+  "full_name": "Josef Trauner",
+  "linkedin_slug": "joseftrauner",
+  "linkedin_url": "https://www.linkedin.com/in/joseftrauner",
+  "website_domain": "usersnap.com",
+  "website": "https://usersnap.com",
+  "about": "Visual feedback, user testing, and customer issue tracking software platform for web applications.",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not Contacted",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "phones": [
+   {
+    "e164": "+436601409608",
+    "raw": "+43 660 1409608",
+    "label": null,
+    "region": "AT",
+    "is_whatsapp": false,
+    "normalization": "as_given"
+   }
+  ],
+  "emails": [
+   "contact@usersnap.com"
+  ],
+  "email": "contact@usersnap.com",
+  "first_name_guess": "Josef",
+  "phone_e164": "+436601409608",
+  "display_name": "Josef Trauner",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email",
+   "phone"
+  ],
+  "overall_status": "new",
+  "lead_key": "li:joseftrauner",
+  "lead_id": "ld_3d6617d61a77",
+  "flags": [
+   "email_generic"
+  ],
+  "provenance": {
+   "mapping_id": "austria.tech_companies",
+   "source_file": "120f1d76-Austria_Based_Companies_1.xlsx",
+   "source_sheet": "Tech Companies",
+   "source_row": 51,
+   "source_list": "Austria tech companies",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Austria",
+  "country_iso2": "AT",
+  "company_name": "Swarm Analytics",
+  "company_linkedin_url": "https://www.linkedin.com/company/swarmanalytics",
+  "full_name": "Wieland Alge",
+  "linkedin_slug": "wieland-alge-60728735",
+  "linkedin_url": "https://www.linkedin.com/in/wieland-alge-60728735",
+  "website_domain": "swarm-analytics.com",
+  "website": "https://swarm-analytics.com",
+  "about": "Edge AI and smart video analytics software for urban mobility and smart traffic.",
+  "emails": [
+   "support@swarm-analytics.com"
+  ],
+  "email": "support@swarm-analytics.com",
+  "first_name_guess": "Wieland",
+  "display_name": "Wieland Alge",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": null,
+  "lead_key": "li:wieland-alge-60728735",
+  "lead_id": "ld_90d0262b1a9a",
+  "flags": [
+   "email_generic"
+  ],
+  "provenance": {
+   "mapping_id": "austria.tech_companies",
+   "source_file": "120f1d76-Austria_Based_Companies_1.xlsx",
+   "source_sheet": "Tech Companies",
+   "source_row": 52,
+   "source_list": "Austria tech companies",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Austria",
+  "country_iso2": "AT",
+  "company_name": "Contextflow",
+  "extra": {
+   "linkedin_label": "(5) contextflow: Overview | LinkedIn"
+  },
+  "full_name": "Markus Holzer",
+  "website_domain": "contextflow.com",
+  "website": "https://contextflow.com",
+  "about": "Medical Imaging AI software for radiology decision support and chest CT analysis.",
+  "first_name_guess": "Markus",
+  "display_name": "Markus Holzer",
+  "lead_type": "person",
+  "contact_points": [],
+  "overall_status": null,
+  "lead_key": "weak:a9b7e6f464",
+  "lead_id": "ld_2fb64898b503",
+  "flags": [
+   "linkedin_not_a_url",
+   "conflict_in_row:extra.linkedin_label"
+  ],
+  "provenance": {
+   "mapping_id": "austria.tech_companies",
+   "source_file": "120f1d76-Austria_Based_Companies_1.xlsx",
+   "source_sheet": "Tech Companies",
+   "source_row": 53,
+   "source_list": "Austria tech companies",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Austria",
+  "country_iso2": "AT",
+  "company_name": "Elemica Austria",
+  "linkedin_url": "https://www.linkedin.com/in/markus-holzer-contextflow",
+  "linkedin_slug": "markus-holzer-contextflow",
+  "full_name": "Art Felman",
+  "extra": {
+   "linkedin_label": "Art Feldman | LinkedIn",
+   "website_raw": "Elemica | Digital Supply Chain Management & Execution"
+  },
+  "about": "Digital supply chain network software and B2B process automation platform.",
+  "first_name_guess": "Art",
+  "display_name": "Art Felman",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": null,
+  "lead_key": "li:markus-holzer-contextflow",
+  "lead_id": "ld_d07a42ac40fd",
+  "flags": [
+   "linkedin_url_in_wrong_column",
+   "linkedin_not_a_url",
+   "website_not_a_url"
+  ],
+  "provenance": {
+   "mapping_id": "austria.tech_companies",
+   "source_file": "120f1d76-Austria_Based_Companies_1.xlsx",
+   "source_sheet": "Tech Companies",
+   "source_row": 54,
+   "source_list": "Austria tech companies",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "company_linkedin_url": "https://www.linkedin.com/company/etu-gmbh",
+  "display_name": "Etu Gmbh",
+  "lead_type": "unknown",
+  "contact_points": [],
+  "overall_status": null,
+  "lead_key": "weak:c65f37b2cb",
+  "lead_id": "ld_8bee64df279b",
+  "flags": [
+   "name_missing_used_company_linkedin_slug",
+   "needs_enrichment_no_name"
+  ],
+  "provenance": {
+   "mapping_id": "austria.tech_companies",
+   "source_file": "120f1d76-Austria_Based_Companies_1.xlsx",
+   "source_sheet": "Tech Companies",
+   "source_row": 55,
+   "source_list": "Austria tech companies",
+   "batch_label": null
+  },
+  "tags": []
+ }
+]

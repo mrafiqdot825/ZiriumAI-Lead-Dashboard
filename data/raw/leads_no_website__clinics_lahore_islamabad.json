@@ -1,0 +1,239 @@
+{
+ "source_file": "leads_no_website.xlsx",
+ "sheet": "Clinics - Lahore & Islamabad",
+ "md5": "2018f85f71c4d6649fffb9be2f30b1e5",
+ "row_count_nonblank": 14,
+ "max_row": 15,
+ "note": "cells keyed by Excel column letter; blank cells omitted; 'row' is the Excel row number",
+ "formulas": {},
+ "hyperlink_targets": {
+  "J2": "https://maps.google.com/?cid=4959509937803635678",
+  "J3": "https://maps.google.com/?cid=11710860759052238243",
+  "J4": "https://maps.google.com/?cid=13386396555055965124",
+  "J5": "https://maps.google.com/?cid=12542385108321878047",
+  "J6": "https://maps.google.com/?cid=9627864695234945809",
+  "J7": "https://maps.google.com/?cid=14917881071086973518",
+  "J8": "https://maps.google.com/?cid=5330336948144802894",
+  "J9": "https://maps.google.com/?cid=660175780887274893",
+  "J10": "https://maps.google.com/?cid=12887973779463169573",
+  "J11": "https://maps.google.com/?cid=12121385113916956897",
+  "J12": "https://maps.google.com/?cid=7417426015784736773",
+  "J13": "https://maps.google.com/?cid=7154202408117690844"
+ },
+ "rows": [
+  {
+   "row": 1,
+   "cells": {
+    "A": "Business",
+    "B": "City",
+    "C": "Area",
+    "D": "Address",
+    "E": "Phone (WhatsApp)",
+    "F": "Google Rating",
+    "G": "Reviews",
+    "H": "Website Status",
+    "I": "Lead Strength",
+    "J": "Google Maps",
+    "K": "Contacted?",
+    "L": "Reply / Notes"
+   }
+  },
+  {
+   "row": 2,
+   "cells": {
+    "A": "Dr. Nada's Clinic",
+    "B": "Islamabad",
+    "C": "F-10/4",
+    "D": "House 161, Street 47",
+    "E": "+92 334 1111028",
+    "F": 4.7,
+    "G": 903,
+    "H": "No website",
+    "I": "Strong",
+    "J": "Open map",
+    "K": "Not yet"
+   }
+  },
+  {
+   "row": 3,
+   "cells": {
+    "A": "DMB Aesthetics",
+    "B": "Lahore",
+    "C": "Model Town",
+    "D": "1B Block Circular Rd, Block B",
+    "E": "+92 304 0051234",
+    "F": 4.8,
+    "G": 380,
+    "H": "No website",
+    "I": "Strong",
+    "J": "Open map",
+    "K": "Not yet"
+   }
+  },
+  {
+   "row": 4,
+   "cells": {
+    "A": "Dr. Marrium Manzoor",
+    "B": "Lahore",
+    "C": "Johar Town",
+    "D": "423B, Block G3, Phase 2",
+    "F": 4.3,
+    "G": 158,
+    "H": "No website",
+    "I": "Strong (no phone listed)",
+    "J": "Open map",
+    "K": "Not yet"
+   }
+  },
+  {
+   "row": 5,
+   "cells": {
+    "A": "Uj's Aesthetics",
+    "B": "Rawalpindi (Bahria Town)",
+    "C": "Phase 7, Sector F",
+    "D": "Commercial B-32, near Shaheen Chowk",
+    "E": "+92 333 0534200",
+    "F": 4.9,
+    "G": 61,
+    "H": "No website",
+    "I": "Good",
+    "J": "Open map",
+    "K": "Not yet"
+   }
+  },
+  {
+   "row": 6,
+   "cells": {
+    "A": "Yura Clinics",
+    "B": "Islamabad",
+    "C": "G-10 Markaz",
+    "D": "Sawan Road, G-10 Markaz",
+    "E": "+92 332 2222153",
+    "F": 4.9,
+    "G": 48,
+    "H": "No website",
+    "I": "Good",
+    "J": "Open map",
+    "K": "Not yet"
+   }
+  },
+  {
+   "row": 7,
+   "cells": {
+    "A": "Voila's Luxury Skincare",
+    "B": "Lahore",
+    "C": "Wapda Town",
+    "D": "10 Wapda, Block K1, Phase 1",
+    "E": "+92 333 0671196",
+    "F": 5,
+    "G": 45,
+    "H": "No website",
+    "I": "Good",
+    "J": "Open map",
+    "K": "Not yet"
+   }
+  },
+  {
+   "row": 8,
+   "cells": {
+    "A": "Skintique Aesthetic Clinic",
+    "B": "Lahore",
+    "C": "Wapda Town",
+    "D": "391, 1st floor, D3, opposite Euro Store",
+    "E": "+92 302 1021111",
+    "F": 4.8,
+    "G": 30,
+    "H": "No website",
+    "I": "Good",
+    "J": "Open map",
+    "K": "Not yet"
+   }
+  },
+  {
+   "row": 9,
+   "cells": {
+    "A": "Dr. Asrana Rizwan",
+    "B": "Rawalpindi (Bahria Town)",
+    "C": "Safari Valley Phase 8",
+    "D": "Bahria International Hospital",
+    "E": "+92 301 5203821",
+    "F": 4.6,
+    "G": 32,
+    "H": "No website",
+    "I": "Fair (hospital-based)",
+    "J": "Open map",
+    "K": "Not yet"
+   }
+  },
+  {
+   "row": 10,
+   "cells": {
+    "A": "Lahore Laser",
+    "B": "Lahore",
+    "C": "Model Town Ext.",
+    "D": "1-M Block, Abul Hassan Isfahani Rd",
+    "E": "+92 321 3171717",
+    "F": 4.5,
+    "G": 67,
+    "H": "Facebook page only",
+    "I": "Weaker",
+    "J": "Open map",
+    "K": "Not yet"
+   }
+  },
+  {
+   "row": 11,
+   "cells": {
+    "A": "The Dermatology Clinic",
+    "B": "Rawalpindi (Bahria Town)",
+    "C": "Safari Valley",
+    "D": "Ground Floor, Domus Height, Zaid bin Haris Rd",
+    "E": "+92 314 5809507",
+    "F": 5,
+    "G": 20,
+    "H": "Free Site123 page only",
+    "I": "Weaker",
+    "J": "Open map",
+    "K": "Not yet"
+   }
+  },
+  {
+   "row": 12,
+   "cells": {
+    "A": "Dr. Rabia Hayat",
+    "B": "Lahore",
+    "C": "Johar Town",
+    "D": "7, Block M, Phase 2",
+    "E": "+92 333 4976126",
+    "F": 4.7,
+    "G": 47,
+    "H": "Doctor directory listing only",
+    "I": "Weaker",
+    "J": "Open map",
+    "K": "Not yet"
+   }
+  },
+  {
+   "row": 13,
+   "cells": {
+    "A": "Haniya Aesthetics - Tanwir Poly Clinic",
+    "B": "Lahore",
+    "C": "Wapda Town",
+    "D": "89C, Main Road, Block C2, Punjab Govt Housing Society",
+    "E": "+92 310 4604041",
+    "F": 5,
+    "G": 62,
+    "H": "Basic vercel.app site only",
+    "I": "Weaker",
+    "J": "Open map",
+    "K": "Not yet"
+   }
+  },
+  {
+   "row": 15,
+   "cells": {
+    "A": "Source: Google Maps / Google Places listings, checked 28 Sep 2026. Website status is based on the website field of each Google listing; verify with a quick Google search before contacting."
+   }
+  }
+ ]
+}

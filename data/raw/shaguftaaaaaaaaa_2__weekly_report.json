@@ -1,0 +1,366 @@
+{
+ "source_file": "Shaguftaaaaaaaaa_2.xlsx",
+ "sheet": "Weekly Report",
+ "md5": "a4fb61226a79a1b898bd2b8e439ba4f0",
+ "row_count_nonblank": 34,
+ "max_row": 38,
+ "note": "cells keyed by Excel column letter; blank cells omitted; 'row' is the Excel row number",
+ "formulas": {},
+ "hyperlink_targets": {
+  "K6": "https://www.linkedin.com/in/maneeshmanmadan/"
+ },
+ "rows": [
+  {
+   "row": 1,
+   "cells": {
+    "A": "                               WEEKLY PROGRESS  (Friday 18th September 2026  -  Friday 25th September 2026)"
+   }
+  },
+  {
+   "row": 2,
+   "cells": {
+    "A": "#",
+    "B": "Date",
+    "C": "Total Connection Requests Sent ",
+    "D": "Accepted /Messages Sent",
+    "E": "Meetings Booked",
+    "F": "Replied",
+    "G": "Message Left on Seen ",
+    "H": "Not Interested"
+   }
+  },
+  {
+   "row": 3,
+   "cells": {
+    "A": 1.0,
+    "B": "Fri,18th Sep 2026",
+    "C": 3.0,
+    "D": 3.0,
+    "E": 0.0,
+    "F": 0.0,
+    "G": "Not Verified Yet",
+    "H": 0.0
+   }
+  },
+  {
+   "row": 4,
+   "cells": {
+    "A": 2.0,
+    "B": "Sat, 19th Sep 2026",
+    "C": 20.0,
+    "D": 10.0,
+    "E": 0.0,
+    "F": 0.0,
+    "G": "Not Verified Yet",
+    "H": 1.0
+   }
+  },
+  {
+   "row": 5,
+   "cells": {
+    "A": 3.0,
+    "B": "Sun, 20th Sep 2026",
+    "C": 55.0,
+    "D": 17.0,
+    "E": 0.0,
+    "F": "1 (Follow up)",
+    "G": "Not Verified Yet",
+    "H": 0.0
+   }
+  },
+  {
+   "row": 6,
+   "cells": {
+    "A": 4.0,
+    "B": "Mon, 21st Sep 2026",
+    "C": 45.0,
+    "D": 18.0,
+    "E": "1 (Tareq dw)",
+    "F": 0.0,
+    "G": "Not Verified Yet",
+    "H": 0.0,
+    "K": "Maneesh Manmadan"
+   }
+  },
+  {
+   "row": 7,
+   "cells": {
+    "A": 5.0,
+    "B": "Tue, 22nd Sep 2026",
+    "C": 20.0,
+    "D": 13.0,
+    "E": "1 (Christian Zigler)",
+    "F": "1 (Follow up)",
+    "G": "Not Verified Yet",
+    "H": 0.0
+   }
+  },
+  {
+   "row": 8,
+   "cells": {
+    "A": 6.0,
+    "B": "Wed, 23rd Sep 2026",
+    "C": 40.0,
+    "D": 15.0,
+    "E": "1 (Joshua Blundell)",
+    "F": 0.0,
+    "G": "Not Verified Yet",
+    "H": 0.0
+   }
+  },
+  {
+   "row": 9,
+   "cells": {
+    "A": 7.0,
+    "B": "Thurs, 24th Sep 2026",
+    "C": 35.0,
+    "D": 11.0,
+    "E": 0.0,
+    "F": "1 (Builds everything in house)",
+    "G": "Not Verified Yet",
+    "H": 0.0
+   }
+  },
+  {
+   "row": 10,
+   "cells": {
+    "A": 8.0,
+    "B": "Fri, 25th Sep 2026",
+    "C": 20.0,
+    "D": 4.0,
+    "E": 0.0,
+    "F": 0.0,
+    "G": "Not Verified Yet",
+    "H": 0.0
+   }
+  },
+  {
+   "row": 11,
+   "cells": {
+    "B": "Total",
+    "C": 238.0,
+    "D": 91.0,
+    "E": 3.0,
+    "F": 4.0,
+    "H": 1.0
+   }
+  },
+  {
+   "row": 13,
+   "cells": {
+    "A": "Report Last Updated on: Sunday, 4th October 2026"
+   }
+  },
+  {
+   "row": 15,
+   "cells": {
+    "A": "                               WEEKLY PROGRESS  (Saturday 26th September 2026  -  Saturday 3rd October 2026)"
+   }
+  },
+  {
+   "row": 16,
+   "cells": {
+    "A": "#",
+    "B": "Date",
+    "C": "Total Connection Requests Sent ",
+    "D": "Accepted /Messages Sent",
+    "E": "Meetings Booked",
+    "F": "Replied",
+    "G": "Message Left on Seen ",
+    "H": "Not Interested"
+   }
+  },
+  {
+   "row": 17,
+   "cells": {
+    "A": 1.0,
+    "B": "Sat, 26th Sep 2026",
+    "C": 41.0,
+    "D": 14.0,
+    "E": 0.0,
+    "F": 0.0,
+    "G": "Not Verified Yet",
+    "H": 0.0
+   }
+  },
+  {
+   "row": 18,
+   "cells": {
+    "A": 2.0,
+    "B": "Sun, 27th Sep 2026",
+    "C": "LinkedIn Connection Requests Limit"
+   }
+  },
+  {
+   "row": 19,
+   "cells": {
+    "A": 3.0,
+    "B": "Mon, 28th Sep 2026",
+    "C": 50.0,
+    "D": 9.0,
+    "E": 0.0,
+    "F": 0.0,
+    "G": "Not Verified Yet",
+    "H": 0.0
+   }
+  },
+  {
+   "row": 20,
+   "cells": {
+    "A": 4.0,
+    "B": "Tue, 29th Sep 2026",
+    "C": 15.0,
+    "D": 8.0,
+    "E": 0.0,
+    "F": 0.0,
+    "G": "Not Verified Yet",
+    "H": "1(Not Interested)"
+   }
+  },
+  {
+   "row": 21,
+   "cells": {
+    "A": 5.0,
+    "B": "Wed, 30th Sep 2026",
+    "C": 35.0,
+    "D": 12.0,
+    "E": 0.0,
+    "F": "1 (Siou Teck Chew)",
+    "G": "Not Verified Yet",
+    "H": "1 (Cold Lead)"
+   }
+  },
+  {
+   "row": 22,
+   "cells": {
+    "A": 6.0,
+    "B": "Thur, 1st Oct 2026",
+    "C": "11 (Leave for Quiz)",
+    "D": 1.0,
+    "E": 0.0,
+    "F": 0.0,
+    "G": "Not Verified Yet",
+    "H": 0.0
+   }
+  },
+  {
+   "row": 23,
+   "cells": {
+    "A": 7.0,
+    "B": "Fri, 2nd Oct 2026",
+    "C": 15.0,
+    "D": 2.0,
+    "E": 0.0,
+    "F": 0.0,
+    "G": "Not Verified Yet",
+    "H": 0.0
+   }
+  },
+  {
+   "row": 24,
+   "cells": {
+    "A": 8.0,
+    "B": "Sat, 3rd Oct 2026",
+    "C": 27.0,
+    "D": 4.0,
+    "E": 0.0,
+    "F": "1(Shaxzod Ahmedov)",
+    "G": "Not Verified Yet",
+    "H": 0.0
+   }
+  },
+  {
+   "row": 25,
+   "cells": {
+    "B": "Total",
+    "C": 194.0,
+    "D": 50.0,
+    "E": 0.0,
+    "F": 2.0,
+    "H": 2.0
+   }
+  },
+  {
+   "row": 27,
+   "cells": {
+    "A": "Report Last Updated on: Sunday, 4th October 2026"
+   }
+  },
+  {
+   "row": 29,
+   "cells": {
+    "A": "                               WEEKLY PROGRESS  (Sunday 4th October 2026  -  Sunday 11th October 2026)"
+   }
+  },
+  {
+   "row": 30,
+   "cells": {
+    "A": "#",
+    "B": "Date",
+    "C": "Total Connection Requests Sent ",
+    "D": "Accepted /Messages Sent",
+    "E": "Meetings Booked",
+    "F": "Replied",
+    "G": "Message Left on Seen ",
+    "H": "Not Interested"
+   }
+  },
+  {
+   "row": 31,
+   "cells": {
+    "A": 1.0,
+    "B": "Sun, 4th Oct 2026",
+    "C": "LinkedIn Connection Requests Limit"
+   }
+  },
+  {
+   "row": 32,
+   "cells": {
+    "A": 2.0,
+    "B": "Mon, 5th Oct 2026"
+   }
+  },
+  {
+   "row": 33,
+   "cells": {
+    "A": 3.0,
+    "B": "Tue, 6th Oct 2027"
+   }
+  },
+  {
+   "row": 34,
+   "cells": {
+    "A": 4.0,
+    "B": "Wed, 7th Oct 2028"
+   }
+  },
+  {
+   "row": 35,
+   "cells": {
+    "A": 5.0,
+    "B": "Thur, 8th Oct 2029"
+   }
+  },
+  {
+   "row": 36,
+   "cells": {
+    "A": 6.0,
+    "B": "Fri, 9th Oct 2030"
+   }
+  },
+  {
+   "row": 37,
+   "cells": {
+    "A": 7.0,
+    "B": "Sat, 10th Oct 2031"
+   }
+  },
+  {
+   "row": 38,
+   "cells": {
+    "A": 8.0,
+    "B": "Sun, 11th Oct 2032"
+   }
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+  "$schema": "../format/mapping.schema.json",
+  "mapping_id": "shagufta.weekly_report",
+  "version": 1,
+  "kind": "activity_report",
+  "description": "Daily activity counts per week (not a lead list). Parsed by parse_weekly_report into activity records, with totals cross-checked.",
+  "match": {
+    "file_name_regex": "(?i)shagufta",
+    "sheet_name": "Weekly Report",
+    "header_fingerprint": [
+      "#",
+      "Date",
+      "Total Connection Requests Sent",
+      "Accepted /Messages Sent",
+      "Meetings Booked",
+      "Replied",
+      "Message Left on Seen",
+      "Not Interested"
+    ],
+    "min_fingerprint_ratio": 0.7
+  },
+  "layout": {
+    "headerless": false,
+    "header_row": 2,
+    "first_data_row": null,
+    "section_markers": {
+      "enabled": false
+    }
+  },
+  "columns": [
+    {
+      "source": "Date",
+      "to": "activity.date",
+      "transforms": [
+        "date"
+      ]
+    },
+    {
+      "source": "Total Connection Requests Sent",
+      "to": "activity.requests_sent",
+      "transforms": [
+        "int"
+      ]
+    },
+    {
+      "source": "Accepted /Messages Sent",
+      "to": "activity.accepted_or_messages_sent",
+      "transforms": [
+        "int"
+      ]
+    },
+    {
+      "source": "Meetings Booked",
+      "to": "activity.meetings_booked",
+      "transforms": [
+        "int"
+      ]
+    },
+    {
+      "source": "Replied",
+      "to": "activity.replied",
+      "transforms": [
+        "int"
+      ]
+    },
+    {
+      "source": "Message Left on Seen",
+      "to": "activity.left_on_seen",
+      "transforms": [
+        "int"
+      ]
+    },
+    {
+      "source": "Not Interested",
+      "to": "activity.not_interested",
+      "transforms": [
+        "int"
+      ]
+    },
+    {
+      "source": "col:K",
+      "to": "activity.meeting_lead_name",
+      "transforms": [
+        "text"
+      ],
+      "note": "Unlabelled column beside Meetings Booked; holds the name of the lead who booked."
+    }
+  ],
+  "ignore_columns": [
+    {
+      "source": "#",
+      "reason": "Day counter"
+    }
+  ],
+  "assumptions": [
+    {
+      "id": "report_is_wahaj",
+      "text": "Weekly report is assumed to be for the Wahaj LinkedIn account (it is in the same workbook and its numbers match that sheet's date banners).",
+      "needs_confirmation": true
+    }
+  ],
+  "known_issues": [
+    "Cells such as 'Not Verified Yet' and 'LinkedIn Weekly Connection Requests Limit' are text inside number columns; they are stored as events/flags, not numbers.",
+    "The 'Total' row can disagree with the sum of the days; the engine reports both numbers."
+  ]
+}

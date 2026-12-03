@@ -1,0 +1,395 @@
+[
+ {
+  "owner": "Wahaj",
+  "linkedin_account": "Wahaj",
+  "full_name": "T I , PhD - Multi-Mastered",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Meeting Done",
+    "status_confidence": "high",
+    "status": "meeting_done",
+    "date_contacted": "2026-10-26"
+   }
+  },
+  "notes": "Meeting over the weekend, 31st oct -1st Nov .",
+  "first_name_guess": "T",
+  "display_name": "T I , PhD - Multi-Mastered",
+  "lead_type": "person",
+  "contact_points": [],
+  "overall_status": "meeting_done",
+  "lead_key": "weak:280ad0f5e3",
+  "lead_id": "ld_658edb54f35a",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "tracker.wahaj_linkedin",
+   "source_file": "249a654b-LinkedIn_Meetings_TrackRecord_.xlsx",
+   "source_sheet": "Wahaj LinkedIn",
+   "source_row": 2,
+   "source_list": "Meetings tracker / Wahaj",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "owner": "Wahaj",
+  "linkedin_account": "Wahaj",
+  "full_name": "Asmaa bzr",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Not Interested",
+    "status_confidence": "high",
+    "status": "not_interested",
+    "date_contacted": "2026-10-28"
+   }
+  },
+  "notes": "proposal shared,",
+  "first_name_guess": "Asmaa",
+  "display_name": "Asmaa bzr",
+  "lead_type": "person",
+  "contact_points": [],
+  "overall_status": "not_interested",
+  "lead_key": "weak:6a17af2f66",
+  "lead_id": "ld_d221868a5fa3",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "tracker.wahaj_linkedin",
+   "source_file": "249a654b-LinkedIn_Meetings_TrackRecord_.xlsx",
+   "source_sheet": "Wahaj LinkedIn",
+   "source_row": 3,
+   "source_list": "Meetings tracker / Wahaj",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "owner": "Wahaj",
+  "linkedin_account": "Wahaj",
+  "full_name": "Chris Robinson",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Meeting Done",
+    "status_confidence": "high",
+    "status": "meeting_done",
+    "date_contacted": "2026-10-28"
+   }
+  },
+  "notes": "He previously did similar work and has stepped back, but he’ll connect us if a client or opportunity comes up in his network.",
+  "follow_up_note": "after few weeks",
+  "first_name_guess": "Chris",
+  "display_name": "Chris Robinson",
+  "lead_type": "person",
+  "contact_points": [],
+  "overall_status": "meeting_done",
+  "lead_key": "weak:2febf09cea",
+  "lead_id": "ld_ad983471d1d6",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "tracker.wahaj_linkedin",
+   "source_file": "249a654b-LinkedIn_Meetings_TrackRecord_.xlsx",
+   "source_sheet": "Wahaj LinkedIn",
+   "source_row": 4,
+   "source_list": "Meetings tracker / Wahaj",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "owner": "Wahaj",
+  "linkedin_account": "Wahaj",
+  "full_name": "Fahad Essam",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Meeting Pending",
+    "status_confidence": "medium",
+    "status": "meeting_agreed",
+    "date_contacted": "2026-10-26"
+   }
+  },
+  "notes": "Tahcoom, An old lead, Proposed a meeting",
+  "first_name_guess": "Fahad",
+  "display_name": "Fahad Essam",
+  "lead_type": "person",
+  "contact_points": [],
+  "overall_status": "meeting_agreed",
+  "lead_key": "weak:895d302fb7",
+  "lead_id": "ld_8409d82206d4",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "tracker.wahaj_linkedin",
+   "source_file": "249a654b-LinkedIn_Meetings_TrackRecord_.xlsx",
+   "source_sheet": "Wahaj LinkedIn",
+   "source_row": 5,
+   "source_list": "Meetings tracker / Wahaj",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "owner": "Wahaj",
+  "linkedin_account": "Wahaj",
+  "full_name": "Ashok Malani",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Meeting Done",
+    "status_confidence": "high",
+    "status": "meeting_done",
+    "date_contacted": "2026-10-26"
+   }
+  },
+  "notes": "Meeting pending in islamabad",
+  "first_name_guess": "Ashok",
+  "display_name": "Ashok Malani",
+  "lead_type": "person",
+  "contact_points": [],
+  "overall_status": "meeting_done",
+  "lead_key": "weak:866d6981c3",
+  "lead_id": "ld_af18e3a76c1f",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "tracker.wahaj_linkedin",
+   "source_file": "249a654b-LinkedIn_Meetings_TrackRecord_.xlsx",
+   "source_sheet": "Wahaj LinkedIn",
+   "source_row": 6,
+   "source_list": "Meetings tracker / Wahaj",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "owner": "Wahaj",
+  "linkedin_account": "Wahaj",
+  "full_name": "Atom Camp",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Meeting Pending",
+    "status_confidence": "medium",
+    "status": "meeting_agreed",
+    "date_contacted": "2026-10-23"
+   }
+  },
+  "notes": "Collaboration Proposal sent over email, waiting for response",
+  "first_name_guess": "Atom",
+  "display_name": "Atom Camp",
+  "lead_type": "person",
+  "contact_points": [],
+  "overall_status": "meeting_agreed",
+  "lead_key": "weak:226cd2f548",
+  "lead_id": "ld_e071a3aa9f1a",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "tracker.wahaj_linkedin",
+   "source_file": "249a654b-LinkedIn_Meetings_TrackRecord_.xlsx",
+   "source_sheet": "Wahaj LinkedIn",
+   "source_row": 7,
+   "source_list": "Meetings tracker / Wahaj",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "owner": "Wahaj",
+  "linkedin_account": "Wahaj",
+  "full_name": "Michael Wong",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Meeting Pending",
+    "status_confidence": "medium",
+    "status": "meeting_agreed",
+    "date_contacted": "2026-10-30"
+   }
+  },
+  "notes": "He'll connect us to the team, agentic overlay has room to play.",
+  "first_name_guess": "Michael",
+  "display_name": "Michael Wong",
+  "lead_type": "person",
+  "contact_points": [],
+  "overall_status": "meeting_agreed",
+  "lead_key": "weak:d5908f94ea",
+  "lead_id": "ld_5754c9c4888d",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "tracker.wahaj_linkedin",
+   "source_file": "249a654b-LinkedIn_Meetings_TrackRecord_.xlsx",
+   "source_sheet": "Wahaj LinkedIn",
+   "source_row": 8,
+   "source_list": "Meetings tracker / Wahaj",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "owner": "Wahaj",
+  "linkedin_account": "Wahaj",
+  "full_name": "Sanjin A",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Meeting Pending",
+    "status_confidence": "medium",
+    "status": "meeting_agreed",
+    "date_contacted": "2026-11-01"
+   }
+  },
+  "notes": "He asked us to share our 2 relevant systems on the 3 emails provided before meeting",
+  "first_name_guess": "Sanjin",
+  "display_name": "Sanjin A",
+  "lead_type": "person",
+  "contact_points": [],
+  "overall_status": "meeting_agreed",
+  "lead_key": "weak:8271df7f8b",
+  "lead_id": "ld_dff3deafb2ee",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "tracker.wahaj_linkedin",
+   "source_file": "249a654b-LinkedIn_Meetings_TrackRecord_.xlsx",
+   "source_sheet": "Wahaj LinkedIn",
+   "source_row": 9,
+   "source_list": "Meetings tracker / Wahaj",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "owner": "Wahaj",
+  "linkedin_account": "Wahaj",
+  "full_name": "Karim Elsaka",
+  "first_name_guess": "Karim",
+  "display_name": "Karim Elsaka",
+  "lead_type": "person",
+  "contact_points": [],
+  "overall_status": null,
+  "lead_key": "weak:6e804b2414",
+  "lead_id": "ld_873b6a062c0d",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "tracker.wahaj_linkedin",
+   "source_file": "249a654b-LinkedIn_Meetings_TrackRecord_.xlsx",
+   "source_sheet": "Wahaj LinkedIn",
+   "source_row": 10,
+   "source_list": "Meetings tracker / Wahaj",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "owner": "Wahaj",
+  "linkedin_account": "Wahaj",
+  "full_name": "umar mirza",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Meeting Done",
+    "status_confidence": "high",
+    "status": "meeting_done",
+    "date_contacted": "2026-09-11"
+   }
+  },
+  "notes": "https://www.linkedin.com/in/mirzaumar?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
+  "first_name_guess": "umar",
+  "display_name": "umar mirza",
+  "lead_type": "person",
+  "contact_points": [],
+  "overall_status": "meeting_done",
+  "lead_key": "weak:d559eec024",
+  "lead_id": "ld_2b00b34ccb94",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "tracker.wahaj_linkedin",
+   "source_file": "249a654b-LinkedIn_Meetings_TrackRecord_.xlsx",
+   "source_sheet": "Wahaj LinkedIn",
+   "source_row": 11,
+   "source_list": "Meetings tracker / Wahaj",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "owner": "Wahaj",
+  "linkedin_account": "Wahaj",
+  "full_name": "yusra mehmood",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Agreed for Meeting",
+    "status_confidence": "high",
+    "status": "meeting_agreed",
+    "date_contacted": "2026-09-11"
+   }
+  },
+  "notes": "7:30 pm meeting on monday",
+  "first_name_guess": "yusra",
+  "display_name": "yusra mehmood",
+  "lead_type": "person",
+  "contact_points": [],
+  "overall_status": "meeting_agreed",
+  "lead_key": "weak:82fbabeb8b",
+  "lead_id": "ld_c06fd8276f22",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "tracker.wahaj_linkedin",
+   "source_file": "249a654b-LinkedIn_Meetings_TrackRecord_.xlsx",
+   "source_sheet": "Wahaj LinkedIn",
+   "source_row": 12,
+   "source_list": "Meetings tracker / Wahaj",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "owner": "Wahaj",
+  "linkedin_account": "Wahaj",
+  "full_name": "iqra tirmazi",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Agreed for Meeting",
+    "status_confidence": "high",
+    "status": "meeting_agreed",
+    "date_contacted": "2026-11-16"
+   }
+  },
+  "notes": "12:00 am on moday",
+  "first_name_guess": "iqra",
+  "display_name": "iqra tirmazi",
+  "lead_type": "person",
+  "contact_points": [],
+  "overall_status": "meeting_agreed",
+  "lead_key": "weak:5ca97de1f5",
+  "lead_id": "ld_8d8857f002a1",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "tracker.wahaj_linkedin",
+   "source_file": "249a654b-LinkedIn_Meetings_TrackRecord_.xlsx",
+   "source_sheet": "Wahaj LinkedIn",
+   "source_row": 13,
+   "source_list": "Meetings tracker / Wahaj",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "owner": "Wahaj",
+  "linkedin_account": "Wahaj",
+  "full_name": "umar mirza",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Agreed for Meeting",
+    "status_confidence": "high",
+    "status": "meeting_agreed"
+   }
+  },
+  "first_name_guess": "umar",
+  "display_name": "umar mirza",
+  "lead_type": "person",
+  "contact_points": [],
+  "overall_status": "meeting_agreed",
+  "lead_key": "weak:d559eec024",
+  "lead_id": "ld_a8c7f1e66901",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "tracker.wahaj_linkedin",
+   "source_file": "249a654b-LinkedIn_Meetings_TrackRecord_.xlsx",
+   "source_sheet": "Wahaj LinkedIn",
+   "source_row": 14,
+   "source_list": "Meetings tracker / Wahaj",
+   "batch_label": null
+  },
+  "tags": []
+ }
+]

@@ -1,0 +1,2254 @@
+[
+ {
+  "full_name": "Jeff Heenan-Jalil",
+  "linkedin_slug": "jeffreyheenan-jalil",
+  "linkedin_url": "https://www.linkedin.com/in/jeffreyheenan-jalil",
+  "emails": [
+   "jeff.heenan-jalil@hotmail.com"
+  ],
+  "email": "jeff.heenan-jalil@hotmail.com",
+  "phones": [
+   {
+    "e164": null,
+    "raw": "03334042515 (Work)",
+    "label": "work",
+    "region": null,
+    "is_whatsapp": false,
+    "normalization": "unresolved",
+    "national_digits": "03334042515"
+   }
+  ],
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message Not Seen",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-10-17",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Jeff",
+  "display_name": "Jeff Heenan-Jalil",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email",
+   "phone"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "li:jeffreyheenan-jalil",
+  "lead_id": "ld_26c66e25de8a",
+  "flags": [
+   "phone_country_unknown"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.new_emails",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "New Emails",
+   "source_row": 3,
+   "source_list": "Shagufta workbook / New Emails",
+   "batch_label": "17th October 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Aimal Marjan",
+  "linkedin_slug": "aimal-marjan",
+  "linkedin_url": "https://www.linkedin.com/in/aimal-marjan",
+  "emails": [
+   "aimalafg@hotmail.com"
+  ],
+  "email": "aimalafg@hotmail.com",
+  "phones": [
+   {
+    "e164": "+447485503720",
+    "raw": "447485503720 (Home)",
+    "label": "home",
+    "region": "GB",
+    "is_whatsapp": false,
+    "normalization": "assumed_plus_prefix"
+   }
+  ],
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message left on Seen",
+    "status_confidence": "high",
+    "status": "seen",
+    "date_contacted": "2026-10-17",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Aimal",
+  "phone_e164": "+447485503720",
+  "display_name": "Aimal Marjan",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email",
+   "phone"
+  ],
+  "overall_status": "seen",
+  "lead_key": "li:aimal-marjan",
+  "lead_id": "ld_4551c96e4a45",
+  "flags": [
+   "phone_assumed_plus_prefix"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.new_emails",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "New Emails",
+   "source_row": 4,
+   "source_list": "Shagufta workbook / New Emails",
+   "batch_label": "17th October 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Rahul Sharma",
+  "linkedin_slug": "rahul-sharma-1522981a2",
+  "linkedin_url": "https://www.linkedin.com/in/rahul-sharma-1522981a2",
+  "emails": [
+   "rahul.sharma@co-xistent.com"
+  ],
+  "email": "rahul.sharma@co-xistent.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message left on Seen",
+    "status_confidence": "high",
+    "status": "seen",
+    "date_contacted": "2026-10-17",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Rahul",
+  "display_name": "Rahul Sharma",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "seen",
+  "lead_key": "li:rahul-sharma-1522981a2",
+  "lead_id": "ld_977c66989f78",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.new_emails",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "New Emails",
+   "source_row": 5,
+   "source_list": "Shagufta workbook / New Emails",
+   "batch_label": "17th October 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Alon Talmor",
+  "linkedin_slug": "alontalmor",
+  "linkedin_url": "https://www.linkedin.com/in/alontalmor",
+  "emails": [
+   "salont@gmail.com"
+  ],
+  "email": "salont@gmail.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message Not Seen",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-10-17",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Alon",
+  "display_name": "Alon Talmor",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "li:alontalmor",
+  "lead_id": "ld_f12f08d40250",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.new_emails",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "New Emails",
+   "source_row": 6,
+   "source_list": "Shagufta workbook / New Emails",
+   "batch_label": "17th October 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Rizwan Ahmed",
+  "linkedin_slug": "thecodevceo",
+  "linkedin_url": "https://www.linkedin.com/in/thecodevceo",
+  "emails": [
+   "rizwan@thecodev.co.uk"
+  ],
+  "email": "rizwan@thecodev.co.uk",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message Not Seen",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-10-17",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Rizwan",
+  "display_name": "Rizwan Ahmed",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "li:thecodevceo",
+  "lead_id": "ld_60f14a2554d1",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.new_emails",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "New Emails",
+   "source_row": 7,
+   "source_list": "Shagufta workbook / New Emails",
+   "batch_label": "17th October 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Sheida Samiei",
+  "linkedin_slug": "sheida-samiei",
+  "linkedin_url": "https://www.linkedin.com/in/sheida-samiei",
+  "emails": [
+   "sheidasamiei@yahoo.com"
+  ],
+  "email": "sheidasamiei@yahoo.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message Not Seen",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-10-17",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Sheida",
+  "display_name": "Sheida Samiei",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "li:sheida-samiei",
+  "lead_id": "ld_7b32f45175fb",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.new_emails",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "New Emails",
+   "source_row": 8,
+   "source_list": "Shagufta workbook / New Emails",
+   "batch_label": "17th October 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Jeff MacMillan",
+  "linkedin_slug": "jeffmacmillan1",
+  "linkedin_url": "https://www.linkedin.com/in/jeffmacmillan1",
+  "emails": [
+   "jmacmillan48@gmail.com"
+  ],
+  "email": "jmacmillan48@gmail.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message Not Seen",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-10-19",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Jeff",
+  "display_name": "Jeff MacMillan",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "li:jeffmacmillan1",
+  "lead_id": "ld_d779397f92d9",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.new_emails",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "New Emails",
+   "source_row": 10,
+   "source_list": "Shagufta workbook / New Emails",
+   "batch_label": "19th October 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Marc Baumgartner",
+  "linkedin_slug": "marcdbaumgartner",
+  "linkedin_url": "https://www.linkedin.com/in/marcdbaumgartner",
+  "emails": [
+   "marc@pangeagroup.com"
+  ],
+  "email": "marc@pangeagroup.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message left on Seen",
+    "status_confidence": "high",
+    "status": "seen",
+    "date_contacted": "2026-10-19",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Marc",
+  "display_name": "Marc Baumgartner",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "seen",
+  "lead_key": "li:marcdbaumgartner",
+  "lead_id": "ld_0f166c73cd16",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.new_emails",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "New Emails",
+   "source_row": 11,
+   "source_list": "Shagufta workbook / New Emails",
+   "batch_label": "19th October 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Yu (John) Nong",
+  "linkedin_slug": "nongyu",
+  "linkedin_url": "https://www.linkedin.com/in/nongyu",
+  "emails": [
+   "yu.nong@kraftgeneai.com"
+  ],
+  "email": "yu.nong@kraftgeneai.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message Not Seen",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-10-19",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Yu",
+  "display_name": "Yu (John) Nong",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "li:nongyu",
+  "lead_id": "ld_0db5b4540b4c",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.new_emails",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "New Emails",
+   "source_row": 12,
+   "source_list": "Shagufta workbook / New Emails",
+   "batch_label": "19th October 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Letisha Swamy",
+  "linkedin_slug": "letisha-swamy-7a81a5117",
+  "linkedin_url": "https://www.linkedin.com/in/letisha-swamy-7a81a5117",
+  "emails": [
+   "letishaswamy@hotmail.com"
+  ],
+  "email": "letishaswamy@hotmail.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message left on Seen",
+    "status_confidence": "high",
+    "status": "seen",
+    "date_contacted": "2026-10-19",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Letisha",
+  "display_name": "Letisha Swamy",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "seen",
+  "lead_key": "li:letisha-swamy-7a81a5117",
+  "lead_id": "ld_8b64efc2b6db",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.new_emails",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "New Emails",
+   "source_row": 13,
+   "source_list": "Shagufta workbook / New Emails",
+   "batch_label": "19th October 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Rosanna Daly",
+  "linkedin_slug": "rosanna-quigley",
+  "linkedin_url": "https://www.linkedin.com/in/rosanna-quigley",
+  "emails": [
+   "rquigley93@gmail.com"
+  ],
+  "email": "rquigley93@gmail.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message Not Seen",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-10-19",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Rosanna",
+  "display_name": "Rosanna Daly",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "li:rosanna-quigley",
+  "lead_id": "ld_02525ce7e853",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.new_emails",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "New Emails",
+   "source_row": 14,
+   "source_list": "Shagufta workbook / New Emails",
+   "batch_label": "19th October 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Kirsty Zollinger",
+  "linkedin_slug": "kirsty-zollinger-9aa1941a",
+  "linkedin_url": "https://www.linkedin.com/in/kirsty-zollinger-9aa1941a",
+  "emails": [
+   "kirsty.zollinger@ajbell.co.uk"
+  ],
+  "email": "kirsty.zollinger@ajbell.co.uk",
+  "phones": [
+   {
+    "e164": null,
+    "raw": "01618762818 (Work)",
+    "label": "work",
+    "region": null,
+    "is_whatsapp": false,
+    "normalization": "unresolved",
+    "national_digits": "01618762818"
+   }
+  ],
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message Not Seen",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-10-20",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Kirsty",
+  "display_name": "Kirsty Zollinger",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email",
+   "phone"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "li:kirsty-zollinger-9aa1941a",
+  "lead_id": "ld_81a89dd52c98",
+  "flags": [
+   "phone_country_unknown"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.new_emails",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "New Emails",
+   "source_row": 16,
+   "source_list": "Shagufta workbook / New Emails",
+   "batch_label": "20th October 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Emma Murray-Jones",
+  "linkedin_slug": "emma-murray-jones-b5060537",
+  "linkedin_url": "https://www.linkedin.com/in/emma-murray-jones-b5060537",
+  "emails": [
+   "mjemma@hotmail.co.uk"
+  ],
+  "email": "mjemma@hotmail.co.uk",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message Not Seen",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-10-20",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Emma",
+  "display_name": "Emma Murray-Jones",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "li:emma-murray-jones-b5060537",
+  "lead_id": "ld_f5ad7985db4e",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.new_emails",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "New Emails",
+   "source_row": 17,
+   "source_list": "Shagufta workbook / New Emails",
+   "batch_label": "20th October 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Thérèsa Jordan",
+  "linkedin_slug": "traze-jordan",
+  "linkedin_url": "https://www.linkedin.com/in/traze-jordan",
+  "emails": [
+   "chatter@hummingbirdevents.co.uk"
+  ],
+  "email": "chatter@hummingbirdevents.co.uk",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message left on Seen",
+    "status_confidence": "high",
+    "status": "seen",
+    "date_contacted": "2026-10-20",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Thérèsa",
+  "display_name": "Thérèsa Jordan",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "seen",
+  "lead_key": "li:traze-jordan",
+  "lead_id": "ld_f5aeeee0a9c3",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.new_emails",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "New Emails",
+   "source_row": 18,
+   "source_list": "Shagufta workbook / New Emails",
+   "batch_label": "20th October 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Areej Alhashim",
+  "linkedin_slug": "areej-alhashim-0b57a415a",
+  "linkedin_url": "https://www.linkedin.com/in/areej-alhashim-0b57a415a",
+  "emails": [
+   "alhashimareej@gmail.com"
+  ],
+  "email": "alhashimareej@gmail.com",
+  "phones": [
+   {
+    "e164": null,
+    "raw": "0567771119 (Work)",
+    "label": "work",
+    "region": null,
+    "is_whatsapp": false,
+    "normalization": "unresolved",
+    "national_digits": "0567771119"
+   }
+  ],
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message left on Seen",
+    "status_confidence": "high",
+    "status": "seen",
+    "date_contacted": "2026-10-20",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Areej",
+  "display_name": "Areej Alhashim",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email",
+   "phone"
+  ],
+  "overall_status": "seen",
+  "lead_key": "li:areej-alhashim-0b57a415a",
+  "lead_id": "ld_68e686e0d346",
+  "flags": [
+   "phone_country_unknown"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.new_emails",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "New Emails",
+   "source_row": 19,
+   "source_list": "Shagufta workbook / New Emails",
+   "batch_label": "20th October 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Muhammad Faizan",
+  "linkedin_slug": "muhamadfaizan",
+  "linkedin_url": "https://www.linkedin.com/in/muhamadfaizan",
+  "emails": [
+   "m.faizan.rahila@gmail.com"
+  ],
+  "email": "m.faizan.rahila@gmail.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message Not Seen",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-10-21",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Muhammad",
+  "display_name": "Muhammad Faizan",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "li:muhamadfaizan",
+  "lead_id": "ld_e984c7046587",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.new_emails",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "New Emails",
+   "source_row": 21,
+   "source_list": "Shagufta workbook / New Emails",
+   "batch_label": "21st October 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Jessica Chiha",
+  "linkedin_slug": "jessicachiha",
+  "linkedin_url": "https://www.linkedin.com/in/jessicachiha",
+  "emails": [
+   "jessica@thelittlehomie.com"
+  ],
+  "email": "jessica@thelittlehomie.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message left on Seen",
+    "status_confidence": "high",
+    "status": "seen",
+    "date_contacted": "2026-10-21",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Jessica",
+  "display_name": "Jessica Chiha",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "seen",
+  "lead_key": "li:jessicachiha",
+  "lead_id": "ld_cabd2f4fe095",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.new_emails",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "New Emails",
+   "source_row": 22,
+   "source_list": "Shagufta workbook / New Emails",
+   "batch_label": "21st October 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Mohammad Dabeek",
+  "linkedin_slug": "mohammad-dabeek-5b8266a7",
+  "linkedin_url": "https://www.linkedin.com/in/mohammad-dabeek-5b8266a7",
+  "emails": [
+   "moh12021@outlook.com"
+  ],
+  "email": "moh12021@outlook.com",
+  "phones": [
+   {
+    "e164": null,
+    "raw": "0581358600 (Home)",
+    "label": "home",
+    "region": null,
+    "is_whatsapp": false,
+    "normalization": "unresolved",
+    "national_digits": "0581358600"
+   }
+  ],
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message left on Seen",
+    "status_confidence": "high",
+    "status": "seen",
+    "date_contacted": "2026-10-21",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Mohammad",
+  "display_name": "Mohammad Dabeek",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email",
+   "phone"
+  ],
+  "overall_status": "seen",
+  "lead_key": "li:mohammad-dabeek-5b8266a7",
+  "lead_id": "ld_d04c2f5c6cd5",
+  "flags": [
+   "phone_country_unknown"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.new_emails",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "New Emails",
+   "source_row": 23,
+   "source_list": "Shagufta workbook / New Emails",
+   "batch_label": "21st October 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Ezeddin Al Hakim",
+  "linkedin_slug": "ezeddin",
+  "linkedin_url": "https://www.linkedin.com/in/ezeddin",
+  "emails": [
+   "e@ezeddin.com"
+  ],
+  "email": "e@ezeddin.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message Not Seen",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-10-22",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Ezeddin",
+  "display_name": "Ezeddin Al Hakim",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "li:ezeddin",
+  "lead_id": "ld_bf1bbaf11c37",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.new_emails",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "New Emails",
+   "source_row": 25,
+   "source_list": "Shagufta workbook / New Emails",
+   "batch_label": "22nd October 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Carly Bonnick",
+  "linkedin_slug": "carly-bonnick-469a8b135",
+  "linkedin_url": "https://www.linkedin.com/in/carly-bonnick-469a8b135",
+  "emails": [
+   "carlylive1888@gmail.com"
+  ],
+  "email": "carlylive1888@gmail.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message left on Seen",
+    "status_confidence": "high",
+    "status": "seen",
+    "date_contacted": "2026-10-22",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Carly",
+  "display_name": "Carly Bonnick",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "seen",
+  "lead_key": "li:carly-bonnick-469a8b135",
+  "lead_id": "ld_1bc3c60e1866",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.new_emails",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "New Emails",
+   "source_row": 26,
+   "source_list": "Shagufta workbook / New Emails",
+   "batch_label": "22nd October 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Zack Zakariah",
+  "linkedin_slug": "zack-zakariah-377891142",
+  "linkedin_url": "https://www.linkedin.com/in/zack-zakariah-377891142",
+  "emails": [
+   "zack_zakariah@hotmail.sg"
+  ],
+  "email": "zack_zakariah@hotmail.sg",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Replied",
+    "status_confidence": "high",
+    "status": "replied",
+    "date_contacted": "2026-10-22",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Zack",
+  "display_name": "Zack Zakariah",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "replied",
+  "lead_key": "li:zack-zakariah-377891142",
+  "lead_id": "ld_e41f582b7bb6",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.new_emails",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "New Emails",
+   "source_row": 27,
+   "source_list": "Shagufta workbook / New Emails",
+   "batch_label": "22nd October 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Nurudeen (Olanrewaju) Abdulazeez",
+  "linkedin_slug": "nurudeenabdulazeez",
+  "linkedin_url": "https://www.linkedin.com/in/nurudeenabdulazeez",
+  "emails": [
+   "thetechdeen@gmail.com"
+  ],
+  "email": "thetechdeen@gmail.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message left on Seen",
+    "status_confidence": "high",
+    "status": "seen",
+    "date_contacted": "2026-10-23",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Nurudeen",
+  "display_name": "Nurudeen (Olanrewaju) Abdulazeez",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "seen",
+  "lead_key": "li:nurudeenabdulazeez",
+  "lead_id": "ld_c12cef140f1b",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.new_emails",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "New Emails",
+   "source_row": 29,
+   "source_list": "Shagufta workbook / New Emails",
+   "batch_label": "23rd October 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Ronen Solomon",
+  "linkedin_slug": "ronen-solomon-42107b9",
+  "linkedin_url": "https://www.linkedin.com/in/ronen-solomon-42107b9",
+  "emails": [
+   "ronens@altshare.com"
+  ],
+  "email": "ronens@altshare.com",
+  "phones": [
+   {
+    "e164": "+972526006661",
+    "raw": "972526006661 (Mobile)",
+    "label": "mobile",
+    "region": "IL",
+    "is_whatsapp": false,
+    "normalization": "assumed_plus_prefix"
+   }
+  ],
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message left on Seen",
+    "status_confidence": "high",
+    "status": "seen",
+    "date_contacted": "2026-10-23",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Ronen",
+  "phone_e164": "+972526006661",
+  "display_name": "Ronen Solomon",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email",
+   "phone"
+  ],
+  "overall_status": "seen",
+  "lead_key": "li:ronen-solomon-42107b9",
+  "lead_id": "ld_008625981e1e",
+  "flags": [
+   "phone_assumed_plus_prefix"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.new_emails",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "New Emails",
+   "source_row": 30,
+   "source_list": "Shagufta workbook / New Emails",
+   "batch_label": "23rd October 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Becky Bendayan",
+  "linkedin_slug": "becky-bendayan-65638b156",
+  "linkedin_url": "https://www.linkedin.com/in/becky-bendayan-65638b156",
+  "emails": [
+   "beckybendayan@yahoo.com"
+  ],
+  "email": "beckybendayan@yahoo.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message Not Seen",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-10-24",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Becky",
+  "display_name": "Becky Bendayan",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "li:becky-bendayan-65638b156",
+  "lead_id": "ld_51e623101385",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.new_emails",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "New Emails",
+   "source_row": 32,
+   "source_list": "Shagufta workbook / New Emails",
+   "batch_label": "24th October 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Tianshu (Sean) Zhai",
+  "linkedin_slug": "tianshu-zhai-02aa51b6",
+  "linkedin_url": "https://www.linkedin.com/in/tianshu-zhai-02aa51b6",
+  "emails": [
+   "zhaitianshu19950620@hotmail.com"
+  ],
+  "email": "zhaitianshu19950620@hotmail.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message Not Seen",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-10-24",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Tianshu",
+  "display_name": "Tianshu (Sean) Zhai",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "li:tianshu-zhai-02aa51b6",
+  "lead_id": "ld_a9211c739416",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.new_emails",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "New Emails",
+   "source_row": 33,
+   "source_list": "Shagufta workbook / New Emails",
+   "batch_label": "24th October 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Masoud Jamali",
+  "linkedin_slug": "masoud-jamali-a36a9056",
+  "linkedin_url": "https://www.linkedin.com/in/masoud-jamali-a36a9056",
+  "emails": [
+   "momasoud@yahoo.com"
+  ],
+  "email": "momasoud@yahoo.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message left on Seen",
+    "status_confidence": "high",
+    "status": "seen",
+    "date_contacted": "2026-10-24",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Masoud",
+  "display_name": "Masoud Jamali",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "seen",
+  "lead_key": "li:masoud-jamali-a36a9056",
+  "lead_id": "ld_09bf7bebd883",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.new_emails",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "New Emails",
+   "source_row": 34,
+   "source_list": "Shagufta workbook / New Emails",
+   "batch_label": "24th October 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Sheheryar Iqbal",
+  "linkedin_slug": "sheheryar-iqbal-17902b113",
+  "linkedin_url": "https://www.linkedin.com/in/sheheryar-iqbal-17902b113",
+  "emails": [
+   "sheheryar15@gmail.com"
+  ],
+  "email": "sheheryar15@gmail.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message left on Seen",
+    "status_confidence": "high",
+    "status": "seen",
+    "date_contacted": "2026-10-24",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Sheheryar",
+  "display_name": "Sheheryar Iqbal",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "seen",
+  "lead_key": "li:sheheryar-iqbal-17902b113",
+  "lead_id": "ld_ecbfd69a27b3",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.new_emails",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "New Emails",
+   "source_row": 35,
+   "source_list": "Shagufta workbook / New Emails",
+   "batch_label": "24th October 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Yaseen Deen",
+  "linkedin_slug": "yaseen-deen-52249219b",
+  "linkedin_url": "https://www.linkedin.com/in/yaseen-deen-52249219b",
+  "emails": [
+   "yaseendeen0@gmail.com"
+  ],
+  "email": "yaseendeen0@gmail.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message left on Seen",
+    "status_confidence": "high",
+    "status": "seen",
+    "date_contacted": "2026-10-24",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Yaseen",
+  "display_name": "Yaseen Deen",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "seen",
+  "lead_key": "li:yaseen-deen-52249219b",
+  "lead_id": "ld_35da54fadc26",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.new_emails",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "New Emails",
+   "source_row": 36,
+   "source_list": "Shagufta workbook / New Emails",
+   "batch_label": "24th October 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Vladimir Shcherbukhin",
+  "linkedin_slug": "vladimir-shcherbukhin",
+  "linkedin_url": "https://www.linkedin.com/in/vladimir-shcherbukhin",
+  "emails": [
+   "vlad@ceotech.ca"
+  ],
+  "email": "vlad@ceotech.ca",
+  "phones": [
+   {
+    "e164": "+16472507360",
+    "raw": "16472507360 (Work)",
+    "label": "work",
+    "region": "CA",
+    "is_whatsapp": false,
+    "normalization": "assumed_plus_prefix"
+   }
+  ],
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message Not Seen",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-10-25",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Vladimir",
+  "phone_e164": "+16472507360",
+  "display_name": "Vladimir Shcherbukhin",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email",
+   "phone"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "li:vladimir-shcherbukhin",
+  "lead_id": "ld_a365b3063082",
+  "flags": [
+   "phone_assumed_plus_prefix"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.new_emails",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "New Emails",
+   "source_row": 38,
+   "source_list": "Shagufta workbook / New Emails",
+   "batch_label": "25th October 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Arin Sime",
+  "linkedin_slug": "arinsime",
+  "linkedin_url": "https://www.linkedin.com/in/arinsime",
+  "emails": [
+   "arin@webrtc.ventures"
+  ],
+  "email": "arin@webrtc.ventures",
+  "phones": [
+   {
+    "e164": "+4342344151",
+    "raw": "434-234-4151 (Work)",
+    "label": "work",
+    "region": "AT",
+    "is_whatsapp": false,
+    "normalization": "assumed_plus_prefix"
+   }
+  ],
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message Not Seen",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-10-25",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Arin",
+  "phone_e164": "+4342344151",
+  "display_name": "Arin Sime",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email",
+   "phone"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "li:arinsime",
+  "lead_id": "ld_13962bd1b705",
+  "flags": [
+   "phone_assumed_plus_prefix"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.new_emails",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "New Emails",
+   "source_row": 39,
+   "source_list": "Shagufta workbook / New Emails",
+   "batch_label": "25th October 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Haris Hassan",
+  "linkedin_slug": "harisbetterai",
+  "linkedin_url": "https://www.linkedin.com/in/harisbetterai",
+  "emails": [
+   "harishassan6@gmail.com"
+  ],
+  "email": "harishassan6@gmail.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message Not Seen",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-10-25",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Haris",
+  "display_name": "Haris Hassan",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "li:harisbetterai",
+  "lead_id": "ld_d0c4d0ace89d",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.new_emails",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "New Emails",
+   "source_row": 40,
+   "source_list": "Shagufta workbook / New Emails",
+   "batch_label": "25th October 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "April Booij",
+  "linkedin_slug": "april-booij",
+  "linkedin_url": "https://www.linkedin.com/in/april-booij",
+  "emails": [
+   "april.booij@gmail.com"
+  ],
+  "email": "april.booij@gmail.com",
+  "phones": [
+   {
+    "e164": null,
+    "raw": "0429596940 (Work)",
+    "label": "work",
+    "region": null,
+    "is_whatsapp": false,
+    "normalization": "unresolved",
+    "national_digits": "0429596940"
+   }
+  ],
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message Not Seen",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-10-25",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "April",
+  "display_name": "April Booij",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email",
+   "phone"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "li:april-booij",
+  "lead_id": "ld_04be38e4a2ca",
+  "flags": [
+   "phone_country_unknown"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.new_emails",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "New Emails",
+   "source_row": 41,
+   "source_list": "Shagufta workbook / New Emails",
+   "batch_label": "25th October 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Tim Hancock",
+  "linkedin_slug": "tim-hancock-bb42354a",
+  "linkedin_url": "https://www.linkedin.com/in/tim-hancock-bb42354a",
+  "emails": [
+   "tim.h@asnevents.net.au"
+  ],
+  "email": "tim.h@asnevents.net.au",
+  "phones": [
+   {
+    "e164": "+61449022403",
+    "raw": "61449022403 (Mobile)",
+    "label": "mobile",
+    "region": "AU",
+    "is_whatsapp": false,
+    "normalization": "assumed_plus_prefix"
+   }
+  ],
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message left on Seen",
+    "status_confidence": "high",
+    "status": "seen",
+    "date_contacted": "2026-10-25",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Tim",
+  "phone_e164": "+61449022403",
+  "display_name": "Tim Hancock",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email",
+   "phone"
+  ],
+  "overall_status": "seen",
+  "lead_key": "li:tim-hancock-bb42354a",
+  "lead_id": "ld_2964cbcfbf7f",
+  "flags": [
+   "phone_assumed_plus_prefix"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.new_emails",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "New Emails",
+   "source_row": 42,
+   "source_list": "Shagufta workbook / New Emails",
+   "batch_label": "25th October 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Robert Agarand",
+  "linkedin_slug": "robert-agarand-a6150143b",
+  "linkedin_url": "https://www.linkedin.com/in/robert-agarand-a6150143b",
+  "emails": [
+   "robertagarand@castplan.ai"
+  ],
+  "email": "robertagarand@castplan.ai",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message left on Seen",
+    "status_confidence": "high",
+    "status": "seen",
+    "date_contacted": "2026-10-25",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Robert",
+  "display_name": "Robert Agarand",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "seen",
+  "lead_key": "li:robert-agarand-a6150143b",
+  "lead_id": "ld_48a847f9a3f3",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.new_emails",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "New Emails",
+   "source_row": 43,
+   "source_list": "Shagufta workbook / New Emails",
+   "batch_label": "25th October 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Oytun Kaplan",
+  "linkedin_slug": "oytunkaplan",
+  "linkedin_url": "https://www.linkedin.com/in/oytunkaplan",
+  "emails": [
+   "oytunkaplan@hotmail.com"
+  ],
+  "email": "oytunkaplan@hotmail.com",
+  "phones": [
+   {
+    "e164": null,
+    "raw": "949-545-3555 (Mobile)",
+    "label": "mobile",
+    "region": null,
+    "is_whatsapp": false,
+    "normalization": "unresolved",
+    "national_digits": "9495453555"
+   }
+  ],
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message Not Seen",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-10-25",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Oytun",
+  "display_name": "Oytun Kaplan",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email",
+   "phone"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "li:oytunkaplan",
+  "lead_id": "ld_74a19b130d45",
+  "flags": [
+   "phone_country_unknown"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.new_emails",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "New Emails",
+   "source_row": 44,
+   "source_list": "Shagufta workbook / New Emails",
+   "batch_label": "25th October 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Tokyo Design Studio",
+  "linkedin_slug": "tokyo-design-studio-213587226",
+  "linkedin_url": "https://www.linkedin.com/in/tokyo-design-studio-213587226",
+  "emails": [
+   "tokyodesignstudio.x@gmail.com"
+  ],
+  "email": "tokyodesignstudio.x@gmail.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message left on Seen",
+    "status_confidence": "high",
+    "status": "seen",
+    "date_contacted": "2026-10-25",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Tokyo",
+  "display_name": "Tokyo Design Studio",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "seen",
+  "lead_key": "li:tokyo-design-studio-213587226",
+  "lead_id": "ld_c2d6736192c1",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.new_emails",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "New Emails",
+   "source_row": 45,
+   "source_list": "Shagufta workbook / New Emails",
+   "batch_label": "25th October 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Karim Vissangy",
+  "linkedin_slug": "karim-vissangy-17aa893a",
+  "linkedin_url": "https://www.linkedin.com/in/karim-vissangy-17aa893a",
+  "emails": [
+   "karim.vissangy@gmail.com"
+  ],
+  "email": "karim.vissangy@gmail.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message left on Seen",
+    "status_confidence": "high",
+    "status": "seen",
+    "date_contacted": "2026-10-25",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Karim",
+  "display_name": "Karim Vissangy",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "seen",
+  "lead_key": "li:karim-vissangy-17aa893a",
+  "lead_id": "ld_9b47bc693601",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.new_emails",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "New Emails",
+   "source_row": 46,
+   "source_list": "Shagufta workbook / New Emails",
+   "batch_label": "25th October 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Eric Decanini",
+  "linkedin_slug": "eric-decanini",
+  "linkedin_url": "https://www.linkedin.com/in/eric-decanini",
+  "emails": [
+   "eddecanini@gmail.com"
+  ],
+  "email": "eddecanini@gmail.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message Not Seen",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-10-25",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Eric",
+  "display_name": "Eric Decanini",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "li:eric-decanini",
+  "lead_id": "ld_b38512e9c766",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.new_emails",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "New Emails",
+   "source_row": 47,
+   "source_list": "Shagufta workbook / New Emails",
+   "batch_label": "25th October 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Robin Biskupic",
+  "linkedin_slug": "robin-biskupic",
+  "linkedin_url": "https://www.linkedin.com/in/robin-biskupic",
+  "emails": [
+   "robin.biskupic@gmail.com"
+  ],
+  "email": "robin.biskupic@gmail.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message left on Seen",
+    "status_confidence": "high",
+    "status": "seen",
+    "date_contacted": "2026-10-26",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Robin",
+  "display_name": "Robin Biskupic",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "seen",
+  "lead_key": "li:robin-biskupic",
+  "lead_id": "ld_700c9f41cabf",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.new_emails",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "New Emails",
+   "source_row": 49,
+   "source_list": "Shagufta workbook / New Emails",
+   "batch_label": "26th October 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Tariq Tayliakh",
+  "linkedin_slug": "tariq-tayliakh",
+  "linkedin_url": "https://www.linkedin.com/in/tariq-tayliakh",
+  "emails": [
+   "tarekadv7@gmail.com"
+  ],
+  "email": "tarekadv7@gmail.com",
+  "phones": [
+   {
+    "e164": null,
+    "raw": "0541734323 (Mobile)",
+    "label": "mobile",
+    "region": null,
+    "is_whatsapp": false,
+    "normalization": "unresolved",
+    "national_digits": "0541734323"
+   }
+  ],
+  "channels": {
+   "linkedin": {
+    "status_raw": "Replied",
+    "status_confidence": "high",
+    "status": "replied",
+    "date_contacted": "2026-10-26",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Tariq",
+  "display_name": "Tariq Tayliakh",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email",
+   "phone"
+  ],
+  "overall_status": "replied",
+  "lead_key": "li:tariq-tayliakh",
+  "lead_id": "ld_498532ce8817",
+  "flags": [
+   "phone_country_unknown"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.new_emails",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "New Emails",
+   "source_row": 50,
+   "source_list": "Shagufta workbook / New Emails",
+   "batch_label": "26th October 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Ryan Zarb",
+  "linkedin_slug": "ryanzarb",
+  "linkedin_url": "https://www.linkedin.com/in/ryanzarb",
+  "emails": [
+   "rzarb@zarbtech.com.au"
+  ],
+  "email": "rzarb@zarbtech.com.au",
+  "phones": [
+   {
+    "e164": null,
+    "raw": "0432575448 (Mobile)",
+    "label": "mobile",
+    "region": null,
+    "is_whatsapp": false,
+    "normalization": "unresolved",
+    "national_digits": "0432575448"
+   }
+  ],
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message left on Seen",
+    "status_confidence": "high",
+    "status": "seen",
+    "date_contacted": "2026-10-26",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Ryan",
+  "display_name": "Ryan Zarb",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email",
+   "phone"
+  ],
+  "overall_status": "seen",
+  "lead_key": "li:ryanzarb",
+  "lead_id": "ld_f3f72834e0f5",
+  "flags": [
+   "phone_country_unknown"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.new_emails",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "New Emails",
+   "source_row": 51,
+   "source_list": "Shagufta workbook / New Emails",
+   "batch_label": "26th October 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Matthew Cowley",
+  "linkedin_slug": "matthew-cowley-5730b859",
+  "linkedin_url": "https://www.linkedin.com/in/matthew-cowley-5730b859",
+  "emails": [
+   "matthewcowley1@gmail.com"
+  ],
+  "email": "matthewcowley1@gmail.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message left on Seen",
+    "status_confidence": "high",
+    "status": "seen",
+    "date_contacted": "2026-10-26",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Matthew",
+  "display_name": "Matthew Cowley",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "seen",
+  "lead_key": "li:matthew-cowley-5730b859",
+  "lead_id": "ld_b13d02c76275",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.new_emails",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "New Emails",
+   "source_row": 52,
+   "source_list": "Shagufta workbook / New Emails",
+   "batch_label": "26th October 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Nigel Fellowes-Freeman",
+  "linkedin_slug": "nigel-fellowes-freeman-86910939",
+  "linkedin_url": "https://www.linkedin.com/in/nigel-fellowes-freeman-86910939",
+  "emails": [
+   "nigel@kanopicover.com"
+  ],
+  "email": "nigel@kanopicover.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message left on Seen",
+    "status_confidence": "high",
+    "status": "seen",
+    "date_contacted": "2026-10-26",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Nigel",
+  "display_name": "Nigel Fellowes-Freeman",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "seen",
+  "lead_key": "li:nigel-fellowes-freeman-86910939",
+  "lead_id": "ld_003820752bf3",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.new_emails",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "New Emails",
+   "source_row": 53,
+   "source_list": "Shagufta workbook / New Emails",
+   "batch_label": "26th October 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Martin Mora",
+  "linkedin_slug": "martinsmora",
+  "linkedin_url": "https://www.linkedin.com/in/martinsmora",
+  "emails": [
+   "martinsmora@hotmail.com"
+  ],
+  "email": "martinsmora@hotmail.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message Not Seen",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-10-26",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Martin",
+  "display_name": "Martin Mora",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "li:martinsmora",
+  "lead_id": "ld_011c827ef233",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.new_emails",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "New Emails",
+   "source_row": 54,
+   "source_list": "Shagufta workbook / New Emails",
+   "batch_label": "26th October 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Arshita Dewan",
+  "linkedin_slug": "arshitadewan",
+  "linkedin_url": "https://www.linkedin.com/in/arshitadewan",
+  "emails": [
+   "arshitad709@gmail.com"
+  ],
+  "email": "arshitad709@gmail.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message Not Seen",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-10-26",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Arshita",
+  "display_name": "Arshita Dewan",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "li:arshitadewan",
+  "lead_id": "ld_e8c35cc2708a",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.new_emails",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "New Emails",
+   "source_row": 55,
+   "source_list": "Shagufta workbook / New Emails",
+   "batch_label": "26th October 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Matthew Congreve",
+  "linkedin_slug": "matthew-congreve-18b332123",
+  "linkedin_url": "https://www.linkedin.com/in/matthew-congreve-18b332123",
+  "emails": [
+   "mattwcon@gmail.com"
+  ],
+  "email": "mattwcon@gmail.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message left on Seen",
+    "status_confidence": "high",
+    "status": "seen",
+    "date_contacted": "2026-10-27",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Matthew",
+  "display_name": "Matthew Congreve",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "seen",
+  "lead_key": "li:matthew-congreve-18b332123",
+  "lead_id": "ld_33a194b2db45",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.new_emails",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "New Emails",
+   "source_row": 57,
+   "source_list": "Shagufta workbook / New Emails",
+   "batch_label": "27th October 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Barrie Hadfield",
+  "linkedin_slug": "barriehadfield",
+  "linkedin_url": "https://www.linkedin.com/in/barriehadfield",
+  "emails": [
+   "barrie@mindset.ai"
+  ],
+  "email": "barrie@mindset.ai",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message Not Seen",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-10-27",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Barrie",
+  "display_name": "Barrie Hadfield",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "li:barriehadfield",
+  "lead_id": "ld_0b3aa14aa855",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.new_emails",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "New Emails",
+   "source_row": 58,
+   "source_list": "Shagufta workbook / New Emails",
+   "batch_label": "27th October 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Anas Riad",
+  "linkedin_slug": "riadanas",
+  "linkedin_url": "https://www.linkedin.com/in/riadanas",
+  "emails": [
+   "r.riadanas@gmail.com"
+  ],
+  "email": "r.riadanas@gmail.com",
+  "phones": [
+   {
+    "e164": "+447570162473",
+    "raw": "44 7570 162 473 (Mobile)",
+    "label": "mobile",
+    "region": "GB",
+    "is_whatsapp": false,
+    "normalization": "assumed_plus_prefix"
+   }
+  ],
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message Not Seen",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-10-27",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Anas",
+  "phone_e164": "+447570162473",
+  "display_name": "Anas Riad",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email",
+   "phone"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "li:riadanas",
+  "lead_id": "ld_ad24231855c0",
+  "flags": [
+   "phone_assumed_plus_prefix"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.new_emails",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "New Emails",
+   "source_row": 59,
+   "source_list": "Shagufta workbook / New Emails",
+   "batch_label": "27th October 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Hassan Abid",
+  "linkedin_slug": "hassanabid1",
+  "linkedin_url": "https://www.linkedin.com/in/hassanabid1",
+  "emails": [
+   "hassan.abid0@gmail.com"
+  ],
+  "email": "hassan.abid0@gmail.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Replied",
+    "status_confidence": "high",
+    "status": "replied",
+    "date_contacted": "2026-10-27",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Hassan",
+  "display_name": "Hassan Abid",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "replied",
+  "lead_key": "li:hassanabid1",
+  "lead_id": "ld_1ada4a217aaa",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.new_emails",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "New Emails",
+   "source_row": 60,
+   "source_list": "Shagufta workbook / New Emails",
+   "batch_label": "27th October 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Raza Ali",
+  "linkedin_slug": "raza-ali-285847191",
+  "linkedin_url": "https://www.linkedin.com/in/raza-ali-285847191",
+  "emails": [
+   "razaaa1994@gmail.com"
+  ],
+  "email": "razaaa1994@gmail.com",
+  "phones": [
+   {
+    "e164": "+923008161921",
+    "raw": "923008161921 (Mobile)",
+    "label": "mobile",
+    "region": "PK",
+    "is_whatsapp": false,
+    "normalization": "assumed_plus_prefix"
+   }
+  ],
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message left on Seen",
+    "status_confidence": "high",
+    "status": "seen",
+    "date_contacted": "2026-10-27",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Raza",
+  "phone_e164": "+923008161921",
+  "display_name": "Raza Ali",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email",
+   "phone"
+  ],
+  "overall_status": "seen",
+  "lead_key": "li:raza-ali-285847191",
+  "lead_id": "ld_c7537a17d2e7",
+  "flags": [
+   "phone_assumed_plus_prefix"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.new_emails",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "New Emails",
+   "source_row": 61,
+   "source_list": "Shagufta workbook / New Emails",
+   "batch_label": "27th October 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Amram Bengio",
+  "linkedin_slug": "amram-bengio",
+  "linkedin_url": "https://www.linkedin.com/in/amram-bengio",
+  "emails": [
+   "eabengio@wootznano.com"
+  ],
+  "email": "eabengio@wootznano.com",
+  "phones": [
+   {
+    "e164": "+18328603071",
+    "raw": "1 832 860 3071 (Mobile)",
+    "label": "mobile",
+    "region": "US",
+    "is_whatsapp": false,
+    "normalization": "assumed_plus_prefix"
+   }
+  ],
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message Not Seen",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-10-27",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Amram",
+  "phone_e164": "+18328603071",
+  "display_name": "Amram Bengio",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email",
+   "phone"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "li:amram-bengio",
+  "lead_id": "ld_835b7c244abe",
+  "flags": [
+   "phone_assumed_plus_prefix"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.new_emails",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "New Emails",
+   "source_row": 62,
+   "source_list": "Shagufta workbook / New Emails",
+   "batch_label": "27th October 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Bill Miller",
+  "linkedin_slug": "william-miller-motormouth",
+  "linkedin_url": "https://www.linkedin.com/in/william-miller-motormouth",
+  "emails": [
+   "bill@millermailbox.com"
+  ],
+  "email": "bill@millermailbox.com",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message Not Seen",
+    "status_confidence": "high",
+    "status": "messaged",
+    "date_contacted": "2026-10-27",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Bill",
+  "display_name": "Bill Miller",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "li:william-miller-motormouth",
+  "lead_id": "ld_b9385693534f",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.new_emails",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "New Emails",
+   "source_row": 63,
+   "source_list": "Shagufta workbook / New Emails",
+   "batch_label": "27th October 2026"
+  },
+  "tags": []
+ },
+ {
+  "full_name": "Denver Naidoo",
+  "linkedin_slug": "thedenver",
+  "linkedin_url": "https://www.linkedin.com/in/thedenver",
+  "emails": [
+   "denvernaidoo@gmail.com"
+  ],
+  "email": "denvernaidoo@gmail.com",
+  "phones": [
+   {
+    "e164": "+16282784141",
+    "raw": "16282784141 (Work)",
+    "label": "work",
+    "region": "US",
+    "is_whatsapp": false,
+    "normalization": "assumed_plus_prefix"
+   }
+  ],
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message left on Seen",
+    "status_confidence": "high",
+    "status": "seen",
+    "date_contacted": "2026-10-27",
+    "date_source": "section_banner"
+   }
+  },
+  "first_name_guess": "Denver",
+  "phone_e164": "+16282784141",
+  "display_name": "Denver Naidoo",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email",
+   "phone"
+  ],
+  "overall_status": "seen",
+  "lead_key": "li:thedenver",
+  "lead_id": "ld_03dd1de60b54",
+  "flags": [
+   "phone_assumed_plus_prefix"
+  ],
+  "provenance": {
+   "mapping_id": "shagufta.new_emails",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "New Emails",
+   "source_row": 64,
+   "source_list": "Shagufta workbook / New Emails",
+   "batch_label": "27th October 2026"
+  },
+  "tags": []
+ }
+]

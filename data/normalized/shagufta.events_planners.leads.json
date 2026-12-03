@@ -1,0 +1,244 @@
+[
+ {
+  "tags": [
+   "event_planner"
+  ],
+  "full_name": "Letisha Swamy",
+  "linkedin_slug": "letisha-swamy-7a81a5117",
+  "linkedin_url": "https://www.linkedin.com/in/letisha-swamy-7a81a5117",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message Sent",
+    "status_confidence": "high",
+    "status": "messaged"
+   },
+   "email": {
+    "status_raw": "Email Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "first_name_guess": "Letisha",
+  "display_name": "Letisha Swamy",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "li:letisha-swamy-7a81a5117",
+  "lead_id": "ld_5615d536d513",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.events_planners",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Events Planners",
+   "source_row": 3,
+   "source_list": "Shagufta workbook / Events Planners",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "event_planner"
+  ],
+  "country_raw": "UK",
+  "country_iso2": "GB",
+  "full_name": "Kirsty Zollinger",
+  "linkedin_slug": "kirsty-zollinger-9aa1941a",
+  "linkedin_url": "https://www.linkedin.com/in/kirsty-zollinger-9aa1941a",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message Sent",
+    "status_confidence": "high",
+    "status": "messaged"
+   },
+   "email": {
+    "status_raw": "Email Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "emails": [
+   "kirsty.zollinger@ajbell.co.uk"
+  ],
+  "email": "kirsty.zollinger@ajbell.co.uk",
+  "phones": [
+   {
+    "e164": "+441618762818",
+    "raw": "01618762818 (Work)",
+    "label": "work",
+    "region": "GB",
+    "is_whatsapp": false,
+    "normalization": "national_with_region"
+   }
+  ],
+  "first_name_guess": "Kirsty",
+  "phone_e164": "+441618762818",
+  "display_name": "Kirsty Zollinger",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email",
+   "phone"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "li:kirsty-zollinger-9aa1941a",
+  "lead_id": "ld_37d056e89200",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.events_planners",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Events Planners",
+   "source_row": 4,
+   "source_list": "Shagufta workbook / Events Planners",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "event_planner"
+  ],
+  "country_raw": "UK",
+  "country_iso2": "GB",
+  "full_name": "Emma Murray-Jones",
+  "linkedin_slug": "emma-murray-jones-b5060537",
+  "linkedin_url": "https://www.linkedin.com/in/emma-murray-jones-b5060537",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message Sent",
+    "status_confidence": "high",
+    "status": "messaged"
+   },
+   "email": {
+    "status_raw": "Email Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "emails": [
+   "mjemma@hotmail.co.uk"
+  ],
+  "email": "mjemma@hotmail.co.uk",
+  "first_name_guess": "Emma",
+  "display_name": "Emma Murray-Jones",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "li:emma-murray-jones-b5060537",
+  "lead_id": "ld_ed11ba49c169",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.events_planners",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Events Planners",
+   "source_row": 5,
+   "source_list": "Shagufta workbook / Events Planners",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "event_planner"
+  ],
+  "country_raw": "UK",
+  "country_iso2": "GB",
+  "full_name": "Thérèsa Jordan",
+  "linkedin_slug": "traze-jordan",
+  "linkedin_url": "https://www.linkedin.com/in/traze-jordan",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message Sent",
+    "status_confidence": "high",
+    "status": "messaged"
+   },
+   "email": {
+    "status_raw": "Email Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "emails": [
+   "chatter@hummingbirdevents.co.uk"
+  ],
+  "email": "chatter@hummingbirdevents.co.uk",
+  "first_name_guess": "Thérèsa",
+  "display_name": "Thérèsa Jordan",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "li:traze-jordan",
+  "lead_id": "ld_e8f3cfd4caa8",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.events_planners",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Events Planners",
+   "source_row": 6,
+   "source_list": "Shagufta workbook / Events Planners",
+   "batch_label": null
+  }
+ },
+ {
+  "tags": [
+   "event_planner"
+  ],
+  "country_raw": "Saudi Arabia",
+  "country_iso2": "SA",
+  "full_name": "Areej Alhashim",
+  "linkedin_slug": "areej-alhashim-0b57a415a",
+  "linkedin_url": "https://www.linkedin.com/in/areej-alhashim-0b57a415a",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message Sent",
+    "status_confidence": "high",
+    "status": "messaged"
+   },
+   "email": {
+    "status_raw": "Email Not Sent",
+    "status_confidence": "high",
+    "status": "new"
+   }
+  },
+  "emails": [
+   "alhashimareej@gmail.com"
+  ],
+  "email": "alhashimareej@gmail.com",
+  "phones": [
+   {
+    "e164": "+966567771119",
+    "raw": "0567771119 (Work)",
+    "label": "work",
+    "region": "SA",
+    "is_whatsapp": false,
+    "normalization": "national_with_region"
+   }
+  ],
+  "first_name_guess": "Areej",
+  "phone_e164": "+966567771119",
+  "display_name": "Areej Alhashim",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email",
+   "phone"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "li:areej-alhashim-0b57a415a",
+  "lead_id": "ld_7b366d47101f",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "shagufta.events_planners",
+   "source_file": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+   "source_sheet": "Events Planners",
+   "source_row": 7,
+   "source_list": "Shagufta workbook / Events Planners",
+   "batch_label": null
+  }
+ }
+]

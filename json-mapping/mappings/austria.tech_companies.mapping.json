@@ -1,0 +1,131 @@
+{
+  "$schema": "../format/mapping.schema.json",
+  "mapping_id": "austria.tech_companies",
+  "version": 1,
+  "kind": "leads",
+  "description": "Austrian tech companies with CEO contact.",
+  "match": {
+    "file_name_regex": "(?i)austria",
+    "sheet_name": "Tech Companies",
+    "header_fingerprint": [
+      "Company Name",
+      "LinkedIn URL",
+      "Austria",
+      "CEO",
+      "CEO LinkedIn",
+      "Website Link",
+      "About",
+      "Contact Status",
+      "Date Contacted",
+      "Phone Number",
+      "Emails"
+    ],
+    "min_fingerprint_ratio": 0.7
+  },
+  "layout": {
+    "headerless": false,
+    "header_row": 1,
+    "first_data_row": null,
+    "section_markers": {
+      "enabled": false
+    }
+  },
+  "columns": [
+    {
+      "source": "Company Name",
+      "to": "company_name",
+      "transforms": [
+        "text"
+      ]
+    },
+    {
+      "source": "LinkedIn URL",
+      "to": "company_linkedin_url",
+      "transforms": [
+        "linkedin_company_url"
+      ]
+    },
+    {
+      "source": "Country",
+      "to": "country_iso2",
+      "transforms": [
+        "country"
+      ]
+    },
+    {
+      "source": "CEO",
+      "to": "full_name",
+      "transforms": [
+        "text"
+      ]
+    },
+    {
+      "source": "CEO LinkedIn",
+      "to": "linkedin_url",
+      "transforms": [
+        "linkedin_url"
+      ]
+    },
+    {
+      "source": "Website Link",
+      "to": "website",
+      "transforms": [
+        "url"
+      ]
+    },
+    {
+      "source": "About",
+      "to": "about",
+      "transforms": [
+        "text"
+      ]
+    },
+    {
+      "source": "Contact Status",
+      "to": "channels.linkedin.status",
+      "transforms": [
+        "status:linkedin"
+      ]
+    },
+    {
+      "source": "Date Contacted",
+      "to": "channels.linkedin.date_contacted",
+      "transforms": [
+        "date"
+      ]
+    },
+    {
+      "source": "Phone Number",
+      "to": "phones",
+      "transforms": [
+        "phone"
+      ]
+    },
+    {
+      "source": "Emails",
+      "to": "email",
+      "transforms": [
+        "email"
+      ]
+    }
+  ],
+  "ignore_columns": [],
+  "header_renames": {
+    "Austria": "Country"
+  },
+  "defaults": {
+    "fields": {
+      "source_list": "Austria tech companies"
+    }
+  },
+  "assumptions": [
+    {
+      "id": "header_is_a_value",
+      "text": "Third header is the word 'Austria' (a country value, not a column name); renamed to 'Country'.",
+      "needs_confirmation": false
+    }
+  ],
+  "known_issues": [
+    "Links are =HYPERLINK() formulas; the cached text equals the URL so no special handling is needed."
+  ]
+}

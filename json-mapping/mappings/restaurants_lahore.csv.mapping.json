@@ -1,0 +1,118 @@
+{
+  "$schema": "../format/mapping.schema.json",
+  "mapping_id": "restaurants_lahore.csv",
+  "version": 1,
+  "kind": "leads",
+  "description": "Google Maps scrape of Lahore restaurants (CSV, snake_case headers).",
+  "match": {
+    "file_name_regex": "(?i)restuarants_in_lahore",
+    "sheet_name": null,
+    "header_fingerprint": [
+      "name",
+      "category",
+      "rating",
+      "reviews",
+      "address",
+      "phone",
+      "website",
+      "email",
+      "google_maps_url"
+    ],
+    "min_fingerprint_ratio": 0.7
+  },
+  "layout": {
+    "headerless": false,
+    "header_row": 1,
+    "first_data_row": null,
+    "section_markers": {
+      "enabled": false
+    }
+  },
+  "columns": [
+    {
+      "source": "name",
+      "to": "company_name",
+      "transforms": [
+        "text"
+      ]
+    },
+    {
+      "source": "category",
+      "to": "industry",
+      "transforms": [
+        "text"
+      ]
+    },
+    {
+      "source": "rating",
+      "to": "rating",
+      "transforms": [
+        "float"
+      ]
+    },
+    {
+      "source": "reviews",
+      "to": "review_count",
+      "transforms": [
+        "int"
+      ]
+    },
+    {
+      "source": "address",
+      "to": "address",
+      "transforms": [
+        "text"
+      ]
+    },
+    {
+      "source": "phone",
+      "to": "phones",
+      "transforms": [
+        "phone"
+      ]
+    },
+    {
+      "source": "website",
+      "to": "website",
+      "transforms": [
+        "url"
+      ]
+    },
+    {
+      "source": "email",
+      "to": "email",
+      "transforms": [
+        "email"
+      ]
+    },
+    {
+      "source": "google_maps_url",
+      "to": "google_maps_url",
+      "transforms": [
+        "google_maps"
+      ]
+    }
+  ],
+  "ignore_columns": [],
+  "defaults": {
+    "fields": {
+      "country_iso2": "PK",
+      "city": "Lahore",
+      "source_list": "Google Maps scrape - Lahore restaurants"
+    },
+    "tags": [
+      "restaurant"
+    ]
+  },
+  "assumptions": [
+    {
+      "id": "country_pk",
+      "text": "The file name says Lahore; country PK and city Lahore are applied as defaults.",
+      "needs_confirmation": false
+    }
+  ],
+  "known_issues": [
+    "Some 'website' values are Facebook/Foodpanda pages; they are routed to facebook_url or flagged website_is_third_party_page.",
+    "Some emails are generic mailboxes (info@, support@); flagged and never used to merge two businesses."
+  ]
+}

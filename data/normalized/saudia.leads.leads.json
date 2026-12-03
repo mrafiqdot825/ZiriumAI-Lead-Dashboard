@@ -1,0 +1,948 @@
+[
+ {
+  "country_raw": "Riyadh",
+  "city": "Riyadh",
+  "country_iso2": "SA",
+  "company_name": "Software Tricks",
+  "company_linkedin_url": "https://www.linkedin.com/company/softwaretricks",
+  "full_name": "Ahmed Mohammad Abdu",
+  "linkedin_slug": "ahmadabdu994",
+  "linkedin_url": "https://www.linkedin.com/in/ahmadabdu994",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent",
+    "status_confidence": "high",
+    "status": "messaged"
+   }
+  },
+  "website_domain": "software-tricks.com",
+  "website": "https://software-tricks.com",
+  "phones": [
+   {
+    "e164": "+966534775856",
+    "raw": "966534775856",
+    "label": null,
+    "region": "SA",
+    "is_whatsapp": false,
+    "normalization": "national_with_region"
+   }
+  ],
+  "about": "Software company based in Saudi Arabia (details not verified).",
+  "first_name_guess": "Ahmed",
+  "phone_e164": "+966534775856",
+  "display_name": "Ahmed Mohammad Abdu",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "phone"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "li:ahmadabdu994",
+  "lead_id": "ld_d6e745879dc9",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "saudia.leads",
+   "source_file": "cbc9c732-Saudia_Outreach_Zirium_1.xlsx",
+   "source_sheet": "Leads",
+   "source_row": 3,
+   "source_list": "Saudia outreach",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Riyadh",
+  "city": "Riyadh",
+  "country_iso2": "SA",
+  "company_name": "Araby.AI",
+  "company_linkedin_url": "https://www.linkedin.com/company/araby-ai",
+  "full_name": "Ali Hammadi",
+  "linkedin_slug": "ali-hammadi-1b9a3514a",
+  "linkedin_url": "https://www.linkedin.com/in/ali-hammadi-1b9a3514a",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Request Sent",
+    "status_confidence": "high",
+    "status": "requested"
+   }
+  },
+  "website_domain": "araby.ai",
+  "website": "https://araby.ai",
+  "phones": [
+   {
+    "e164": "+966506030842",
+    "raw": "966506030842",
+    "label": null,
+    "region": "SA",
+    "is_whatsapp": false,
+    "normalization": "national_with_region"
+   }
+  ],
+  "about": "Arabic generative AI platform with tools for content, marketing and business.",
+  "first_name_guess": "Ali",
+  "phone_e164": "+966506030842",
+  "display_name": "Ali Hammadi",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "phone"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:ali-hammadi-1b9a3514a",
+  "lead_id": "ld_8a932f79ae0f",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "saudia.leads",
+   "source_file": "cbc9c732-Saudia_Outreach_Zirium_1.xlsx",
+   "source_sheet": "Leads",
+   "source_row": 4,
+   "source_list": "Saudia outreach",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Riyadh",
+  "city": "Riyadh",
+  "country_iso2": "SA",
+  "company_name": "Hudhud Conversational AI",
+  "company_linkedin_url": "https://www.linkedin.com/company/hudhud-ai",
+  "full_name": "Tariq Alomaireeni",
+  "linkedin_slug": "talomaireeni",
+  "linkedin_url": "https://www.linkedin.com/in/talomaireeni",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Request Sent",
+    "status_confidence": "high",
+    "status": "requested"
+   }
+  },
+  "website_domain": "hudhud.ai",
+  "website": "https://www.hudhud.ai",
+  "about": "No-code Arabic-first chatbot platform for customer engagement, including WhatsApp.",
+  "first_name_guess": "Tariq",
+  "display_name": "Tariq Alomaireeni",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:talomaireeni",
+  "lead_id": "ld_4f310f695ffb",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "saudia.leads",
+   "source_file": "cbc9c732-Saudia_Outreach_Zirium_1.xlsx",
+   "source_sheet": "Leads",
+   "source_row": 5,
+   "source_list": "Saudia outreach",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Riyadh",
+  "city": "Riyadh",
+  "country_iso2": "SA",
+  "company_name": "AiElements",
+  "company_linkedin_url": "https://www.linkedin.com/company/aielements",
+  "full_name": "Faiz Babgi",
+  "linkedin_slug": "faiz-babgi-31b15110",
+  "linkedin_url": "https://www.linkedin.com/in/faiz-babgi-31b15110",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Request Sent",
+    "status_confidence": "high",
+    "status": "requested"
+   }
+  },
+  "website_domain": "ai-elements.com",
+  "website": "http://www.ai-elements.com",
+  "emails": [
+   "info@ai-elements.com"
+  ],
+  "email": "info@ai-elements.com",
+  "about": "AI and data analytics solutions provider turning business data into AI automation.",
+  "first_name_guess": "Faiz",
+  "display_name": "Faiz Babgi",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:faiz-babgi-31b15110",
+  "lead_id": "ld_dd247faf69fd",
+  "flags": [
+   "email_generic",
+   "email_found_in_phone_column"
+  ],
+  "provenance": {
+   "mapping_id": "saudia.leads",
+   "source_file": "cbc9c732-Saudia_Outreach_Zirium_1.xlsx",
+   "source_sheet": "Leads",
+   "source_row": 6,
+   "source_list": "Saudia outreach",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Riyadh",
+  "city": "Riyadh",
+  "country_iso2": "SA",
+  "company_name": "intella",
+  "company_linkedin_url": "https://www.linkedin.com/company/intellaworld",
+  "full_name": "Nour Taher - Co-Founder",
+  "linkedin_slug": "nour-taher",
+  "linkedin_url": "https://www.linkedin.com/in/nour-taher",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent",
+    "status_confidence": "high",
+    "status": "messaged"
+   }
+  },
+  "website_domain": "intella.me",
+  "website": "https://intella.me/en",
+  "about": "Arabic-first speech-to-text and voice intelligence across 25 Arabic dialects.",
+  "first_name_guess": "Nour",
+  "display_name": "Nour Taher - Co-Founder",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "li:nour-taher",
+  "lead_id": "ld_10116329e13e",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "saudia.leads",
+   "source_file": "cbc9c732-Saudia_Outreach_Zirium_1.xlsx",
+   "source_sheet": "Leads",
+   "source_row": 7,
+   "source_list": "Saudia outreach",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Riyadh",
+  "city": "Riyadh",
+  "country_iso2": "SA",
+  "company_name": "HuBot",
+  "company_linkedin_url": "https://www.linkedin.com/company/hubot-sa",
+  "full_name": "Khalid Alhamad",
+  "linkedin_slug": "khalid-alhamad-4424a326a",
+  "linkedin_url": "https://www.linkedin.com/in/khalid-alhamad-4424a326a",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Request Sent",
+    "status_confidence": "high",
+    "status": "requested"
+   }
+  },
+  "website_domain": "hubot.sa",
+  "website": "https://hubot.sa",
+  "phones": [
+   {
+    "e164": "+966507171234",
+    "raw": "966507171234",
+    "label": null,
+    "region": "SA",
+    "is_whatsapp": false,
+    "normalization": "national_with_region"
+   }
+  ],
+  "about": "Data analytics, AI/BI, chatbot and dashboard solutions for businesses and government.",
+  "first_name_guess": "Khalid",
+  "phone_e164": "+966507171234",
+  "display_name": "Khalid Alhamad",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "phone"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:khalid-alhamad-4424a326a",
+  "lead_id": "ld_81b04baf1637",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "saudia.leads",
+   "source_file": "cbc9c732-Saudia_Outreach_Zirium_1.xlsx",
+   "source_sheet": "Leads",
+   "source_row": 8,
+   "source_list": "Saudia outreach",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Riyadh",
+  "city": "Riyadh",
+  "country_iso2": "SA",
+  "company_name": "Braincell",
+  "company_linkedin_url": "https://www.linkedin.com/company/braincellsa",
+  "full_name": "Abdulhammed - MD",
+  "linkedin_slug": "dr-abdulhammed-khairalddin-bds-mph-pmp%c2%ae-90389717a",
+  "linkedin_url": "https://www.linkedin.com/in/dr-abdulhammed-khairalddin-bds-mph-pmp%c2%ae-90389717a",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Request Sent",
+    "status_confidence": "high",
+    "status": "requested"
+   }
+  },
+  "website_domain": "braincell.sa",
+  "website": "https://www.braincell.sa",
+  "emails": [
+   "hello@bcmtech.io"
+  ],
+  "email": "hello@bcmtech.io",
+  "about": "AI platform for decision-making and automation: command center, data analytics, workflows.",
+  "first_name_guess": "Abdulhammed",
+  "display_name": "Abdulhammed - MD",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:dr-abdulhammed-khairalddin-bds-mph-pmp%c2%ae-90389717a",
+  "lead_id": "ld_cd2285bb706b",
+  "flags": [
+   "email_generic",
+   "email_found_in_phone_column",
+   "email_domain_differs_from_website"
+  ],
+  "provenance": {
+   "mapping_id": "saudia.leads",
+   "source_file": "cbc9c732-Saudia_Outreach_Zirium_1.xlsx",
+   "source_sheet": "Leads",
+   "source_row": 9,
+   "source_list": "Saudia outreach",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Riyadh",
+  "city": "Riyadh",
+  "country_iso2": "SA",
+  "company_name": "Creative Solutions",
+  "company_linkedin_url": "https://www.linkedin.com/company/creative-sols",
+  "full_name": "Tayyad ur Rehman",
+  "linkedin_slug": "tayyab-ur-rehman-tahir-987b3113a",
+  "linkedin_url": "https://www.linkedin.com/in/tayyab-ur-rehman-tahir-987b3113a",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Request Sent",
+    "status_confidence": "high",
+    "status": "requested"
+   }
+  },
+  "website_domain": "creative-sols.com",
+  "website": "https://www.creative-sols.com",
+  "emails": [
+   "sales@creative-sols.com"
+  ],
+  "email": "sales@creative-sols.com",
+  "phones": [
+   {
+    "e164": "+966593453627",
+    "raw": "+966593453627",
+    "label": null,
+    "region": "SA",
+    "is_whatsapp": false,
+    "normalization": "as_given"
+   }
+  ],
+  "about": "Web, mobile app, e-commerce, attendance and digital signage software development.",
+  "first_name_guess": "Tayyad",
+  "phone_e164": "+966593453627",
+  "display_name": "Tayyad ur Rehman",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email",
+   "phone"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:tayyab-ur-rehman-tahir-987b3113a",
+  "lead_id": "ld_2c2f39e5d01c",
+  "flags": [
+   "email_generic",
+   "email_found_in_phone_column"
+  ],
+  "provenance": {
+   "mapping_id": "saudia.leads",
+   "source_file": "cbc9c732-Saudia_Outreach_Zirium_1.xlsx",
+   "source_sheet": "Leads",
+   "source_row": 10,
+   "source_list": "Saudia outreach",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Riyadh",
+  "city": "Riyadh",
+  "country_iso2": "SA",
+  "company_name": "EJAD Digital Solutions",
+  "company_linkedin_url": "https://www.linkedin.com/company/ejad-digital-solutions",
+  "full_name": "Saad Al Saad",
+  "linkedin_slug": "saad-al-saad-012045183",
+  "linkedin_url": "https://www.linkedin.com/in/saad-al-saad-012045183",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Request Sent",
+    "status_confidence": "high",
+    "status": "requested"
+   }
+  },
+  "website_domain": "ejad.sa",
+  "website": "https://ejad.sa",
+  "emails": [
+   "info@ejad.sa"
+  ],
+  "email": "info@ejad.sa",
+  "phones": [
+   {
+    "e164": "+966556680031",
+    "raw": "0556680031",
+    "label": null,
+    "region": "SA",
+    "is_whatsapp": false,
+    "normalization": "national_with_region"
+   }
+  ],
+  "about": "Saudi software provider (Jeddah) for Odoo ERP, mobile apps, websites, BPM and AI.",
+  "first_name_guess": "Saad",
+  "phone_e164": "+966556680031",
+  "display_name": "Saad Al Saad",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email",
+   "phone"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:saad-al-saad-012045183",
+  "lead_id": "ld_94b6deae7076",
+  "flags": [
+   "email_generic",
+   "email_found_in_phone_column"
+  ],
+  "provenance": {
+   "mapping_id": "saudia.leads",
+   "source_file": "cbc9c732-Saudia_Outreach_Zirium_1.xlsx",
+   "source_sheet": "Leads",
+   "source_row": 11,
+   "source_list": "Saudia outreach",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Riyadh",
+  "city": "Riyadh",
+  "country_iso2": "SA",
+  "company_name": "Zivra Technologies",
+  "company_linkedin_url": "https://www.linkedin.com/company/zivra-technologies",
+  "full_name": "Maharoof Poolamanna",
+  "linkedin_slug": "maharoof-poolamanna",
+  "linkedin_url": "https://www.linkedin.com/in/maharoof-poolamanna",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Request Sent",
+    "status_confidence": "high",
+    "status": "requested"
+   }
+  },
+  "website_domain": "zivratech.com",
+  "website": "http://zivratech.com",
+  "emails": [
+   "info@zivratech.com"
+  ],
+  "email": "info@zivratech.com",
+  "phones": [
+   {
+    "e164": "+966500575802",
+    "raw": "=966 50 057 5802",
+    "label": null,
+    "region": "SA",
+    "is_whatsapp": false,
+    "normalization": "national_with_region"
+   }
+  ],
+  "about": "IT consulting and custom software: managed IT, data analytics, AI/ML, IoT, cybersecurity.",
+  "first_name_guess": "Maharoof",
+  "phone_e164": "+966500575802",
+  "display_name": "Maharoof Poolamanna",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email",
+   "phone"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:maharoof-poolamanna",
+  "lead_id": "ld_df2764ad82b2",
+  "flags": [
+   "email_generic",
+   "email_found_in_phone_column"
+  ],
+  "provenance": {
+   "mapping_id": "saudia.leads",
+   "source_file": "cbc9c732-Saudia_Outreach_Zirium_1.xlsx",
+   "source_sheet": "Leads",
+   "source_row": 12,
+   "source_list": "Saudia outreach",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Riyadh",
+  "city": "Riyadh",
+  "country_iso2": "SA",
+  "company_name": "Sahabyah",
+  "company_linkedin_url": "https://www.linkedin.com/company/sahabyah",
+  "full_name": "Mohammed Almadhi",
+  "linkedin_slug": "almadhimo",
+  "linkedin_url": "https://www.linkedin.com/in/almadhimo",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Request Sent",
+    "status_confidence": "high",
+    "status": "requested"
+   }
+  },
+  "website_domain": "sahabyah.com",
+  "website": "http://www.sahabyah.com",
+  "phones": [
+   {
+    "e164": "+13038930552",
+    "raw": "1‑303‑893‑0552",
+    "label": null,
+    "region": "US",
+    "is_whatsapp": false,
+    "normalization": "assumed_plus_prefix"
+   }
+  ],
+  "about": "Cloud software vendor and distributor based in Al Khobar.",
+  "first_name_guess": "Mohammed",
+  "phone_e164": "+13038930552",
+  "display_name": "Mohammed Almadhi",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "phone"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:almadhimo",
+  "lead_id": "ld_5edd521ed5ae",
+  "flags": [
+   "phone_assumed_plus_prefix",
+   "phone_country_differs_from_lead_country"
+  ],
+  "provenance": {
+   "mapping_id": "saudia.leads",
+   "source_file": "cbc9c732-Saudia_Outreach_Zirium_1.xlsx",
+   "source_sheet": "Leads",
+   "source_row": 13,
+   "source_list": "Saudia outreach",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Riyadh",
+  "city": "Riyadh",
+  "country_iso2": "SA",
+  "company_name": "Penny Software",
+  "company_linkedin_url": "https://www.linkedin.com/company/pennysoftware",
+  "full_name": "Majid Aldalooj",
+  "linkedin_slug": "majid-aldalooj-11350724",
+  "linkedin_url": "https://www.linkedin.com/in/majid-aldalooj-11350724",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Message sent",
+    "status_confidence": "high",
+    "status": "messaged"
+   }
+  },
+  "website_domain": "penny.co",
+  "website": "http://www.penny.co",
+  "emails": [
+   "info@penny.ai"
+  ],
+  "email": "info@penny.ai",
+  "about": "Procurement and sourcing SaaS (procure-to-pay, spend management).",
+  "first_name_guess": "Majid",
+  "display_name": "Majid Aldalooj",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "messaged",
+  "lead_key": "li:majid-aldalooj-11350724",
+  "lead_id": "ld_ddaf0b9e6288",
+  "flags": [
+   "email_generic",
+   "email_found_in_phone_column",
+   "email_domain_differs_from_website"
+  ],
+  "provenance": {
+   "mapping_id": "saudia.leads",
+   "source_file": "cbc9c732-Saudia_Outreach_Zirium_1.xlsx",
+   "source_sheet": "Leads",
+   "source_row": 14,
+   "source_list": "Saudia outreach",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Riyadh",
+  "city": "Riyadh",
+  "country_iso2": "SA",
+  "company_name": "Glamera",
+  "company_linkedin_url": "https://www.linkedin.com/company/glameraglobal",
+  "full_name": "Mohamed Hijazi",
+  "linkedin_slug": "mohamdhasan2030",
+  "linkedin_url": "https://www.linkedin.com/in/mohamdhasan2030",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Request Sent",
+    "status_confidence": "high",
+    "status": "requested"
+   }
+  },
+  "website_domain": "business.glamera.com",
+  "website": "https://business.glamera.com",
+  "emails": [
+   "sales@glamera.com"
+  ],
+  "email": "sales@glamera.com",
+  "about": "Beauty-booking SaaS platform with a payments product (Glamera Pay) for MENA.",
+  "first_name_guess": "Mohamed",
+  "display_name": "Mohamed Hijazi",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:mohamdhasan2030",
+  "lead_id": "ld_31d8aa63c516",
+  "flags": [
+   "email_generic",
+   "email_found_in_phone_column"
+  ],
+  "provenance": {
+   "mapping_id": "saudia.leads",
+   "source_file": "cbc9c732-Saudia_Outreach_Zirium_1.xlsx",
+   "source_sheet": "Leads",
+   "source_row": 15,
+   "source_list": "Saudia outreach",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Riyadh",
+  "city": "Riyadh",
+  "country_iso2": "SA",
+  "company_name": "BwaTech",
+  "company_linkedin_url": "https://www.linkedin.com/company/bwatech",
+  "full_name": "Rasha A.Al-Oraini",
+  "linkedin_slug": "rasha-a-al-oraini-171b01100",
+  "linkedin_url": "https://www.linkedin.com/in/rasha-a-al-oraini-171b01100",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Request Sent",
+    "status_confidence": "high",
+    "status": "requested"
+   }
+  },
+  "website_domain": "bwatech.sa",
+  "website": "https://www.bwatech.sa",
+  "notes": "partnership form filled",
+  "about": "Fintech/IT company testing innovative services in the Saudi Central Bank sandbox.",
+  "first_name_guess": "Rasha",
+  "display_name": "Rasha A.Al-Oraini",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:rasha-a-al-oraini-171b01100",
+  "lead_id": "ld_638b225b6360",
+  "flags": [
+   "date_column_contains_text"
+  ],
+  "provenance": {
+   "mapping_id": "saudia.leads",
+   "source_file": "cbc9c732-Saudia_Outreach_Zirium_1.xlsx",
+   "source_sheet": "Leads",
+   "source_row": 16,
+   "source_list": "Saudia outreach",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Riyadh",
+  "city": "Riyadh",
+  "country_iso2": "SA",
+  "company_name": "Wazi",
+  "company_linkedin_url": "https://www.linkedin.com/company/wazi-sa",
+  "full_name": "Moath Ali",
+  "linkedin_slug": "moath-ali-5b9317105",
+  "linkedin_url": "https://www.linkedin.com/in/moath-ali-5b9317105",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Request Sent",
+    "status_confidence": "high",
+    "status": "requested"
+   }
+  },
+  "website_domain": "wazi.sa",
+  "website": "https://wazi.sa/YOZI33",
+  "phones": [
+   {
+    "e164": "+966599160494",
+    "raw": "599160494",
+    "label": null,
+    "region": "SA",
+    "is_whatsapp": false,
+    "normalization": "national_with_region"
+   }
+  ],
+  "about": "Property management software that automates asset and transaction operations.",
+  "first_name_guess": "Moath",
+  "phone_e164": "+966599160494",
+  "display_name": "Moath Ali",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "phone"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:moath-ali-5b9317105",
+  "lead_id": "ld_bd208e8a2f0c",
+  "flags": [],
+  "provenance": {
+   "mapping_id": "saudia.leads",
+   "source_file": "cbc9c732-Saudia_Outreach_Zirium_1.xlsx",
+   "source_sheet": "Leads",
+   "source_row": 17,
+   "source_list": "Saudia outreach",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Riyadh",
+  "city": "Riyadh",
+  "country_iso2": "SA",
+  "company_name": "LTS",
+  "company_linkedin_url": "https://www.linkedin.com/company/logistics-technology-services",
+  "full_name": "Bader Juwaied",
+  "linkedin_slug": "bader-juwaied",
+  "linkedin_url": "https://www.linkedin.com/in/bader-juwaied",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Request Sent",
+    "status_confidence": "high",
+    "status": "requested"
+   }
+  },
+  "website_domain": "lts.sa",
+  "website": "http://www.lts.sa",
+  "emails": [
+   "sales@lts.sa"
+  ],
+  "email": "sales@lts.sa",
+  "phones": [
+   {
+    "e164": "+966504466188",
+    "raw": "+966 50 446 6188 Support",
+    "label": null,
+    "region": "SA",
+    "is_whatsapp": false,
+    "normalization": "as_given"
+   }
+  ],
+  "about": "IoT and automation solutions for energy, utilities, transport and security.",
+  "first_name_guess": "Bader",
+  "phone_e164": "+966504466188",
+  "display_name": "Bader Juwaied",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email",
+   "phone"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:bader-juwaied",
+  "lead_id": "ld_a236dc367993",
+  "flags": [
+   "email_generic",
+   "email_found_in_phone_column"
+  ],
+  "provenance": {
+   "mapping_id": "saudia.leads",
+   "source_file": "cbc9c732-Saudia_Outreach_Zirium_1.xlsx",
+   "source_sheet": "Leads",
+   "source_row": 18,
+   "source_list": "Saudia outreach",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Riyadh",
+  "city": "Riyadh",
+  "country_iso2": "SA",
+  "company_name": "RETM",
+  "company_linkedin_url": "https://www.linkedin.com/company/retm",
+  "full_name": "Faris B.",
+  "linkedin_slug": "faris-b-004392192",
+  "linkedin_url": "https://www.linkedin.com/in/faris-b-004392192",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Request Sent",
+    "status_confidence": "high",
+    "status": "requested"
+   }
+  },
+  "website_domain": "retm.com.sa",
+  "website": "https://retm.com.sa",
+  "emails": [
+   "info@retm.com"
+  ],
+  "email": "info@retm.com",
+  "about": "Point-of-sale software for restaurants, cafes and retail across the GCC.",
+  "first_name_guess": "Faris",
+  "display_name": "Faris B.",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:faris-b-004392192",
+  "lead_id": "ld_0662a0926a30",
+  "flags": [
+   "email_generic",
+   "email_found_in_phone_column",
+   "email_domain_differs_from_website"
+  ],
+  "provenance": {
+   "mapping_id": "saudia.leads",
+   "source_file": "cbc9c732-Saudia_Outreach_Zirium_1.xlsx",
+   "source_sheet": "Leads",
+   "source_row": 19,
+   "source_list": "Saudia outreach",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Riyadh",
+  "city": "Riyadh",
+  "country_iso2": "SA",
+  "company_name": "Saudi Digitalization ICT",
+  "company_linkedin_url": "https://www.linkedin.com/company/saudi-digitalization-ict",
+  "full_name": "Yaseer Badr",
+  "linkedin_slug": "yasser-badr-b7660919",
+  "linkedin_url": "https://www.linkedin.com/in/yasser-badr-b7660919",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Request Sent",
+    "status_confidence": "high",
+    "status": "requested"
+   }
+  },
+  "website_domain": "saudidict.com",
+  "website": "http://www.saudidict.com",
+  "emails": [
+   "info@saudidict.com"
+  ],
+  "email": "info@saudidict.com",
+  "about": "Cybersecurity, software, data protection and managed IT services.",
+  "first_name_guess": "Yaseer",
+  "display_name": "Yaseer Badr",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:yasser-badr-b7660919",
+  "lead_id": "ld_08a2dd4f110f",
+  "flags": [
+   "email_generic",
+   "email_found_in_phone_column"
+  ],
+  "provenance": {
+   "mapping_id": "saudia.leads",
+   "source_file": "cbc9c732-Saudia_Outreach_Zirium_1.xlsx",
+   "source_sheet": "Leads",
+   "source_row": 20,
+   "source_list": "Saudia outreach",
+   "batch_label": null
+  },
+  "tags": []
+ },
+ {
+  "country_raw": "Riyadh",
+  "city": "Riyadh",
+  "country_iso2": "SA",
+  "company_name": "High Point Technology",
+  "company_linkedin_url": "https://www.linkedin.com/company/high-point-technology",
+  "full_name": "Ibrahim El-Melegy",
+  "linkedin_slug": "ibrahim-el-melegy-a34037164",
+  "linkedin_url": "https://www.linkedin.com/in/ibrahim-el-melegy-a34037164",
+  "channels": {
+   "linkedin": {
+    "status_raw": "Request Sent",
+    "status_confidence": "high",
+    "status": "requested"
+   }
+  },
+  "website_domain": "hp-tech.com",
+  "website": "http://www.hp-tech.com",
+  "emails": [
+   "info@hp-tech.com"
+  ],
+  "email": "info@hp-tech.com",
+  "about": "IT infrastructure, system integration and security solutions since 1997.",
+  "first_name_guess": "Ibrahim",
+  "display_name": "Ibrahim El-Melegy",
+  "lead_type": "person",
+  "contact_points": [
+   "linkedin",
+   "email"
+  ],
+  "overall_status": "requested",
+  "lead_key": "li:ibrahim-el-melegy-a34037164",
+  "lead_id": "ld_7830dbc017ed",
+  "flags": [
+   "email_generic",
+   "email_found_in_phone_column"
+  ],
+  "provenance": {
+   "mapping_id": "saudia.leads",
+   "source_file": "cbc9c732-Saudia_Outreach_Zirium_1.xlsx",
+   "source_sheet": "Leads",
+   "source_row": 21,
+   "source_list": "Saudia outreach",
+   "batch_label": null
+  },
+  "tags": []
+ }
+]

@@ -1,0 +1,139 @@
+{
+ "source_file": "edtech_outreach_list_v2.xlsx",
+ "sheet": "Read me",
+ "md5": "d071b0b15dfc8283fc95bb14dbbdf94a",
+ "row_count_nonblank": 19,
+ "max_row": 23,
+ "note": "cells keyed by Excel column letter; blank cells omitted; 'row' is the Excel row number",
+ "formulas": {
+  "B18": "=COUNTIF('Outreach list'!B:B,\"A\")",
+  "B19": "=COUNTIF('Outreach list'!B:B,\"B\")",
+  "B20": "=COUNTA(Parked!A:A)-1",
+  "B21": "=COUNTIF('Outreach list'!R2:R30,\"<>Not started\")",
+  "B22": "=COUNTIF('Outreach list'!R2:R30,\"Replied\")",
+  "B23": "=COUNTIF('Outreach list'!R2:R30,\"Call booked\")"
+ },
+ "hyperlink_targets": {},
+ "rows": [
+  {
+   "row": 1,
+   "cells": {
+    "A": "International EdTech prospects - revised outreach list"
+   }
+  },
+  {
+   "row": 3,
+   "cells": {
+    "A": "How to use"
+   }
+  },
+  {
+   "row": 4,
+   "cells": {
+    "A": "1. Check 'Settings' (your name, company, optional portfolio and booking links)."
+   }
+  },
+  {
+   "row": 5,
+   "cells": {
+    "A": "2. On 'Outreach list', work Tier A first. Click 'Find founder' to open a LinkedIn people search for that company, confirm the person, and type their first name in the yellow cell."
+   }
+  },
+  {
+   "row": 6,
+   "cells": {
+    "A": "3. Copy the 'Connection note' and send it with your request. Once they accept, send the 'Follow-up message'. Update Status as you go."
+   }
+  },
+  {
+   "row": 7,
+   "cells": {
+    "A": "4. Check the 'Note length' column: LinkedIn limits the note on connection requests (about 200 characters on free accounts), and any over 200 turn red."
+   }
+  },
+  {
+   "row": 9,
+   "cells": {
+    "A": "Tiers"
+   }
+  },
+  {
+   "row": 10,
+   "cells": {
+    "A": "A = on-niche with evidence of traction, funding or fast growth. B = on-niche and plausible, but smaller, unverified, or likely to have in-house developers (pitch overflow capacity). Parked = off-niche, too early, or missing key data."
+   }
+  },
+  {
+   "row": 12,
+   "cells": {
+    "A": "Caveats"
+   }
+  },
+  {
+   "row": 13,
+   "cells": {
+    "A": "'Verified? = Yes' means I confirmed the company and the named people from web sources during this review. Everything else comes from the original sheet and is unverified. Names are from press and may be out of date, so confirm them on LinkedIn."
+   }
+  },
+  {
+   "row": 14,
+   "cells": {
+    "A": "Funding and team-size figures come from press that may be a year or more old. Check before you reference them in a message."
+   }
+  },
+  {
+   "row": 15,
+   "cells": {
+    "A": "Your profile does not yet show edtech work. Adding one edtech case study or demo and putting the link in Settings will lift reply rates."
+   }
+  },
+  {
+   "row": 17,
+   "cells": {
+    "A": "Counts"
+   }
+  },
+  {
+   "row": 18,
+   "cells": {
+    "A": "Tier A companies",
+    "B": 8
+   }
+  },
+  {
+   "row": 19,
+   "cells": {
+    "A": "Tier B companies",
+    "B": 21
+   }
+  },
+  {
+   "row": 20,
+   "cells": {
+    "A": "Parked",
+    "B": 27
+   }
+  },
+  {
+   "row": 21,
+   "cells": {
+    "A": "Requests sent or later",
+    "B": 0
+   }
+  },
+  {
+   "row": 22,
+   "cells": {
+    "A": "Replied",
+    "B": 0
+   }
+  },
+  {
+   "row": 23,
+   "cells": {
+    "A": "Calls booked",
+    "B": 0
+   }
+  }
+ ]
+}

@@ -1,0 +1,219 @@
+{
+  "_about": "Index of raw dumps. Exact duplicates are listed once.",
+  "files": [
+    {
+      "file": "Austria_Based_Companies_1.xlsx",
+      "original_upload_name": "120f1d76-Austria_Based_Companies_1.xlsx",
+      "md5": "3c9eb11342022712f6722f939b205992",
+      "sheets": [
+        {
+          "sheet": "Tech Companies",
+          "json": "austria_based_companies_1__tech_companies.json",
+          "nonblank_rows": 55
+        }
+      ]
+    },
+    {
+      "file": "restuarants_in_lahore.csv",
+      "original_upload_name": "124a9666-restuarants_in_lahore.csv",
+      "md5": "8cbc79cd7a42e75d84edd3b8deab9ad1",
+      "sheets": [
+        {
+          "sheet": null,
+          "json": "restuarants_in_lahore__csv.json",
+          "nonblank_rows": 144
+        }
+      ]
+    },
+    {
+      "file": "leads_no_website.xlsx",
+      "original_upload_name": "22496bc3-leads_no_website.xlsx",
+      "md5": "2018f85f71c4d6649fffb9be2f30b1e5",
+      "sheets": [
+        {
+          "sheet": "Rest Houses - Lahore",
+          "json": "leads_no_website__rest_houses_lahore.json",
+          "nonblank_rows": 9
+        },
+        {
+          "sheet": "Clinics - Lahore & Islamabad",
+          "json": "leads_no_website__clinics_lahore_islamabad.json",
+          "nonblank_rows": 14
+        }
+      ]
+    },
+    {
+      "file": "LinkedIn_Meetings_TrackRecord_.xlsx",
+      "original_upload_name": "249a654b-LinkedIn_Meetings_TrackRecord_.xlsx",
+      "md5": "fcf46f1c64a2d14e5b62419dfb299514",
+      "sheets": [
+        {
+          "sheet": "Haseeb LinkedIn ",
+          "json": "linkedin_meetings_trackrecord__haseeb_linkedin.json",
+          "nonblank_rows": 11
+        },
+        {
+          "sheet": "Wahaj LinkedIn",
+          "json": "linkedin_meetings_trackrecord__wahaj_linkedin.json",
+          "nonblank_rows": 14
+        }
+      ]
+    },
+    {
+      "file": "edtech_outreach_list_v2.xlsx",
+      "original_upload_name": "24d147a0-edtech_outreach_list_v2.xlsx",
+      "md5": "d071b0b15dfc8283fc95bb14dbbdf94a",
+      "sheets": [
+        {
+          "sheet": "Read me",
+          "json": "edtech_outreach_list_v2__read_me.json",
+          "nonblank_rows": 19
+        },
+        {
+          "sheet": "Settings",
+          "json": "edtech_outreach_list_v2__settings.json",
+          "nonblank_rows": 7
+        },
+        {
+          "sheet": "Outreach list",
+          "json": "edtech_outreach_list_v2__outreach_list.json",
+          "nonblank_rows": 30
+        },
+        {
+          "sheet": "Parked",
+          "json": "edtech_outreach_list_v2__parked.json",
+          "nonblank_rows": 28
+        }
+      ]
+    },
+    {
+      "file": "Shaguftaaaaaaaaa_2.xlsx",
+      "original_upload_name": "2f303c75-Shaguftaaaaaaaaa_2.xlsx",
+      "md5": "a4fb61226a79a1b898bd2b8e439ba4f0",
+      "sheets": [
+        {
+          "sheet": "Wahaj LinkedIn",
+          "json": "shaguftaaaaaaaaa_2__wahaj_linkedin.json",
+          "nonblank_rows": 652
+        },
+        {
+          "sheet": "New Emails",
+          "json": "shaguftaaaaaaaaa_2__new_emails.json",
+          "nonblank_rows": 70
+        },
+        {
+          "sheet": "Emails",
+          "json": "shaguftaaaaaaaaa_2__emails.json",
+          "nonblank_rows": 194
+        },
+        {
+          "sheet": "Events Planners",
+          "json": "shaguftaaaaaaaaa_2__events_planners.json",
+          "nonblank_rows": 18
+        },
+        {
+          "sheet": "Phone Nos",
+          "json": "shaguftaaaaaaaaa_2__phone_nos.json",
+          "nonblank_rows": 22
+        },
+        {
+          "sheet": "Clinics",
+          "json": "shaguftaaaaaaaaa_2__clinics.json",
+          "nonblank_rows": 38
+        },
+        {
+          "sheet": "Recruitment Agencies",
+          "json": "shaguftaaaaaaaaa_2__recruitment_agencies.json",
+          "nonblank_rows": 77
+        },
+        {
+          "sheet": "Restaurant ",
+          "json": "shaguftaaaaaaaaa_2__restaurant.json",
+          "nonblank_rows": 11
+        },
+        {
+          "sheet": "Weekly Report",
+          "json": "shaguftaaaaaaaaa_2__weekly_report.json",
+          "nonblank_rows": 34
+        },
+        {
+          "sheet": "Hamza LinkedIn",
+          "json": "shaguftaaaaaaaaa_2__hamza_linkedin.json",
+          "nonblank_rows": 185
+        }
+      ]
+    },
+    {
+      "file": "US_Based_EventPlanners.xlsx",
+      "original_upload_name": "32aea606-US_Based_EventPlanners.xlsx",
+      "md5": "bcfa0b1f4e0dce71555a17dc307293ca",
+      "sheets": [
+        {
+          "sheet": "Leads",
+          "json": "us_based_eventplanners__leads.json",
+          "nonblank_rows": 273
+        }
+      ]
+    },
+    {
+      "file": "Dubai_Outreach_Zirium.xlsx",
+      "original_upload_name": "37b76970-Dubai_Outreach_Zirium.xlsx",
+      "md5": "994bd1efaa3cbbbf1be4f58a07925213",
+      "sheets": [
+        {
+          "sheet": "Dubai Companies",
+          "json": "dubai_outreach_zirium__dubai_companies.json",
+          "nonblank_rows": 43
+        }
+      ]
+    },
+    {
+      "file": "Dubai_Outreach_Zirium.xlsx",
+      "original_upload_name": "4e6a76e8-Dubai_Outreach_Zirium.xlsx",
+      "duplicate_of": "Dubai_Outreach_Zirium.xlsx",
+      "md5": "994bd1efaa3cbbbf1be4f58a07925213"
+    },
+    {
+      "file": "Clean_Email_List_1.xlsx",
+      "original_upload_name": "c4fb986b-Clean_Email_List_1.xlsx",
+      "md5": "94d039512cd7f89cad35bedd8d5b5e2b",
+      "sheets": [
+        {
+          "sheet": "Emails",
+          "json": "clean_email_list_1__emails.json",
+          "nonblank_rows": 545
+        }
+      ]
+    },
+    {
+      "file": "Saudia_Outreach_Zirium_1.xlsx",
+      "original_upload_name": "cbc9c732-Saudia_Outreach_Zirium_1.xlsx",
+      "md5": "b67969113de397ce19b08e72203b39d0",
+      "sheets": [
+        {
+          "sheet": "Leads",
+          "json": "saudia_outreach_zirium_1__leads.json",
+          "nonblank_rows": 21
+        }
+      ]
+    },
+    {
+      "file": "emails_ceos.xlsx",
+      "original_upload_name": "d62f2ff5-emails_ceos.xlsx",
+      "md5": "ff3c46c1ef1a07722f210c3f2d3a2435",
+      "sheets": [
+        {
+          "sheet": "Sheet1",
+          "json": "emails_ceos__sheet1.json",
+          "nonblank_rows": 101
+        }
+      ]
+    },
+    {
+      "file": "LinkedIn_Meetings_TrackRecord_.xlsx",
+      "original_upload_name": "ede739c3-LinkedIn_Meetings_TrackRecord_.xlsx",
+      "duplicate_of": "LinkedIn_Meetings_TrackRecord_.xlsx",
+      "md5": "fcf46f1c64a2d14e5b62419dfb299514"
+    }
+  ]
+}
