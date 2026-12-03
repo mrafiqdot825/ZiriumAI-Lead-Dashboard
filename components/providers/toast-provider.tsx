@@ -61,25 +61,25 @@ const VARIANT_STYLES: Record<
   }
 > = {
   success: {
-    container: "border-emerald-200 bg-white text-foreground",
+    container: "border-emerald-200 bg-[var(--surface)] text-foreground",
     icon: CheckCircle2,
     iconClass: "text-emerald-600",
     accentBar: "bg-emerald-500",
   },
   error: {
-    container: "border-red-200 bg-white text-foreground",
+    container: "border-red-200 bg-[var(--surface)] text-foreground",
     icon: AlertCircle,
     iconClass: "text-red-600",
     accentBar: "bg-red-500",
   },
   warning: {
-    container: "border-amber-200 bg-white text-foreground",
+    container: "border-amber-200 bg-[var(--surface)] text-foreground",
     icon: AlertTriangle,
     iconClass: "text-amber-600",
     accentBar: "bg-amber-500",
   },
   info: {
-    container: "border-brand-cyan/30 bg-white text-foreground",
+    container: "border-brand-cyan/30 bg-[var(--surface)] text-foreground",
     icon: Info,
     iconClass: "text-brand-cyan",
     accentBar: "bg-brand-cyan",

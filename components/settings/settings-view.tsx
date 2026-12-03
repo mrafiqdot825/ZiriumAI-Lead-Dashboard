@@ -171,7 +171,7 @@ export function SettingsView() {
 
   if (!isAdmin) {
     return (
-      <div className="w-full rounded-xl border border-amber-200 bg-white p-8 text-center shadow-xs">
+      <div className="w-full rounded-xl border border-amber-200 bg-[var(--surface)] p-8 text-center shadow-xs">
         <ShieldAlert className="mx-auto h-10 w-10 text-amber-500" aria-hidden="true" />
         <h1 className="mt-3 text-lg font-semibold text-foreground">
           Admin Access Required
@@ -417,7 +417,7 @@ export function SettingsView() {
               className={`inline-flex h-9 items-center gap-1.5 rounded-lg px-3 text-xs font-medium transition ${
                 tab === t.id
                   ? "bg-brand-cyan text-white shadow-xs"
-                  : "border border-[var(--border)] bg-white text-foreground hover:bg-[var(--surface-secondary)]"
+                  : "border border-[var(--border)] bg-[var(--surface)] text-foreground hover:bg-[var(--surface-secondary)]"
               }`}
             >
               <Icon className="h-4 w-4" aria-hidden="true" />
@@ -447,7 +447,7 @@ export function SettingsView() {
         <div className="space-y-4">
           <form
             onSubmit={handleCreateUser}
-            className="grid gap-3 rounded-xl border border-[var(--border)] bg-white p-4 shadow-xs md:grid-cols-5"
+            className="grid gap-3 rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4 shadow-xs md:grid-cols-5"
           >
             <input
               type="text"
@@ -470,7 +470,7 @@ export function SettingsView() {
               onChange={(e) =>
                 setNewUserRole(e.target.value as "admin" | "manager" | "marketing")
               }
-              className="h-9 rounded-lg border border-[var(--border)] bg-white px-3 text-sm"
+              className="h-9 rounded-lg border border-[var(--border)] bg-[var(--surface)] px-3 text-sm"
             >
               <option value="manager">Manager</option>
               <option value="marketing">Marketing</option>
@@ -511,7 +511,7 @@ export function SettingsView() {
             </button>
           </form>
 
-          <div className="overflow-x-auto rounded-xl border border-[var(--border)] bg-white shadow-xs">
+          <div className="overflow-x-auto rounded-xl border border-[var(--border)] bg-[var(--surface)] shadow-xs">
             <table className="w-full text-left text-sm">
               <thead className="border-b border-[var(--border)] bg-[var(--surface-secondary)] text-xs uppercase text-[var(--text-secondary)]">
                 <tr>
@@ -543,7 +543,7 @@ export function SettingsView() {
                             .then(() => showOk(`Updated role for ${u.name}.`))
                             .catch(showErr);
                         }}
-                        className="h-8 rounded-lg border border-[var(--border)] bg-white px-2 text-xs capitalize"
+                        className="h-8 rounded-lg border border-[var(--border)] bg-[var(--surface)] px-2 text-xs capitalize"
                       >
                         <option value="admin">admin</option>
                         <option value="manager">manager</option>
@@ -578,7 +578,7 @@ export function SettingsView() {
                             )
                             .catch(showErr);
                         }}
-                        className="inline-flex h-8 items-center rounded-lg border border-[var(--border)] bg-white px-3 text-xs font-medium hover:bg-[var(--surface-secondary)]"
+                        className="inline-flex h-8 items-center rounded-lg border border-[var(--border)] bg-[var(--surface)] px-3 text-xs font-medium hover:bg-[var(--surface-secondary)]"
                       >
                         {u.active ? "Deactivate" : "Reactivate"}
                       </button>
@@ -596,7 +596,7 @@ export function SettingsView() {
         <div className="space-y-4">
           <form
             onSubmit={handleCreateAccount}
-            className="grid gap-3 rounded-xl border border-[var(--border)] bg-white p-4 shadow-xs md:grid-cols-5"
+            className="grid gap-3 rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4 shadow-xs md:grid-cols-5"
           >
             <input
               type="text"
@@ -611,7 +611,7 @@ export function SettingsView() {
               onChange={(e) =>
                 setNewAccPlatform(e.target.value as (typeof PLATFORMS)[number])
               }
-              className="h-9 rounded-lg border border-[var(--border)] bg-white px-3 text-sm capitalize"
+              className="h-9 rounded-lg border border-[var(--border)] bg-[var(--surface)] px-3 text-sm capitalize"
             >
               {PLATFORMS.map((p) => (
                 <option key={p} value={p}>
@@ -649,7 +649,7 @@ export function SettingsView() {
             {(accountsQ.data?.items ?? []).map((acc) => (
               <div
                 key={acc.id}
-                className="rounded-xl border border-[var(--border)] bg-white p-4 shadow-xs space-y-3"
+                className="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4 shadow-xs space-y-3"
               >
                 <div className="flex flex-wrap items-center justify-between gap-2">
                   <div>
@@ -680,7 +680,7 @@ export function SettingsView() {
                         )
                         .catch(showErr);
                     }}
-                    className="inline-flex h-8 items-center rounded-lg border border-[var(--border)] bg-white px-3 text-xs font-medium hover:bg-[var(--surface-secondary)]"
+                    className="inline-flex h-8 items-center rounded-lg border border-[var(--border)] bg-[var(--surface)] px-3 text-xs font-medium hover:bg-[var(--surface-secondary)]"
                   >
                     {acc.active ? "Deactivate" : "Reactivate"}
                   </button>
@@ -715,7 +715,7 @@ export function SettingsView() {
                           className={`inline-flex h-7 items-center gap-1 rounded-full px-2.5 text-xs font-medium transition ${
                             assigned
                               ? "bg-brand-cyan text-white"
-                              : "border border-[var(--border)] bg-white text-foreground hover:bg-[var(--surface-secondary)]"
+                              : "border border-[var(--border)] bg-[var(--surface)] text-foreground hover:bg-[var(--surface-secondary)]"
                           }`}
                         >
                           {assigned ? <Check className="h-3 w-3" /> : null}
@@ -739,7 +739,7 @@ export function SettingsView() {
             </h2>
             <form
               onSubmit={handleCreateStatus}
-              className="grid gap-2 rounded-xl border border-[var(--border)] bg-white p-4 shadow-xs sm:grid-cols-2"
+              className="grid gap-2 rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4 shadow-xs sm:grid-cols-2"
             >
               <input
                 type="text"
@@ -769,7 +769,7 @@ export function SettingsView() {
                 onChange={(e) =>
                   setNewStatusKind(e.target.value as (typeof STATUS_KINDS)[number])
                 }
-                className="h-9 rounded-lg border border-[var(--border)] bg-white px-3 text-xs"
+                className="h-9 rounded-lg border border-[var(--border)] bg-[var(--surface)] px-3 text-xs"
               >
                 {STATUS_KINDS.map((k) => (
                   <option key={k} value={k}>
@@ -794,7 +794,7 @@ export function SettingsView() {
               </button>
             </form>
 
-            <div className="divide-y divide-[var(--border)] rounded-xl border border-[var(--border)] bg-white shadow-xs">
+            <div className="divide-y divide-[var(--border)] rounded-xl border border-[var(--border)] bg-[var(--surface)] shadow-xs">
               {(statusesQ.data?.items ?? []).map((s) => (
                 <div
                   key={s.id}
@@ -844,7 +844,7 @@ export function SettingsView() {
             </h2>
             <form
               onSubmit={handleCreateAlias}
-              className="grid gap-2 rounded-xl border border-[var(--border)] bg-white p-4 shadow-xs sm:grid-cols-2"
+              className="grid gap-2 rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4 shadow-xs sm:grid-cols-2"
             >
               <input
                 type="text"
@@ -858,7 +858,7 @@ export function SettingsView() {
                 required
                 value={newAliasStatusId}
                 onChange={(e) => setNewAliasStatusId(e.target.value)}
-                className="h-9 rounded-lg border border-[var(--border)] bg-white px-3 text-xs"
+                className="h-9 rounded-lg border border-[var(--border)] bg-[var(--surface)] px-3 text-xs"
               >
                 <option value="">Target status…</option>
                 {(statusesQ.data?.items ?? []).map((s) => (
@@ -870,7 +870,7 @@ export function SettingsView() {
               <select
                 value={newAliasChannel}
                 onChange={(e) => setNewAliasChannel(e.target.value)}
-                className="h-9 rounded-lg border border-[var(--border)] bg-white px-3 text-xs"
+                className="h-9 rounded-lg border border-[var(--border)] bg-[var(--surface)] px-3 text-xs"
               >
                 <option value="">Any channel (*)</option>
                 {PLATFORMS.map((p) => (
@@ -889,7 +889,7 @@ export function SettingsView() {
               </button>
             </form>
 
-            <div className="max-h-96 divide-y divide-[var(--border)] overflow-y-auto rounded-xl border border-[var(--border)] bg-white shadow-xs">
+            <div className="max-h-96 divide-y divide-[var(--border)] overflow-y-auto rounded-xl border border-[var(--border)] bg-[var(--surface)] shadow-xs">
               {(aliasesQ.data?.items ?? []).map((a) => (
                 <div
                   key={a.id}
@@ -930,7 +930,7 @@ export function SettingsView() {
         <div className="grid gap-4 lg:grid-cols-2">
           <form
             onSubmit={handleCreateTemplate}
-            className="space-y-3 rounded-xl border border-[var(--border)] bg-white p-4 shadow-xs"
+            className="space-y-3 rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4 shadow-xs"
           >
             <h2 className="text-sm font-semibold text-foreground">
               Create Deterministic Template
@@ -949,7 +949,7 @@ export function SettingsView() {
                 onChange={(e) =>
                   setNewTplChannel(e.target.value as (typeof PLATFORMS)[number])
                 }
-                className="h-9 rounded-lg border border-[var(--border)] bg-white px-3 text-xs capitalize"
+                className="h-9 rounded-lg border border-[var(--border)] bg-[var(--surface)] px-3 text-xs capitalize"
               >
                 {PLATFORMS.map((p) => (
                   <option key={p} value={p}>
@@ -985,7 +985,7 @@ export function SettingsView() {
           </form>
 
           {/* Live deterministic preview against a real lead */}
-          <div className="space-y-3 rounded-xl border border-[var(--border)] bg-white p-4 shadow-xs">
+          <div className="space-y-3 rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4 shadow-xs">
             <div className="flex items-center justify-between">
               <h2 className="text-sm font-semibold text-foreground">
                 Live Sample-Lead Preview (Deterministic)
@@ -1043,7 +1043,7 @@ export function SettingsView() {
             </div>
           </div>
 
-          <div className="lg:col-span-2 divide-y divide-[var(--border)] rounded-xl border border-[var(--border)] bg-white shadow-xs">
+          <div className="lg:col-span-2 divide-y divide-[var(--border)] rounded-xl border border-[var(--border)] bg-[var(--surface)] shadow-xs">
             {(templatesQ.data?.items ?? []).map((t) => (
               <div
                 key={t.id}
@@ -1081,7 +1081,7 @@ export function SettingsView() {
                       )
                       .catch(showErr);
                   }}
-                  className="inline-flex h-8 shrink-0 items-center rounded-lg border border-[var(--border)] bg-white px-3 text-xs font-medium hover:bg-[var(--surface-secondary)]"
+                  className="inline-flex h-8 shrink-0 items-center rounded-lg border border-[var(--border)] bg-[var(--surface)] px-3 text-xs font-medium hover:bg-[var(--surface-secondary)]"
                 >
                   {t.active ? "Retire" : "Reactivate"}
                 </button>
@@ -1096,7 +1096,7 @@ export function SettingsView() {
         <div className="space-y-4">
           <form
             onSubmit={handleCreateRule}
-            className="grid gap-3 rounded-xl border border-[var(--border)] bg-white p-4 shadow-xs md:grid-cols-7"
+            className="grid gap-3 rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4 shadow-xs md:grid-cols-7"
           >
             <input
               type="text"
@@ -1119,7 +1119,7 @@ export function SettingsView() {
               required
               value={newRuleTemplateId}
               onChange={(e) => setNewRuleTemplateId(e.target.value)}
-              className="h-9 rounded-lg border border-[var(--border)] bg-white px-3 text-xs"
+              className="h-9 rounded-lg border border-[var(--border)] bg-[var(--surface)] px-3 text-xs"
             >
               <option value="">Template…</option>
               {(templatesQ.data?.items ?? [])
@@ -1148,7 +1148,7 @@ export function SettingsView() {
             <select
               value={newRuleAfterStatusId}
               onChange={(e) => setNewRuleAfterStatusId(e.target.value)}
-              className="h-9 rounded-lg border border-[var(--border)] bg-white px-3 text-xs"
+              className="h-9 rounded-lg border border-[var(--border)] bg-[var(--surface)] px-3 text-xs"
             >
               <option value="">Status after send…</option>
               {(statusesQ.data?.items ?? []).map((s) => (
@@ -1167,7 +1167,7 @@ export function SettingsView() {
             </button>
           </form>
 
-          <div className="flex flex-wrap items-center gap-2 rounded-xl border border-[var(--border)] bg-white px-4 py-3 text-xs">
+          <div className="flex flex-wrap items-center gap-2 rounded-xl border border-[var(--border)] bg-[var(--surface)] px-4 py-3 text-xs">
             <FlaskConical className="h-4 w-4 text-brand-cyan" aria-hidden="true" />
             <span className="font-medium text-foreground">
               Dry-Run Rule Test (saves nothing):
@@ -1199,7 +1199,7 @@ export function SettingsView() {
                 </span>
               </div>
               <p className="text-[var(--text-secondary)]">{testResult.reason}</p>
-              <div className="rounded-lg border border-[var(--border)] bg-white p-3 text-sm whitespace-pre-wrap text-foreground">
+              <div className="rounded-lg border border-[var(--border)] bg-[var(--surface)] p-3 text-sm whitespace-pre-wrap text-foreground">
                 {testResult.rendered_body}
               </div>
               <p
@@ -1216,7 +1216,7 @@ export function SettingsView() {
             </div>
           ) : null}
 
-          <div className="divide-y divide-[var(--border)] rounded-xl border border-[var(--border)] bg-white shadow-xs">
+          <div className="divide-y divide-[var(--border)] rounded-xl border border-[var(--border)] bg-[var(--surface)] shadow-xs">
             {(rulesQ.data?.items ?? []).map((r) => (
               <div
                 key={r.id}
@@ -1250,7 +1250,7 @@ export function SettingsView() {
                         .then(setTestResult)
                         .catch(showErr);
                     }}
-                    className="inline-flex h-8 items-center gap-1.5 rounded-lg border border-[var(--border)] bg-white px-3 text-xs font-medium hover:bg-[var(--surface-secondary)] disabled:opacity-40"
+                    className="inline-flex h-8 items-center gap-1.5 rounded-lg border border-[var(--border)] bg-[var(--surface)] px-3 text-xs font-medium hover:bg-[var(--surface-secondary)] disabled:opacity-40"
                   >
                     <FlaskConical className="h-3.5 w-3.5 text-brand-cyan" />
                     Test Rule
@@ -1271,7 +1271,7 @@ export function SettingsView() {
                         )
                         .catch(showErr);
                     }}
-                    className="inline-flex h-8 items-center rounded-lg border border-[var(--border)] bg-white px-3 text-xs font-medium hover:bg-[var(--surface-secondary)]"
+                    className="inline-flex h-8 items-center rounded-lg border border-[var(--border)] bg-[var(--surface)] px-3 text-xs font-medium hover:bg-[var(--surface-secondary)]"
                   >
                     {r.active ? "Disable" : "Enable"}
                   </button>
@@ -1291,7 +1291,7 @@ export function SettingsView() {
             </h2>
             <form
               onSubmit={handleCreateField}
-              className="grid gap-2 rounded-xl border border-[var(--border)] bg-white p-4 shadow-xs sm:grid-cols-2"
+              className="grid gap-2 rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4 shadow-xs sm:grid-cols-2"
             >
               <input
                 type="text"
@@ -1314,7 +1314,7 @@ export function SettingsView() {
                 onChange={(e) =>
                   setNewFieldType(e.target.value as (typeof FIELD_TYPES)[number])
                 }
-                className="h-9 rounded-lg border border-[var(--border)] bg-white px-3 text-xs"
+                className="h-9 rounded-lg border border-[var(--border)] bg-[var(--surface)] px-3 text-xs"
               >
                 {FIELD_TYPES.map((t) => (
                   <option key={t} value={t}>
@@ -1339,7 +1339,7 @@ export function SettingsView() {
               </button>
             </form>
 
-            <div className="divide-y divide-[var(--border)] rounded-xl border border-[var(--border)] bg-white shadow-xs">
+            <div className="divide-y divide-[var(--border)] rounded-xl border border-[var(--border)] bg-[var(--surface)] shadow-xs">
               {(fieldsQ.data?.items ?? []).length === 0 ? (
                 <p className="p-4 text-xs text-[var(--text-secondary)]">
                   No custom fields defined yet.
@@ -1364,7 +1364,7 @@ export function SettingsView() {
 
           <div className="space-y-3">
             <h2 className="text-sm font-semibold text-foreground">Tags</h2>
-            <div className="divide-y divide-[var(--border)] rounded-xl border border-[var(--border)] bg-white shadow-xs">
+            <div className="divide-y divide-[var(--border)] rounded-xl border border-[var(--border)] bg-[var(--surface)] shadow-xs">
               {(tagsQ.data?.items ?? []).length === 0 ? (
                 <p className="p-4 text-xs text-[var(--text-secondary)]">
                   No tags created yet.
@@ -1454,19 +1454,19 @@ export function SettingsView() {
       {tab === "system" ? (
         <div className="space-y-4">
           <div className="grid gap-3 sm:grid-cols-3">
-            <div className="rounded-xl border border-[var(--border)] bg-white p-4 shadow-xs">
+            <div className="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4 shadow-xs">
               <p className="text-xs text-[var(--text-secondary)]">Workspace Timezone</p>
               <p className="mt-1 text-base font-semibold text-foreground">
                 {bootstrap?.timezone ?? "Asia/Karachi"}
               </p>
             </div>
-            <div className="rounded-xl border border-[var(--border)] bg-white p-4 shadow-xs">
+            <div className="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4 shadow-xs">
               <p className="text-xs text-[var(--text-secondary)]">Default Phone Country</p>
               <p className="mt-1 text-base font-semibold text-foreground">
                 PK (+92)
               </p>
             </div>
-            <div className="rounded-xl border border-[var(--border)] bg-white p-4 shadow-xs">
+            <div className="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4 shadow-xs">
               <p className="text-xs text-[var(--text-secondary)]">Import Undo Window</p>
               <p className="mt-1 text-base font-semibold text-foreground">
                 7 days (soft-delete audit preserved)
@@ -1474,7 +1474,7 @@ export function SettingsView() {
             </div>
           </div>
 
-          <div className="rounded-xl border border-[var(--border)] bg-white p-4 shadow-xs space-y-3">
+          <div className="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4 shadow-xs space-y-3">
             <div className="flex flex-wrap items-center justify-between gap-2">
               <div className="flex items-center gap-2">
                 <h2 className="text-sm font-semibold text-foreground">
@@ -1484,7 +1484,7 @@ export function SettingsView() {
                   <select
                     value={activeMapping?.mapping_id ?? ""}
                     onChange={(e) => setSelectedMappingId(e.target.value)}
-                    className="h-8 rounded-lg border border-[var(--border)] bg-white px-2.5 text-xs"
+                    className="h-8 rounded-lg border border-[var(--border)] bg-[var(--surface)] px-2.5 text-xs"
                   >
                     {mappingsList.map((m) => (
                       <option key={m.mapping_id} value={m.mapping_id}>
@@ -1498,7 +1498,7 @@ export function SettingsView() {
                 <button
                   type="button"
                   onClick={downloadMappingJson}
-                  className="inline-flex h-8 items-center gap-1.5 rounded-lg border border-[var(--border)] bg-white px-3 text-xs font-medium hover:bg-[var(--surface-secondary)]"
+                  className="inline-flex h-8 items-center gap-1.5 rounded-lg border border-[var(--border)] bg-[var(--surface)] px-3 text-xs font-medium hover:bg-[var(--surface-secondary)]"
                 >
                   <Download className="h-3.5 w-3.5 text-brand-cyan" />
                   Export JSON
@@ -1527,7 +1527,7 @@ export function SettingsView() {
           aria-label="Confirm tag deletion"
           className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/50 p-4"
         >
-          <div className="w-full max-w-md rounded-2xl bg-white p-5 shadow-xl space-y-4">
+          <div className="w-full max-w-md rounded-2xl bg-[var(--surface)] p-5 shadow-xl space-y-4">
             <h2 className="text-base font-semibold text-foreground">
               Delete tag &ldquo;{confirmDeleteTag.name}&rdquo;?
             </h2>

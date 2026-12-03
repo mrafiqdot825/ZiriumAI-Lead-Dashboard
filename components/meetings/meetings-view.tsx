@@ -56,7 +56,7 @@ export function MeetingsView() {
               className={
                 active
                   ? "inline-flex h-9 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-lg bg-brand-cyan px-4 text-xs font-semibold text-white shadow-xs"
-                  : "inline-flex h-9 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-lg border border-[var(--border)] bg-white px-4 text-xs font-medium text-foreground hover:bg-[var(--surface-secondary)]"
+                  : "inline-flex h-9 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-lg border border-[var(--border)] bg-[var(--surface)] px-4 text-xs font-medium text-foreground hover:bg-[var(--surface-secondary)]"
               }
             >
               {st.code === "won" ? <Trophy className="h-3.5 w-3.5" aria-hidden="true" /> : null}
@@ -67,13 +67,13 @@ export function MeetingsView() {
       </div>
 
       {isLoading ? (
-        <div className="h-40 animate-pulse rounded-xl bg-white" />
+        <div className="h-40 animate-pulse rounded-xl bg-[var(--surface)]" />
       ) : data && data.items.length > 0 ? (
         <div className="space-y-3">
           {data.items.map((lead) => (
             <div
               key={lead.id}
-              className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-[var(--border)] bg-white p-4 shadow-xs"
+              className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4 shadow-xs"
             >
               <div>
                 <Link
@@ -120,7 +120,7 @@ export function MeetingsView() {
           ))}
         </div>
       ) : (
-        <div className="rounded-xl border border-dashed border-[var(--border)] bg-white p-8 text-center text-sm text-[var(--text-secondary)]">
+        <div className="rounded-xl border border-dashed border-[var(--border)] bg-[var(--surface)] p-8 text-center text-sm text-[var(--text-secondary)]">
           No leads in {STAGE_CODES.find((s) => s.code === activeCode)?.label ?? activeCode} yet.
         </div>
       )}

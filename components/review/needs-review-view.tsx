@@ -108,7 +108,7 @@ function LeadCompareCard({
                 lead.channels.map((ch) => (
                   <span
                     key={ch.channel}
-                    className="rounded-full border border-[var(--border)] bg-white px-2 py-0.5 text-[11px]"
+                    className="rounded-full border border-[var(--border)] bg-[var(--surface)] px-2 py-0.5 text-[11px]"
                   >
                     {ch.channel}: {ch.status_label ?? ch.status_raw ?? "unset"}
                   </span>
@@ -243,7 +243,7 @@ export function NeedsReviewView() {
         <div>
           <h1 className="flex items-center gap-2 text-2xl font-semibold tracking-tight text-foreground">
             <AlertTriangle className="h-6 w-6 text-amber-500" aria-hidden="true" />
-            Needs Review
+            Possible Duplicates
           </h1>
           <p className="mt-0.5 text-sm text-[var(--text-secondary)]">
             Resolve possible duplicate pairs and clear upload-flagged or incomplete leads.
@@ -257,7 +257,7 @@ export function NeedsReviewView() {
             className={`inline-flex h-9 items-center gap-2 rounded-lg px-3.5 text-sm font-medium transition ${
               tab === "duplicates"
                 ? "bg-brand-cyan text-white shadow-xs"
-                : "border border-[var(--border)] bg-white text-foreground hover:bg-[var(--surface-secondary)]"
+                : "border border-[var(--border)] bg-[var(--surface)] text-foreground hover:bg-[var(--surface-secondary)]"
             }`}
           >
             <GitMerge className="h-4 w-4" aria-hidden="true" />
@@ -272,7 +272,7 @@ export function NeedsReviewView() {
             className={`inline-flex h-9 items-center gap-2 rounded-lg px-3.5 text-sm font-medium transition ${
               tab === "flagged"
                 ? "bg-brand-cyan text-white shadow-xs"
-                : "border border-[var(--border)] bg-white text-foreground hover:bg-[var(--surface-secondary)]"
+                : "border border-[var(--border)] bg-[var(--surface)] text-foreground hover:bg-[var(--surface-secondary)]"
             }`}
           >
             <Users className="h-4 w-4" aria-hidden="true" />
@@ -309,9 +309,9 @@ export function NeedsReviewView() {
 
       {tab === "duplicates" ? (
         duplicatesQuery.isLoading ? (
-          <div className="h-44 animate-pulse rounded-xl bg-white" />
+          <div className="h-44 animate-pulse rounded-xl bg-[var(--surface)]" />
         ) : duplicateItems.length === 0 ? (
-          <div className="rounded-xl border border-[var(--border)] bg-white p-8 text-center">
+          <div className="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-8 text-center">
             <CheckCircle2
               className="mx-auto h-8 w-8 text-emerald-500"
               aria-hidden="true"
@@ -328,7 +328,7 @@ export function NeedsReviewView() {
             {duplicateItems.map((pair) => (
               <div
                 key={pair.id}
-                className="rounded-xl border border-[var(--border)] bg-white p-4 shadow-xs"
+                className="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4 shadow-xs"
               >
                 <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[var(--border)] pb-3">
                   <div className="flex items-center gap-2 text-xs">
@@ -343,7 +343,7 @@ export function NeedsReviewView() {
                     <button
                       type="button"
                       onClick={() => setSelectedPairId(pair.id)}
-                      className="inline-flex h-8 items-center gap-1.5 rounded-lg border border-[var(--border)] bg-white px-3 text-xs font-medium text-foreground hover:bg-[var(--surface-secondary)]"
+                      className="inline-flex h-8 items-center gap-1.5 rounded-lg border border-[var(--border)] bg-[var(--surface)] px-3 text-xs font-medium text-foreground hover:bg-[var(--surface-secondary)]"
                     >
                       <Eye className="h-3.5 w-3.5" aria-hidden="true" />
                       Compare Side-by-Side
@@ -353,7 +353,7 @@ export function NeedsReviewView() {
                         type="button"
                         disabled={notSameMutation.isPending}
                         onClick={() => void handleNotSame(pair.id)}
-                        className="inline-flex h-8 items-center gap-1.5 rounded-lg border border-[var(--border)] bg-white px-3 text-xs font-medium text-foreground hover:bg-[var(--surface-secondary)] disabled:opacity-50"
+                        className="inline-flex h-8 items-center gap-1.5 rounded-lg border border-[var(--border)] bg-[var(--surface)] px-3 text-xs font-medium text-foreground hover:bg-[var(--surface-secondary)] disabled:opacity-50"
                       >
                         <UserX className="h-3.5 w-3.5" aria-hidden="true" />
                         Not the Same
@@ -406,7 +406,7 @@ export function NeedsReviewView() {
         )
       ) : (
         <div className="space-y-3">
-          <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-[var(--border)] bg-white px-4 py-3">
+          <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-[var(--border)] bg-[var(--surface)] px-4 py-3">
             <label className="inline-flex items-center gap-2 text-sm text-foreground">
               <input
                 type="checkbox"
@@ -422,9 +422,9 @@ export function NeedsReviewView() {
           </div>
 
           {flaggedLeadsQuery.isLoading ? (
-            <div className="h-44 animate-pulse rounded-xl bg-white" />
+            <div className="h-44 animate-pulse rounded-xl bg-[var(--surface)]" />
           ) : flaggedItems.length === 0 ? (
-            <div className="rounded-xl border border-[var(--border)] bg-white p-8 text-center">
+            <div className="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-8 text-center">
               <CheckCircle2
                 className="mx-auto h-8 w-8 text-emerald-500"
                 aria-hidden="true"
@@ -434,7 +434,7 @@ export function NeedsReviewView() {
               </p>
             </div>
           ) : (
-            <div className="overflow-x-auto rounded-xl border border-[var(--border)] bg-white shadow-xs">
+            <div className="overflow-x-auto rounded-xl border border-[var(--border)] bg-[var(--surface)] shadow-xs">
               <table className="w-full text-left text-sm">
                 <thead className="border-b border-[var(--border)] bg-[var(--surface-secondary)] text-xs uppercase text-[var(--text-secondary)]">
                   <tr>
@@ -484,7 +484,7 @@ export function NeedsReviewView() {
                         <div className="inline-flex items-center gap-2">
                           <Link
                             href={`/leads/${lead.id}`}
-                            className="inline-flex h-8 items-center gap-1 rounded-lg border border-[var(--border)] bg-white px-2.5 text-xs font-medium text-foreground hover:bg-[var(--surface-secondary)]"
+                            className="inline-flex h-8 items-center gap-1 rounded-lg border border-[var(--border)] bg-[var(--surface)] px-2.5 text-xs font-medium text-foreground hover:bg-[var(--surface-secondary)]"
                           >
                             <Eye className="h-3.5 w-3.5" aria-hidden="true" />
                             Inspect
@@ -521,7 +521,7 @@ export function NeedsReviewView() {
           aria-label="Compare duplicate leads"
           className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/50 p-4"
         >
-          <div className="max-h-[90vh] w-full max-w-4xl overflow-y-auto rounded-2xl bg-white p-5 shadow-xl space-y-4">
+          <div className="max-h-[90vh] w-full max-w-4xl overflow-y-auto rounded-2xl bg-[var(--surface)] p-5 shadow-xl space-y-4">
             <div className="flex items-center justify-between border-b border-[var(--border)] pb-3">
               <div>
                 <h2 className="text-lg font-semibold text-foreground">
@@ -579,7 +579,7 @@ export function NeedsReviewView() {
                       type="button"
                       disabled={notSameMutation.isPending}
                       onClick={() => void handleNotSame(detailQuery.data.id)}
-                      className="inline-flex h-9 items-center gap-1.5 rounded-lg border border-[var(--border)] bg-white px-3.5 text-xs font-medium text-foreground hover:bg-[var(--surface-secondary)] disabled:opacity-50"
+                      className="inline-flex h-9 items-center gap-1.5 rounded-lg border border-[var(--border)] bg-[var(--surface)] px-3.5 text-xs font-medium text-foreground hover:bg-[var(--surface-secondary)] disabled:opacity-50"
                     >
                       <UserX className="h-4 w-4" aria-hidden="true" />
                       Mark as Different People

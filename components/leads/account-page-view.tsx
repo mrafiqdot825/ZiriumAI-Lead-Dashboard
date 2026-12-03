@@ -18,7 +18,7 @@ export function AccountPageView({ accountId }: { accountId: number }) {
           className={
             today.limit_reached
               ? "flex w-full flex-wrap items-center justify-between gap-3 rounded-xl border border-red-300 bg-red-50 px-4 py-3 text-xs text-red-900"
-              : "flex w-full flex-wrap items-center justify-between gap-3 rounded-xl border border-[var(--border)] bg-white px-4 py-3 text-xs text-foreground shadow-xs"
+              : "flex w-full flex-wrap items-center justify-between gap-3 rounded-xl border border-[var(--border)] bg-[var(--surface)] px-4 py-3 text-xs text-foreground shadow-xs"
           }
         >
           <div className="flex items-center gap-2 font-semibold">

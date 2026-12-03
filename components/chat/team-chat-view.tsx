@@ -342,7 +342,7 @@ export function TeamChatView() {
   }
 
   return (
-    <div className="flex h-[calc(100vh-5.5rem)] w-full flex-col rounded-xl border border-[var(--border)] bg-white shadow-xs">
+    <div className="flex h-[calc(100vh-5.5rem)] w-full flex-col rounded-xl border border-[var(--border)] bg-[var(--surface)] shadow-xs">
       {/* Header */}
       <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[var(--border)] px-4 py-3">
         <div>
@@ -392,7 +392,7 @@ export function TeamChatView() {
               type="button"
               disabled={loadingOlder}
               onClick={() => void handleLoadOlder()}
-              className="inline-flex h-8 items-center gap-1.5 rounded-lg border border-[var(--border)] bg-white px-3 text-xs font-medium text-foreground hover:bg-[var(--surface-secondary)] disabled:opacity-50"
+              className="inline-flex h-8 items-center gap-1.5 rounded-lg border border-[var(--border)] bg-[var(--surface)] px-3 text-xs font-medium text-foreground hover:bg-[var(--surface-secondary)] disabled:opacity-50"
             >
               <ChevronUp className="h-3.5 w-3.5" aria-hidden="true" />
               {loadingOlder ? "Loading older…" : "Load older messages"}
@@ -453,7 +453,7 @@ export function TeamChatView() {
                               setEditingBody(msg.body);
                             }}
                             aria-label="Edit message"
-                            className="rounded p-1 text-[var(--text-secondary)] hover:bg-white hover:text-foreground"
+                            className="rounded p-1 text-[var(--text-secondary)] hover:bg-[var(--surface)] hover:text-foreground"
                           >
                             <Edit3 className="h-3.5 w-3.5" />
                           </button>
@@ -463,7 +463,7 @@ export function TeamChatView() {
                             type="button"
                             onClick={() => void handleDelete(msg.id)}
                             aria-label="Delete message"
-                            className="rounded p-1 text-[var(--text-secondary)] hover:bg-white hover:text-red-600"
+                            className="rounded p-1 text-[var(--text-secondary)] hover:bg-[var(--surface)] hover:text-red-600"
                           >
                             <Trash2 className="h-3.5 w-3.5" />
                           </button>
@@ -482,7 +482,7 @@ export function TeamChatView() {
                         type="text"
                         value={editingBody}
                         onChange={(e) => setEditingBody(e.target.value)}
-                        className="h-9 flex-1 rounded-lg border border-[var(--border)] bg-white px-3 text-sm"
+                        className="h-9 flex-1 rounded-lg border border-[var(--border)] bg-[var(--surface)] px-3 text-sm"
                       />
                       <button
                         type="button"
@@ -499,7 +499,7 @@ export function TeamChatView() {
                           setEditingId(null);
                           setEditingBody("");
                         }}
-                        className="inline-flex h-9 items-center gap-1 rounded-lg border border-[var(--border)] bg-white px-3 text-xs font-medium text-foreground"
+                        className="inline-flex h-9 items-center gap-1 rounded-lg border border-[var(--border)] bg-[var(--surface)] px-3 text-xs font-medium text-foreground"
                       >
                         <X className="h-3.5 w-3.5" />
                         Cancel
@@ -526,7 +526,7 @@ export function TeamChatView() {
                       {msg.lead ? (
                         <Link
                           href={`/leads/${msg.lead.id}`}
-                          className="mt-2 flex items-center justify-between gap-2 rounded-lg border border-[var(--border)] bg-white px-3 py-2 text-xs transition hover:border-brand-cyan"
+                          className="mt-2 flex items-center justify-between gap-2 rounded-lg border border-[var(--border)] bg-[var(--surface)] px-3 py-2 text-xs transition hover:border-brand-cyan"
                         >
                           <div className="min-w-0">
                             <p className="truncate font-semibold text-brand-cyan-deep">
@@ -559,7 +559,7 @@ export function TeamChatView() {
       <div className="relative border-t border-[var(--border)] p-3 space-y-2">
         {/* Mention autocomplete */}
         {mentionCandidates.length > 0 ? (
-          <div className="absolute bottom-full left-3 z-20 mb-1 w-64 rounded-xl border border-[var(--border)] bg-white p-1 shadow-lg">
+          <div className="absolute bottom-full left-3 z-20 mb-1 w-64 rounded-xl border border-[var(--border)] bg-[var(--surface)] p-1 shadow-lg">
             {mentionCandidates.map((u) => (
               <button
                 key={u.id}
@@ -605,18 +605,18 @@ export function TeamChatView() {
                 placeholder="Search lead by name or email…"
                 value={leadSearchQ}
                 onChange={(e) => setLeadSearchQ(e.target.value)}
-                className="h-8 flex-1 rounded-lg border border-[var(--border)] bg-white px-2.5 text-xs"
+                className="h-8 flex-1 rounded-lg border border-[var(--border)] bg-[var(--surface)] px-2.5 text-xs"
               />
               <button
                 type="button"
                 onClick={() => setShowLeadPicker(false)}
-                className="inline-flex h-8 items-center rounded-lg border border-[var(--border)] bg-white px-2.5 text-xs"
+                className="inline-flex h-8 items-center rounded-lg border border-[var(--border)] bg-[var(--surface)] px-2.5 text-xs"
               >
                 Close
               </button>
             </div>
             {leadSearch.data && leadSearch.data.items.length > 0 ? (
-              <div className="max-h-36 divide-y divide-[var(--border)] overflow-y-auto rounded-lg border border-[var(--border)] bg-white">
+              <div className="max-h-36 divide-y divide-[var(--border)] overflow-y-auto rounded-lg border border-[var(--border)] bg-[var(--surface)]">
                 {leadSearch.data.items.map((item) => (
                   <button
                     key={item.id}
@@ -654,7 +654,7 @@ export function TeamChatView() {
             type="button"
             onClick={() => setShowLeadPicker((v) => !v)}
             title="Attach a lead preview card"
-            className="inline-flex h-9 shrink-0 items-center gap-1.5 rounded-lg border border-[var(--border)] bg-white px-3 text-xs font-medium text-foreground hover:bg-[var(--surface-secondary)]"
+            className="inline-flex h-9 shrink-0 items-center gap-1.5 rounded-lg border border-[var(--border)] bg-[var(--surface)] px-3 text-xs font-medium text-foreground hover:bg-[var(--surface-secondary)]"
           >
             <Link2 className="h-4 w-4 text-brand-cyan" aria-hidden="true" />
             Lead
@@ -665,7 +665,7 @@ export function TeamChatView() {
             value={draftBody}
             onChange={(e) => setDraftBody(e.target.value)}
             placeholder="Write a message to the team… (type @ to mention)"
-            className="h-9 flex-1 rounded-lg border border-[var(--border)] bg-white px-3 text-sm"
+            className="h-9 flex-1 rounded-lg border border-[var(--border)] bg-[var(--surface)] px-3 text-sm"
           />
 
           <button

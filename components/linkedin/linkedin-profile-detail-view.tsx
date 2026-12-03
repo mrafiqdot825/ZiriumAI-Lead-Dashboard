@@ -98,15 +98,15 @@ export function LinkedInProfileDetailView({ profileId }: { profileId: number }) 
   if (isLoading) {
     return (
       <div className="w-full space-y-4">
-        <div className="h-36 animate-pulse rounded-xl bg-white" />
-        <div className="h-64 animate-pulse rounded-xl bg-white" />
+        <div className="h-36 animate-pulse rounded-xl bg-[var(--surface)]" />
+        <div className="h-64 animate-pulse rounded-xl bg-[var(--surface)]" />
       </div>
     );
   }
 
   if (error || !profile) {
     return (
-      <div className="w-full rounded-xl border border-red-200 bg-white p-6 text-sm text-red-700">
+      <div className="w-full rounded-xl border border-red-200 bg-[var(--surface)] p-6 text-sm text-red-700">
         <p className="font-semibold">{error?.message ?? "LinkedIn profile not found."}</p>
         <Link
           href="/linkedin"
@@ -135,7 +135,7 @@ export function LinkedInProfileDetailView({ profileId }: { profileId: number }) 
       </div>
 
       {/* Profile Header & Quota Summary */}
-      <section className="flex flex-wrap items-center justify-between gap-5 rounded-xl border border-[var(--border)] bg-white p-5 shadow-xs">
+      <section className="flex flex-wrap items-center justify-between gap-5 rounded-xl border border-[var(--border)] bg-[var(--surface)] p-5 shadow-xs">
         <div className="min-w-0 flex-1 space-y-2">
           <div className="flex flex-wrap items-center gap-3">
             <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-brand-cyan/10 text-brand-cyan-deep">
@@ -169,7 +169,7 @@ export function LinkedInProfileDetailView({ profileId }: { profileId: number }) 
               <button
                 type="button"
                 onClick={openEdit}
-                className="inline-flex h-8 items-center gap-1.5 rounded-lg border border-[var(--border)] bg-white px-3 text-xs font-medium text-foreground hover:bg-[var(--surface-secondary)]"
+                className="inline-flex h-8 items-center gap-1.5 rounded-lg border border-[var(--border)] bg-[var(--surface)] px-3 text-xs font-medium text-foreground hover:bg-[var(--surface-secondary)]"
               >
                 <Edit3 className="h-3.5 w-3.5" aria-hidden="true" />
                 Edit Profile
@@ -235,7 +235,7 @@ export function LinkedInProfileDetailView({ profileId }: { profileId: number }) 
               className={`inline-flex h-9 items-center gap-2 rounded-lg px-3.5 text-xs font-semibold transition ${
                 tab === t.id
                   ? "bg-brand-cyan text-white shadow-xs"
-                  : "border border-[var(--border)] bg-white text-foreground hover:bg-[var(--surface-secondary)]"
+                  : "border border-[var(--border)] bg-[var(--surface)] text-foreground hover:bg-[var(--surface-secondary)]"
               }`}
             >
               <Icon className="h-4 w-4" aria-hidden="true" />
@@ -260,7 +260,7 @@ export function LinkedInProfileDetailView({ profileId }: { profileId: number }) 
       {/* Tab 2: Drafts */}
       {tab === "drafts" ? (
         drafts.length === 0 ? (
-          <div className="rounded-xl border border-[var(--border)] bg-white p-8 text-center text-sm text-[var(--text-secondary)]">
+          <div className="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-8 text-center text-sm text-[var(--text-secondary)]">
             No open drafts queued for {profile.name}. Generate drafts on the{" "}
             <Link href="/drafts" className="font-semibold text-brand-cyan-deep hover:underline">
               Draft Queue
@@ -272,7 +272,7 @@ export function LinkedInProfileDetailView({ profileId }: { profileId: number }) 
             {drafts.map((d) => (
               <div
                 key={d.id}
-                className="rounded-xl border border-[var(--border)] bg-white p-4 shadow-xs space-y-2"
+                className="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4 shadow-xs space-y-2"
               >
                 <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
                   <div>
@@ -292,7 +292,7 @@ export function LinkedInProfileDetailView({ profileId }: { profileId: number }) 
                       void navigator.clipboard.writeText(d.body);
                       toast.success("Draft copied to clipboard.");
                     }}
-                    className="inline-flex h-8 items-center gap-1.5 rounded-lg border border-[var(--border)] bg-white px-3 text-xs font-medium hover:bg-[var(--surface-secondary)]"
+                    className="inline-flex h-8 items-center gap-1.5 rounded-lg border border-[var(--border)] bg-[var(--surface)] px-3 text-xs font-medium hover:bg-[var(--surface-secondary)]"
                   >
                     <Copy className="h-3.5 w-3.5" aria-hidden="true" />
                     Copy
@@ -310,11 +310,11 @@ export function LinkedInProfileDetailView({ profileId }: { profileId: number }) 
       {/* Tab 3: Follow-ups */}
       {tab === "follow_ups" ? (
         followUps.length === 0 ? (
-          <div className="rounded-xl border border-[var(--border)] bg-white p-8 text-center text-sm text-[var(--text-secondary)]">
+          <div className="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-8 text-center text-sm text-[var(--text-secondary)]">
             No open follow-ups scheduled for {profile.name}.
           </div>
         ) : (
-          <div className="divide-y divide-[var(--border)] rounded-xl border border-[var(--border)] bg-white shadow-xs">
+          <div className="divide-y divide-[var(--border)] rounded-xl border border-[var(--border)] bg-[var(--surface)] shadow-xs">
             {followUps.map((f) => (
               <div
                 key={f.id}
@@ -366,7 +366,7 @@ export function LinkedInProfileDetailView({ profileId }: { profileId: number }) 
           aria-labelledby="edit-linkedin-title"
           className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/50 p-4"
         >
-          <div className="w-full max-w-lg rounded-2xl bg-white p-6 shadow-xl space-y-4">
+          <div className="w-full max-w-lg rounded-2xl bg-[var(--surface)] p-6 shadow-xl space-y-4">
             <div className="flex items-center justify-between border-b border-[var(--border)] pb-3">
               <h2
                 id="edit-linkedin-title"
@@ -450,7 +450,7 @@ export function LinkedInProfileDetailView({ profileId }: { profileId: number }) 
                     <select
                       value={editOwnerId}
                       onChange={(e) => setEditOwnerId(e.target.value)}
-                      className="mt-1 h-9 w-full rounded-lg border border-[var(--border)] bg-white px-3 text-sm"
+                      className="mt-1 h-9 w-full rounded-lg border border-[var(--border)] bg-[var(--surface)] px-3 text-sm"
                     >
                       <option value="">None</option>
                       {activeTeamUsers.map((u) => (
@@ -481,7 +481,7 @@ export function LinkedInProfileDetailView({ profileId }: { profileId: number }) 
                             className={`inline-flex h-7 items-center gap-1 rounded-full px-2.5 text-xs font-medium transition ${
                               selected
                                 ? "bg-brand-cyan text-white"
-                                : "border border-[var(--border)] bg-white text-foreground hover:bg-[var(--surface-secondary)]"
+                                : "border border-[var(--border)] bg-[var(--surface)] text-foreground hover:bg-[var(--surface-secondary)]"
                             }`}
                           >
                             {selected ? <Check className="h-3 w-3" /> : null}
