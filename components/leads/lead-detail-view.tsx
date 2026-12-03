@@ -1,30 +1,45 @@
 "use client";
 
-import { useState, type FormEvent } from "react";
+import { useEffect, useRef, useState, type FormEvent } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import {
   AlertTriangle,
-  ArrowLeft,
-  Ban,
   CalendarClock,
-  CalendarPlus,
   Check,
+  ChevronDown,
+  ChevronRight,
   Clock,
+  FileText,
   GitMerge,
   Mail,
   MessageSquare,
+  MoreHorizontal,
   Pencil,
   Phone,
   Plus,
-  RefreshCw,
-  Save,
+  Send,
   ShieldAlert,
   SkipForward,
   Tag,
   Trash2,
+  UserCheck,
   X,
 } from "lucide-react";
+import { useToast } from "@/components/providers/toast-provider";
+import { recordRecentLead } from "@/components/shell/command-palette";
+import {
+  Button,
+  ConfirmDialog,
+  DropdownMenu,
+  DropdownMenuItem,
+  EmptyState,
+  ErrorState,
+  PageHeader,
+  StatusBadge,
+  TableSkeleton,
+  UnderlineTabs,
+} from "@/components/ui";
 import {
   apiFetch,
   useAddContact,
@@ -44,8 +59,9 @@ import {
   useUpsertChannel,
 } from "@/lib/api/queries";
 import type { LeadDetailResponse } from "@/lib/api/types";
-import { useToast } from "@/components/providers/toast-provider";
 import { ALLOWED_CHANNELS } from "@/lib/leads/filters";
+
+type DetailTab = "timeline" | "contacts" | "follow-ups" | "details";
 
 function formatTimestamp(iso: string): string {
   try {
@@ -61,14 +77,18 @@ function formatTimestamp(iso: string): string {
 export function LeadDetailView({ leadId }: { leadId: number }) {
   const router = useRouter();
   const toast = useToast();
+  const composerRef = useRef<HTMLTextAreaElement>(null);
+
   const { data: bootstrap } = useBootstrap();
   const canWrite = bootstrap?.user.role !== "marketing";
   const isAdmin = bootstrap?.user.role === "admin";
 
-  // Parallel load: detail paints first, timeline fills right after
   const { data: lead, isLoading, error, refetch } = useLeadDetail(leadId);
   const [timelineCursor, setTimelineCursor] = useState<string | null>(null);
-  const { data: timeline, isLoading: timelineLoading } = useLeadTimeline(leadId, timelineCursor);
+  const { data: timeline, isLoading: timelineLoading } = useLeadTimeline(
+    leadId,
+    timelineCursor,
+  );
 
   const patchLead = usePatchLead(leadId);
   const upsertChannel = useUpsertChannel(leadId);
@@ -83,11 +103,13 @@ export function LeadDetailView({ leadId }: { leadId: number }) {
   const deleteLead = useDeleteLead(leadId);
   const eraseLead = useEraseLead(leadId);
 
-  // Local edit draft (initialized on edit toggle)
+  const [tab, setTab] = useState<DetailTab>("timeline");
+  const [showAdvanced, setShowAdvanced] = useState(false);
+
+  // Edit profile state (If-Match concurrency)
   const [editing, setEditing] = useState(false);
   const [editForm, setEditForm] = useState<Record<string, string | boolean>>({});
   const [conflictLead, setConflictLead] = useState<LeadDetailResponse | null>(null);
-  const [feedback, setFeedback] = useState<string | null>(null);
   const [actionError, setActionError] = useState<string | null>(null);
 
   // Contacts form
@@ -100,8 +122,8 @@ export function LeadDetailView({ leadId }: { leadId: number }) {
   const [channelStatusId, setChannelStatusId] = useState<string>("");
   const [channelAccountId, setChannelAccountId] = useState<string>("");
 
-  // Interaction form
-  const [intKind, setIntKind] = useState<"message" | "reply" | "note" | "meeting" | "call">("message");
+  // Compact Timeline composer
+  const [intKind, setIntKind] = useState<"note" | "call" | "reply" | "meeting" | "message">("note");
   const [intChannel, setIntChannel] = useState("linkedin");
   const [intBody, setIntBody] = useState("");
   const [intStatusId, setIntStatusId] = useState<string>("");
@@ -110,12 +132,23 @@ export function LeadDetailView({ leadId }: { leadId: number }) {
   const [fuDate, setFuDate] = useState("");
   const [fuNote, setFuNote] = useState("");
 
-  // Tag & Merge & Erase
+  // Tag & Merge & Delete/Erase
   const [newTag, setNewTag] = useState("");
+  const [showMergeDialog, setShowMergeDialog] = useState(false);
   const [mergeDropId, setMergeDropId] = useState("");
   const [showDeleteModal, setShowDeleteModal] = useState(false);
   const [showEraseModal, setShowEraseModal] = useState(false);
   const [eraseConfirmName, setEraseConfirmName] = useState("");
+
+  useEffect(() => {
+    if (lead) {
+      recordRecentLead({
+        id: lead.id,
+        display_name: lead.display_name,
+        company_name: lead.company?.name ?? null,
+      });
+    }
+  }, [lead]);
 
   const statuses = bootstrap?.statuses ?? [];
   const accounts = bootstrap?.accounts ?? [];
@@ -138,28 +171,32 @@ export function LeadDetailView({ leadId }: { leadId: number }) {
     setConflictLead(null);
     setActionError(null);
     setEditing(true);
+    setTab("details");
   }
 
   async function handleSaveProfile(e: FormEvent) {
     e.preventDefault();
     if (!lead) return;
     setActionError(null);
-    setFeedback(null);
-
     try {
       await patchLead.mutateAsync({
         version: lead.version,
         patch: editForm,
       });
       setEditing(false);
-      setFeedback("Lead updated.");
       toast.success("Lead profile updated.");
     } catch (err) {
-      const apiErr = err as { status?: number; message?: string; body?: { current_lead?: LeadDetailResponse } };
+      const apiErr = err as {
+        status?: number;
+        message?: string;
+        body?: { current_lead?: LeadDetailResponse };
+      };
       if (apiErr.status === 412 && apiErr.body?.current_lead) {
         setConflictLead(apiErr.body.current_lead);
-        setActionError("Someone else updated this lead while you were editing. Review latest values and save again.");
-        toast.warning("Conflict detected — review latest lead values before saving.");
+        setActionError(
+          "Someone else updated this lead while you were editing. Review latest values and save again.",
+        );
+        toast.warning("Conflict detected — review latest values before saving.");
       } else {
         const msg = apiErr.message ?? "Failed to update lead.";
         setActionError(msg);
@@ -168,20 +205,24 @@ export function LeadDetailView({ leadId }: { leadId: number }) {
     }
   }
 
-  async function handleChannelUpdate(e: FormEvent) {
+  async function handleLogInteraction(e: FormEvent) {
     e.preventDefault();
     setActionError(null);
-    setFeedback(null);
+    const direction =
+      intKind === "reply" ? "in" : intKind === "note" ? "internal" : "out";
     try {
-      await upsertChannel.mutateAsync({
-        channel: selectedChannel,
-        status_id: channelStatusId ? Number(channelStatusId) : undefined,
-        account_id: channelAccountId ? Number(channelAccountId) : null,
+      await logInteraction.mutateAsync({
+        channel: intChannel,
+        direction,
+        kind: intKind,
+        body: intBody.trim() || undefined,
+        status_id: intStatusId ? Number(intStatusId) : undefined,
       });
-      setFeedback(`Updated ${selectedChannel} channel.`);
-      toast.success(`Updated ${selectedChannel} channel status.`);
+      setIntBody("");
+      setIntStatusId("");
+      toast.success("Interaction recorded on timeline.");
     } catch (err) {
-      const msg = err instanceof Error ? err.message : "Channel update failed.";
+      const msg = err instanceof Error ? err.message : "Failed to log interaction.";
       setActionError(msg);
       toast.error(msg);
     }
@@ -193,12 +234,18 @@ export function LeadDetailView({ leadId }: { leadId: number }) {
     setActionError(null);
     setContactConflictId(null);
     try {
-      await addContact.mutateAsync({ kind: contactKind, value: contactValue.trim() });
+      await addContact.mutateAsync({
+        kind: contactKind,
+        value: contactValue.trim(),
+      });
       setContactValue("");
-      setFeedback("Contact added.");
-      toast.success("Contact added to lead.");
+      toast.success("Contact added.");
     } catch (err) {
-      const apiErr = err as { status?: number; message?: string; body?: { conflict_lead_id?: number } };
+      const apiErr = err as {
+        status?: number;
+        message?: string;
+        body?: { conflict_lead_id?: number };
+      };
       if (apiErr.status === 409 && apiErr.body?.conflict_lead_id) {
         setContactConflictId(apiErr.body.conflict_lead_id);
       }
@@ -208,25 +255,18 @@ export function LeadDetailView({ leadId }: { leadId: number }) {
     }
   }
 
-  async function handleLogInteraction(e: FormEvent) {
+  async function handleChannelUpdate(e: FormEvent) {
     e.preventDefault();
     setActionError(null);
-    setFeedback(null);
-    const direction = intKind === "reply" ? "in" : intKind === "note" ? "internal" : "out";
     try {
-      await logInteraction.mutateAsync({
-        channel: intChannel,
-        direction,
-        kind: intKind,
-        body: intBody.trim() || undefined,
-        status_id: intStatusId ? Number(intStatusId) : undefined,
+      await upsertChannel.mutateAsync({
+        channel: selectedChannel,
+        status_id: channelStatusId ? Number(channelStatusId) : undefined,
+        account_id: channelAccountId ? Number(channelAccountId) : null,
       });
-      setIntBody("");
-      setIntStatusId("");
-      setFeedback("Interaction logged.");
-      toast.success("Interaction recorded on timeline.");
+      toast.success(`Updated ${selectedChannel} channel.`);
     } catch (err) {
-      const msg = err instanceof Error ? err.message : "Failed to log interaction.";
+      const msg = err instanceof Error ? err.message : "Channel update failed.";
       setActionError(msg);
       toast.error(msg);
     }
@@ -237,13 +277,15 @@ export function LeadDetailView({ leadId }: { leadId: number }) {
     if (!fuDate) return;
     setActionError(null);
     try {
-      await setFollowUp.mutateAsync({ due_on: fuDate, note: fuNote.trim() || undefined });
+      await setFollowUp.mutateAsync({
+        due_on: fuDate,
+        note: fuNote.trim() || undefined,
+      });
       setFuDate("");
       setFuNote("");
-      setFeedback("Follow-up scheduled.");
-      toast.success("Follow-up reminder scheduled.");
+      toast.success("Follow-up scheduled.");
     } catch (err) {
-      const msg = err instanceof Error ? err.message : "Failed to set follow-up.";
+      const msg = err instanceof Error ? err.message : "Failed to schedule follow-up.";
       setActionError(msg);
       toast.error(msg);
     }
@@ -252,31 +294,25 @@ export function LeadDetailView({ leadId }: { leadId: number }) {
   async function handleAddTag(e: FormEvent) {
     e.preventDefault();
     if (!newTag.trim()) return;
-    setActionError(null);
     try {
-      const tagName = newTag.trim().toLowerCase();
-      await addTag.mutateAsync(tagName);
+      const clean = newTag.trim().toLowerCase();
+      await addTag.mutateAsync(clean);
       setNewTag("");
-      toast.success(`Added tag #${tagName}.`);
+      toast.success(`Added tag #${clean}.`);
     } catch (err) {
-      const msg = err instanceof Error ? err.message : "Failed to add tag.";
-      setActionError(msg);
-      toast.error(msg);
+      toast.error(err instanceof Error ? err.message : "Failed to add tag.");
     }
   }
 
   async function handleMerge(dropId: number) {
-    setActionError(null);
     try {
       await mergeLead.mutateAsync(dropId);
       setMergeDropId("");
+      setShowMergeDialog(false);
       setContactConflictId(null);
-      setFeedback(`Merged lead #${dropId} into this lead.`);
       toast.success(`Merged lead #${dropId} into this lead.`);
     } catch (err) {
-      const msg = err instanceof Error ? err.message : "Merge failed.";
-      setActionError(msg);
-      toast.error(msg);
+      toast.error(err instanceof Error ? err.message : "Merge failed.");
     }
   }
 
@@ -286,7 +322,7 @@ export function LeadDetailView({ leadId }: { leadId: number }) {
       await deleteLead.mutateAsync();
       setShowDeleteModal(false);
       toast.warning(`Deleted "${deletedName}".`, {
-        title: "Lead soft-deleted",
+        title: "Lead deleted",
         action: {
           label: "Undo Delete",
           onClick: async () => {
@@ -302,678 +338,729 @@ export function LeadDetailView({ leadId }: { leadId: number }) {
       });
       router.push("/leads");
     } catch (err) {
-      const msg = err instanceof Error ? err.message : "Failed to delete lead.";
-      setActionError(msg);
-      toast.error(msg);
+      toast.error(err instanceof Error ? err.message : "Failed to delete lead.");
     }
   }
 
-  async function handleErase(e: FormEvent) {
-    e.preventDefault();
-    setActionError(null);
+  async function handleErase() {
     const erasedName = lead?.display_name ?? `Lead #${leadId}`;
     try {
       await eraseLead.mutateAsync(eraseConfirmName.trim());
       setShowEraseModal(false);
-      toast.warning(`Permanently erased "${erasedName}".`, { title: "Lead erased" });
+      toast.warning(`Permanently erased "${erasedName}".`, {
+        title: "Lead erased",
+      });
       router.push("/leads");
     } catch (err) {
-      const msg = err instanceof Error ? err.message : "Erase failed.";
-      setActionError(msg);
-      toast.error(msg);
+      toast.error(err instanceof Error ? err.message : "Failed to erase lead.");
     }
   }
 
-  if (isLoading) {
-    return (
-      <div className="w-full space-y-4">
-        <div className="h-8 w-48 animate-pulse rounded bg-slate-200" />
-        <div className="grid gap-6 lg:grid-cols-3">
-          <div className="h-96 animate-pulse rounded-xl bg-white lg:col-span-2" />
-          <div className="h-96 animate-pulse rounded-xl bg-white" />
-        </div>
-      </div>
-    );
-  }
-
+  if (isLoading) return <TableSkeleton rows={6} />;
   if (error || !lead) {
     return (
-      <div className="w-full rounded-xl border border-red-200 bg-white p-6 text-sm text-red-700">
-        <p className="font-semibold">{error?.message ?? "Lead not found."}</p>
-        <Link href="/leads" className="mt-3 inline-flex items-center gap-1 text-xs font-semibold text-brand-cyan-deep underline">
-          <ArrowLeft className="h-3.5 w-3.5" /> Back to Lead Register
-        </Link>
-      </div>
+      <ErrorState
+        title="Could not load lead"
+        message={error?.message ?? "Lead not found."}
+        onRetry={() => void refetch()}
+      />
     );
   }
 
-  const matchingAccounts = accounts.filter((a) => a.platform === selectedChannel);
+  const openFollowUp = lead.open_follow_up;
+  const ownerLabel = lead.owner_user_id
+    ? bootstrap?.user.id === lead.owner_user_id
+      ? bootstrap.user.name
+      : `User #${lead.owner_user_id}`
+    : "Unassigned";
+
+  function triggerNextAction() {
+    setTab("timeline");
+    setTimeout(() => composerRef.current?.focus(), 40);
+  }
 
   return (
     <div className="w-full space-y-5">
-      {/* Top breadcrumb & header */}
-      <div className="flex flex-wrap items-start justify-between gap-3">
-        <div>
-          <Link
-            href="/leads"
-            className="inline-flex items-center gap-1 text-xs font-medium text-brand-cyan-deep hover:underline"
-          >
-            <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />
-            Back to Lead Register
-          </Link>
-          <div className="mt-1 flex flex-wrap items-center gap-2">
-            <h1 className="text-2xl font-semibold tracking-tight text-foreground">
-              {lead.display_name}
-            </h1>
-            <span className="rounded-full bg-[var(--surface-secondary)] px-2.5 py-0.5 text-xs font-medium capitalize text-foreground">
-              {lead.lead_type}
-            </span>
-            {lead.overall_status ? (
-              <span
-                className="rounded-full px-2.5 py-0.5 text-xs font-semibold text-white"
-                style={{ backgroundColor: lead.overall_status.color || "var(--brand-cyan)" }}
-              >
-                {lead.overall_status.label}
-              </span>
-            ) : null}
-            {lead.do_not_contact ? (
-              <span className="inline-flex items-center gap-1 rounded-full bg-red-100 px-2.5 py-0.5 text-xs font-semibold text-red-800">
-                <Ban className="h-3 w-3" aria-hidden="true" />
-                Do Not Contact
-              </span>
-            ) : null}
-            {lead.needs_review ? (
-              <span className="inline-flex items-center gap-1 rounded-full bg-amber-100 px-2.5 py-0.5 text-xs font-semibold text-amber-900">
-                <AlertTriangle className="h-3 w-3" aria-hidden="true" />
-                Needs Review
-              </span>
-            ) : null}
+      {/* Header: Name, Company, Status, Owner, 1 Primary Next Action, "..." menu */}
+      <PageHeader
+        breadcrumbs={[
+          { label: "Leads", href: "/leads" },
+          { label: lead.display_name },
+        ]}
+        title={lead.display_name}
+        badge={
+          <div className="flex flex-wrap items-center gap-1.5">
+            <StatusBadge
+              label={lead.overall_status?.label ?? "Not contacted"}
+              tone={undefined}
+            />
+            {lead.do_not_contact ? <StatusBadge label="Do Not Contact" tone="danger" /> : null}
+            {lead.needs_review ? <StatusBadge label="Possible duplicate" tone="warning" /> : null}
           </div>
-          <p className="mt-0.5 text-xs text-[var(--text-secondary)]">
-            Lead #{lead.id} · v{lead.version}
-            {lead.company ? ` · ${lead.company.name}` : ""}
-            {lead.job_title ? ` · ${lead.job_title}` : ""}
-          </p>
-        </div>
+        }
+        description={[
+          lead.job_title,
+          lead.company?.name,
+          lead.country_iso2,
+          `Owner: ${ownerLabel}`,
+        ]
+          .filter(Boolean)
+          .join(" · ")}
+        actions={
+          <>
+            {canWrite ? (
+              <Button variant="primary" size="md" onClick={triggerNextAction}>
+                <Send className="h-3.5 w-3.5" aria-hidden="true" />
+                {lead.overall_status?.code === "replied"
+                  ? "Log reply"
+                  : openFollowUp
+                    ? "Log outreach"
+                    : "Next action"}
+              </Button>
+            ) : null}
 
-        <div className="flex flex-wrap items-center gap-2">
-          {canWrite && !editing ? (
-            <button
-              type="button"
-              onClick={() => startEditing(lead)}
-              className="inline-flex h-9 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-lg bg-brand-cyan px-3.5 text-xs font-semibold text-white transition hover:bg-brand-cyan-deep"
-            >
-              <Pencil className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-              Edit Profile
-            </button>
-          ) : null}
-          {canWrite ? (
-            <button
-              type="button"
-              onClick={() => setShowDeleteModal(true)}
-              className="inline-flex h-9 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-lg border border-[var(--border)] bg-white px-3 text-xs font-medium text-red-700 transition hover:bg-red-50"
-            >
-              <Trash2 className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-              Delete
-            </button>
-          ) : null}
-          {isAdmin ? (
-            <button
-              type="button"
-              onClick={() => {
-                setEraseConfirmName("");
-                setShowEraseModal(true);
-              }}
-              className="inline-flex h-9 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-lg border border-red-300 bg-red-50 px-3 text-xs font-semibold text-red-800 transition hover:bg-red-100"
-            >
-              <ShieldAlert className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-              Erase (Privacy)
-            </button>
-          ) : null}
-        </div>
-      </div>
+            {canWrite ? (
+              <DropdownMenu
+                trigger={({ toggle }) => (
+                  <Button
+                    variant="secondary"
+                    size="icon"
+                    aria-label="More lead actions"
+                    onClick={toggle}
+                  >
+                    <MoreHorizontal className="h-4 w-4" aria-hidden="true" />
+                  </Button>
+                )}
+              >
+                {({ close }) => (
+                  <>
+                    <DropdownMenuItem
+                      onClick={() => {
+                        close();
+                        startEditing(lead);
+                      }}
+                    >
+                      <Pencil className="h-3.5 w-3.5" aria-hidden="true" />
+                      Edit details
+                    </DropdownMenuItem>
+                    <DropdownMenuItem
+                      onClick={() => {
+                        close();
+                        setShowMergeDialog(true);
+                      }}
+                    >
+                      <GitMerge className="h-3.5 w-3.5" aria-hidden="true" />
+                      Merge another lead
+                    </DropdownMenuItem>
+                    <DropdownMenuItem
+                      destructive
+                      onClick={() => {
+                        close();
+                        setShowDeleteModal(true);
+                      }}
+                    >
+                      <Trash2 className="h-3.5 w-3.5" aria-hidden="true" />
+                      Delete lead
+                    </DropdownMenuItem>
+                    {isAdmin ? (
+                      <DropdownMenuItem
+                        destructive
+                        onClick={() => {
+                          close();
+                          setEraseConfirmName("");
+                          setShowEraseModal(true);
+                        }}
+                      >
+                        <ShieldAlert className="h-3.5 w-3.5" aria-hidden="true" />
+                        Permanently erase
+                      </DropdownMenuItem>
+                    ) : null}
+                  </>
+                )}
+              </DropdownMenu>
+            ) : null}
+          </>
+        }
+      />
 
-      {feedback ? (
-        <div role="status" className="rounded-lg border border-emerald-200 bg-emerald-50 px-3.5 py-2 text-xs text-emerald-800">
-          {feedback}
-        </div>
-      ) : null}
       {actionError ? (
-        <div role="alert" className="rounded-lg border border-red-200 bg-red-50 px-3.5 py-2 text-xs text-red-700">
-          <p>{actionError}</p>
-          {conflictLead ? (
-            <button
-              type="button"
-              onClick={() => {
-                void refetch();
-                startEditing(conflictLead);
-              }}
-              className="mt-1 font-semibold underline"
-            >
-              Reload latest version (v{conflictLead.version})
-            </button>
-          ) : null}
-          {contactConflictId ? (
-            <div className="mt-2 flex items-center gap-2">
-              <Link
-                href={`/leads/${contactConflictId}`}
-                className="font-semibold underline"
-              >
-                View lead #{contactConflictId}
-              </Link>
-              <button
-                type="button"
-                onClick={() => void handleMerge(contactConflictId)}
-                className="rounded bg-red-700 px-2 py-0.5 font-semibold text-white hover:bg-red-800"
-              >
-                Merge #{contactConflictId} into this lead
-              </button>
-            </div>
-          ) : null}
+        <div
+          role="alert"
+          className="flex items-center justify-between gap-3 rounded-xl border border-[var(--status-danger-border)] bg-[var(--status-danger-bg)] px-4 py-2.5 text-xs text-[var(--status-danger-fg)]"
+        >
+          <span>{actionError}</span>
+          <button
+            type="button"
+            aria-label="Dismiss error"
+            onClick={() => setActionError(null)}
+            className="rounded p-0.5 hover:opacity-75"
+          >
+            <X className="h-3.5 w-3.5" aria-hidden="true" />
+          </button>
         </div>
       ) : null}
 
-      <div className="grid gap-6 lg:grid-cols-3">
-        {/* Left column: Profile, Channels, Interaction Logger, Timeline */}
-        <div className="space-y-5 lg:col-span-2">
-          {/* Profile / Notes Card */}
-          <section className="rounded-xl border border-[var(--border)] bg-white p-5 shadow-xs">
-            <h2 className="text-sm font-semibold text-foreground">Profile &amp; Notes</h2>
-            {editing ? (
-              <form onSubmit={handleSaveProfile} className="mt-3 space-y-3 text-sm">
-                <div className="grid gap-3 sm:grid-cols-2">
-                  <label className="block text-xs">
-                    <span className="font-medium text-foreground">Display Name</span>
-                    <input
-                      value={String(editForm.display_name ?? "")}
-                      onChange={(e) => setEditForm((f) => ({ ...f, display_name: e.target.value }))}
-                      className="mt-1 w-full rounded-lg border border-[var(--border)] px-3 py-1.5 text-sm"
-                    />
-                  </label>
-                  <label className="block text-xs">
-                    <span className="font-medium text-foreground">Company</span>
-                    <input
-                      value={String(editForm.company_name ?? "")}
-                      onChange={(e) => setEditForm((f) => ({ ...f, company_name: e.target.value }))}
-                      className="mt-1 w-full rounded-lg border border-[var(--border)] px-3 py-1.5 text-sm"
-                    />
-                  </label>
-                  <label className="block text-xs">
-                    <span className="font-medium text-foreground">Job Title</span>
-                    <input
-                      value={String(editForm.job_title ?? "")}
-                      onChange={(e) => setEditForm((f) => ({ ...f, job_title: e.target.value }))}
-                      className="mt-1 w-full rounded-lg border border-[var(--border)] px-3 py-1.5 text-sm"
-                    />
-                  </label>
-                  <label className="block text-xs">
-                    <span className="font-medium text-foreground">Country (ISO2)</span>
-                    <input
-                      maxLength={2}
-                      value={String(editForm.country_iso2 ?? "")}
-                      onChange={(e) => setEditForm((f) => ({ ...f, country_iso2: e.target.value.toUpperCase() }))}
-                      className="mt-1 w-full rounded-lg border border-[var(--border)] px-3 py-1.5 text-sm uppercase"
-                    />
-                  </label>
-                  <label className="block text-xs">
-                    <span className="font-medium text-foreground">City</span>
-                    <input
-                      value={String(editForm.city ?? "")}
-                      onChange={(e) => setEditForm((f) => ({ ...f, city: e.target.value }))}
-                      className="mt-1 w-full rounded-lg border border-[var(--border)] px-3 py-1.5 text-sm"
-                    />
-                  </label>
-                  <label className="block text-xs">
-                    <span className="font-medium text-foreground">Industry</span>
-                    <input
-                      value={String(editForm.industry ?? "")}
-                      onChange={(e) => setEditForm((f) => ({ ...f, industry: e.target.value }))}
-                      className="mt-1 w-full rounded-lg border border-[var(--border)] px-3 py-1.5 text-sm"
-                    />
-                  </label>
+      {/* 4 Tabs: Timeline (default) · Contacts · Follow-ups · Details */}
+      <UnderlineTabs
+        ariaLabel="Lead detail sections"
+        value={tab}
+        onChange={setTab}
+        options={[
+          {
+            value: "timeline",
+            label: "Timeline",
+            count: timeline?.items.length,
+            icon: <MessageSquare className="h-4 w-4" aria-hidden="true" />,
+          },
+          {
+            value: "contacts",
+            label: "Contacts",
+            count: lead.contacts.length,
+            icon: <Mail className="h-4 w-4" aria-hidden="true" />,
+          },
+          {
+            value: "follow-ups",
+            label: "Follow-ups",
+            count: openFollowUp ? 1 : 0,
+            icon: <CalendarClock className="h-4 w-4" aria-hidden="true" />,
+          },
+          {
+            value: "details",
+            label: "Details",
+            icon: <FileText className="h-4 w-4" aria-hidden="true" />,
+          },
+        ]}
+      />
+
+      {/* TAB 1: TIMELINE */}
+      {tab === "timeline" ? (
+        <div className="space-y-4">
+          {canWrite ? (
+            <form
+              onSubmit={handleLogInteraction}
+              className="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4 shadow-xs space-y-3"
+            >
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <div className="flex flex-wrap items-center gap-1">
+                  {(
+                    [
+                      { value: "note", label: "Note" },
+                      { value: "call", label: "Call" },
+                      { value: "reply", label: "Reply" },
+                      { value: "meeting", label: "Meeting" },
+                      { value: "message", label: "Message" },
+                    ] as const
+                  ).map((k) => (
+                    <button
+                      key={k.value}
+                      type="button"
+                      onClick={() => setIntKind(k.value)}
+                      className={`h-7 cursor-pointer rounded-lg px-2.5 text-xs font-medium transition-colors ${
+                        intKind === k.value
+                          ? "bg-[var(--primary-soft)] text-[var(--primary)]"
+                          : "text-[var(--text-secondary)] hover:bg-[var(--surface-secondary)]"
+                      }`}
+                    >
+                      {k.label}
+                    </button>
+                  ))}
                 </div>
 
-                <label className="block text-xs">
-                  <span className="font-medium text-foreground">Notes</span>
+                <div className="flex flex-wrap items-center gap-2">
+                  <select
+                    aria-label="Interaction channel"
+                    value={intChannel}
+                    onChange={(e) => setIntChannel(e.target.value)}
+                    className="h-8 rounded-lg border border-[var(--border)] bg-[var(--background)] px-2.5 text-xs capitalize text-[var(--foreground)]"
+                  >
+                    {ALLOWED_CHANNELS.map((c) => (
+                      <option key={c} value={c}>
+                        {c}
+                      </option>
+                    ))}
+                  </select>
+                  <select
+                    aria-label="Update status (optional)"
+                    value={intStatusId}
+                    onChange={(e) => setIntStatusId(e.target.value)}
+                    className="h-8 rounded-lg border border-[var(--border)] bg-[var(--background)] px-2.5 text-xs text-[var(--foreground)]"
+                  >
+                    <option value="">Keep current status</option>
+                    {statuses.map((s) => (
+                      <option key={s.id} value={s.id}>
+                        Set status: {s.label}
+                      </option>
+                    ))}
+                  </select>
+                </div>
+              </div>
+
+              <textarea
+                ref={composerRef}
+                rows={2}
+                value={intBody}
+                onChange={(e) => setIntBody(e.target.value)}
+                placeholder={`Log a ${intKind} for ${lead.display_name}…`}
+                className="w-full rounded-lg border border-[var(--border)] bg-[var(--background)] px-3 py-2 text-sm text-[var(--foreground)] placeholder:text-[var(--text-muted)] focus:border-[var(--primary)] focus:outline-none"
+              />
+
+              <div className="flex justify-end">
+                <Button
+                  type="submit"
+                  variant="primary"
+                  size="sm"
+                  disabled={logInteraction.isPending}
+                >
+                  <Send className="h-3.5 w-3.5" aria-hidden="true" />
+                  {logInteraction.isPending ? "Saving…" : `Log ${intKind}`}
+                </Button>
+              </div>
+            </form>
+          ) : null}
+
+          {timelineLoading ? (
+            <TableSkeleton rows={4} />
+          ) : (timeline?.items ?? []).length === 0 ? (
+            <EmptyState
+              icon={<MessageSquare className="h-5 w-5" />}
+              title="No timeline activity yet"
+              description="Logged notes, replies, calls, and status changes will appear here."
+            />
+          ) : (
+            <div className="rounded-xl border border-[var(--border)] bg-[var(--surface)] shadow-xs">
+              <ul className="divide-y divide-[var(--border)]">
+                {(timeline?.items ?? []).map((item) => {
+                  const badgeLabel = item.kind ?? item.event_type ?? "activity";
+                  const text = item.body ?? item.sentence ?? null;
+                  return (
+                    <li key={`${item.item_type}-${item.id}`} className="px-4 py-3.5">
+                      <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
+                        <div className="flex items-center gap-2">
+                          <StatusBadge
+                            label={badgeLabel}
+                            tone={
+                              item.kind === "reply"
+                                ? "warning"
+                                : item.kind === "meeting"
+                                  ? "success"
+                                  : "neutral"
+                            }
+                          />
+                          {item.channel ? (
+                            <span className="capitalize text-[var(--text-secondary)]">
+                              {item.channel}
+                            </span>
+                          ) : null}
+                          {item.actor_name ? (
+                            <span className="text-[var(--text-secondary)]">
+                              by <strong className="text-[var(--foreground)]">{item.actor_name}</strong>
+                            </span>
+                          ) : null}
+                        </div>
+                        <time className="text-[var(--text-muted)]">
+                          {formatTimestamp(item.at)}
+                        </time>
+                      </div>
+                      {text ? (
+                        <p className="mt-1.5 whitespace-pre-wrap text-sm text-[var(--foreground)]">
+                          {text}
+                        </p>
+                      ) : null}
+                    </li>
+                  );
+                })}
+              </ul>
+              {timeline?.next ? (
+                <div className="border-t border-[var(--border)] p-3 text-center">
+                  <Button
+                    variant="ghost"
+                    size="sm"
+                    onClick={() => setTimelineCursor(timeline.next)}
+                  >
+                    Load older activity
+                  </Button>
+                </div>
+              ) : null}
+            </div>
+          )}
+        </div>
+      ) : null}
+
+      {/* TAB 2: CONTACTS */}
+      {tab === "contacts" ? (
+        <div className="space-y-4">
+          <div className="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4 shadow-xs">
+            {lead.contacts.length === 0 ? (
+              <EmptyState
+                icon={<Phone className="h-5 w-5" />}
+                title="No contact points yet"
+                description="Add an email, phone, WhatsApp, or website below."
+                className="border-0 py-6"
+              />
+            ) : (
+              <ul className="divide-y divide-[var(--border)]">
+                {lead.contacts.map((c) => (
+                  <li
+                    key={c.id}
+                    className="flex flex-wrap items-center justify-between gap-2 py-2.5 text-sm"
+                  >
+                    <div className="flex flex-wrap items-center gap-2">
+                      <StatusBadge label={c.kind} tone="neutral" />
+                      <span className="font-medium text-[var(--foreground)]">
+                        {c.value_raw}
+                      </span>
+                      {c.is_primary ? <StatusBadge label="Primary" tone="info" /> : null}
+                      {c.is_generic ? <StatusBadge label="Generic" tone="warning" /> : null}
+                    </div>
+                    {canWrite ? (
+                      <Button
+                        variant="ghost"
+                        size="icon"
+                        aria-label={`Remove contact ${c.value_raw}`}
+                        disabled={deleteContact.isPending}
+                        onClick={() => void deleteContact.mutateAsync(c.id)}
+                      >
+                        <Trash2 className="h-3.5 w-3.5 text-[var(--text-muted)] hover:text-[var(--status-danger-fg)]" />
+                      </Button>
+                    ) : null}
+                  </li>
+                ))}
+              </ul>
+            )}
+
+            {contactConflictId ? (
+              <div className="mt-3 flex flex-wrap items-center justify-between gap-2 rounded-lg border border-[var(--status-warning-border)] bg-[var(--status-warning-bg)] p-3 text-xs text-[var(--status-warning-fg)]">
+                <span>
+                  That contact already belongs to Lead #{contactConflictId}.
+                </span>
+                <div className="flex items-center gap-2">
+                  <Link
+                    href={`/leads/${contactConflictId}`}
+                    className="font-semibold underline"
+                  >
+                    View Lead #{contactConflictId}
+                  </Link>
+                  {canWrite ? (
+                    <Button
+                      variant="secondary"
+                      size="sm"
+                      onClick={() => void handleMerge(contactConflictId)}
+                    >
+                      Merge into this lead
+                    </Button>
+                  ) : null}
+                </div>
+              </div>
+            ) : null}
+
+            {canWrite ? (
+              <form
+                onSubmit={handleAddContact}
+                className="mt-4 flex flex-wrap items-center gap-2 border-t border-[var(--border)] pt-4"
+              >
+                <select
+                  aria-label="Contact type"
+                  value={contactKind}
+                  onChange={(e) => setContactKind(e.target.value)}
+                  className="h-9 rounded-lg border border-[var(--border)] bg-[var(--background)] px-2.5 text-xs capitalize text-[var(--foreground)]"
+                >
+                  <option value="email">Email</option>
+                  <option value="phone">Phone</option>
+                  <option value="whatsapp">WhatsApp</option>
+                  <option value="website">Website</option>
+                  <option value="instagram">Instagram</option>
+                  <option value="facebook">Facebook</option>
+                  <option value="other">Other</option>
+                </select>
+                <input
+                  type="text"
+                  value={contactValue}
+                  onChange={(e) => setContactValue(e.target.value)}
+                  placeholder="Enter email, phone, or URL…"
+                  className="h-9 flex-1 min-w-48 rounded-lg border border-[var(--border)] bg-[var(--background)] px-3 text-sm text-[var(--foreground)]"
+                />
+                <Button
+                  type="submit"
+                  variant="primary"
+                  size="sm"
+                  disabled={addContact.isPending}
+                >
+                  <Plus className="h-3.5 w-3.5" aria-hidden="true" />
+                  Add contact
+                </Button>
+              </form>
+            ) : null}
+          </div>
+        </div>
+      ) : null}
+
+      {/* TAB 3: FOLLOW-UPS */}
+      {tab === "follow-ups" ? (
+        <div className="space-y-4">
+          {openFollowUp ? (
+            <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4 shadow-xs">
+              <div>
+                <div className="flex items-center gap-2">
+                  <CalendarClock className="h-4 w-4 text-[var(--primary)]" aria-hidden="true" />
+                  <span className="text-sm font-semibold text-[var(--foreground)]">
+                    Due {openFollowUp.due_on}
+                  </span>
+                  <StatusBadge label="Open" tone="info" />
+                </div>
+                {openFollowUp.note ? (
+                  <p className="mt-1 text-sm text-[var(--text-secondary)]">
+                    {openFollowUp.note}
+                  </p>
+                ) : null}
+              </div>
+              {canWrite ? (
+                <div className="flex items-center gap-2">
+                  <Button
+                    variant="primary"
+                    size="sm"
+                    disabled={closeFollowUp.isPending}
+                    onClick={() =>
+                      void closeFollowUp
+                        .mutateAsync("done")
+                        .then(() => toast.success("Follow-up marked done."))
+                    }
+                  >
+                    <Check className="h-3.5 w-3.5" aria-hidden="true" />
+                    Done
+                  </Button>
+                  <Button
+                    variant="secondary"
+                    size="sm"
+                    disabled={closeFollowUp.isPending}
+                    onClick={() =>
+                      void closeFollowUp
+                        .mutateAsync("skipped")
+                        .then(() => toast.info("Follow-up skipped."))
+                    }
+                  >
+                    <SkipForward className="h-3.5 w-3.5" aria-hidden="true" />
+                    Skip
+                  </Button>
+                </div>
+              ) : null}
+            </div>
+          ) : (
+            <EmptyState
+              icon={<Clock className="h-5 w-5" />}
+              title="No open follow-up"
+              description="Schedule a reminder below so this lead surfaces on Today when due."
+            />
+          )}
+
+          {canWrite ? (
+            <form
+              onSubmit={handleSetFollowUp}
+              className="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4 shadow-xs space-y-3"
+            >
+              <h3 className="text-sm font-semibold text-[var(--foreground)]">
+                {openFollowUp ? "Reschedule follow-up" : "Schedule follow-up"}
+              </h3>
+              <div className="flex flex-wrap items-center gap-2">
+                <input
+                  type="date"
+                  required
+                  value={fuDate}
+                  onChange={(e) => setFuDate(e.target.value)}
+                  className="h-9 rounded-lg border border-[var(--border)] bg-[var(--background)] px-3 text-sm text-[var(--foreground)]"
+                />
+                <input
+                  type="text"
+                  value={fuNote}
+                  onChange={(e) => setFuNote(e.target.value)}
+                  placeholder="Optional reminder note…"
+                  className="h-9 flex-1 min-w-48 rounded-lg border border-[var(--border)] bg-[var(--background)] px-3 text-sm text-[var(--foreground)]"
+                />
+                <Button
+                  type="submit"
+                  variant="primary"
+                  size="sm"
+                  disabled={setFollowUp.isPending}
+                >
+                  Save follow-up
+                </Button>
+              </div>
+            </form>
+          ) : null}
+        </div>
+      ) : null}
+
+      {/* TAB 4: DETAILS (Profile, Tags, Custom Fields, Channels, Collapsed Advanced) */}
+      {tab === "details" ? (
+        <div className="space-y-4">
+          {/* Profile Card / Edit Form */}
+          <section className="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-5 shadow-xs space-y-4">
+            <div className="flex items-center justify-between">
+              <h2 className="text-sm font-semibold text-[var(--foreground)]">
+                Lead profile
+              </h2>
+              {canWrite && !editing ? (
+                <Button variant="secondary" size="sm" onClick={() => startEditing(lead)}>
+                  <Pencil className="h-3.5 w-3.5" aria-hidden="true" />
+                  Edit
+                </Button>
+              ) : null}
+            </div>
+
+            {conflictLead ? (
+              <div className="rounded-lg border border-[var(--status-warning-border)] bg-[var(--status-warning-bg)] p-3 text-xs text-[var(--status-warning-fg)]">
+                <p className="font-semibold">
+                  Version conflict (If-Match): latest server version is v{conflictLead.version}.
+                </p>
+                <Button
+                  variant="secondary"
+                  size="sm"
+                  className="mt-2"
+                  onClick={() => startEditing(conflictLead)}
+                >
+                  Reload latest values
+                </Button>
+              </div>
+            ) : null}
+
+            {editing ? (
+              <form onSubmit={handleSaveProfile} className="grid gap-3 sm:grid-cols-2">
+                {[
+                  { key: "display_name", label: "Display name" },
+                  { key: "full_name", label: "Full name" },
+                  { key: "job_title", label: "Job title" },
+                  { key: "company_name", label: "Company" },
+                  { key: "country_iso2", label: "Country (ISO2)" },
+                  { key: "city", label: "City" },
+                  { key: "industry", label: "Industry" },
+                  { key: "fit_tier", label: "Fit tier" },
+                ].map((f) => (
+                  <label key={f.key} className="space-y-1 text-xs">
+                    <span className="text-[var(--text-secondary)]">{f.label}</span>
+                    <input
+                      type="text"
+                      value={String(editForm[f.key] ?? "")}
+                      onChange={(e) =>
+                        setEditForm((prev) => ({ ...prev, [f.key]: e.target.value }))
+                      }
+                      className="h-9 w-full rounded-lg border border-[var(--border)] bg-[var(--background)] px-3 text-sm text-[var(--foreground)]"
+                    />
+                  </label>
+                ))}
+                <label className="sm:col-span-2 space-y-1 text-xs">
+                  <span className="text-[var(--text-secondary)]">Notes</span>
                   <textarea
                     rows={3}
                     value={String(editForm.notes ?? "")}
-                    onChange={(e) => setEditForm((f) => ({ ...f, notes: e.target.value }))}
-                    className="mt-1 w-full rounded-lg border border-[var(--border)] px-3 py-1.5 text-sm"
+                    onChange={(e) =>
+                      setEditForm((prev) => ({ ...prev, notes: e.target.value }))
+                    }
+                    className="w-full rounded-lg border border-[var(--border)] bg-[var(--background)] p-2.5 text-sm text-[var(--foreground)]"
                   />
                 </label>
-
-                <label className="block text-xs">
-                  <span className="font-medium text-foreground">Latest Reply Text</span>
-                  <textarea
-                    rows={2}
-                    value={String(editForm.reply_text ?? "")}
-                    onChange={(e) => setEditForm((f) => ({ ...f, reply_text: e.target.value }))}
-                    className="mt-1 w-full rounded-lg border border-[var(--border)] px-3 py-1.5 text-sm"
-                  />
-                </label>
-
-                <div className="flex flex-wrap gap-4 text-xs">
-                  <label className="inline-flex items-center gap-1.5">
+                <div className="sm:col-span-2 flex flex-wrap items-center gap-4 text-xs">
+                  <label className="inline-flex items-center gap-2">
                     <input
                       type="checkbox"
                       checked={Boolean(editForm.do_not_contact)}
-                      onChange={(e) => setEditForm((f) => ({ ...f, do_not_contact: e.target.checked }))}
+                      onChange={(e) =>
+                        setEditForm((prev) => ({
+                          ...prev,
+                          do_not_contact: e.target.checked,
+                        }))
+                      }
                     />
-                    Do not contact
+                    Do Not Contact
                   </label>
-                  <label className="inline-flex items-center gap-1.5">
+                  <label className="inline-flex items-center gap-2">
                     <input
                       type="checkbox"
                       checked={Boolean(editForm.needs_review)}
-                      onChange={(e) => setEditForm((f) => ({ ...f, needs_review: e.target.checked }))}
+                      onChange={(e) =>
+                        setEditForm((prev) => ({
+                          ...prev,
+                          needs_review: e.target.checked,
+                        }))
+                      }
                     />
-                    Needs review
+                    Flag as possible duplicate
                   </label>
                 </div>
-
-                <div className="flex items-center justify-end gap-2">
-                  <button
-                    type="button"
-                    onClick={() => setEditing(false)}
-                    className="rounded-lg border border-[var(--border)] px-3 py-1.5 text-xs font-medium"
-                  >
+                <div className="sm:col-span-2 flex justify-end gap-2 pt-2">
+                  <Button variant="secondary" size="sm" onClick={() => setEditing(false)}>
                     Cancel
-                  </button>
-                  <button
+                  </Button>
+                  <Button
                     type="submit"
+                    variant="primary"
+                    size="sm"
                     disabled={patchLead.isPending}
-                    className="inline-flex items-center gap-1 rounded-lg bg-brand-cyan px-3.5 py-1.5 text-xs font-semibold text-white hover:bg-brand-cyan-deep disabled:opacity-60"
                   >
-                    <Save className="h-3.5 w-3.5" aria-hidden="true" />
                     {patchLead.isPending ? "Saving…" : "Save changes"}
-                  </button>
+                  </Button>
                 </div>
               </form>
             ) : (
-              <dl className="mt-3 grid gap-3 text-xs sm:grid-cols-2">
+              <dl className="grid gap-3 text-sm sm:grid-cols-2 lg:grid-cols-3">
                 <div>
-                  <dt className="text-[var(--text-secondary)]">Company</dt>
-                  <dd className="mt-0.5 font-medium text-foreground">{lead.company?.name ?? "—"}</dd>
+                  <dt className="text-xs text-[var(--text-secondary)]">Company</dt>
+                  <dd className="font-medium text-[var(--foreground)]">
+                    {lead.company?.name ?? "—"}
+                  </dd>
                 </div>
                 <div>
-                  <dt className="text-[var(--text-secondary)]">Job Title</dt>
-                  <dd className="mt-0.5 font-medium text-foreground">{lead.job_title ?? "—"}</dd>
+                  <dt className="text-xs text-[var(--text-secondary)]">Job title</dt>
+                  <dd className="font-medium text-[var(--foreground)]">
+                    {lead.job_title ?? "—"}
+                  </dd>
                 </div>
                 <div>
-                  <dt className="text-[var(--text-secondary)]">Location</dt>
-                  <dd className="mt-0.5 font-medium text-foreground">
+                  <dt className="text-xs text-[var(--text-secondary)]">Location</dt>
+                  <dd className="font-medium text-[var(--foreground)]">
                     {[lead.city, lead.country_iso2].filter(Boolean).join(", ") || "—"}
                   </dd>
                 </div>
                 <div>
-                  <dt className="text-[var(--text-secondary)]">Industry / Tier</dt>
-                  <dd className="mt-0.5 font-medium text-foreground">
-                    {[lead.industry, lead.fit_tier].filter(Boolean).join(" · ") || "—"}
+                  <dt className="text-xs text-[var(--text-secondary)]">Industry</dt>
+                  <dd className="font-medium text-[var(--foreground)]">
+                    {lead.industry ?? "—"}
                   </dd>
                 </div>
-                <div className="sm:col-span-2">
-                  <dt className="text-[var(--text-secondary)]">Notes</dt>
-                  <dd className="mt-0.5 whitespace-pre-wrap text-foreground">{lead.notes ?? "—"}</dd>
+                <div>
+                  <dt className="text-xs text-[var(--text-secondary)]">Owner</dt>
+                  <dd className="font-medium text-[var(--foreground)]">{ownerLabel}</dd>
                 </div>
-                {lead.reply_text ? (
-                  <div className="sm:col-span-2 rounded-lg bg-emerald-50 p-3">
-                    <dt className="font-semibold text-emerald-900">Pasted Reply</dt>
-                    <dd className="mt-1 whitespace-pre-wrap text-emerald-950">{lead.reply_text}</dd>
+                <div>
+                  <dt className="text-xs text-[var(--text-secondary)]">Fit tier</dt>
+                  <dd className="font-medium text-[var(--foreground)]">
+                    {lead.fit_tier ?? "—"}
+                  </dd>
+                </div>
+                {lead.notes ? (
+                  <div className="sm:col-span-2 lg:col-span-3">
+                    <dt className="text-xs text-[var(--text-secondary)]">Notes</dt>
+                    <dd className="mt-0.5 whitespace-pre-wrap text-sm text-[var(--foreground)]">
+                      {lead.notes}
+                    </dd>
                   </div>
                 ) : null}
               </dl>
             )}
           </section>
 
-          {/* Per-channel statuses */}
-          <section className="rounded-xl border border-[var(--border)] bg-white p-5 shadow-xs space-y-3">
-            <h2 className="text-sm font-semibold text-foreground">Channel Statuses</h2>
-            {lead.channels.length > 0 ? (
-              <div className="grid gap-2 sm:grid-cols-2">
-                {lead.channels.map((ch) => (
-                  <div
-                    key={ch.channel}
-                    className="flex items-center justify-between rounded-lg border border-[var(--border)] px-3 py-2 text-xs"
-                  >
-                    <div>
-                      <p className="font-semibold capitalize text-foreground">{ch.channel}</p>
-                      <p className="text-[var(--text-secondary)]">
-                        {ch.account_name ? `via ${ch.account_name}` : "No account"}
-                        {ch.date_contacted ? ` · ${ch.date_contacted}` : ""}
-                      </p>
-                    </div>
-                    <span
-                      className="rounded-full px-2 py-0.5 font-medium text-white"
-                      style={{ backgroundColor: ch.status_color || "var(--brand-cyan)" }}
-                    >
-                      {ch.status_label ?? ch.status_raw ?? "Unset"}
-                    </span>
-                  </div>
-                ))}
-              </div>
-            ) : (
-              <p className="text-xs text-[var(--text-secondary)]">No channel activity recorded yet.</p>
-            )}
-
-            {canWrite ? (
-              <form onSubmit={handleChannelUpdate} className="flex flex-wrap items-center gap-2 border-t border-[var(--border)] pt-3 text-xs">
-                <select
-                  aria-label="Channel"
-                  value={selectedChannel}
-                  onChange={(e) => {
-                    setSelectedChannel(e.target.value);
-                    setChannelAccountId("");
-                  }}
-                  className="rounded-lg border border-[var(--border)] bg-white px-2.5 py-1.5 capitalize"
-                >
-                  {ALLOWED_CHANNELS.map((c) => (
-                    <option key={c} value={c}>{c}</option>
-                  ))}
-                </select>
-                <select
-                  aria-label="Channel status"
-                  value={channelStatusId}
-                  onChange={(e) => setChannelStatusId(e.target.value)}
-                  className="rounded-lg border border-[var(--border)] bg-white px-2.5 py-1.5"
-                >
-                  <option value="">Select status…</option>
-                  {statuses.map((s) => (
-                    <option key={s.id} value={s.id}>{s.label}</option>
-                  ))}
-                </select>
-                {matchingAccounts.length > 0 ? (
-                  <select
-                    aria-label="Channel account"
-                    value={channelAccountId}
-                    onChange={(e) => setChannelAccountId(e.target.value)}
-                    className="rounded-lg border border-[var(--border)] bg-white px-2.5 py-1.5"
-                  >
-                    <option value="">(Account optional)</option>
-                    {matchingAccounts.map((a) => (
-                      <option key={a.id} value={a.id}>{a.name}</option>
-                    ))}
-                  </select>
-                ) : null}
-                <button
-                  type="submit"
-                  disabled={!channelStatusId || upsertChannel.isPending}
-                  className="inline-flex h-8 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-lg bg-brand-cyan px-3 font-semibold text-white transition hover:bg-brand-cyan-deep disabled:opacity-50"
-                >
-                  <RefreshCw className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-                  Update Channel
-                </button>
-              </form>
-            ) : null}
-          </section>
-
-          {/* Log Interaction (manual record only — never sends) */}
-          {canWrite ? (
-            <section className="rounded-xl border border-[var(--border)] bg-white p-5 shadow-xs space-y-3">
-              <div className="flex items-center justify-between">
-                <h2 className="text-sm font-semibold text-foreground">Record Interaction</h2>
-                <span className="text-[11px] text-[var(--text-secondary)]">
-                  Logs manual activity only (never sends messages)
-                </span>
-              </div>
-              <form onSubmit={handleLogInteraction} className="space-y-2.5 text-xs">
-                <div className="flex flex-wrap gap-2">
-                  <select
-                    aria-label="Interaction kind"
-                    value={intKind}
-                    onChange={(e) => setIntKind(e.target.value as typeof intKind)}
-                    className="rounded-lg border border-[var(--border)] bg-white px-2.5 py-1.5"
-                  >
-                    <option value="message">Message sent (manual)</option>
-                    <option value="reply">Reply received</option>
-                    <option value="note">Internal note</option>
-                    <option value="call">Phone call</option>
-                    <option value="meeting">Meeting</option>
-                  </select>
-                  <select
-                    aria-label="Interaction channel"
-                    value={intChannel}
-                    onChange={(e) => setIntChannel(e.target.value)}
-                    className="rounded-lg border border-[var(--border)] bg-white px-2.5 py-1.5 capitalize"
-                  >
-                    {ALLOWED_CHANNELS.map((c) => (
-                      <option key={c} value={c}>{c}</option>
-                    ))}
-                  </select>
-                  <select
-                    aria-label="Move status to"
-                    value={intStatusId}
-                    onChange={(e) => setIntStatusId(e.target.value)}
-                    className="rounded-lg border border-[var(--border)] bg-white px-2.5 py-1.5"
-                  >
-                    <option value="">Keep current status</option>
-                    {statuses.map((s) => (
-                      <option key={s.id} value={s.id}>Move to: {s.label}</option>
-                    ))}
-                  </select>
-                </div>
-                <textarea
-                  rows={2}
-                  value={intBody}
-                  onChange={(e) => setIntBody(e.target.value)}
-                  placeholder="Paste message sent, reply received, or note…"
-                  className="w-full rounded-lg border border-[var(--border)] px-3 py-2 text-sm text-foreground"
-                />
-                <button
-                  type="submit"
-                  disabled={logInteraction.isPending}
-                  className="inline-flex items-center gap-1 rounded-lg bg-brand-cyan px-3.5 py-1.5 font-semibold text-white hover:bg-brand-cyan-deep disabled:opacity-50"
-                >
-                  <MessageSquare className="h-3.5 w-3.5" aria-hidden="true" />
-                  {logInteraction.isPending ? "Recording…" : "Log Interaction"}
-                </button>
-              </form>
-            </section>
-          ) : null}
-
-          {/* Timeline */}
-          <section className="rounded-xl border border-[var(--border)] bg-white p-5 shadow-xs space-y-3">
-            <h2 className="text-sm font-semibold text-foreground">Timeline</h2>
-            {timelineLoading ? (
-              <div className="space-y-2">
-                {[1, 2, 3].map((n) => (
-                  <div key={n} className="h-12 animate-pulse rounded bg-slate-100" />
-                ))}
-              </div>
-            ) : timeline && timeline.items.length > 0 ? (
-              <ol className="space-y-3">
-                {timeline.items.map((item) => (
-                  <li
-                    key={`${item.item_type}-${item.id}`}
-                    className="rounded-lg border border-[var(--border)] bg-[var(--surface-secondary)]/30 p-3 text-xs"
-                  >
-                    <div className="flex items-center justify-between gap-2 text-[var(--text-secondary)]">
-                      <span className="font-semibold text-foreground">
-                        {item.item_type === "interaction"
-                          ? `${item.actor_name ?? "Team"} · ${item.kind} (${item.channel})`
-                          : item.event_type ?? "Activity"}
-                      </span>
-                      <span className="inline-flex items-center gap-1 tabular-nums">
-                        <Clock className="h-3 w-3" aria-hidden="true" />
-                        {formatTimestamp(item.at)}
-                      </span>
-                    </div>
-                    <p className="mt-1 whitespace-pre-wrap text-foreground">
-                      {item.item_type === "interaction"
-                        ? item.body || "(No text recorded)"
-                        : item.sentence}
-                    </p>
-                  </li>
-                ))}
-              </ol>
-            ) : (
-              <p className="text-xs text-[var(--text-secondary)]">No timeline entries yet.</p>
-            )}
-
-            {timeline?.next ? (
-              <button
-                type="button"
-                onClick={() => setTimelineCursor(timeline.next)}
-                className="text-xs font-semibold text-brand-cyan-deep hover:underline"
-              >
-                Load older entries →
-              </button>
-            ) : null}
-          </section>
-        </div>
-
-        {/* Right column: Contacts, Follow-up, Tags, Sources, Merge */}
-        <div className="space-y-5">
-          {/* Contacts */}
-          <section className="rounded-xl border border-[var(--border)] bg-white p-5 shadow-xs space-y-3">
-            <h2 className="text-sm font-semibold text-foreground">Contacts</h2>
-            {lead.contacts.length > 0 ? (
-              <ul className="space-y-2 text-xs">
-                {lead.contacts.map((c) => (
-                  <li
-                    key={c.id}
-                    className="flex items-center justify-between gap-2 rounded-lg border border-[var(--border)] px-3 py-2"
-                  >
-                    <div className="min-w-0">
-                      <p className="flex items-center gap-1.5 font-medium text-foreground">
-                        {c.kind === "email" ? (
-                          <Mail className="h-3.5 w-3.5 text-brand-cyan" aria-hidden="true" />
-                        ) : (
-                          <Phone className="h-3.5 w-3.5 text-brand-cyan" aria-hidden="true" />
-                        )}
-                        <span className="truncate">{c.value_raw}</span>
-                      </p>
-                      <p className="text-[11px] capitalize text-[var(--text-secondary)]">
-                        {c.kind}
-                        {c.is_primary ? " · Primary" : ""}
-                        {c.is_generic ? " · Generic" : ""}
-                      </p>
-                    </div>
-                    {canWrite ? (
-                      <button
-                        type="button"
-                        aria-label={`Remove ${c.value_raw}`}
-                        onClick={() => void deleteContact.mutateAsync(c.id)}
-                        className="rounded p-1 text-[var(--text-secondary)] hover:bg-red-50 hover:text-red-700"
-                      >
-                        <Trash2 className="h-3.5 w-3.5" />
-                      </button>
-                    ) : null}
-                  </li>
-                ))}
-              </ul>
-            ) : (
-              <p className="text-xs text-[var(--text-secondary)]">No contacts yet.</p>
-            )}
-
-            {canWrite ? (
-              <form onSubmit={handleAddContact} className="space-y-2 border-t border-[var(--border)] pt-3 text-xs">
-                <div className="flex gap-1.5">
-                  <select
-                    aria-label="Contact kind"
-                    value={contactKind}
-                    onChange={(e) => setContactKind(e.target.value)}
-                    className="rounded-lg border border-[var(--border)] bg-white px-2 py-1.5 capitalize"
-                  >
-                    <option value="email">email</option>
-                    <option value="phone">phone</option>
-                    <option value="whatsapp">whatsapp</option>
-                    <option value="instagram">instagram</option>
-                    <option value="website">website</option>
-                  </select>
-                  <input
-                    value={contactValue}
-                    onChange={(e) => setContactValue(e.target.value)}
-                    placeholder="Add email, phone, or handle…"
-                    className="min-w-0 flex-1 rounded-lg border border-[var(--border)] px-2.5 py-1.5"
-                  />
-                </div>
-                <button
-                  type="submit"
-                  disabled={!contactValue.trim() || addContact.isPending}
-                  className="inline-flex w-full items-center justify-center gap-1 rounded-lg border border-[var(--border)] bg-[var(--surface-secondary)] px-3 py-1.5 font-semibold text-foreground hover:bg-brand-cyan/15 disabled:opacity-50"
-                >
-                  <Plus className="h-3.5 w-3.5" aria-hidden="true" />
-                  Add Contact
-                </button>
-              </form>
-            ) : null}
-          </section>
-
-          {/* Follow-up */}
-          <section className="rounded-xl border border-[var(--border)] bg-white p-5 shadow-xs space-y-3">
-            <h2 className="flex items-center gap-1.5 text-sm font-semibold text-foreground">
-              <CalendarClock className="h-4 w-4 text-brand-cyan" aria-hidden="true" />
-              Follow-up
-            </h2>
-            {lead.open_follow_up ? (
-              <div className="rounded-lg border border-amber-200 bg-amber-50 p-3 text-xs">
-                <p className="font-semibold text-amber-950">Due: {lead.open_follow_up.due_on}</p>
-                {lead.open_follow_up.note ? (
-                  <p className="mt-1 text-amber-900">{lead.open_follow_up.note}</p>
-                ) : null}
-                {canWrite ? (
-                  <div className="mt-2.5 flex gap-2">
-                    <button
-                      type="button"
-                      onClick={() => void closeFollowUp.mutateAsync("done")}
-                      className="inline-flex items-center gap-1 rounded bg-emerald-700 px-2.5 py-1 font-semibold text-white hover:bg-emerald-800"
-                    >
-                      <Check className="h-3 w-3" /> Done
-                    </button>
-                    <button
-                      type="button"
-                      onClick={() => void closeFollowUp.mutateAsync("skipped")}
-                      className="inline-flex items-center gap-1 rounded border border-amber-300 bg-white px-2.5 py-1 font-medium text-amber-900 hover:bg-amber-100"
-                    >
-                      <SkipForward className="h-3 w-3" aria-hidden="true" />
-                      Skip
-                    </button>
-                  </div>
-                ) : null}
-              </div>
-            ) : (
-              <p className="text-xs text-[var(--text-secondary)]">No open follow-up scheduled.</p>
-            )}
-
-            {canWrite ? (
-              <form onSubmit={handleSetFollowUp} className="space-y-2 border-t border-[var(--border)] pt-3 text-xs">
-                <input
-                  type="date"
-                  value={fuDate}
-                  onChange={(e) => setFuDate(e.target.value)}
-                  className="w-full rounded-lg border border-[var(--border)] px-2.5 py-1.5"
-                />
-                <input
-                  value={fuNote}
-                  onChange={(e) => setFuNote(e.target.value)}
-                  placeholder="Optional note (e.g. after few weeks)"
-                  className="w-full rounded-lg border border-[var(--border)] px-2.5 py-1.5"
-                />
-                <button
-                  type="submit"
-                  disabled={!fuDate || setFollowUp.isPending}
-                  className="inline-flex h-8 w-full items-center justify-center gap-1.5 whitespace-nowrap rounded-lg bg-brand-cyan px-3 font-semibold text-white transition hover:bg-brand-cyan-deep disabled:opacity-50"
-                >
-                  <CalendarPlus className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-                  {lead.open_follow_up ? "Reschedule Follow-up" : "Set Follow-up"}
-                </button>
-              </form>
-            ) : null}
-          </section>
-
           {/* Tags */}
-          <section className="rounded-xl border border-[var(--border)] bg-white p-5 shadow-xs space-y-3">
-            <h2 className="flex items-center gap-1.5 text-sm font-semibold text-foreground">
-              <Tag className="h-4 w-4 text-brand-cyan" aria-hidden="true" />
+          <section className="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-5 shadow-xs space-y-3">
+            <h2 className="flex items-center gap-2 text-sm font-semibold text-[var(--foreground)]">
+              <Tag className="h-4 w-4 text-[var(--primary)]" aria-hidden="true" />
               Tags
             </h2>
-            <div className="flex flex-wrap gap-1.5">
-              {lead.tags.length > 0 ? (
+            <div className="flex flex-wrap items-center gap-2">
+              {lead.tags.length === 0 ? (
+                <span className="text-xs text-[var(--text-muted)]">No tags yet.</span>
+              ) : (
                 lead.tags.map((t) => (
                   <span
                     key={t}
-                    className="inline-flex items-center gap-1 rounded-full bg-brand-cyan/10 px-2.5 py-0.5 text-xs font-medium text-brand-cyan-deep"
+                    className="inline-flex items-center gap-1 rounded-full border border-[var(--border)] bg-[var(--surface-secondary)] px-2.5 py-0.5 text-xs font-medium text-[var(--foreground)]"
                   >
                     #{t}
                     {canWrite ? (
@@ -981,169 +1068,290 @@ export function LeadDetailView({ leadId }: { leadId: number }) {
                         type="button"
                         aria-label={`Remove tag ${t}`}
                         onClick={() => void removeTag.mutateAsync(t)}
-                        className="rounded-full p-0.5 hover:bg-brand-cyan/20"
+                        className="ml-0.5 rounded-full hover:text-[var(--status-danger-fg)]"
                       >
-                        <X className="h-3 w-3" />
+                        <X className="h-3 w-3" aria-hidden="true" />
                       </button>
                     ) : null}
                   </span>
                 ))
-              ) : (
-                <span className="text-xs text-[var(--text-secondary)]">No tags</span>
               )}
             </div>
             {canWrite ? (
-              <form onSubmit={handleAddTag} className="flex gap-1.5 text-xs">
+              <form onSubmit={handleAddTag} className="flex items-center gap-2">
                 <input
+                  type="text"
                   value={newTag}
                   onChange={(e) => setNewTag(e.target.value)}
-                  placeholder="Add tag…"
-                  className="min-w-0 flex-1 rounded-lg border border-[var(--border)] px-2.5 py-1.5"
+                  placeholder="Add a tag…"
+                  className="h-8 w-56 rounded-lg border border-[var(--border)] bg-[var(--background)] px-2.5 text-xs text-[var(--foreground)]"
                 />
-                <button
-                  type="submit"
-                  disabled={!newTag.trim() || addTag.isPending}
-                  className="inline-flex h-8 shrink-0 items-center gap-1 whitespace-nowrap rounded-lg border border-[var(--border)] bg-[var(--surface-secondary)] px-3 font-semibold text-foreground transition hover:bg-brand-cyan/15 disabled:opacity-50"
-                >
-                  <Plus className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-                  Add
-                </button>
+                <Button type="submit" variant="secondary" size="sm" disabled={addTag.isPending}>
+                  Add tag
+                </Button>
               </form>
             ) : null}
           </section>
 
-          {/* Provenance (Sources) */}
-          <section className="rounded-xl border border-[var(--border)] bg-white p-5 shadow-xs space-y-2.5">
-            <h2 className="text-sm font-semibold text-foreground">Source Provenance</h2>
-            {lead.sources.length > 0 ? (
-              <ul className="space-y-2 text-xs">
-                {lead.sources.map((src) => (
-                  <li key={src.id} className="rounded-lg bg-[var(--surface-secondary)]/50 p-2.5">
-                    <p className="font-semibold text-foreground">{src.source_list_name}</p>
-                    <p className="text-[var(--text-secondary)]">
-                      {src.source_file}
-                      {src.sheet ? ` · ${src.sheet}` : ""} · row {src.source_row}
-                    </p>
-                  </li>
-                ))}
-              </ul>
+          {/* Per-channel statuses */}
+          <section className="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-5 shadow-xs space-y-3">
+            <h2 className="flex items-center gap-2 text-sm font-semibold text-[var(--foreground)]">
+              <UserCheck className="h-4 w-4 text-[var(--primary)]" aria-hidden="true" />
+              Channel statuses
+            </h2>
+            {lead.channels.length === 0 ? (
+              <p className="text-xs text-[var(--text-muted)]">
+                No per-channel statuses recorded yet.
+              </p>
             ) : (
-              <p className="text-xs text-[var(--text-secondary)]">No provenance rows recorded.</p>
+              <div className="grid gap-2.5 sm:grid-cols-2">
+                {lead.channels.map((ch) => (
+                  <div
+                    key={ch.channel}
+                    className="flex items-center justify-between rounded-lg border border-[var(--border)] bg-[var(--background)] px-3 py-2 text-xs"
+                  >
+                    <div>
+                      <p className="font-semibold capitalize text-[var(--foreground)]">
+                        {ch.channel}
+                      </p>
+                      <p className="text-[var(--text-secondary)]">
+                        {ch.account_name ?? "No account"}
+                        {ch.date_contacted ? ` · Contacted ${ch.date_contacted}` : ""}
+                      </p>
+                    </div>
+                    <StatusBadge label={ch.status_label ?? "Unset"} />
+                  </div>
+                ))}
+              </div>
             )}
+            {canWrite ? (
+              <form
+                onSubmit={handleChannelUpdate}
+                className="flex flex-wrap items-center gap-2 border-t border-[var(--border)] pt-3"
+              >
+                <select
+                  aria-label="Channel"
+                  value={selectedChannel}
+                  onChange={(e) => setSelectedChannel(e.target.value)}
+                  className="h-8 rounded-lg border border-[var(--border)] bg-[var(--background)] px-2.5 text-xs capitalize text-[var(--foreground)]"
+                >
+                  {ALLOWED_CHANNELS.map((c) => (
+                    <option key={c} value={c}>
+                      {c}
+                    </option>
+                  ))}
+                </select>
+                <select
+                  aria-label="Channel status"
+                  value={channelStatusId}
+                  onChange={(e) => setChannelStatusId(e.target.value)}
+                  className="h-8 rounded-lg border border-[var(--border)] bg-[var(--background)] px-2.5 text-xs text-[var(--foreground)]"
+                >
+                  <option value="">Select status…</option>
+                  {statuses.map((s) => (
+                    <option key={s.id} value={s.id}>
+                      {s.label}
+                    </option>
+                  ))}
+                </select>
+                <select
+                  aria-label="Channel account"
+                  value={channelAccountId}
+                  onChange={(e) => setChannelAccountId(e.target.value)}
+                  className="h-8 rounded-lg border border-[var(--border)] bg-[var(--background)] px-2.5 text-xs text-[var(--foreground)]"
+                >
+                  <option value="">No account</option>
+                  {accounts.map((a) => (
+                    <option key={a.id} value={a.id}>
+                      {a.name} ({a.platform})
+                    </option>
+                  ))}
+                </select>
+                <Button
+                  type="submit"
+                  variant="secondary"
+                  size="sm"
+                  disabled={upsertChannel.isPending}
+                >
+                  Update channel
+                </Button>
+              </form>
+            ) : null}
           </section>
 
-          {/* Manual Merge */}
-          {canWrite ? (
-            <section className="rounded-xl border border-[var(--border)] bg-white p-5 shadow-xs space-y-2.5">
-              <h2 className="flex items-center gap-1.5 text-sm font-semibold text-foreground">
-                <GitMerge className="h-4 w-4 text-brand-cyan" aria-hidden="true" />
-                Merge Another Lead Here
+          {/* Custom fields (if any) */}
+          {lead.custom && Object.keys(lead.custom).length > 0 ? (
+            <section className="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-5 shadow-xs space-y-2">
+              <h2 className="text-sm font-semibold text-[var(--foreground)]">
+                Custom fields
               </h2>
-              <div className="flex gap-1.5 text-xs">
-                <input
-                  type="number"
-                  min={1}
-                  value={mergeDropId}
-                  onChange={(e) => setMergeDropId(e.target.value)}
-                  placeholder="Lead ID to merge…"
-                  className="min-w-0 flex-1 rounded-lg border border-[var(--border)] px-2.5 py-1.5"
-                />
-                <button
-                  type="button"
-                  disabled={!mergeDropId || mergeLead.isPending}
-                  onClick={() => void handleMerge(Number(mergeDropId))}
-                  className="inline-flex h-8 shrink-0 items-center gap-1 whitespace-nowrap rounded-lg border border-[var(--border)] bg-[var(--surface-secondary)] px-3 font-semibold text-foreground transition hover:bg-brand-cyan/15 disabled:opacity-50"
-                >
-                  <GitMerge className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-                  Merge
-                </button>
-              </div>
+              <dl className="grid gap-2 text-xs sm:grid-cols-2">
+                {Object.entries(lead.custom).map(([k, v]) => (
+                  <div key={k}>
+                    <dt className="text-[var(--text-secondary)]">{k}</dt>
+                    <dd className="font-medium text-[var(--foreground)]">
+                      {String(v ?? "—")}
+                    </dd>
+                  </div>
+                ))}
+              </dl>
             </section>
           ) : null}
-        </div>
-      </div>
 
-      {/* Soft Delete Confirmation Modal */}
-      {showDeleteModal ? (
-        <div
-          className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/50 p-4"
-          role="dialog"
-          aria-modal="true"
-          aria-labelledby="soft-delete-title"
-        >
-          <div className="w-full max-w-md rounded-xl border border-[var(--border)] bg-white p-6 shadow-xl space-y-4">
-            <h2 id="soft-delete-title" className="text-base font-semibold text-foreground">
-              Delete Lead &ldquo;{lead.display_name}&rdquo;?
-            </h2>
-            <p className="text-xs leading-relaxed text-[var(--text-secondary)]">
-              This will soft-delete the lead, free its contact points, and hide it from the register. You can immediately restore it using the <strong>Undo Delete</strong> toast notification.
-            </p>
-            <div className="flex justify-end gap-2">
-              <button
-                type="button"
-                disabled={deleteLead.isPending}
-                onClick={() => setShowDeleteModal(false)}
-                className="inline-flex h-9 items-center rounded-lg border border-[var(--border)] bg-white px-3.5 text-xs font-medium text-foreground hover:bg-[var(--surface-secondary)]"
-              >
-                Cancel
-              </button>
-              <button
-                type="button"
-                disabled={deleteLead.isPending}
-                onClick={() => void handleSoftDelete()}
-                className="inline-flex h-9 items-center gap-1.5 rounded-lg bg-red-600 px-3.5 text-xs font-semibold text-white hover:bg-red-700 disabled:opacity-50"
-              >
-                <Trash2 className="h-3.5 w-3.5" aria-hidden="true" />
-                {deleteLead.isPending ? "Deleting…" : "Delete Lead"}
-              </button>
-            </div>
-          </div>
-        </div>
-      ) : null}
+          {/* Collapsed-by-default Advanced section: raw data & source provenance */}
+          <section className="overflow-hidden rounded-xl border border-[var(--border)] bg-[var(--surface)] shadow-xs">
+            <button
+              type="button"
+              onClick={() => setShowAdvanced((prev) => !prev)}
+              aria-expanded={showAdvanced}
+              className="flex w-full cursor-pointer items-center justify-between px-5 py-3.5 text-left text-sm font-semibold text-[var(--foreground)] hover:bg-[var(--surface-hover)]"
+            >
+              <span>Advanced — Raw source data &amp; provenance</span>
+              {showAdvanced ? (
+                <ChevronDown className="h-4 w-4 text-[var(--text-muted)]" aria-hidden="true" />
+              ) : (
+                <ChevronRight className="h-4 w-4 text-[var(--text-muted)]" aria-hidden="true" />
+              )}
+            </button>
 
-      {/* Admin Permanent Erase Modal */}
-      {showEraseModal ? (
-        <div
-          className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/50 p-4"
-          role="dialog"
-          aria-modal="true"
-          aria-labelledby="erase-title"
-        >
-          <div className="w-full max-w-md rounded-xl border border-red-200 bg-white p-6 shadow-xl">
-            <h2 id="erase-title" className="text-base font-semibold text-red-800">
-              Permanently Erase Lead #{lead.id}
-            </h2>
-            <p className="mt-1 text-xs text-[var(--text-secondary)]">
-              This removes the lead and scrubs personal data from the activity log permanently. Type{" "}
-              <strong className="text-foreground">{lead.display_name}</strong> to confirm.
-            </p>
-            <form onSubmit={handleErase} className="mt-4 space-y-3">
-              <input
-                value={eraseConfirmName}
-                onChange={(e) => setEraseConfirmName(e.target.value)}
-                placeholder={lead.display_name}
-                className="w-full rounded-lg border border-red-300 px-3 py-2 text-sm"
-              />
-              <div className="flex justify-end gap-2">
-                <button
-                  type="button"
-                  onClick={() => setShowEraseModal(false)}
-                  className="rounded-lg border border-[var(--border)] px-3 py-1.5 text-xs font-medium"
-                >
-                  Cancel
-                </button>
-                <button
-                  type="submit"
-                  disabled={eraseLead.isPending || !eraseConfirmName.trim()}
-                  className="rounded-lg bg-red-700 px-3.5 py-1.5 text-xs font-semibold text-white hover:bg-red-800 disabled:opacity-50"
-                >
-                  {eraseLead.isPending ? "Erasing…" : "Permanently Erase"}
-                </button>
+            {showAdvanced ? (
+              <div className="border-t border-[var(--border)] p-5 space-y-4 text-xs">
+                <dl className="grid gap-3 sm:grid-cols-3">
+                  <div>
+                    <dt className="text-[var(--text-secondary)]">Lead ID / Version</dt>
+                    <dd className="font-mono text-[var(--foreground)]">
+                      #{lead.id} (v{lead.version})
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="text-[var(--text-secondary)]">LinkedIn slug</dt>
+                    <dd className="font-mono text-[var(--foreground)]">
+                      {lead.linkedin_slug ?? "—"}
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="text-[var(--text-secondary)]">Flags</dt>
+                    <dd className="font-mono text-[var(--foreground)]">
+                      {lead.flags.length > 0 ? lead.flags.join(", ") : "None"}
+                    </dd>
+                  </div>
+                </dl>
+
+                {lead.channels.some((c) => c.status_raw) ? (
+                  <div>
+                    <h3 className="mb-1.5 font-semibold text-[var(--foreground)]">
+                      Raw channel statuses
+                    </h3>
+                    <ul className="space-y-1">
+                      {lead.channels
+                        .filter((c) => c.status_raw)
+                        .map((c) => (
+                          <li key={c.channel} className="font-mono text-[var(--text-secondary)]">
+                            {c.channel}: &ldquo;{c.status_raw}&rdquo;
+                          </li>
+                        ))}
+                    </ul>
+                  </div>
+                ) : null}
+
+                <div>
+                  <h3 className="mb-1.5 font-semibold text-[var(--foreground)]">
+                    Import provenance ({lead.sources.length})
+                  </h3>
+                  {lead.sources.length === 0 ? (
+                    <p className="text-[var(--text-muted)]">No source rows recorded.</p>
+                  ) : (
+                    <ul className="space-y-1.5">
+                      {lead.sources.map((src) => (
+                        <li
+                          key={src.id}
+                          className="flex flex-wrap items-center justify-between gap-2 rounded-lg border border-[var(--border)] bg-[var(--background)] px-3 py-2"
+                        >
+                          <span className="font-mono text-[var(--foreground)]">
+                            {src.source_file}
+                            {src.sheet ? ` / ${src.sheet}` : ""} · Row {src.source_row}
+                          </span>
+                          <Link
+                            href={`/lists/${src.source_list_id}`}
+                            className="font-medium text-[var(--primary)] hover:underline"
+                          >
+                            {src.source_list_name}
+                          </Link>
+                        </li>
+                      ))}
+                    </ul>
+                  )}
+                </div>
               </div>
-            </form>
-          </div>
+            ) : null}
+          </section>
         </div>
       ) : null}
+
+      {/* Merge Dialog */}
+      <ConfirmDialog
+        open={showMergeDialog}
+        onClose={() => setShowMergeDialog(false)}
+        onConfirm={() => {
+          const parsed = Number(mergeDropId);
+          if (Number.isInteger(parsed) && parsed > 0) {
+            void handleMerge(parsed);
+          }
+        }}
+        title="Merge another lead into this lead"
+        description="Enter the numeric ID of the duplicate lead to merge and retire into this record."
+        confirmLabel="Merge lead"
+        loading={mergeLead.isPending}
+        disabled={!/^\d+$/.test(mergeDropId.trim())}
+      >
+        <input
+          type="text"
+          value={mergeDropId}
+          onChange={(e) => setMergeDropId(e.target.value)}
+          placeholder="Duplicate lead ID (e.g. 1042)"
+          className="h-9 w-full rounded-lg border border-[var(--border)] bg-[var(--background)] px-3 text-sm text-[var(--foreground)]"
+        />
+      </ConfirmDialog>
+
+      {/* Soft Delete Modal (with Undo Delete toast) */}
+      <ConfirmDialog
+        open={showDeleteModal}
+        onClose={() => setShowDeleteModal(false)}
+        onConfirm={() => void handleSoftDelete()}
+        title={`Delete ${lead.display_name}?`}
+        description="This soft-deletes the lead from active lists. You can immediately restore it using the Undo Delete toast."
+        confirmLabel="Delete lead"
+        destructive
+        loading={deleteLead.isPending}
+      />
+
+      {/* Admin Hard Erase Modal */}
+      <ConfirmDialog
+        open={showEraseModal}
+        onClose={() => setShowEraseModal(false)}
+        onConfirm={() => void handleErase()}
+        title="Permanently erase lead"
+        description={
+          <span className="flex items-start gap-2">
+            <AlertTriangle className="mt-0.5 h-4 w-4 shrink-0 text-[var(--status-danger-fg)]" />
+            <span>
+              This cannot be undone. Type <strong>{lead.display_name}</strong> to confirm permanent erasure.
+            </span>
+          </span>
+        }
+        confirmLabel="Erase permanently"
+        destructive
+        loading={eraseLead.isPending}
+        disabled={eraseConfirmName.trim() !== lead.display_name}
+      >
+        <input
+          type="text"
+          value={eraseConfirmName}
+          onChange={(e) => setEraseConfirmName(e.target.value)}
+          placeholder={lead.display_name}
+          className="h-9 w-full rounded-lg border border-[var(--border)] bg-[var(--background)] px-3 text-sm text-[var(--foreground)]"
+        />
+      </ConfirmDialog>
     </div>
   );
 }

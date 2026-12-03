@@ -1,18 +1,27 @@
 import { Suspense } from "react";
-import { LeadRegisterView } from "@/components/leads/lead-register-view";
+import {
+  LeadsWorkspaceView,
+  type LeadsWorkspaceTab,
+} from "@/components/leads/leads-workspace-view";
+import { TableSkeleton } from "@/components/ui";
 
 async function LeadsPageContent({
   searchParams,
 }: {
-  searchParams: Promise<{ view?: string }>;
+  searchParams: Promise<{ view?: string; add?: string }>;
 }) {
   const sp = await searchParams;
-  const viewId = sp.view && /^\d+$/.test(sp.view) ? Number(sp.view) : undefined;
+  const initialTab: LeadsWorkspaceTab =
+    sp.view === "review" || sp.view === "meetings" ? sp.view : "all";
+  const viewId =
+    sp.view && /^\d+$/.test(sp.view) ? Number(sp.view) : undefined;
+  const initialAddOpen = sp.add === "1";
+
   return (
-    <LeadRegisterView
-      title="Lead Register"
-      subtitle="All active leads across accounts and source lists."
+    <LeadsWorkspaceView
+      initialTab={initialTab}
       initialViewId={viewId}
+      initialAddOpen={initialAddOpen}
     />
   );
 }
@@ -20,10 +29,10 @@ async function LeadsPageContent({
 export default function LeadsPage({
   searchParams,
 }: {
-  searchParams: Promise<{ view?: string }>;
+  searchParams: Promise<{ view?: string; add?: string }>;
 }) {
   return (
-    <Suspense fallback={<div className="p-6 text-sm text-[var(--text-secondary)]">Loading leads…</div>}>
+    <Suspense fallback={<TableSkeleton rows={6} />}>
       <LeadsPageContent searchParams={searchParams} />
     </Suspense>
   );
