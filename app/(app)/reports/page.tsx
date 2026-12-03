@@ -1,5 +1,5 @@
-import { ReportsView } from "@/components/reports/reports-view";
+import { redirect } from "next/navigation";
 
-export default function ReportsPage() {
-  return <ReportsView />;
+export default function ReportsRedirectPage() {
+  redirect("/insights?tab=reports");
 }

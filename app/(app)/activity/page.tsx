@@ -1,5 +1,5 @@
-import { ActivityLogView } from "@/components/activity/activity-log-view";
+import { redirect } from "next/navigation";
 
-export default function ActivityLogPage() {
-  return <ActivityLogView />;
+export default function ActivityRedirectPage() {
+  redirect("/insights?tab=activity");
 }

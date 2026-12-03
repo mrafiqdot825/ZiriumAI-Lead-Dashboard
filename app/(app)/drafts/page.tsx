@@ -1,5 +1,5 @@
-import { DraftQueueView } from "@/components/drafts/draft-queue-view";
+import { redirect } from "next/navigation";
 
-export default function DraftsPage() {
-  return <DraftQueueView />;
+export default function DraftsRedirectPage() {
+  redirect("/?tab=drafts");
 }

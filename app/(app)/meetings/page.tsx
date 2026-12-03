@@ -1,5 +1,5 @@
-import { MeetingsView } from "@/components/meetings/meetings-view";
+import { redirect } from "next/navigation";
 
-export default function MeetingsPage() {
-  return <MeetingsView />;
+export default function MeetingsRedirectPage() {
+  redirect("/leads?view=meetings");
 }

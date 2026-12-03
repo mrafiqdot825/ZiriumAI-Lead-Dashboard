@@ -1,5 +1,5 @@
-import { NeedsReviewView } from "@/components/review/needs-review-view";
+import { redirect } from "next/navigation";
 
-export default function NeedsReviewPage() {
-  return <NeedsReviewView />;
+export default function ReviewRedirectPage() {
+  redirect("/leads?view=review");
 }

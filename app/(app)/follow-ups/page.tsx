@@ -1,5 +1,5 @@
-import { FollowUpsView } from "@/components/follow-ups/follow-ups-view";
+import { redirect } from "next/navigation";
 
-export default function FollowUpsPage() {
-  return <FollowUpsView />;
+export default function FollowUpsRedirectPage() {
+  redirect("/?tab=follow-ups");
 }

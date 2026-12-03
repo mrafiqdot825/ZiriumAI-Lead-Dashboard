@@ -1,5 +1,5 @@
-import { LinkedInProfilesView } from "@/components/linkedin/linkedin-profiles-view";
+import { redirect } from "next/navigation";
 
-export default function LinkedInProfilesPage() {
-  return <LinkedInProfilesView />;
+export default function LinkedInRedirectPage() {
+  redirect("/accounts?platform=linkedin");
 }
