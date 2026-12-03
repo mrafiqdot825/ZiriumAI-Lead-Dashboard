@@ -4,28 +4,36 @@ import { useCallback, useEffect, useSyncExternalStore } from "react";
 
 export type SeenCountsMap = Record<string, number>;
 
+/**
+ * Unseen-notification badges are tracked ONLY on these 4 destinations:
+ * Today (/), Leads (/leads), Import (/upload), and Accounts (/accounts).
+ */
 export const TRACKED_BADGE_ROUTES = [
-  "/accounts",
-  "/linkedin",
+  "/",
   "/leads",
-  "/inbox",
-  "/follow-ups",
-  "/drafts",
-  "/meetings",
   "/upload",
-  "/review",
+  "/accounts",
 ] as const;
 
 /**
- * Routes that should notify immediately on first load if count > 0
+ * Routes that notify immediately on first load if count > 0
  * (instead of treating their initial count as already seen).
  */
 const IMMEDIATE_ALERT_ROUTES = new Set<string>(["/upload"]);
 
-const STORAGE_PREFIX = "ld_sidebar_seen_v1:";
+const STORAGE_PREFIX = "ld_sidebar_seen_v2:";
 
 export function isRouteActive(href: string, pathname: string): boolean {
-  return href === "/" ? pathname === "/" : pathname === href || pathname.startsWith(`${href}/`);
+  if (href === "/") return pathname === "/";
+  if (href === "/accounts") {
+    return (
+      pathname === "/accounts" ||
+      pathname.startsWith("/accounts/") ||
+      pathname === "/linkedin" ||
+      pathname.startsWith("/linkedin/")
+    );
+  }
+  return pathname === href || pathname.startsWith(`${href}/`);
 }
 
 /**

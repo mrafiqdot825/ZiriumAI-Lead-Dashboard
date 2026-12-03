@@ -1,37 +1,124 @@
 @import "tailwindcss";
 
-:root {
-  /* Backgrounds */
-  --background: #f2fafc;
-  --surface: #ffffff;
-  --surface-secondary: #eaf5f8;
+@custom-variant dark (&:where(.dark, .dark *));
 
-  /* Brand */
-  --brand-cyan: #0e7fa3;
-  --brand-cyan-deep: #095c77;
-  --brand-blue: #41c6f1;
-  --brand-blue-hover: #64d3f6;
-  --brand-accent: #ffffff;
-  --brand-ink: #063545;
+:root {
+  /* Neutrals — Light */
+  --background: #f8fafc;
+  --surface: #ffffff;
+  --surface-secondary: #f1f5f9;
+  --surface-hover: #f8fafc;
+  --border: #e2e8f0;
+  --border-strong: #cbd5e1;
 
   /* Typography */
-  --foreground: #063545;
-  --text-secondary: #52717d;
+  --foreground: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
   --text-on-brand: #ffffff;
 
-  /* Borders */
-  --border: #d9eaf0;
+  /* Primary Accent — Indigo */
+  --primary: #4f46e5;
+  --primary-hover: #4338ca;
+  --primary-soft: #eef2ff;
+  --primary-foreground: #ffffff;
+  --ring: #6366f1;
 
-  /* Interactive states */
-  --primary: var(--brand-cyan);
-  --primary-hover: var(--brand-cyan-deep);
-  --accent: var(--brand-blue);
+  /* Legacy aliases kept for smooth migration of existing classes */
+  --brand-cyan: var(--primary);
+  --brand-cyan-deep: var(--primary-hover);
+  --brand-blue: var(--primary-soft);
+  --brand-blue-hover: #e0e7ff;
+  --brand-accent: #ffffff;
+  --brand-ink: var(--foreground);
+  --accent: var(--primary-soft);
   --accent-foreground: var(--foreground);
+
+  /* Semantic status colors (used ONLY for lead status badges & alerts) */
+  --status-success-bg: #ecfdf5;
+  --status-success-fg: #047857;
+  --status-success-border: #a7f3d0;
+
+  --status-warning-bg: #fffbeb;
+  --status-warning-fg: #b45309;
+  --status-warning-border: #fde68a;
+
+  --status-danger-bg: #fef2f2;
+  --status-danger-fg: #b91c1c;
+  --status-danger-border: #fecaca;
+
+  --status-info-bg: #eff6ff;
+  --status-info-fg: #1d4ed8;
+  --status-info-border: #bfdbfe;
+
+  --status-neutral-bg: #f1f5f9;
+  --status-neutral-fg: #334155;
+  --status-neutral-border: #e2e8f0;
+}
+
+.dark {
+  /* Neutrals — Dark */
+  --background: #0b1120;
+  --surface: #111827;
+  --surface-secondary: #1e293b;
+  --surface-hover: #1a2436;
+  --border: #1f2937;
+  --border-strong: #334155;
+
+  /* Typography */
+  --foreground: #f8fafc;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+  --text-on-brand: #ffffff;
+
+  /* Primary Accent — Indigo (Dark) */
+  --primary: #6366f1;
+  --primary-hover: #818cf8;
+  --primary-soft: rgba(99, 102, 241, 0.16);
+  --primary-foreground: #ffffff;
+  --ring: #818cf8;
+
+  /* Legacy aliases */
+  --brand-cyan: var(--primary);
+  --brand-cyan-deep: #a5b4fc;
+  --brand-blue: var(--primary-soft);
+  --brand-blue-hover: rgba(99, 102, 241, 0.24);
+  --brand-accent: #111827;
+  --brand-ink: var(--foreground);
+  --accent: var(--primary-soft);
+  --accent-foreground: var(--foreground);
+
+  /* Semantic status colors — Dark */
+  --status-success-bg: rgba(16, 185, 129, 0.16);
+  --status-success-fg: #6ee7b7;
+  --status-success-border: rgba(16, 185, 129, 0.35);
+
+  --status-warning-bg: rgba(245, 158, 11, 0.16);
+  --status-warning-fg: #fcd34d;
+  --status-warning-border: rgba(245, 158, 11, 0.35);
+
+  --status-danger-bg: rgba(239, 68, 68, 0.16);
+  --status-danger-fg: #fca5a5;
+  --status-danger-border: rgba(239, 68, 68, 0.35);
+
+  --status-info-bg: rgba(59, 130, 246, 0.16);
+  --status-info-fg: #93c5fd;
+  --status-info-border: rgba(59, 130, 246, 0.35);
+
+  --status-neutral-bg: #1e293b;
+  --status-neutral-fg: #cbd5e1;
+  --status-neutral-border: #334155;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-surface: var(--surface);
+  --color-surface-secondary: var(--surface-secondary);
+  --color-border-subtle: var(--border);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-soft: var(--primary-soft);
   --color-brand-cyan: var(--brand-cyan);
   --color-brand-cyan-deep: var(--brand-cyan-deep);
   --color-brand-blue: var(--brand-blue);
@@ -52,5 +139,14 @@ body {
 body {
   background-color: var(--background);
   color: var(--foreground);
-  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans), -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Global accessible focus ring */
+:where(button, a, input, select, textarea, [tabindex]):focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
 }
