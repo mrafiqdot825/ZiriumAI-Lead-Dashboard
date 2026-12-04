@@ -183,7 +183,7 @@ export function AppShell({
 
   function renderSidebarContent(compact: boolean) {
     return (
-      <div className="flex h-full flex-col justify-between bg-[var(--surface)] text-[var(--foreground)]">
+      <div className="flex h-full flex-col justify-between bg-brand-cyan-deep text-white">
         <div className={`flex flex-1 flex-col gap-6 ${compact ? "px-2" : "px-3"} py-4`}>
           {/* Brand header */}
           <div
@@ -196,7 +196,7 @@ export function AppShell({
               title="ZiriumAI Lead Dashboard"
               className="flex items-center gap-2.5"
             >
-              <span className="flex h-8 w-8 shrink-0 items-center justify-center overflow-hidden rounded-lg border border-[var(--border)] bg-white p-1 shadow-xs">
+              <span className="flex h-8 w-8 shrink-0 items-center justify-center overflow-hidden rounded-lg bg-white p-1 shadow-xs">
                 <Image
                   src="/images/zirium-mark.jpg"
                   alt="Zirium logo"
@@ -208,10 +208,10 @@ export function AppShell({
               </span>
               {compact ? null : (
                 <div className="leading-tight">
-                  <span className="block text-sm font-semibold tracking-tight text-[var(--foreground)]">
+                  <span className="block text-sm font-semibold tracking-tight text-white">
                     ZiriumAI
                   </span>
-                  <span className="block text-[11px] text-[var(--text-secondary)]">
+                  <span className="block text-[11px] text-white/75">
                     Lead Dashboard
                   </span>
                 </div>
@@ -224,7 +224,7 @@ export function AppShell({
               aria-expanded={!sidebarCollapsed}
               title={sidebarCollapsed ? "Expand sidebar" : "Collapse sidebar"}
               onClick={toggleSidebarCollapsed}
-              className="hidden h-7 w-7 shrink-0 cursor-pointer items-center justify-center rounded-lg text-[var(--text-secondary)] transition-colors hover:bg-[var(--surface-secondary)] hover:text-[var(--foreground)] lg:inline-flex"
+              className="hidden h-7 w-7 shrink-0 cursor-pointer items-center justify-center rounded-lg text-white/85 transition-colors hover:bg-white/15 hover:text-white lg:inline-flex"
             >
               {sidebarCollapsed ? (
                 <PanelLeftOpen className="h-4 w-4" aria-hidden="true" />
@@ -238,7 +238,7 @@ export function AppShell({
                 type="button"
                 aria-label="Close navigation menu"
                 onClick={() => setMobileOpen(false)}
-                className="rounded-lg p-1 text-[var(--text-secondary)] hover:bg-[var(--surface-secondary)] lg:hidden"
+                className="rounded-lg p-1 text-white/80 hover:bg-white/10 lg:hidden"
               >
                 <X className="h-5 w-5" aria-hidden="true" />
               </button>
@@ -271,10 +271,10 @@ export function AppShell({
                   aria-current={active ? "page" : undefined}
                   className={`relative flex items-center ${
                     compact ? "justify-center px-2" : "justify-between px-3"
-                  } rounded-xl py-2 text-sm font-medium transition-colors ${
+                  } rounded-xl py-2.5 text-sm font-medium transition-colors ${
                     active
-                      ? "bg-[var(--primary-soft)] font-semibold text-[var(--primary)]"
-                      : "text-[var(--text-secondary)] hover:bg-[var(--surface-secondary)] hover:text-[var(--foreground)]"
+                      ? "bg-brand-blue font-semibold text-brand-ink shadow-xs"
+                      : "text-white/90 hover:bg-white/10 hover:text-white"
                   }`}
                 >
                   <span className="flex items-center gap-2.5 truncate">
@@ -283,7 +283,7 @@ export function AppShell({
                   </span>
 
                   {!compact && hasBadge ? (
-                    <span className="rounded-full bg-[var(--primary)] px-2 py-0.5 text-[11px] font-semibold tabular-nums text-white">
+                    <span className="rounded-full bg-amber-300 px-2 py-0.5 text-[11px] font-semibold tabular-nums text-slate-950">
                       {compactBadgeText}
                     </span>
                   ) : null}
@@ -291,7 +291,7 @@ export function AppShell({
                   {compact && hasBadge ? (
                     <span
                       aria-label={`${badge} unseen notifications`}
-                      className="absolute top-0.5 right-0.5 min-w-[16px] rounded-full bg-[var(--primary)] px-1 py-0.5 text-center text-[10px] leading-none font-semibold text-white ring-2 ring-[var(--surface)]"
+                      className="absolute top-0.5 right-0.5 min-w-[16px] rounded-full bg-amber-300 px-1 py-0.5 text-center text-[10px] leading-none font-bold text-slate-950 ring-2 ring-brand-cyan-deep"
                     >
                       {compactBadgeText}
                     </span>
@@ -304,20 +304,20 @@ export function AppShell({
 
         {/* Subtle keyboard shortcut hint in sidebar footer */}
         {compact ? null : (
-          <div className="border-t border-[var(--border)] p-3">
+          <div className="border-t border-white/15 p-3">
             <button
               type="button"
               onClick={() => {
                 setMobileOpen(false);
                 setPaletteOpen(true);
               }}
-              className="flex w-full cursor-pointer items-center justify-between rounded-lg border border-[var(--border)] bg-[var(--background)] px-2.5 py-2 text-xs text-[var(--text-secondary)] transition-colors hover:border-[var(--border-strong)] hover:text-[var(--foreground)]"
+              className="flex w-full cursor-pointer items-center justify-between rounded-lg border border-white/15 bg-white/10 px-2.5 py-2 text-xs text-white/90 transition-colors hover:bg-white/15 hover:text-white"
             >
               <span className="flex items-center gap-2">
                 <Search className="h-3.5 w-3.5" aria-hidden="true" />
                 Quick search
               </span>
-              <kbd className="rounded border border-[var(--border)] bg-[var(--surface)] px-1.5 py-0.5 font-mono text-[10px] text-[var(--text-muted)]">
+              <kbd className="rounded border border-white/20 bg-white/10 px-1.5 py-0.5 font-mono text-[10px] text-white/85">
                 ⌘K
               </kbd>
             </button>
@@ -331,7 +331,7 @@ export function AppShell({
     <div className="flex min-h-screen w-full bg-[var(--background)] text-[var(--foreground)]">
       {/* Desktop / tablet sidebar (collapses to icon rail on md, expandable on lg) */}
       <aside
-        className={`relative hidden shrink-0 border-r border-[var(--border)] transition-[width] duration-200 md:block ${
+        className={`relative hidden shrink-0 border-r border-brand-cyan/30 transition-[width] duration-200 md:block ${
           sidebarCollapsed ? "md:w-16" : "md:w-16 lg:w-60"
         }`}
       >
@@ -472,7 +472,7 @@ export function AppShell({
           </div>
         </header>
 
-        <main className="mx-auto flex w-full max-w-[1200px] flex-1 flex-col px-4 py-5 sm:px-6 sm:py-6">
+        <main className="flex w-full flex-1 flex-col p-3 sm:p-4">
           {hasRouteAccess ? children : <AccessDeniedState />}
         </main>
       </div>

@@ -25,10 +25,10 @@ async function AuthenticatedAppShell({ children }: { children: ReactNode }) {
 function AppShellFallback() {
   return (
     <div className="flex min-h-screen w-full bg-[var(--background)] text-[var(--foreground)]">
-      <div className="hidden w-60 shrink-0 border-r border-[var(--border)] bg-[var(--surface)] lg:block" />
+      <div className="hidden w-60 shrink-0 bg-brand-cyan-deep lg:block" />
       <div className="flex flex-1 flex-col">
         <div className="h-14 border-b border-[var(--border)] bg-[var(--surface)]" />
-        <div className="p-6 text-sm text-[var(--text-secondary)]">
+        <div className="p-4 text-sm text-[var(--text-secondary)]">
           Loading workspace…
         </div>
       </div>

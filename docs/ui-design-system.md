@@ -5,8 +5,8 @@
 All surfaces, borders, text, interactive accents, and status badges are driven by CSS custom properties defined in `:root` (Light) and `.dark` (Dark), mapped into Tailwind CSS v4 via `@theme inline`.
 
 ### Color Palette
-- **Primary Accent (Indigo):** `--primary` (`#4f46e5` light / `#6366f1` dark), `--primary-hover`, `--primary-soft`, `--ring`.
-- **Neutrals:** `--background`, `--surface`, `--surface-secondary`, `--surface-hover`, `--border`, `--border-strong`, `--foreground`, `--text-secondary`, `--text-muted`.
+- **Primary Accent (Zirium Cyan):** `--brand-cyan` (`#0e7fa3`), `--brand-cyan-deep` (`#095c77`), `--brand-blue` (`#41c6f1`), `--primary`, `--primary-hover`, `--primary-soft`, `--ring`.
+- **Neutrals (Zirium Ice / Deep Teal):** `--background` (`#f2fafc` light / `#061820` dark), `--surface`, `--surface-secondary` (`#eaf5f8` light / `#102e3c` dark), `--surface-hover`, `--border` (`#d9eaf0` light / `#193d4d` dark), `--border-strong`, `--foreground` (`#063545` light / `#f2fafc` dark), `--text-secondary` (`#52717d`), `--text-muted`.
 - **Semantic Status Colors (used strictly for lead status badges and alerts):**
   - Success: `--status-success-{bg,fg,border}`
   - Warning: `--status-warning-{bg,fg,border}`
@@ -18,7 +18,7 @@ All surfaces, borders, text, interactive accents, and status badges are driven b
 - **Font Family:** Geist Sans (`--font-geist-sans`) with Geist Mono (`--font-geist-mono`) for IDs/codes/shortcuts.
 - **Type Scale (4 sizes):** `12px` (`text-xs`), `14px` (`text-sm`, base body), `16px` (`text-base`), `20px/24px` (`text-xl sm:text-2xl`, page titles).
 - **Weights:** `400` (regular), `500` (medium), `600` (semibold).
-- **Layout Grid:** 4px base grid, `max-w-[1200px]` centered main container, `24px` desktop padding (`sm:px-6 sm:py-6`), `16px` mobile padding (`px-4 py-5`).
+- **Layout Grid:** 4px base grid, full-width content area (`w-full flex-1`) occupying 100% of available workspace width beside the sidebar, `12px`/`16px` padding (`p-3 sm:p-4`).
 
 ---
 
