@@ -24,13 +24,13 @@ function FunnelTable({
 }) {
   if (rows.length === 0) {
     return (
-      <div className="rounded-xl border border-[var(--border)] bg-white p-8 text-center text-sm text-[var(--text-secondary)]">
+      <div className="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-8 text-center text-sm text-[var(--text-secondary)]">
         No {label.toLowerCase()} funnel data yet.
       </div>
     );
   }
   return (
-    <div className="overflow-x-auto rounded-xl border border-[var(--border)] bg-white shadow-xs">
+    <div className="overflow-x-auto rounded-xl border border-[var(--border)] bg-[var(--surface)] shadow-xs">
       <table className="w-full text-left text-sm">
         <thead className="border-b border-[var(--border)] bg-[var(--surface-secondary)] text-xs uppercase text-[var(--text-secondary)]">
           <tr>
@@ -120,7 +120,7 @@ export function ReportsView() {
 
         <a
           href={exportUrl}
-          className="inline-flex h-9 items-center gap-2 rounded-lg border border-[var(--border)] bg-white px-3.5 text-sm font-medium text-foreground shadow-xs transition hover:bg-[var(--surface-secondary)]"
+          className="inline-flex h-9 items-center gap-2 rounded-lg border border-[var(--border)] bg-[var(--surface)] px-3.5 text-sm font-medium text-foreground shadow-xs transition hover:bg-[var(--surface-secondary)]"
         >
           <Download className="h-4 w-4 text-brand-cyan" aria-hidden="true" />
           Export CSV
@@ -128,7 +128,7 @@ export function ReportsView() {
       </div>
 
       {/* Controls */}
-      <div className="flex flex-wrap items-end justify-between gap-3 rounded-xl border border-[var(--border)] bg-white p-4 shadow-xs">
+      <div className="flex flex-wrap items-end justify-between gap-3 rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4 shadow-xs">
         <div className="flex flex-wrap items-end gap-3">
           <label className="flex flex-col gap-1 text-xs">
             <span className="text-[var(--text-secondary)]">From</span>
@@ -182,7 +182,7 @@ export function ReportsView() {
                 className={`inline-flex h-9 items-center gap-1.5 rounded-lg px-3 text-xs font-medium transition ${
                   section === t.id
                     ? "bg-brand-cyan text-white shadow-xs"
-                    : "border border-[var(--border)] bg-white text-foreground hover:bg-[var(--surface-secondary)]"
+                    : "border border-[var(--border)] bg-[var(--surface)] text-foreground hover:bg-[var(--surface-secondary)]"
                 }`}
               >
                 <Icon className="h-3.5 w-3.5" aria-hidden="true" />
@@ -203,7 +203,7 @@ export function ReportsView() {
         ].map((card) => (
           <div
             key={card.label}
-            className="rounded-xl border border-[var(--border)] bg-white p-4 shadow-xs"
+            className="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4 shadow-xs"
           >
             <p className="text-xs font-medium text-[var(--text-secondary)]">
               {card.label}
@@ -223,10 +223,10 @@ export function ReportsView() {
           {error.message}
         </div>
       ) : isLoading ? (
-        <div className="h-52 animate-pulse rounded-xl bg-white" />
+        <div className="h-52 animate-pulse rounded-xl bg-[var(--surface)]" />
       ) : section === "activity" ? (
         data && data.activity.length > 0 ? (
-          <div className="overflow-x-auto rounded-xl border border-[var(--border)] bg-white shadow-xs">
+          <div className="overflow-x-auto rounded-xl border border-[var(--border)] bg-[var(--surface)] shadow-xs">
             <table className="w-full text-left text-sm">
               <thead className="border-b border-[var(--border)] bg-[var(--surface-secondary)] text-xs uppercase text-[var(--text-secondary)]">
                 <tr>
@@ -272,7 +272,7 @@ export function ReportsView() {
             </table>
           </div>
         ) : (
-          <div className="rounded-xl border border-[var(--border)] bg-white p-8 text-center text-sm text-[var(--text-secondary)]">
+          <div className="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-8 text-center text-sm text-[var(--text-secondary)]">
             No computed activity recorded in this date range.
           </div>
         )
@@ -281,7 +281,7 @@ export function ReportsView() {
       ) : section === "funnel_list" ? (
         <FunnelTable label="Source List" rows={data?.funnel_by_list ?? []} />
       ) : data && data.legacy_daily.length > 0 ? (
-        <div className="overflow-x-auto rounded-xl border border-[var(--border)] bg-white shadow-xs">
+        <div className="overflow-x-auto rounded-xl border border-[var(--border)] bg-[var(--surface)] shadow-xs">
           <table className="w-full text-left text-sm">
             <thead className="border-b border-[var(--border)] bg-[var(--surface-secondary)] text-xs uppercase text-[var(--text-secondary)]">
               <tr>
@@ -329,7 +329,7 @@ export function ReportsView() {
           </table>
         </div>
       ) : (
-        <div className="rounded-xl border border-[var(--border)] bg-white p-8 text-center text-sm text-[var(--text-secondary)]">
+        <div className="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-8 text-center text-sm text-[var(--text-secondary)]">
           No legacy weekly/daily report rows imported yet.
         </div>
       )}

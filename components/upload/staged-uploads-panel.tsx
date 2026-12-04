@@ -178,6 +178,9 @@ export function StagedUploadsPanel({ isAdmin }: { isAdmin: boolean }) {
         queryClient.invalidateQueries({ queryKey: ["staged-uploads"] }),
         queryClient.invalidateQueries({ queryKey: ["imports", "history"] }),
         queryClient.invalidateQueries({ queryKey: ["leads"] }),
+        queryClient.invalidateQueries({ queryKey: ["accounts"] }),
+        queryClient.invalidateQueries({ queryKey: ["linkedin-profiles"] }),
+        queryClient.invalidateQueries({ queryKey: ["linkedin-profile"] }),
         queryClient.invalidateQueries({ queryKey: queryKeys.sidebarCounts }),
         queryClient.invalidateQueries({ queryKey: queryKeys.bootstrap }),
       ]);
@@ -219,7 +222,7 @@ export function StagedUploadsPanel({ isAdmin }: { isAdmin: boolean }) {
   if (!isAdmin && items.length === 0) return null;
 
   return (
-    <section className="rounded-xl border border-[var(--border)] bg-white p-5 shadow-xs space-y-3">
+    <section className="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-5 shadow-xs space-y-3">
       <div className="flex flex-wrap items-center justify-between gap-2">
         <div className="flex items-center gap-2">
           <Clock className="h-4 w-4 text-amber-500" aria-hidden="true" />
@@ -312,7 +315,7 @@ export function StagedUploadsPanel({ isAdmin }: { isAdmin: boolean }) {
           aria-label="Review staged upload"
           className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/50 p-4"
         >
-          <div className="max-h-[90vh] w-full max-w-4xl overflow-y-auto rounded-2xl bg-white p-5 shadow-xl space-y-4">
+          <div className="max-h-[90vh] w-full max-w-4xl overflow-y-auto rounded-2xl bg-[var(--surface)] p-5 shadow-xl space-y-4">
             <div className="flex items-center justify-between border-b border-[var(--border)] pb-3">
               <div>
                 <h3 className="text-base font-semibold text-foreground">
@@ -385,7 +388,7 @@ export function StagedUploadsPanel({ isAdmin }: { isAdmin: boolean }) {
                   type="button"
                   disabled={dryRunRunning || committing || rejecting}
                   onClick={() => void handleAdminDryRun()}
-                  className="inline-flex h-9 items-center gap-1.5 rounded-lg border border-brand-cyan bg-white px-3.5 text-xs font-semibold text-brand-cyan-deep hover:bg-brand-cyan/10 disabled:opacity-50"
+                  className="inline-flex h-9 items-center gap-1.5 rounded-lg border border-brand-cyan bg-[var(--surface)] px-3.5 text-xs font-semibold text-brand-cyan-deep hover:bg-brand-cyan/10 disabled:opacity-50"
                 >
                   <Play className="h-3.5 w-3.5" aria-hidden="true" />
                   {dryRunRunning ? "Running Dry-Run…" : "1. Run Dry-Run"}
@@ -419,7 +422,7 @@ export function StagedUploadsPanel({ isAdmin }: { isAdmin: boolean }) {
                   type="button"
                   disabled={rejecting || committing}
                   onClick={() => void handleReject()}
-                  className="inline-flex h-9 items-center gap-1.5 rounded-lg border border-red-200 bg-white px-3 text-xs font-semibold text-red-700 hover:bg-red-50 disabled:opacity-50"
+                  className="inline-flex h-9 items-center gap-1.5 rounded-lg border border-red-200 bg-[var(--surface)] px-3 text-xs font-semibold text-red-700 hover:bg-red-50 disabled:opacity-50"
                 >
                   <XCircle className="h-3.5 w-3.5" aria-hidden="true" />
                   Reject

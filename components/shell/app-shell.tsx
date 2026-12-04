@@ -6,39 +6,65 @@ import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { useQueryClient } from "@tanstack/react-query";
 import {
-  AlertTriangle,
   BarChart3,
-  Bookmark,
-  CalendarClock,
-  FileEdit,
-  FolderOpen,
-  History,
-  Inbox,
-  LayoutDashboard,
+  ChevronDown,
   LogOut,
   Menu,
-  MessageSquare,
+  Moon,
   PanelLeftClose,
   PanelLeftOpen,
+  Search,
   Settings,
+  Sun,
   Upload,
   UserCircle2,
   Users,
-  Video,
   X,
 } from "lucide-react";
-import { LinkedInIcon } from "@/components/icons/linkedin-icon";
-import { isRouteActive, useSidebarSeen } from "@/components/shell/use-sidebar-seen";
+import { CommandPalette } from "@/components/shell/command-palette";
+import { FloatingChatDrawer } from "@/components/shell/floating-chat-drawer";
+import {
+  canRoleAccessPath,
+  canRoleAccessSettings,
+  getNavItemsForRole,
+  getPageTitleForPath,
+  type PrimaryNavKey,
+} from "@/components/shell/nav-config";
+import {
+  isRouteActive,
+  useSidebarSeen,
+} from "@/components/shell/use-sidebar-seen";
+import { useTheme } from "@/components/providers/theme-provider";
+import { AccessDeniedState, DropdownMenu, DropdownMenuItem } from "@/components/ui";
 import { useBootstrap, useSidebarCounts } from "@/lib/api/queries";
 import type { SessionUser } from "@/lib/auth/types";
 
-interface NavItem {
-  label: string;
-  href: string;
-  icon: React.ComponentType<{ className?: string; "aria-hidden"?: boolean | "true" | "false" }>;
-  badge?: number;
-  highlightBadge?: boolean;
-  ready?: boolean;
+function NavIcon({
+  navKey,
+  className = "h-4 w-4 shrink-0",
+}: {
+  navKey: PrimaryNavKey;
+  className?: string;
+}) {
+  switch (navKey) {
+    case "today":
+      return <Sun className={className} aria-hidden="true" />;
+    case "leads":
+      return <Users className={className} aria-hidden="true" />;
+    case "import":
+      return <Upload className={className} aria-hidden="true" />;
+    case "accounts":
+      return <UserCircle2 className={className} aria-hidden="true" />;
+    case "insights":
+      return <BarChart3 className={className} aria-hidden="true" />;
+  }
+}
+
+function getInitials(name: string): string {
+  const parts = name.trim().split(/\s+/).filter(Boolean);
+  if (parts.length === 0) return "U";
+  if (parts.length === 1) return parts[0].slice(0, 2).toUpperCase();
+  return `${parts[0][0]}${parts[parts.length - 1][0]}`.toUpperCase();
 }
 
 export function AppShell({
@@ -53,11 +79,27 @@ export function AppShell({
   const pathname = usePathname();
   const router = useRouter();
   const queryClient = useQueryClient();
+  const { theme, toggleTheme } = useTheme();
+
   const [mobileOpen, setMobileOpen] = useState(false);
   const [sidebarCollapsed, setSidebarCollapsed] = useState(
     initialSidebarCollapsed,
   );
+  const [paletteOpen, setPaletteOpen] = useState(false);
+  const [chatOpen, setChatOpen] = useState(false);
   const [signingOut, setSigningOut] = useState(false);
+
+  // Global Cmd/Ctrl + K shortcut for command palette
+  useEffect(() => {
+    function onKeyDown(e: KeyboardEvent) {
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
+        e.preventDefault();
+        setPaletteOpen((prev) => !prev);
+      }
+    }
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, []);
 
   function toggleSidebarCollapsed() {
     setSidebarCollapsed((prev) => {
@@ -81,59 +123,35 @@ export function AppShell({
   const user = bootstrap?.user ?? initialUser;
   const statuses = bootstrap?.statuses ?? [];
 
-  // Derive Inbox (replied) and Meetings counts from by_status
-  const repliedStatusIds = statuses
+  const repliedCount = statuses
     .filter((s) => s.code === "replied")
-    .map((s) => String(s.id));
-  const meetingStatusIds = statuses
-    .filter((s) =>
-      ["meeting_agreed", "meeting_done", "proposal_sent", "won"].includes(
-        s.code,
-      ),
-    )
-    .map((s) => String(s.id));
+    .reduce((sum, s) => sum + (counts?.by_status[String(s.id)] ?? 0), 0);
 
-  const repliedCount = repliedStatusIds.reduce(
-    (sum, id) => sum + (counts?.by_status[id] ?? 0),
-    0,
-  );
-  const meetingsCount = meetingStatusIds.reduce(
-    (sum, id) => sum + (counts?.by_status[id] ?? 0),
-    0,
-  );
+  const todayActionTotal =
+    repliedCount +
+    (counts?.follow_ups_due ?? 0) +
+    (counts?.drafts_due_today ?? 0);
+
   const reviewTotal =
     (counts?.open_duplicates ?? 0) + (counts?.needs_review_leads ?? 0);
 
-  const linkedinAccountsCount =
-    counts?.linkedin_accounts_count ??
-    bootstrap?.accounts.filter((a) => a.platform === "linkedin").length ??
-    0;
+  const leadsTrackedTotal = (counts?.total_leads ?? 0) + reviewTotal;
   const totalAccountsCount =
     counts?.accounts_count ?? bootstrap?.accounts.length ?? 0;
   const pendingStagedUploads = counts?.pending_staged_uploads ?? 0;
 
   const currentCounts = useMemo(
     () => ({
-      "/accounts": totalAccountsCount,
-      "/linkedin": linkedinAccountsCount,
-      "/leads": counts?.total_leads ?? 0,
-      "/inbox": repliedCount,
-      "/follow-ups": counts?.follow_ups_due ?? 0,
-      "/drafts": counts?.drafts_due_today ?? 0,
-      "/meetings": meetingsCount,
+      "/": todayActionTotal,
+      "/leads": leadsTrackedTotal,
       "/upload": pendingStagedUploads,
-      "/review": reviewTotal,
+      "/accounts": totalAccountsCount,
     }),
     [
-      totalAccountsCount,
-      linkedinAccountsCount,
-      counts?.total_leads,
-      repliedCount,
-      counts?.follow_ups_due,
-      counts?.drafts_due_today,
-      meetingsCount,
+      todayActionTotal,
+      leadsTrackedTotal,
       pendingStagedUploads,
-      reviewTotal,
+      totalAccountsCount,
     ],
   );
 
@@ -145,112 +163,12 @@ export function AppShell({
     countsReady,
   );
 
-  const accountsBadge = getBadgeCount("/accounts");
-  const linkedinBadge = getBadgeCount("/linkedin");
-  const leadsBadge = getBadgeCount("/leads");
-  const inboxBadge = getBadgeCount("/inbox");
-  const followUpsBadge = getBadgeCount("/follow-ups");
-  const draftsBadge = getBadgeCount("/drafts");
-  const meetingsBadge = getBadgeCount("/meetings");
-  const uploadBadge = getBadgeCount("/upload");
-  const reviewBadge = getBadgeCount("/review");
-  const chatBadge = isRouteActive("/chat", pathname) ? 0 : (counts?.unread_chat ?? 0);
+  const navItems = useMemo(() => getNavItemsForRole(user.role), [user.role]);
+  const unreadChat =
+    isRouteActive("/chat", pathname) || chatOpen ? 0 : (counts?.unread_chat ?? 0);
 
-  const primaryNav: NavItem[] = [
-    { label: "Dashboard", href: "/", icon: LayoutDashboard, ready: true },
-    ...(user.role === "admin"
-      ? [
-          {
-            label: "Accounts",
-            href: "/accounts",
-            icon: UserCircle2,
-            badge: accountsBadge,
-            highlightBadge: accountsBadge > 0,
-            ready: true,
-          },
-        ]
-      : []),
-    {
-      label: "LinkedIn",
-      href: "/linkedin",
-      icon: LinkedInIcon,
-      badge: linkedinBadge,
-      highlightBadge: linkedinBadge > 0,
-      ready: true,
-    },
-    {
-      label: "Leads",
-      href: "/leads",
-      icon: Users,
-      badge: leadsBadge,
-      highlightBadge: leadsBadge > 0,
-      ready: true,
-    },
-    {
-      label: "Inbox",
-      href: "/inbox",
-      icon: Inbox,
-      badge: inboxBadge,
-      highlightBadge: inboxBadge > 0,
-      ready: true,
-    },
-    {
-      label: "Follow-ups",
-      href: "/follow-ups",
-      icon: CalendarClock,
-      badge: followUpsBadge,
-      highlightBadge: followUpsBadge > 0,
-      ready: true,
-    },
-    {
-      label: "Drafts",
-      href: "/drafts",
-      icon: FileEdit,
-      badge: draftsBadge,
-      highlightBadge: draftsBadge > 0,
-      ready: true,
-    },
-    {
-      label: "Meetings",
-      href: "/meetings",
-      icon: Video,
-      badge: meetingsBadge,
-      highlightBadge: meetingsBadge > 0,
-      ready: true,
-    },
-  ];
-
-  const operationsNav: NavItem[] = [
-    {
-      label: "Import",
-      href: "/upload",
-      icon: Upload,
-      badge: uploadBadge,
-      highlightBadge: uploadBadge > 0,
-      ready: true,
-    },
-    {
-      label: "Needs Review",
-      href: "/review",
-      icon: AlertTriangle,
-      badge: reviewBadge,
-      highlightBadge: reviewBadge > 0,
-      ready: true,
-    },
-    { label: "Activity Log", href: "/activity", icon: History, ready: true },
-    {
-      label: "Team Chat",
-      href: "/chat",
-      icon: MessageSquare,
-      badge: chatBadge,
-      highlightBadge: chatBadge > 0,
-      ready: true,
-    },
-    { label: "Reports", href: "/reports", icon: BarChart3, ready: true },
-    ...(user.role === "admin"
-      ? [{ label: "Settings", href: "/settings", icon: Settings, ready: true }]
-      : []),
-  ];
+  const pageTitle = getPageTitleForPath(pathname);
+  const hasRouteAccess = canRoleAccessPath(user.role, pathname);
 
   async function handleSignOut() {
     setSigningOut(true);
@@ -263,136 +181,27 @@ export function AppShell({
     }
   }
 
-  function renderNavItem(item: NavItem, compact: boolean) {
-    const Icon = item.icon;
-    const active =
-      item.href === "/" ? pathname === "/" : pathname.startsWith(item.href);
-    const hasBadge = typeof item.badge === "number" && item.badge > 0;
-    const compactBadgeText =
-      hasBadge && item.badge! > 99 ? "99+" : String(item.badge ?? "");
-
-    if (item.ready) {
-      return (
-        <Link
-          key={item.href}
-          href={item.href}
-          title={
-            compact
-              ? hasBadge
-                ? `${item.label} (${item.badge})`
-                : item.label
-              : undefined
-          }
-          onClick={() => {
-            markTabSeen(item.href);
-            setMobileOpen(false);
-          }}
-          className={
-            active
-              ? `relative flex items-center ${compact ? "justify-center px-2.5" : "justify-between px-3.5"} rounded-xl bg-brand-blue py-2.5 text-[15px] font-semibold text-brand-ink shadow-xs transition-colors`
-              : `relative flex items-center ${compact ? "justify-center px-2.5" : "justify-between px-3.5"} rounded-xl py-2.5 text-[15px] font-medium text-white/90 transition-colors hover:bg-white/10 hover:text-white`
-          }
-        >
-          <span className="flex items-center gap-3 truncate">
-            <Icon className="h-5 w-5 shrink-0" aria-hidden="true" />
-            {compact ? null : <span className="truncate">{item.label}</span>}
-          </span>
-          {!compact && hasBadge ? (
-            <span
-              className={
-                item.highlightBadge
-                  ? "rounded-full bg-amber-300 px-2.5 py-0.5 text-xs font-semibold text-slate-950"
-                  : active
-                    ? "rounded-full bg-brand-ink/15 px-2.5 py-0.5 text-xs font-semibold text-brand-ink"
-                    : "rounded-full bg-white/15 px-2.5 py-0.5 text-xs font-medium text-white"
-              }
-            >
-              {item.badge}
-            </span>
-          ) : null}
-          {compact && hasBadge ? (
-            <span
-              aria-label={`${item.badge} notifications`}
-              className={
-                item.highlightBadge
-                  ? "absolute top-0.5 right-0.5 min-w-[18px] rounded-full bg-amber-300 px-1 py-0.5 text-center text-[10px] leading-none font-bold text-slate-950 ring-2 ring-brand-cyan-deep"
-                  : active
-                    ? "absolute top-0.5 right-0.5 min-w-[18px] rounded-full bg-brand-ink px-1 py-0.5 text-center text-[10px] leading-none font-semibold text-white ring-2 ring-brand-blue"
-                    : "absolute top-0.5 right-0.5 min-w-[18px] rounded-full bg-white/25 px-1 py-0.5 text-center text-[10px] leading-none font-semibold text-white ring-2 ring-brand-cyan-deep"
-              }
-            >
-              {compactBadgeText}
-            </span>
-          ) : null}
-        </Link>
-      );
-    }
-
-    return (
-      <span
-        key={item.href}
-        title={
-          compact
-            ? `${item.label}${hasBadge ? ` (${item.badge})` : ""} (coming in a later phase)`
-            : "Coming in a later phase"
-        }
-        aria-disabled="true"
-        className={`relative flex cursor-not-allowed items-center ${compact ? "justify-center px-2.5" : "justify-between px-3.5"} rounded-xl py-2.5 text-[15px] font-medium text-white/60`}
-      >
-        <span className="flex items-center gap-3 truncate">
-          <Icon className="h-5 w-5 shrink-0" aria-hidden="true" />
-          {compact ? null : <span className="truncate">{item.label}</span>}
-        </span>
-        {!compact && hasBadge ? (
-          <span
-            className={
-              item.highlightBadge
-                ? "rounded-full bg-amber-300/90 px-2 py-0.5 text-xs font-semibold text-slate-950"
-                : "rounded-full bg-white/15 px-2 py-0.5 text-xs font-medium text-white/90"
-            }
-          >
-            {item.badge}
-          </span>
-        ) : null}
-        {compact && hasBadge ? (
-          <span
-            aria-label={`${item.badge} notifications`}
-            className={
-              item.highlightBadge
-                ? "absolute top-0.5 right-0.5 min-w-[18px] rounded-full bg-amber-300/90 px-1 py-0.5 text-center text-[10px] leading-none font-bold text-slate-950 ring-2 ring-brand-cyan-deep"
-                : "absolute top-0.5 right-0.5 min-w-[18px] rounded-full bg-white/20 px-1 py-0.5 text-center text-[10px] leading-none font-semibold text-white/90 ring-2 ring-brand-cyan-deep"
-            }
-          >
-            {compactBadgeText}
-          </span>
-        ) : null}
-      </span>
-    );
-  }
-
   function renderSidebarContent(compact: boolean) {
     return (
       <div className="flex h-full flex-col justify-between bg-brand-cyan-deep text-white">
-        <div
-          className={`flex flex-1 flex-col gap-5 overflow-y-auto ${compact ? "px-2" : "px-3"} py-4`}
-        >
-          {/* Brand header + desktop expand/collapse button */}
+        <div className={`flex flex-1 flex-col gap-6 ${compact ? "px-2" : "px-3"} py-4`}>
+          {/* Brand header */}
           <div
             className={`flex items-center ${
-              compact ? "flex-col gap-2" : "justify-between px-1"
+              compact ? "flex-col gap-2" : "justify-between px-1.5"
             }`}
           >
             <Link
               href="/"
-              title="Zirium Lead Dashboard"
+              title="ZiriumAI Lead Dashboard"
               className="flex items-center gap-2.5"
             >
-              <span className="flex h-9 w-9 shrink-0 items-center justify-center overflow-hidden rounded-lg bg-white p-1 shadow-xs">
+              <span className="flex h-8 w-8 shrink-0 items-center justify-center overflow-hidden rounded-lg bg-white p-1 shadow-xs">
                 <Image
                   src="/images/zirium-mark.jpg"
                   alt="Zirium logo"
-                  width={28}
-                  height={34}
+                  width={24}
+                  height={28}
                   className="h-full w-auto object-contain"
                   priority
                 />
@@ -400,7 +209,7 @@ export function AppShell({
               {compact ? null : (
                 <div className="leading-tight">
                   <span className="block text-sm font-semibold tracking-tight text-white">
-                    Zirium
+                    ZiriumAI
                   </span>
                   <span className="block text-[11px] text-white/75">
                     Lead Dashboard
@@ -411,13 +220,11 @@ export function AppShell({
 
             <button
               type="button"
-              aria-label={
-                sidebarCollapsed ? "Expand sidebar" : "Collapse sidebar"
-              }
+              aria-label={sidebarCollapsed ? "Expand sidebar" : "Collapse sidebar"}
               aria-expanded={!sidebarCollapsed}
               title={sidebarCollapsed ? "Expand sidebar" : "Collapse sidebar"}
               onClick={toggleSidebarCollapsed}
-              className="hidden h-8 w-8 shrink-0 items-center justify-center rounded-lg text-white/85 transition hover:bg-white/15 hover:text-white lg:inline-flex"
+              className="hidden h-7 w-7 shrink-0 cursor-pointer items-center justify-center rounded-lg text-white/85 transition-colors hover:bg-white/15 hover:text-white lg:inline-flex"
             >
               {sidebarCollapsed ? (
                 <PanelLeftOpen className="h-4 w-4" aria-hidden="true" />
@@ -429,256 +236,262 @@ export function AppShell({
             {compact ? null : (
               <button
                 type="button"
-                aria-label="Close sidebar"
+                aria-label="Close navigation menu"
                 onClick={() => setMobileOpen(false)}
-                className="rounded-md p-1 text-white/80 hover:bg-white/10 lg:hidden"
+                className="rounded-lg p-1 text-white/80 hover:bg-white/10 lg:hidden"
               >
-                <X className="h-5 w-5" />
+                <X className="h-5 w-5" aria-hidden="true" />
               </button>
             )}
           </div>
 
-          {/* Primary workspace links */}
-          <nav aria-label="Primary" className="space-y-1">
-            {primaryNav.map((item) => renderNavItem(item, compact))}
-          </nav>
+          {/* Primary navigation (<= 5 items) */}
+          <nav aria-label="Primary navigation" className="space-y-1">
+            {navItems.map((item) => {
+              const active = isRouteActive(item.href, pathname);
+              const badge = item.hasBadge ? getBadgeCount(item.href) : 0;
+              const hasBadge = badge > 0;
+              const compactBadgeText = badge > 99 ? "99+" : String(badge);
 
-          {/* Dynamic Accounts (shown inline for non-admin; Admin uses the dedicated Accounts page) */}
-          {compact || user.role === "admin" ? null : (
-            <section aria-label="Accounts" className="space-y-1">
-              <h2 className="px-3 text-xs font-semibold uppercase tracking-wider text-white/65">
-                Accounts
-              </h2>
-              {bootstrap && bootstrap.accounts.length > 0 ? (
-                <div className="space-y-0.5">
-                  {bootstrap.accounts.map((acc) => {
-                    const cnt = counts?.by_account[String(acc.id)] ?? 0;
-                    const href =
-                      acc.platform === "linkedin"
-                        ? `/linkedin/${acc.id}`
-                        : `/accounts/${acc.id}`;
-                    const active = pathname === href;
-                    return (
-                      <Link
-                        key={acc.id}
-                        href={href}
-                        onClick={() => setMobileOpen(false)}
-                        className={
-                          active
-                            ? "flex items-center justify-between rounded-lg bg-brand-blue px-3 py-1.5 text-sm font-semibold text-brand-ink"
-                            : "flex items-center justify-between rounded-lg px-3 py-1.5 text-sm text-white/90 hover:bg-white/10 hover:text-white"
-                        }
-                      >
-                        <span className="flex items-center gap-2 truncate">
-                          <UserCircle2
-                            className={
-                              active
-                                ? "h-4 w-4 shrink-0 text-brand-ink"
-                                : "h-4 w-4 shrink-0 text-brand-blue"
-                            }
-                            aria-hidden="true"
-                          />
-                          <span className="truncate">{acc.name}</span>
-                        </span>
-                        <span
-                          className={
-                            active
-                              ? "rounded-full bg-brand-ink/15 px-2 py-0.5 text-xs font-semibold text-brand-ink"
-                              : "rounded-full bg-white/10 px-2 py-0.5 text-xs text-white/85"
-                          }
-                        >
-                          {cnt}
-                        </span>
-                      </Link>
-                    );
-                  })}
-                </div>
-              ) : (
-                <p className="px-3 text-xs text-white/55">
-                  No accounts configured yet
-                </p>
-              )}
-            </section>
-          )}
+              return (
+                <Link
+                  key={item.href}
+                  href={item.href}
+                  title={
+                    compact
+                      ? hasBadge
+                        ? `${item.label} (${badge})`
+                        : item.label
+                      : undefined
+                  }
+                  onClick={() => {
+                    if (item.hasBadge) markTabSeen(item.href);
+                    setMobileOpen(false);
+                  }}
+                  aria-current={active ? "page" : undefined}
+                  className={`relative flex items-center ${
+                    compact ? "justify-center px-2" : "justify-between px-3"
+                  } rounded-xl py-2.5 text-sm font-medium transition-colors ${
+                    active
+                      ? "bg-brand-blue font-semibold text-brand-ink shadow-xs"
+                      : "text-white/90 hover:bg-white/10 hover:text-white"
+                  }`}
+                >
+                  <span className="flex items-center gap-2.5 truncate">
+                    <NavIcon navKey={item.key} />
+                    {compact ? null : <span className="truncate">{item.label}</span>}
+                  </span>
 
-          {/* Dynamic Source Lists */}
-          {compact ? null : (
-            <section aria-label="Source lists" className="space-y-1">
-              <h2 className="px-3 text-xs font-semibold uppercase tracking-wider text-white/65">
-                Lists / Folders
-              </h2>
-              {bootstrap && bootstrap.source_lists.length > 0 ? (
-                <div className="space-y-0.5">
-                  {bootstrap.source_lists.map((list) => {
-                    const cnt = counts?.by_source_list[String(list.id)] ?? 0;
-                    const href = `/lists/${list.id}`;
-                    const active = pathname === href;
-                    return (
-                      <Link
-                        key={list.id}
-                        href={href}
-                        onClick={() => setMobileOpen(false)}
-                        className={
-                          active
-                            ? "flex items-center justify-between rounded-lg bg-brand-blue px-3 py-1.5 text-sm font-semibold text-brand-ink"
-                            : "flex items-center justify-between rounded-lg px-3 py-1.5 text-sm text-white/90 hover:bg-white/10 hover:text-white"
-                        }
-                      >
-                        <span className="flex items-center gap-2 truncate">
-                          <FolderOpen
-                            className={
-                              active
-                                ? "h-4 w-4 shrink-0 text-brand-ink"
-                                : "h-4 w-4 shrink-0 text-brand-blue"
-                            }
-                            aria-hidden="true"
-                          />
-                          <span className="truncate">{list.name}</span>
-                        </span>
-                        <span
-                          className={
-                            active
-                              ? "rounded-full bg-brand-ink/15 px-2 py-0.5 text-xs font-semibold text-brand-ink"
-                              : "rounded-full bg-white/10 px-2 py-0.5 text-xs text-white/85"
-                          }
-                        >
-                          {cnt}
-                        </span>
-                      </Link>
-                    );
-                  })}
-                </div>
-              ) : (
-                <p className="px-3 text-xs text-white/55">
-                  No source lists yet
-                </p>
-              )}
-            </section>
-          )}
+                  {!compact && hasBadge ? (
+                    <span className="rounded-full bg-amber-300 px-2 py-0.5 text-[11px] font-semibold tabular-nums text-slate-950">
+                      {compactBadgeText}
+                    </span>
+                  ) : null}
 
-          {/* Saved Views */}
-          {!compact && bootstrap && bootstrap.saved_views.length > 0 ? (
-            <section aria-label="Saved views" className="space-y-1">
-              <h2 className="px-3 text-xs font-semibold uppercase tracking-wider text-white/65">
-                Saved Views
-              </h2>
-              <div className="space-y-0.5">
-                {bootstrap.saved_views.map((view) => (
-                  <Link
-                    key={view.id}
-                    href={`/leads?view=${view.id}`}
-                    onClick={() => setMobileOpen(false)}
-                    className="flex items-center gap-2 rounded-lg px-3 py-1.5 text-sm text-white/90 hover:bg-white/10 hover:text-white"
-                  >
-                    <Bookmark
-                      className="h-3.5 w-3.5 shrink-0 text-brand-blue"
-                      aria-hidden="true"
-                    />
-                    <span className="truncate">{view.name}</span>
-                  </Link>
-                ))}
-              </div>
-            </section>
-          ) : null}
-
-          {/* Operations & Admin */}
-          <nav
-            aria-label="Operations"
-            className="space-y-1 border-t border-white/15 pt-3"
-          >
-            {operationsNav.map((item) => renderNavItem(item, compact))}
+                  {compact && hasBadge ? (
+                    <span
+                      aria-label={`${badge} unseen notifications`}
+                      className="absolute top-0.5 right-0.5 min-w-[16px] rounded-full bg-amber-300 px-1 py-0.5 text-center text-[10px] leading-none font-bold text-slate-950 ring-2 ring-brand-cyan-deep"
+                    >
+                      {compactBadgeText}
+                    </span>
+                  ) : null}
+                </Link>
+              );
+            })}
           </nav>
         </div>
 
-        {/* Footer user profile & sign out */}
-        <div className="border-t border-white/15 p-3.5">
-          <div
-            className={`flex items-center ${compact ? "justify-center px-1" : "justify-between px-3.5"} gap-2 rounded-xl bg-white/10 py-2.5`}
-          >
-            {compact ? null : (
-              <div className="min-w-0">
-                <p className="truncate text-sm font-semibold text-white">
-                  {user.name}
-                </p>
-                <p className="truncate text-xs capitalize text-white/75">
-                  {user.role}
-                </p>
-              </div>
-            )}
+        {/* Subtle keyboard shortcut hint in sidebar footer */}
+        {compact ? null : (
+          <div className="border-t border-white/15 p-3">
             <button
               type="button"
-              onClick={handleSignOut}
-              disabled={signingOut}
-              aria-label="Sign out"
-              title="Sign out"
-              className="rounded-lg p-2 text-white/85 transition hover:bg-white/15 hover:text-white disabled:opacity-50"
+              onClick={() => {
+                setMobileOpen(false);
+                setPaletteOpen(true);
+              }}
+              className="flex w-full cursor-pointer items-center justify-between rounded-lg border border-white/15 bg-white/10 px-2.5 py-2 text-xs text-white/90 transition-colors hover:bg-white/15 hover:text-white"
             >
-              <LogOut className="h-5 w-5" />
+              <span className="flex items-center gap-2">
+                <Search className="h-3.5 w-3.5" aria-hidden="true" />
+                Quick search
+              </span>
+              <kbd className="rounded border border-white/20 bg-white/10 px-1.5 py-0.5 font-mono text-[10px] text-white/85">
+                ⌘K
+              </kbd>
             </button>
           </div>
-        </div>
+        )}
       </div>
     );
   }
 
   return (
-    <div className="flex min-h-screen w-full bg-background text-foreground">
-      {/* Desktop sidebar */}
+    <div className="flex min-h-screen w-full bg-[var(--background)] text-[var(--foreground)]">
+      {/* Desktop / tablet sidebar (collapses to icon rail on md, expandable on lg) */}
       <aside
-        className={`relative hidden shrink-0 border-r border-brand-cyan/30 transition-[width] duration-200 lg:block ${
-          sidebarCollapsed ? "w-20" : "w-72"
+        className={`relative hidden shrink-0 border-r border-brand-cyan/30 transition-[width] duration-200 md:block ${
+          sidebarCollapsed ? "md:w-16" : "md:w-16 lg:w-60"
         }`}
       >
         <div className="sticky top-0 h-screen">
-          {renderSidebarContent(sidebarCollapsed)}
+          <div className="hidden h-full lg:block">
+            {renderSidebarContent(sidebarCollapsed)}
+          </div>
+          <div className="block h-full lg:hidden">
+            {renderSidebarContent(true)}
+          </div>
         </div>
       </aside>
 
       {/* Mobile drawer */}
       {mobileOpen ? (
-        <div className="fixed inset-0 z-50 flex lg:hidden">
+        <div className="fixed inset-0 z-50 flex md:hidden">
           <div
-            className="fixed inset-0 bg-slate-950/50"
+            className="fixed inset-0 bg-slate-950/50 backdrop-blur-[1px]"
             onClick={() => setMobileOpen(false)}
             aria-hidden="true"
           />
-          <aside className="relative z-10 h-full w-64 max-w-[85vw]">
+          <aside className="relative z-10 h-full w-64 max-w-[82vw] border-r border-[var(--border)] shadow-xl">
             {renderSidebarContent(false)}
           </aside>
         </div>
       ) : null}
 
-      {/* Main content area — fills all remaining width */}
+      {/* Main content column */}
       <div className="flex min-w-0 flex-1 flex-col">
-        <header className="sticky top-0 z-20 flex h-14 items-center justify-between border-b border-[var(--border)] bg-white/95 px-4 backdrop-blur-xs sm:px-6">
-          <div className="flex items-center gap-3">
+        <header className="sticky top-0 z-20 flex h-14 items-center justify-between gap-3 border-b border-[var(--border)] bg-[var(--surface)]/95 px-4 backdrop-blur-xs sm:px-6">
+          <div className="flex min-w-0 items-center gap-2.5">
             <button
               type="button"
               aria-label="Open navigation menu"
               onClick={() => setMobileOpen(true)}
-              className="rounded-lg border border-[var(--border)] p-1.5 text-foreground hover:bg-[var(--surface-secondary)] lg:hidden"
+              className="rounded-lg border border-[var(--border)] p-1.5 text-[var(--foreground)] hover:bg-[var(--surface-secondary)] md:hidden"
             >
-              <Menu className="h-5 w-5" />
+              <Menu className="h-5 w-5" aria-hidden="true" />
             </button>
-            <span className="text-sm font-semibold text-foreground">
-              {pathname === "/" ? "Dashboard" : "Lead Dashboard"}
+            <span className="truncate text-sm font-semibold text-[var(--foreground)]">
+              {pageTitle}
             </span>
           </div>
 
-          <div className="flex items-center gap-3 text-xs text-[var(--text-secondary)]">
-            {bootstrap?.timezone ? (
-              <span className="hidden rounded-full border border-[var(--border)] bg-[var(--surface-secondary)] px-2.5 py-1 font-medium text-foreground sm:inline-block">
-                {bootstrap.timezone}
-              </span>
-            ) : null}
-            <span className="rounded-full bg-brand-cyan/10 px-2.5 py-1 font-medium capitalize text-brand-cyan-deep">
-              {user.role}
-            </span>
+          <div className="flex items-center gap-2.5">
+            {/* Quick search trigger */}
+            <button
+              type="button"
+              onClick={() => setPaletteOpen(true)}
+              aria-label="Open command palette"
+              className="inline-flex h-8 cursor-pointer items-center gap-2 rounded-lg border border-[var(--border)] bg-[var(--background)] px-2.5 text-xs text-[var(--text-secondary)] transition-colors hover:border-[var(--border-strong)] hover:text-[var(--foreground)]"
+            >
+              <Search className="h-3.5 w-3.5" aria-hidden="true" />
+              <span className="hidden sm:inline">Search or jump…</span>
+              <kbd className="hidden rounded border border-[var(--border)] bg-[var(--surface)] px-1 py-0.5 font-mono text-[10px] text-[var(--text-muted)] sm:inline">
+                ⌘K
+              </kbd>
+            </button>
+
+            {/* User Avatar Menu (Settings for Admin, Theme toggle, Sign out) */}
+            <DropdownMenu
+              align="right"
+              className="w-56"
+              trigger={({ toggle }) => (
+                <button
+                  type="button"
+                  onClick={toggle}
+                  aria-label="Open user menu"
+                  className="inline-flex h-8 cursor-pointer items-center gap-2 rounded-lg border border-[var(--border)] bg-[var(--surface)] pr-2 pl-1 text-xs font-medium text-[var(--foreground)] transition-colors hover:bg-[var(--surface-secondary)]"
+                >
+                  <span className="flex h-6 w-6 items-center justify-center rounded-md bg-[var(--primary-soft)] text-[11px] font-semibold text-[var(--primary)]">
+                    {getInitials(user.name)}
+                  </span>
+                  <span className="hidden max-w-28 truncate sm:inline">
+                    {user.name}
+                  </span>
+                  <ChevronDown
+                    className="h-3.5 w-3.5 text-[var(--text-muted)]"
+                    aria-hidden="true"
+                  />
+                </button>
+              )}
+            >
+              {({ close }) => (
+                <div className="space-y-1">
+                  <div className="border-b border-[var(--border)] px-2.5 py-2">
+                    <p className="truncate text-xs font-semibold text-[var(--foreground)]">
+                      {user.name}
+                    </p>
+                    <p className="truncate text-[11px] capitalize text-[var(--text-secondary)]">
+                      {user.role}
+                      {bootstrap?.timezone ? ` · ${bootstrap.timezone}` : ""}
+                    </p>
+                  </div>
+
+                  <DropdownMenuItem
+                    onClick={() => {
+                      toggleTheme();
+                      close();
+                    }}
+                  >
+                    {theme === "dark" ? (
+                      <Sun className="h-3.5 w-3.5" aria-hidden="true" />
+                    ) : (
+                      <Moon className="h-3.5 w-3.5" aria-hidden="true" />
+                    )}
+                    {theme === "dark" ? "Switch to light mode" : "Switch to dark mode"}
+                  </DropdownMenuItem>
+
+                  {canRoleAccessSettings(user.role) ? (
+                    <DropdownMenuItem
+                      onClick={() => {
+                        close();
+                        router.push("/settings");
+                      }}
+                    >
+                      <Settings className="h-3.5 w-3.5" aria-hidden="true" />
+                      Workspace settings
+                    </DropdownMenuItem>
+                  ) : null}
+
+                  <div className="border-t border-[var(--border)] pt-1">
+                    <DropdownMenuItem
+                      destructive
+                      disabled={signingOut}
+                      onClick={() => {
+                        close();
+                        void handleSignOut();
+                      }}
+                    >
+                      <LogOut className="h-3.5 w-3.5" aria-hidden="true" />
+                      {signingOut ? "Signing out…" : "Sign out"}
+                    </DropdownMenuItem>
+                  </div>
+                </div>
+              )}
+            </DropdownMenu>
           </div>
         </header>
 
-        <main className="flex w-full flex-1 flex-col p-3">{children}</main>
+        <main className="flex w-full flex-1 flex-col p-3 sm:p-4">
+          {hasRouteAccess ? children : <AccessDeniedState />}
+        </main>
       </div>
+
+      {/* Global Command Palette */}
+      <CommandPalette
+        open={paletteOpen}
+        onClose={() => setPaletteOpen(false)}
+        role={user.role}
+        onOpenChat={() => setChatOpen(true)}
+      />
+
+      {/* Global Floating Team Chat */}
+      <FloatingChatDrawer
+        open={chatOpen}
+        onOpenChange={setChatOpen}
+        unreadCount={unreadChat}
+        hideButton={isRouteActive("/chat", pathname)}
+      />
     </div>
   );
 }

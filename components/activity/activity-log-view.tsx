@@ -103,7 +103,7 @@ export function ActivityLogView() {
 
         <a
           href={exportHref}
-          className="inline-flex h-9 items-center gap-2 rounded-lg border border-[var(--border)] bg-white px-3.5 text-sm font-medium text-foreground shadow-xs transition hover:bg-[var(--surface-secondary)]"
+          className="inline-flex h-9 items-center gap-2 rounded-lg border border-[var(--border)] bg-[var(--surface)] px-3.5 text-sm font-medium text-foreground shadow-xs transition hover:bg-[var(--surface-secondary)]"
         >
           <Download className="h-4 w-4 text-brand-cyan" aria-hidden="true" />
           Export CSV
@@ -111,7 +111,7 @@ export function ActivityLogView() {
       </div>
 
       {/* Filter bar */}
-      <div className="flex flex-wrap items-end gap-3 rounded-xl border border-[var(--border)] bg-white p-4 shadow-xs">
+      <div className="flex flex-wrap items-end gap-3 rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4 shadow-xs">
         <div className="flex items-center gap-1.5 self-center text-xs font-semibold text-[var(--text-secondary)]">
           <Filter className="h-4 w-4" aria-hidden="true" />
           Filters
@@ -122,7 +122,7 @@ export function ActivityLogView() {
           <select
             value={userId}
             onChange={(e) => handleFilterChange(() => setUserId(e.target.value))}
-            className="h-9 rounded-lg border border-[var(--border)] bg-white px-2.5 text-xs"
+            className="h-9 rounded-lg border border-[var(--border)] bg-[var(--surface)] px-2.5 text-xs"
           >
             <option value="">All users</option>
             {(data?.actors ?? []).map((a) => (
@@ -140,7 +140,7 @@ export function ActivityLogView() {
             onChange={(e) =>
               handleFilterChange(() => setEventType(e.target.value))
             }
-            className="h-9 rounded-lg border border-[var(--border)] bg-white px-2.5 text-xs"
+            className="h-9 rounded-lg border border-[var(--border)] bg-[var(--surface)] px-2.5 text-xs"
           >
             <option value="">All events</option>
             {(data?.event_types ?? []).map((t) => (
@@ -202,7 +202,7 @@ export function ActivityLogView() {
         <button
           type="button"
           onClick={resetFilters}
-          className="inline-flex h-9 items-center gap-1.5 rounded-lg border border-[var(--border)] bg-white px-3 text-xs font-medium text-foreground hover:bg-[var(--surface-secondary)]"
+          className="inline-flex h-9 items-center gap-1.5 rounded-lg border border-[var(--border)] bg-[var(--surface)] px-3 text-xs font-medium text-foreground hover:bg-[var(--surface-secondary)]"
         >
           <RotateCcw className="h-3.5 w-3.5" aria-hidden="true" />
           Reset
@@ -217,13 +217,13 @@ export function ActivityLogView() {
           {error.message}
         </div>
       ) : isLoading && items.length === 0 ? (
-        <div className="h-48 animate-pulse rounded-xl bg-white" />
+        <div className="h-48 animate-pulse rounded-xl bg-[var(--surface)]" />
       ) : items.length === 0 ? (
-        <div className="rounded-xl border border-[var(--border)] bg-white p-8 text-center text-sm text-[var(--text-secondary)]">
+        <div className="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-8 text-center text-sm text-[var(--text-secondary)]">
           No activity entries match your filters.
         </div>
       ) : (
-        <div className="divide-y divide-[var(--border)] rounded-xl border border-[var(--border)] bg-white shadow-xs">
+        <div className="divide-y divide-[var(--border)] rounded-xl border border-[var(--border)] bg-[var(--surface)] shadow-xs">
           {items.map((item) => (
             <div
               key={item.id}
@@ -269,7 +269,7 @@ export function ActivityLogView() {
               setOlderPages(items);
               setCursor(data.next_cursor ?? undefined);
             }}
-            className="inline-flex h-9 items-center gap-2 rounded-lg border border-[var(--border)] bg-white px-4 text-xs font-medium text-foreground hover:bg-[var(--surface-secondary)] disabled:opacity-50"
+            className="inline-flex h-9 items-center gap-2 rounded-lg border border-[var(--border)] bg-[var(--surface)] px-4 text-xs font-medium text-foreground hover:bg-[var(--surface-secondary)] disabled:opacity-50"
           >
             {isFetching ? "Loading…" : "Load older activity"}
           </button>

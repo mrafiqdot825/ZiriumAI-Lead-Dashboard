@@ -1,10 +1,15 @@
 @import "tailwindcss";
 
+@custom-variant dark (&:where(.dark, .dark *));
+
 :root {
-  /* Backgrounds */
+  /* Backgrounds — main branch Zirium palette */
   --background: #f2fafc;
   --surface: #ffffff;
   --surface-secondary: #eaf5f8;
+  --surface-hover: #f2fafc;
+  --border: #d9eaf0;
+  --border-strong: #b7d7e2;
 
   /* Brand */
   --brand-cyan: #0e7fa3;
@@ -17,21 +22,103 @@
   /* Typography */
   --foreground: #063545;
   --text-secondary: #52717d;
+  --text-muted: #6c8994;
   --text-on-brand: #ffffff;
-
-  /* Borders */
-  --border: #d9eaf0;
 
   /* Interactive states */
   --primary: var(--brand-cyan);
   --primary-hover: var(--brand-cyan-deep);
+  --primary-soft: rgba(14, 127, 163, 0.12);
+  --primary-foreground: #ffffff;
   --accent: var(--brand-blue);
   --accent-foreground: var(--foreground);
+  --ring: var(--brand-blue);
+
+  /* Semantic status colors (used ONLY for lead status badges & alerts) */
+  --status-success-bg: #ecfdf5;
+  --status-success-fg: #047857;
+  --status-success-border: #a7f3d0;
+
+  --status-warning-bg: #fffbeb;
+  --status-warning-fg: #b45309;
+  --status-warning-border: #fde68a;
+
+  --status-danger-bg: #fef2f2;
+  --status-danger-fg: #b91c1c;
+  --status-danger-border: #fecaca;
+
+  --status-info-bg: #eff6ff;
+  --status-info-fg: #1d4ed8;
+  --status-info-border: #bfdbfe;
+
+  --status-neutral-bg: #eaf5f8;
+  --status-neutral-fg: #063545;
+  --status-neutral-border: #d9eaf0;
+}
+
+.dark {
+  /* Neutrals — Dark (harmonious deep cyan/teal) */
+  --background: #061820;
+  --surface: #0a222d;
+  --surface-secondary: #102e3c;
+  --surface-hover: #143646;
+  --border: #193d4d;
+  --border-strong: #245266;
+
+  /* Brand — Dark */
+  --brand-cyan: #22b1df;
+  --brand-cyan-deep: #095c77;
+  --brand-blue: #41c6f1;
+  --brand-blue-hover: #64d3f6;
+  --brand-accent: #0a222d;
+  --brand-ink: #063545;
+
+  /* Typography */
+  --foreground: #f2fafc;
+  --text-secondary: #9cc0cd;
+  --text-muted: #6f95a3;
+  --text-on-brand: #ffffff;
+
+  /* Interactive states */
+  --primary: #22b1df;
+  --primary-hover: #41c6f1;
+  --primary-soft: rgba(65, 198, 241, 0.16);
+  --primary-foreground: #041d27;
+  --accent: var(--brand-blue);
+  --accent-foreground: #063545;
+  --ring: #41c6f1;
+
+  /* Semantic status colors — Dark */
+  --status-success-bg: rgba(16, 185, 129, 0.16);
+  --status-success-fg: #6ee7b7;
+  --status-success-border: rgba(16, 185, 129, 0.35);
+
+  --status-warning-bg: rgba(245, 158, 11, 0.16);
+  --status-warning-fg: #fcd34d;
+  --status-warning-border: rgba(245, 158, 11, 0.35);
+
+  --status-danger-bg: rgba(239, 68, 68, 0.16);
+  --status-danger-fg: #fca5a5;
+  --status-danger-border: rgba(239, 68, 68, 0.35);
+
+  --status-info-bg: rgba(65, 198, 241, 0.16);
+  --status-info-fg: #7dd9f7;
+  --status-info-border: rgba(65, 198, 241, 0.35);
+
+  --status-neutral-bg: #102e3c;
+  --status-neutral-fg: #cde4ec;
+  --status-neutral-border: #1f4a5c;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-surface: var(--surface);
+  --color-surface-secondary: var(--surface-secondary);
+  --color-border-subtle: var(--border);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-soft: var(--primary-soft);
   --color-brand-cyan: var(--brand-cyan);
   --color-brand-cyan-deep: var(--brand-cyan-deep);
   --color-brand-blue: var(--brand-blue);
@@ -52,5 +139,14 @@ body {
 body {
   background-color: var(--background);
   color: var(--foreground);
-  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans), -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Global accessible focus ring */
+:where(button, a, input, select, textarea, [tabindex]):focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
 }

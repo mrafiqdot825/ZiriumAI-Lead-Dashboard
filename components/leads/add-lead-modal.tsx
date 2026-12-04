@@ -26,6 +26,7 @@ import {
   transformSheetToLeads,
   type ColumnAssignment,
 } from "@/lib/import-client/mapper";
+import { attachAccountToLeads } from "@/lib/import-client/attach-account";
 import {
   extractLeadEmailsClient,
   fetchExistingEmailsForLeads,
@@ -37,36 +38,6 @@ import { ALLOWED_CHANNELS } from "@/lib/leads/filters";
 const BATCH_SIZE = 200;
 
 type AddMode = "manual" | "drop";
-
-function attachAccountToLeads(
-  leads: Record<string, unknown>[],
-  accountName: string,
-  platform: string,
-): Record<string, unknown>[] {
-  return leads.map((lead) => {
-    const rawEvents = Array.isArray(lead.channel_events)
-      ? (lead.channel_events as Array<Record<string, unknown>>)
-      : [];
-    const existingEvents = [...rawEvents];
-    const matchIdx = existingEvents.findIndex((ev) => ev.channel === platform);
-    if (matchIdx >= 0) {
-      existingEvents[matchIdx] = {
-        ...existingEvents[matchIdx],
-        account: existingEvents[matchIdx].account || accountName,
-      };
-    } else {
-      existingEvents.push({
-        channel: platform,
-        status: "new",
-        account: accountName,
-      });
-    }
-    return {
-      ...lead,
-      channel_events: existingEvents,
-    };
-  });
-}
 
 export function AddLeadModal({
   open,
@@ -397,7 +368,7 @@ export function AddLeadModal({
       aria-modal="true"
       aria-labelledby="add-lead-title"
     >
-      <div className="max-h-[90vh] w-full max-w-xl overflow-y-auto rounded-xl border border-[var(--border)] bg-white p-6 shadow-xl">
+      <div className="max-h-[90vh] w-full max-w-xl overflow-y-auto rounded-xl border border-[var(--border)] bg-[var(--surface)] p-6 shadow-xl">
         <div className="flex items-center justify-between border-b border-[var(--border)] pb-3">
           <div>
             <h2 id="add-lead-title" className="text-lg font-semibold text-foreground">
@@ -426,7 +397,7 @@ export function AddLeadModal({
             onClick={() => setMode("manual")}
             className={`inline-flex h-8 items-center justify-center gap-1.5 rounded-md text-xs font-semibold transition ${
               mode === "manual"
-                ? "bg-white text-brand-cyan-deep shadow-2xs"
+                ? "bg-[var(--surface)] text-brand-cyan-deep shadow-2xs"
                 : "text-[var(--text-secondary)] hover:text-foreground"
             }`}
           >
@@ -438,7 +409,7 @@ export function AddLeadModal({
             onClick={() => setMode("drop")}
             className={`inline-flex h-8 items-center justify-center gap-1.5 rounded-md text-xs font-semibold transition ${
               mode === "drop"
-                ? "bg-white text-brand-cyan-deep shadow-2xs"
+                ? "bg-[var(--surface)] text-brand-cyan-deep shadow-2xs"
                 : "text-[var(--text-secondary)] hover:text-foreground"
             }`}
           >
@@ -508,7 +479,7 @@ export function AddLeadModal({
                       onChange={(e) =>
                         configureSheet(workbook, Number(e.target.value))
                       }
-                      className="h-8 rounded-lg border border-[var(--border)] bg-white px-2 text-xs"
+                      className="h-8 rounded-lg border border-[var(--border)] bg-[var(--surface)] px-2 text-xs"
                     >
                       {workbook.sheets.map((sh, i) => (
                         <option key={sh.name} value={i}>
@@ -539,7 +510,7 @@ export function AddLeadModal({
                               [u.raw]: e.target.value,
                             }))
                           }
-                          className="h-7 rounded border border-amber-300 bg-white px-2 text-xs"
+                          className="h-7 rounded border border-amber-300 bg-[var(--surface)] px-2 text-xs"
                         >
                           <option value="">Select status…</option>
                           {CANONICAL_STATUSES.map((cs) => (
@@ -566,13 +537,13 @@ export function AddLeadModal({
                               [u.raw]: e.target.value.toUpperCase(),
                             }))
                           }
-                          className="h-7 w-24 rounded border border-amber-300 bg-white px-2 text-xs uppercase"
+                          className="h-7 w-24 rounded border border-amber-300 bg-[var(--surface)] px-2 text-xs uppercase"
                         />
                       </div>
                     ))}
                   </div>
                 ) : (
-                  <div className="overflow-x-auto rounded-lg border border-[var(--border)] bg-white">
+                  <div className="overflow-x-auto rounded-lg border border-[var(--border)] bg-[var(--surface)]">
                     <table className="w-full text-left text-[11px]">
                       <thead className="border-b border-[var(--border)] bg-[var(--surface-secondary)] text-[var(--text-secondary)]">
                         <tr>
@@ -636,7 +607,7 @@ export function AddLeadModal({
                   <button
                     type="button"
                     onClick={() => setWorkbook(null)}
-                    className="inline-flex h-8 items-center rounded-lg border border-[var(--border)] bg-white px-3 text-xs font-medium"
+                    className="inline-flex h-8 items-center rounded-lg border border-[var(--border)] bg-[var(--surface)] px-3 text-xs font-medium"
                   >
                     Clear
                   </button>
@@ -686,7 +657,7 @@ export function AddLeadModal({
                   id="lead-type"
                   value={leadType}
                   onChange={(e) => setLeadType(e.target.value as "person" | "business" | "unknown")}
-                  className="mt-1 w-full rounded-lg border border-[var(--border)] bg-white px-3 py-2 text-sm text-foreground"
+                  className="mt-1 w-full rounded-lg border border-[var(--border)] bg-[var(--surface)] px-3 py-2 text-sm text-foreground"
                 >
                   <option value="person">Person</option>
                   <option value="business">Business</option>
@@ -806,7 +777,7 @@ export function AddLeadModal({
                   value={lockedAccount?.platform ?? channel}
                   disabled={Boolean(lockedAccount)}
                   onChange={(e) => setChannel(e.target.value)}
-                  className="mt-1 w-full rounded-lg border border-[var(--border)] bg-white px-3 py-2 text-sm capitalize text-foreground disabled:bg-[var(--surface-secondary)]"
+                  className="mt-1 w-full rounded-lg border border-[var(--border)] bg-[var(--surface)] px-3 py-2 text-sm capitalize text-foreground disabled:bg-[var(--surface-secondary)]"
                 >
                   {ALLOWED_CHANNELS.map((ch) => (
                     <option key={ch} value={ch}>
@@ -824,7 +795,7 @@ export function AddLeadModal({
                   id="lead-status"
                   value={statusCode}
                   onChange={(e) => setStatusCode(e.target.value)}
-                  className="mt-1 w-full rounded-lg border border-[var(--border)] bg-white px-3 py-2 text-sm text-foreground"
+                  className="mt-1 w-full rounded-lg border border-[var(--border)] bg-[var(--surface)] px-3 py-2 text-sm text-foreground"
                 >
                   {(bootstrap?.statuses ?? []).map((st) => (
                     <option key={st.id} value={st.code}>

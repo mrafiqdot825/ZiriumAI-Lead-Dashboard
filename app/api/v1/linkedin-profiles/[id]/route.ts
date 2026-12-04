@@ -97,18 +97,50 @@ export async function GET(
             where l.account_id = a.id
               and f.state = 'open'
               and f.due_on <= (now() at time zone $2)::date) as follow_ups_due,
-           (select count(*)::int
-            from interaction i
-            where i.account_id = a.id
-              and i.channel = 'linkedin'
-              and i.direction = 'out'
-              and (i.happened_at at time zone $2)::date = (now() at time zone $2)::date) as daily_used,
-           (select count(*)::int
-            from interaction i
-            where i.account_id = a.id
-              and i.channel = 'linkedin'
-              and i.direction = 'out'
-              and (i.happened_at at time zone $2)::date >= date_trunc('week', (now() at time zone $2))::date) as weekly_used
+           (select count(*)::int from (
+              select i.lead_id
+              from interaction i
+              where i.account_id = a.id
+                and i.channel = 'linkedin'
+                and i.direction = 'out'
+                and (i.happened_at at time zone $2)::date = (now() at time zone $2)::date
+              union
+              select l.id as lead_id
+              from lead l
+              where l.account_id = a.id
+                and l.deleted_at is null
+                and (
+                  (l.created_at at time zone $2)::date = (now() at time zone $2)::date
+                  or exists (
+                    select 1 from lead_channel lc
+                    where lc.lead_id = l.id
+                      and lc.account_id = a.id
+                      and lc.date_contacted = (now() at time zone $2)::date
+                  )
+                )
+            ) d_used) as daily_used,
+           (select count(*)::int from (
+              select i.lead_id
+              from interaction i
+              where i.account_id = a.id
+                and i.channel = 'linkedin'
+                and i.direction = 'out'
+                and (i.happened_at at time zone $2)::date >= date_trunc('week', (now() at time zone $2))::date
+              union
+              select l.id as lead_id
+              from lead l
+              where l.account_id = a.id
+                and l.deleted_at is null
+                and (
+                  (l.created_at at time zone $2)::date >= date_trunc('week', (now() at time zone $2))::date
+                  or exists (
+                    select 1 from lead_channel lc
+                    where lc.lead_id = l.id
+                      and lc.account_id = a.id
+                      and lc.date_contacted >= date_trunc('week', (now() at time zone $2))::date
+                  )
+                )
+            ) w_used) as weekly_used
          from account a
          left join app_user ou on ou.id = a.owner_user_id
          where a.id = $1 and a.platform = 'linkedin'`,
@@ -227,7 +259,8 @@ export async function PATCH(
       if (existing.rows.length === 0) return { kind: "not_found" as const };
       const cur = existing.rows[0];
 
-      const canAssignUsers = auth.user.role === "admin";
+      const canAssignUsers =
+        auth.user.role === "admin" || auth.user.role === "manager";
       let nextOwnerId =
         cur.owner_user_id !== null ? Number(cur.owner_user_id) : null;
 

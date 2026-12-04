@@ -2,30 +2,43 @@
 
 import { useMemo, useState } from "react";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { useQueryClient } from "@tanstack/react-query";
 import {
   AlertTriangle,
-  Ban,
   Bookmark,
   BookmarkPlus,
   CalendarClock,
   Check,
   ChevronLeft,
   ChevronRight,
-  CircleDashed,
   Columns3,
   Download,
   Inbox,
   MailX,
-  PauseCircle,
   Plus,
   RotateCcw,
   Search,
   SlidersHorizontal,
   Trash2,
+  Users,
   Video,
   X,
 } from "lucide-react";
+import { AddLeadModal } from "@/components/leads/add-lead-modal";
+import { useToast } from "@/components/providers/toast-provider";
+import {
+  Button,
+  buttonClasses,
+  DataTableContainer,
+  DataTableHeaderRow,
+  DropdownMenu,
+  EmptyState,
+  ErrorState,
+  PageHeader,
+  StatusBadge,
+  TableSkeleton,
+} from "@/components/ui";
 import {
   buildLeadsSearchParams,
   prefetchLeadDetail,
@@ -35,66 +48,91 @@ import {
   useDeleteSavedView,
   useLeadFacets,
   useLeads,
-  useLeadSearch,
 } from "@/lib/api/queries";
 import type { LeadListFilters, LeadListRow } from "@/lib/api/types";
 import { ALLOWED_CHANNELS, type LeadSort } from "@/lib/leads/filters";
-import { AddLeadModal } from "./add-lead-modal";
-import { useToast } from "@/components/providers/toast-provider";
 
 type ColumnKey =
   | "company"
-  | "country"
   | "status"
+  | "account"
+  | "owner"
+  | "last_activity"
   | "email"
   | "phone"
-  | "account"
+  | "country"
   | "follow_up"
   | "flags";
 
 const ALL_COLUMNS: Array<{ key: ColumnKey; label: string }> = [
   { key: "company", label: "Company" },
-  { key: "country", label: "Country" },
   { key: "status", label: "Status" },
+  { key: "account", label: "Account" },
+  { key: "owner", label: "Owner" },
+  { key: "last_activity", label: "Last activity" },
   { key: "email", label: "Email" },
   { key: "phone", label: "Phone" },
-  { key: "account", label: "Account" },
-  { key: "follow_up", label: "Next Follow-up" },
+  { key: "country", label: "Country" },
+  { key: "follow_up", label: "Next follow-up" },
   { key: "flags", label: "Flags" },
 ];
 
-const FLAG_LABELS: Record<string, string> = {
-  email_generic: "Generic mailbox (never auto-merged)",
-  phone_country_unknown: "Phone missing country code",
-  phone_assumed_plus_prefix: "Phone assumed + prefix",
-  website_is_social_page: "Website points to a social page",
-  conflict_shared_key: "Shared contact key with another name",
-};
+// Default 6 columns total: Name (always shown) + 5 below
+const DEFAULT_COLUMNS: ColumnKey[] = [
+  "company",
+  "status",
+  "account",
+  "owner",
+  "last_activity",
+];
+
+function formatRelativeDate(iso: string | null): string {
+  if (!iso) return "—";
+  try {
+    return new Intl.DateTimeFormat("en-GB", {
+      day: "2-digit",
+      month: "short",
+    }).format(new Date(iso));
+  } catch {
+    return iso.slice(0, 10);
+  }
+}
 
 interface LeadRegisterViewProps {
   title: string;
   subtitle?: string;
+  hideHeader?: boolean;
   lockedAccountId?: number;
   lockedSourceListId?: number;
   initialViewId?: number;
+  initialAddOpen?: boolean;
 }
 
 export function LeadRegisterView({
   title,
   subtitle,
+  hideHeader = false,
   lockedAccountId,
   lockedSourceListId,
   initialViewId,
+  initialAddOpen = false,
 }: LeadRegisterViewProps) {
+  const router = useRouter();
   const queryClient = useQueryClient();
   const toast = useToast();
   const { data: bootstrap } = useBootstrap();
+
   const canWrite = bootstrap?.user.role !== "marketing";
   const canAddLead =
     canWrite ||
     Boolean(
       lockedAccountId &&
         bootstrap?.accounts.some((a) => a.id === lockedAccountId),
+    ) ||
+    Boolean(
+      !lockedAccountId &&
+        bootstrap?.user.role === "marketing" &&
+        (bootstrap?.accounts.length ?? 0) > 0,
     );
 
   // Filter & pagination state
@@ -102,6 +140,7 @@ export function LeadRegisterView({
   const [channel, setChannel] = useState<string>("");
   const [country, setCountry] = useState<string>("");
   const [tag, setTag] = useState<string>("");
+  const [sourceListId, setSourceListId] = useState<number | undefined>(undefined);
   const [needsReview, setNeedsReview] = useState<boolean | undefined>(undefined);
   const [doNotContact, setDoNotContact] = useState<boolean | undefined>(undefined);
   const [emailMissing, setEmailMissing] = useState<boolean>(false);
@@ -110,23 +149,20 @@ export function LeadRegisterView({
   const [appliedSearch, setAppliedSearch] = useState<string>("");
   const [sort, setSort] = useState<LeadSort>("-id");
   const [cursorStack, setCursorStack] = useState<Array<string | null>>([null]);
-  const [pageSize, setPageSize] = useState<number>(10);
+  const [pageSize, setPageSize] = useState<number>(25);
   const [activePreset, setActivePreset] = useState<string | null>(null);
 
   // UI controls
   const [density, setDensity] = useState<"comfortable" | "compact">("comfortable");
   const [visibleColumns, setVisibleColumns] = useState<Set<ColumnKey>>(
-    () => new Set<ColumnKey>(["company", "country", "status", "email", "account", "follow_up", "flags"]),
+    () => new Set<ColumnKey>(DEFAULT_COLUMNS),
   );
-  const [showColumnMenu, setShowColumnMenu] = useState(false);
-  const [showAddModal, setShowAddModal] = useState(false);
+  const [showAddModal, setShowAddModal] = useState(initialAddOpen);
   const [selectedIds, setSelectedIds] = useState<Set<number>>(new Set());
   const [bulkAction, setBulkAction] = useState<string>("");
   const [bulkValue, setBulkValue] = useState<string>("");
-  const [bulkStatusMsg, setBulkStatusMsg] = useState<string | null>(null);
   const [savingViewName, setSavingViewName] = useState<string | null>(null);
 
-  // Apply initialViewId from URL if present and matches bootstrap saved_views
   const activeSavedView = useMemo(() => {
     if (!initialViewId || !bootstrap?.saved_views) return null;
     return bootstrap.saved_views.find((v) => v.id === initialViewId) ?? null;
@@ -137,7 +173,7 @@ export function LeadRegisterView({
   const filters: LeadListFilters = useMemo(
     () => ({
       account: lockedAccountId,
-      source_list: lockedSourceListId,
+      source_list: lockedSourceListId ?? sourceListId,
       status: statusId,
       channel: channel || undefined,
       country: country || undefined,
@@ -154,6 +190,7 @@ export function LeadRegisterView({
     [
       lockedAccountId,
       lockedSourceListId,
+      sourceListId,
       statusId,
       channel,
       country,
@@ -169,31 +206,30 @@ export function LeadRegisterView({
     ],
   );
 
-  // Parallel open: leads (R) + facets (S)
-  const { data: leadsData, isLoading: leadsLoading, error: leadsError } = useLeads(filters);
+  const { data, isLoading, error, refetch } = useLeads(filters);
   const { data: facets } = useLeadFacets(filters);
-  const { data: typeAhead } = useLeadSearch(searchInput);
-
   const bulkMutation = useBulkLeads();
   const createViewMutation = useCreateSavedView();
   const deleteViewMutation = useDeleteSavedView();
 
+  const items = useMemo(() => data?.items ?? [], [data?.items]);
   const statuses = useMemo(() => bootstrap?.statuses ?? [], [bootstrap?.statuses]);
   const accounts = useMemo(() => bootstrap?.accounts ?? [], [bootstrap?.accounts]);
-  const tags = useMemo(() => bootstrap?.tags ?? [], [bootstrap?.tags]);
-  const savedViews = useMemo(() => bootstrap?.saved_views ?? [], [bootstrap?.saved_views]);
+  const tags = bootstrap?.tags ?? [];
+  const sourceLists = bootstrap?.source_lists ?? [];
+  const savedViews = bootstrap?.saved_views ?? [];
 
-  const statusById = useMemo(() => {
-    const m = new Map<number, { label: string; color: string | null }>();
-    for (const s of statuses) m.set(s.id, { label: s.label, color: s.color });
-    return m;
-  }, [statuses]);
-
-  const accountById = useMemo(() => {
+  const accountMap = useMemo(() => {
     const m = new Map<number, string>();
     for (const a of accounts) m.set(a.id, a.name);
     return m;
   }, [accounts]);
+
+  const statusKindMap = useMemo(() => {
+    const m = new Map<number, string>();
+    for (const s of statuses) m.set(s.id, s.kind);
+    return m;
+  }, [statuses]);
 
   function resetPagination() {
     setCursorStack([null]);
@@ -205,6 +241,7 @@ export function LeadRegisterView({
     setChannel("");
     setCountry("");
     setTag("");
+    setSourceListId(undefined);
     setNeedsReview(undefined);
     setDoNotContact(undefined);
     setEmailMissing(false);
@@ -212,70 +249,43 @@ export function LeadRegisterView({
     setSearchInput("");
     setAppliedSearch("");
     setActivePreset(null);
+    setSort("-id");
     resetPagination();
   }
 
-  function applyBuiltInPreset(presetKey: string) {
+  function applyPreset(preset: "replied" | "follow_up" | "meetings" | "email_missing") {
     clearAllFilters();
-    setActivePreset(presetKey);
-    const todayStr = new Date().toISOString().slice(0, 10);
-    if (presetKey === "replied") {
-      const s = statuses.find((st) => st.code === "replied");
-      if (s) setStatusId(s.id);
-    } else if (presetKey === "follow_up_due") {
-      setDueBefore(todayStr);
+    if (activePreset === preset) return;
+    setActivePreset(preset);
+    if (preset === "replied") {
+      const st = statuses.find((s) => s.code === "replied");
+      if (st) setStatusId(st.id);
+    } else if (preset === "meetings") {
+      const st = statuses.find((s) => s.code === "meeting_agreed");
+      if (st) setStatusId(st.id);
+    } else if (preset === "follow_up") {
+      setDueBefore(new Date().toISOString().slice(0, 10));
       setSort("next_follow_up_on");
-    } else if (presetKey === "not_contacted") {
-      const s = statuses.find((st) => st.code === "not_contacted");
-      if (s) setStatusId(s.id);
-    } else if (presetKey === "meetings") {
-      const s = statuses.find((st) => st.code === "meeting_agreed");
-      if (s) setStatusId(s.id);
-    } else if (presetKey === "email_missing") {
+    } else if (preset === "email_missing") {
       setEmailMissing(true);
-    } else if (presetKey === "needs_review") {
-      setNeedsReview(true);
-    } else if (presetKey === "parked") {
-      setTag("parked");
     }
   }
 
-  function applySavedFilter(filter: Record<string, unknown>, label: string) {
+  function applySavedView(filterObj: Record<string, unknown>) {
     clearAllFilters();
-    setActivePreset(label);
-    if (typeof filter.status === "number") setStatusId(filter.status);
-    if (typeof filter.channel === "string") setChannel(filter.channel);
-    if (typeof filter.country === "string") setCountry(filter.country);
-    if (typeof filter.tag === "string") setTag(filter.tag);
-    if (typeof filter.needs_review === "boolean") setNeedsReview(filter.needs_review);
-    if (typeof filter.do_not_contact === "boolean") setDoNotContact(filter.do_not_contact);
-    if (filter.email_missing === true) setEmailMissing(true);
-    if (typeof filter.due_before === "string") setDueBefore(filter.due_before);
-    if (typeof filter.q === "string") {
-      setSearchInput(filter.q);
-      setAppliedSearch(filter.q);
+    if (typeof filterObj.status === "number") setStatusId(filterObj.status);
+    if (typeof filterObj.channel === "string") setChannel(filterObj.channel);
+    if (typeof filterObj.country === "string") setCountry(filterObj.country);
+    if (typeof filterObj.tag === "string") setTag(filterObj.tag);
+    if (typeof filterObj.source_list === "number") setSourceListId(filterObj.source_list);
+    if (typeof filterObj.needs_review === "boolean") setNeedsReview(filterObj.needs_review);
+    if (typeof filterObj.do_not_contact === "boolean") setDoNotContact(filterObj.do_not_contact);
+    if (filterObj.email_missing === true) setEmailMissing(true);
+    if (typeof filterObj.due_before === "string") setDueBefore(filterObj.due_before);
+    if (typeof filterObj.q === "string") {
+      setSearchInput(filterObj.q);
+      setAppliedSearch(filterObj.q);
     }
-  }
-
-  const items: LeadListRow[] = leadsData?.items ?? [];
-  const allVisibleSelected =
-    items.length > 0 && items.every((row) => selectedIds.has(row.id));
-
-  function toggleSelectAll() {
-    if (allVisibleSelected) {
-      setSelectedIds(new Set());
-    } else {
-      setSelectedIds(new Set(items.map((r) => r.id)));
-    }
-  }
-
-  function toggleRow(id: number) {
-    setSelectedIds((prev) => {
-      const next = new Set(prev);
-      if (next.has(id)) next.delete(id);
-      else next.add(id);
-      return next;
-    });
   }
 
   function toggleColumn(key: ColumnKey) {
@@ -287,753 +297,926 @@ export function LeadRegisterView({
     });
   }
 
-  async function handleRunBulk() {
-    if (selectedIds.size === 0 || !bulkAction) return;
-    setBulkStatusMsg(null);
-    const ids = Array.from(selectedIds);
+  const allOnPageSelected =
+    items.length > 0 && items.every((row) => selectedIds.has(row.id));
 
+  function toggleSelectAll() {
+    if (allOnPageSelected) {
+      setSelectedIds(new Set());
+    } else {
+      setSelectedIds(new Set(items.map((r) => r.id)));
+    }
+  }
+
+  function toggleSelectRow(id: number) {
+    setSelectedIds((prev) => {
+      const next = new Set(prev);
+      if (next.has(id)) next.delete(id);
+      else next.add(id);
+      return next;
+    });
+  }
+
+  async function handleRunBulk() {
+    const ids = Array.from(selectedIds);
+    if (ids.length === 0 || !bulkAction) return;
     try {
-      if (bulkAction === "add_tag" && bulkValue.trim()) {
-        const res = await bulkMutation.mutateAsync({
-          lead_ids: ids,
-          action: "add_tag",
-          tag: bulkValue.trim(),
-        });
-        const msg = `Added tag to ${res.updated} leads.`;
-        setBulkStatusMsg(msg);
-        toast.success(msg);
-      } else if (bulkAction === "remove_tag" && bulkValue.trim()) {
-        const res = await bulkMutation.mutateAsync({
-          lead_ids: ids,
-          action: "remove_tag",
-          tag: bulkValue.trim(),
-        });
-        const msg = `Removed tag from ${res.updated} leads.`;
-        setBulkStatusMsg(msg);
-        toast.info(msg);
-      } else if (bulkAction === "set_account") {
-        const res = await bulkMutation.mutateAsync({
+      if (bulkAction === "set_account") {
+        await bulkMutation.mutateAsync({
           lead_ids: ids,
           action: "set_account",
           account_id: bulkValue ? Number(bulkValue) : null,
         });
-        const msg = `Updated account on ${res.updated} leads.`;
-        setBulkStatusMsg(msg);
-        toast.success(msg);
-      } else if (bulkAction === "dnc_on") {
-        const res = await bulkMutation.mutateAsync({
+      } else if (bulkAction === "add_tag" && bulkValue.trim()) {
+        await bulkMutation.mutateAsync({
+          lead_ids: ids,
+          action: "add_tag",
+          tag: bulkValue.trim().toLowerCase(),
+        });
+      } else if (bulkAction === "set_status" && bulkValue) {
+        await bulkMutation.mutateAsync({
+          lead_ids: ids,
+          action: "set_channel_status",
+          channel: channel || "linkedin",
+          status_id: Number(bulkValue),
+        });
+      } else if (bulkAction === "set_follow_up" && bulkValue) {
+        await bulkMutation.mutateAsync({
+          lead_ids: ids,
+          action: "set_follow_up",
+          due_on: bulkValue,
+        });
+      } else if (bulkAction === "dnc_on" || bulkAction === "dnc_off") {
+        await bulkMutation.mutateAsync({
           lead_ids: ids,
           action: "set_do_not_contact",
-          do_not_contact: true,
+          do_not_contact: bulkAction === "dnc_on",
         });
-        const msg = `Marked ${res.updated} leads as do-not-contact.`;
-        setBulkStatusMsg(msg);
-        toast.warning(msg);
-      } else if (bulkAction === "dnc_off") {
-        const res = await bulkMutation.mutateAsync({
-          lead_ids: ids,
-          action: "set_do_not_contact",
-          do_not_contact: false,
-        });
-        const msg = `Cleared do-not-contact on ${res.updated} leads.`;
-        setBulkStatusMsg(msg);
-        toast.success(msg);
       } else {
         return;
       }
+      toast.success(`Updated ${ids.length} lead${ids.length === 1 ? "" : "s"}.`);
       setSelectedIds(new Set());
       setBulkAction("");
       setBulkValue("");
     } catch (err) {
-      const msg = err instanceof Error ? err.message : "Bulk update failed.";
-      setBulkStatusMsg(msg);
-      toast.error(msg);
+      toast.error(err instanceof Error ? err.message : "Bulk update failed.");
     }
   }
 
   async function handleSaveCurrentView() {
-    if (!savingViewName?.trim()) return;
+    if (!savingViewName || !savingViewName.trim()) return;
     const filterPayload: Record<string, unknown> = {};
     if (statusId !== undefined) filterPayload.status = statusId;
     if (channel) filterPayload.channel = channel;
     if (country) filterPayload.country = country;
     if (tag) filterPayload.tag = tag;
+    if (sourceListId !== undefined) filterPayload.source_list = sourceListId;
     if (needsReview !== undefined) filterPayload.needs_review = needsReview;
     if (doNotContact !== undefined) filterPayload.do_not_contact = doNotContact;
     if (emailMissing) filterPayload.email_missing = true;
     if (dueBefore) filterPayload.due_before = dueBefore;
     if (appliedSearch) filterPayload.q = appliedSearch;
 
-    await createViewMutation.mutateAsync({
-      name: savingViewName.trim(),
-      filter: filterPayload,
-      shared: false,
-    });
-    setSavingViewName(null);
+    try {
+      await createViewMutation.mutateAsync({
+        name: savingViewName.trim(),
+        filter: filterPayload,
+      });
+      toast.success(`Saved view "${savingViewName.trim()}".`);
+      setSavingViewName(null);
+    } catch (err) {
+      toast.error(err instanceof Error ? err.message : "Could not save view.");
+    }
   }
 
-  const exportUrl = useMemo(() => {
-    const qs = buildLeadsSearchParams({ ...filters, cursor: undefined, limit: undefined }).toString();
-    return `/api/v1/leads/export.csv${qs ? `?${qs}` : ""}`;
-  }, [filters]);
+  const activeFilterCount =
+    (statusId !== undefined ? 1 : 0) +
+    (channel ? 1 : 0) +
+    (country ? 1 : 0) +
+    (tag ? 1 : 0) +
+    (sourceListId !== undefined ? 1 : 0) +
+    (doNotContact !== undefined ? 1 : 0) +
+    (needsReview !== undefined ? 1 : 0) +
+    (emailMissing ? 1 : 0) +
+    (dueBefore ? 1 : 0);
 
-  const cellPad = density === "compact" ? "px-3 py-1.5" : "px-3 py-3";
+  const exportQs = buildLeadsSearchParams({
+    ...filters,
+    cursor: undefined,
+    limit: undefined,
+  }).toString();
+  const exportHref = `/api/v1/leads/export.csv${exportQs ? `?${exportQs}` : ""}`;
+
+  const cellPad = density === "compact" ? "px-3 py-2" : "px-4 py-3";
+
+  function renderLeadOwner(row: LeadListRow): string {
+    if (!row.owner_user_id) return "—";
+    if (bootstrap?.user.id === row.owner_user_id) return bootstrap.user.name;
+    return `User #${row.owner_user_id}`;
+  }
 
   return (
     <div className="w-full space-y-4">
-      {/* Page Header */}
-      <div className="flex flex-wrap items-center justify-between gap-3">
-        <div>
-          <h1 className="text-2xl font-semibold tracking-tight text-foreground">{title}</h1>
-          {subtitle ? (
-            <p className="mt-0.5 text-sm text-[var(--text-secondary)]">{subtitle}</p>
-          ) : null}
-          {activeSavedView ? (
-            <button
-              type="button"
-              onClick={() => applySavedFilter(activeSavedView.filter, activeSavedView.name)}
-              className="mt-1 text-xs font-medium text-brand-cyan-deep underline"
-            >
-              Apply view &ldquo;{activeSavedView.name}&rdquo;
-            </button>
-          ) : null}
-        </div>
+      {!hideHeader ? (
+        <PageHeader
+          title={title}
+          description={subtitle}
+          actions={
+            canAddLead ? (
+              <Button variant="primary" size="md" onClick={() => setShowAddModal(true)}>
+                <Plus className="h-4 w-4" aria-hidden="true" />
+                Add Lead
+              </Button>
+            ) : null
+          }
+        />
+      ) : null}
 
-        <div className="flex flex-wrap items-center gap-2">
-          <a
-            href={exportUrl}
-            className="inline-flex h-9 shrink-0 items-center justify-center gap-1.5 whitespace-nowrap rounded-lg border border-[var(--border)] bg-white px-3.5 text-xs font-semibold text-foreground shadow-xs transition hover:bg-[var(--surface-secondary)]"
-          >
-            <Download className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-            Export CSV
-          </a>
-
-          {canAddLead ? (
-            <button
-              type="button"
-              onClick={() => setShowAddModal(true)}
-              className="inline-flex h-9 shrink-0 items-center justify-center gap-1.5 whitespace-nowrap rounded-lg bg-brand-cyan px-4 text-xs font-semibold text-white shadow-xs transition hover:bg-brand-cyan-deep"
-            >
-              <Plus className="h-4 w-4 shrink-0" aria-hidden="true" />
-              Add Lead
-            </button>
-          ) : null}
-        </div>
-      </div>
-
-      {/* Default & Saved View Chips */}
-      <div className="flex flex-wrap items-center gap-2">
-        {[
-          { key: "replied", label: "Replied – needs answer", icon: Inbox },
-          { key: "follow_up_due", label: "Follow-up due", icon: CalendarClock },
-          { key: "not_contacted", label: "Not yet contacted", icon: CircleDashed },
-          { key: "meetings", label: "Meetings", icon: Video },
-          { key: "email_missing", label: "Email missing", icon: MailX },
-          { key: "needs_review", label: "Needs review", icon: AlertTriangle },
-          { key: "parked", label: "Parked", icon: PauseCircle },
-        ].map((preset) => {
-          const PresetIcon = preset.icon;
-          const isActive = activePreset === preset.key;
-          return (
-            <button
-              key={preset.key}
-              type="button"
-              onClick={() => applyBuiltInPreset(preset.key)}
-              className={
-                isActive
-                  ? "inline-flex h-8 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full bg-brand-cyan px-3.5 text-xs font-semibold text-white shadow-xs transition"
-                  : "inline-flex h-8 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border border-[var(--border)] bg-white px-3.5 text-xs font-medium text-foreground transition hover:bg-[var(--surface-secondary)]"
-              }
-            >
-              <PresetIcon className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-              {preset.label}
-            </button>
-          );
-        })}
-
-        {savedViews.map((v) => (
-          <span
-            key={v.id}
-            className="inline-flex h-8 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border border-brand-cyan/30 bg-brand-cyan/10 px-3 text-xs font-medium text-brand-cyan-deep"
-          >
-            <Bookmark className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-            <button
-              type="button"
-              onClick={() => applySavedFilter(v.filter, v.name)}
-              className="hover:underline"
-            >
-              {v.name}
-            </button>
-            <button
-              type="button"
-              aria-label={`Delete saved view ${v.name}`}
-              onClick={() => void deleteViewMutation.mutateAsync(v.id)}
-              className="rounded-full p-0.5 transition hover:bg-brand-cyan/20"
-            >
-              <Trash2 className="h-3 w-3" />
-            </button>
+      {activeSavedView ? (
+        <div className="flex items-center justify-between rounded-xl border border-[var(--border)] bg-[var(--primary-soft)] px-3.5 py-2 text-xs text-[var(--foreground)]">
+          <span className="flex items-center gap-2 font-medium">
+            <Bookmark className="h-3.5 w-3.5 text-[var(--primary)]" aria-hidden="true" />
+            Saved view: {activeSavedView.name}
           </span>
-        ))}
-
-        {savingViewName !== null ? (
-          <span className="inline-flex h-8 shrink-0 items-center gap-1.5 rounded-full border border-brand-cyan/40 bg-white px-3">
-            <input
-              value={savingViewName}
-              onChange={(e) => setSavingViewName(e.target.value)}
-              placeholder="View name…"
-              className="w-28 bg-transparent text-xs text-foreground focus:outline-none"
-            />
-            <button
-              type="button"
-              onClick={() => void handleSaveCurrentView()}
-              className="inline-flex items-center gap-0.5 text-xs font-semibold text-brand-cyan-deep hover:underline"
-            >
-              <Check className="h-3.5 w-3.5" aria-hidden="true" />
-              Save
-            </button>
-            <button
-              type="button"
-              onClick={() => setSavingViewName(null)}
-              aria-label="Cancel save view"
-              className="text-[var(--text-secondary)] hover:text-foreground"
-            >
-              <X className="h-3.5 w-3.5" />
-            </button>
-          </span>
-        ) : (
-          <button
-            type="button"
-            onClick={() => setSavingViewName("")}
-            className="inline-flex h-8 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border border-dashed border-[var(--border)] bg-white px-3 text-xs font-medium text-[var(--text-secondary)] transition hover:border-brand-cyan/50 hover:text-foreground"
+          <Button
+            variant="ghost"
+            size="sm"
+            onClick={() => applySavedView(activeSavedView.filter)}
           >
-            <BookmarkPlus className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-            Save view
-          </button>
-        )}
-      </div>
+            Apply filters
+          </Button>
+        </div>
+      ) : null}
 
-      {/* Search & Filter Bar */}
-      <div className="space-y-3 rounded-xl border border-[var(--border)] bg-white p-3.5 shadow-xs">
-        <div className="flex flex-wrap items-center gap-2">
-          {/* Type-ahead search */}
-          <div className="relative min-w-[240px] flex-1">
+      {/* Simplified single-row toolbar: Search + 1 Filters popover + Columns + Export + Add Lead */}
+      <div className="flex flex-wrap items-center justify-between gap-2.5">
+        <div className="flex min-w-0 flex-1 flex-wrap items-center gap-2">
+          <form
+            onSubmit={(e) => {
+              e.preventDefault();
+              setAppliedSearch(searchInput.trim());
+              resetPagination();
+            }}
+            className="relative flex w-full max-w-sm items-center"
+          >
             <Search
-              className="pointer-events-none absolute left-3 top-2.5 h-4 w-4 text-[var(--text-secondary)]"
+              className="pointer-events-none absolute left-3 h-4 w-4 text-[var(--text-muted)]"
               aria-hidden="true"
             />
             <input
               type="search"
               value={searchInput}
               onChange={(e) => setSearchInput(e.target.value)}
-              onKeyDown={(e) => {
-                if (e.key === "Enter") {
-                  setAppliedSearch(searchInput.trim());
-                  resetPagination();
-                }
-              }}
-              placeholder="Search name, email, or phone (press Enter to filter)…"
-              className="h-9 w-full rounded-lg border border-[var(--border)] bg-[var(--surface-secondary)]/50 pl-9 pr-3 text-sm text-foreground placeholder:text-[var(--text-secondary)] focus:border-brand-cyan focus:bg-white focus:outline-none"
+              placeholder="Search name, company, email…"
+              aria-label="Search leads"
+              className="h-9 w-full rounded-lg border border-[var(--border)] bg-[var(--surface)] pr-8 pl-9 text-sm text-[var(--foreground)] placeholder:text-[var(--text-muted)] focus:border-[var(--primary)] focus:outline-none"
             />
-            {searchInput.trim().length >= 3 &&
-            searchInput.trim() !== appliedSearch &&
-            typeAhead &&
-            typeAhead.items.length > 0 ? (
-              <div className="absolute left-0 right-0 top-10 z-30 rounded-lg border border-[var(--border)] bg-white p-1.5 shadow-lg">
-                <p className="px-2 py-1 text-[11px] font-semibold uppercase tracking-wide text-[var(--text-secondary)]">
-                  Quick matches
+            {searchInput ? (
+              <button
+                type="button"
+                aria-label="Clear search"
+                onClick={() => {
+                  setSearchInput("");
+                  setAppliedSearch("");
+                  resetPagination();
+                }}
+                className="absolute right-2 rounded p-0.5 text-[var(--text-muted)] hover:text-[var(--foreground)]"
+              >
+                <X className="h-3.5 w-3.5" aria-hidden="true" />
+              </button>
+            ) : null}
+          </form>
+
+          {/* 1 Filters Popover */}
+          <DropdownMenu
+            align="left"
+            className="w-80 p-3"
+            trigger={({ toggle }) => (
+              <Button variant="secondary" size="md" onClick={toggle}>
+                <SlidersHorizontal className="h-3.5 w-3.5" aria-hidden="true" />
+                Filters
+                {activeFilterCount > 0 ? (
+                  <span className="rounded-full bg-[var(--primary)] px-1.5 py-0.5 text-[10px] font-semibold text-white">
+                    {activeFilterCount}
+                  </span>
+                ) : null}
+              </Button>
+            )}
+          >
+            {({ close }) => (
+              <div className="space-y-3 text-xs">
+                <div className="flex items-center justify-between">
+                  <span className="font-semibold text-[var(--foreground)]">Filter leads</span>
+                  {activeFilterCount > 0 ? (
+                    <button
+                      type="button"
+                      onClick={() => {
+                        clearAllFilters();
+                        close();
+                      }}
+                      className="cursor-pointer text-[var(--primary)] hover:underline"
+                    >
+                      Reset all
+                    </button>
+                  ) : null}
+                </div>
+
+                <div className="grid grid-cols-2 gap-2">
+                  <label className="space-y-1">
+                    <span className="text-[var(--text-secondary)]">Status</span>
+                    <select
+                      value={statusId ?? ""}
+                      onChange={(e) => {
+                        setStatusId(e.target.value ? Number(e.target.value) : undefined);
+                        setActivePreset(null);
+                        resetPagination();
+                      }}
+                      className="h-8 w-full rounded-lg border border-[var(--border)] bg-[var(--surface)] px-2 text-[var(--foreground)]"
+                    >
+                      <option value="">All statuses</option>
+                      {statuses.map((s) => (
+                        <option key={s.id} value={s.id}>
+                          {s.label}
+                        </option>
+                      ))}
+                    </select>
+                  </label>
+
+                  <label className="space-y-1">
+                    <span className="text-[var(--text-secondary)]">Channel</span>
+                    <select
+                      value={channel}
+                      onChange={(e) => {
+                        setChannel(e.target.value);
+                        resetPagination();
+                      }}
+                      className="h-8 w-full rounded-lg border border-[var(--border)] bg-[var(--surface)] px-2 capitalize text-[var(--foreground)]"
+                    >
+                      <option value="">All channels</option>
+                      {ALLOWED_CHANNELS.map((c) => (
+                        <option key={c} value={c}>
+                          {c}
+                        </option>
+                      ))}
+                    </select>
+                  </label>
+
+                  <label className="space-y-1">
+                    <span className="text-[var(--text-secondary)]">Country</span>
+                    <select
+                      value={country}
+                      onChange={(e) => {
+                        setCountry(e.target.value);
+                        resetPagination();
+                      }}
+                      className="h-8 w-full rounded-lg border border-[var(--border)] bg-[var(--surface)] px-2 text-[var(--foreground)]"
+                    >
+                      <option value="">All countries</option>
+                      {(facets?.by_country ?? []).map((c) => (
+                        <option key={c.code} value={c.code}>
+                          {c.code} ({c.count})
+                        </option>
+                      ))}
+                    </select>
+                  </label>
+
+                  <label className="space-y-1">
+                    <span className="text-[var(--text-secondary)]">Tag</span>
+                    <select
+                      value={tag}
+                      onChange={(e) => {
+                        setTag(e.target.value);
+                        resetPagination();
+                      }}
+                      className="h-8 w-full rounded-lg border border-[var(--border)] bg-[var(--surface)] px-2 text-[var(--foreground)]"
+                    >
+                      <option value="">All tags</option>
+                      {tags.map((t) => (
+                        <option key={t.id} value={t.name}>
+                          #{t.name}
+                        </option>
+                      ))}
+                    </select>
+                  </label>
+                </div>
+
+                {!lockedSourceListId && sourceLists.length > 0 ? (
+                  <label className="block space-y-1">
+                    <span className="text-[var(--text-secondary)]">Source list</span>
+                    <select
+                      value={sourceListId ?? ""}
+                      onChange={(e) => {
+                        setSourceListId(e.target.value ? Number(e.target.value) : undefined);
+                        resetPagination();
+                      }}
+                      className="h-8 w-full rounded-lg border border-[var(--border)] bg-[var(--surface)] px-2 text-[var(--foreground)]"
+                    >
+                      <option value="">All source lists</option>
+                      {sourceLists.map((sl) => (
+                        <option key={sl.id} value={sl.id}>
+                          {sl.name}
+                        </option>
+                      ))}
+                    </select>
+                  </label>
+                ) : null}
+
+                <div className="grid grid-cols-2 gap-2">
+                  <label className="space-y-1">
+                    <span className="text-[var(--text-secondary)]">Sort by</span>
+                    <select
+                      value={sort}
+                      onChange={(e) => {
+                        setSort(e.target.value as LeadSort);
+                        resetPagination();
+                      }}
+                      className="h-8 w-full rounded-lg border border-[var(--border)] bg-[var(--surface)] px-2 text-[var(--foreground)]"
+                    >
+                      <option value="-id">Newest first</option>
+                      <option value="-last_activity_at">Last activity</option>
+                      <option value="next_follow_up_on">Follow-up due</option>
+                      <option value="full_name_norm">Name A–Z</option>
+                    </select>
+                  </label>
+
+                  <label className="space-y-1">
+                    <span className="text-[var(--text-secondary)]">Do not contact</span>
+                    <select
+                      value={doNotContact === undefined ? "" : String(doNotContact)}
+                      onChange={(e) => {
+                        setDoNotContact(
+                          e.target.value === "" ? undefined : e.target.value === "true",
+                        );
+                        resetPagination();
+                      }}
+                      className="h-8 w-full rounded-lg border border-[var(--border)] bg-[var(--surface)] px-2 text-[var(--foreground)]"
+                    >
+                      <option value="">Any</option>
+                      <option value="false">Exclude DNC</option>
+                      <option value="true">Only DNC</option>
+                    </select>
+                  </label>
+                </div>
+
+                {/* Saved views inside Filters popover */}
+                <div className="border-t border-[var(--border)] pt-2.5 space-y-2">
+                  <div className="flex items-center justify-between">
+                    <span className="font-semibold text-[var(--foreground)]">Saved views</span>
+                    {savingViewName === null ? (
+                      <button
+                        type="button"
+                        onClick={() => setSavingViewName("")}
+                        className="inline-flex cursor-pointer items-center gap-1 text-[var(--primary)] hover:underline"
+                      >
+                        <BookmarkPlus className="h-3.5 w-3.5" aria-hidden="true" />
+                        Save current
+                      </button>
+                    ) : null}
+                  </div>
+
+                  {savingViewName !== null ? (
+                    <div className="flex items-center gap-1.5">
+                      <input
+                        type="text"
+                        value={savingViewName}
+                        onChange={(e) => setSavingViewName(e.target.value)}
+                        placeholder="View name…"
+                        className="h-7 flex-1 rounded-md border border-[var(--border)] bg-[var(--surface)] px-2 text-xs text-[var(--foreground)]"
+                      />
+                      <Button
+                        variant="primary"
+                        size="sm"
+                        disabled={createViewMutation.isPending}
+                        onClick={() => void handleSaveCurrentView()}
+                      >
+                        Save
+                      </Button>
+                    </div>
+                  ) : null}
+
+                  {savedViews.length > 0 ? (
+                    <ul className="max-h-28 space-y-1 overflow-y-auto">
+                      {savedViews.map((v) => (
+                        <li
+                          key={v.id}
+                          className="flex items-center justify-between rounded-md px-2 py-1 hover:bg-[var(--surface-secondary)]"
+                        >
+                          <button
+                            type="button"
+                            onClick={() => {
+                              applySavedView(v.filter);
+                              close();
+                            }}
+                            className="flex flex-1 cursor-pointer items-center gap-1.5 truncate text-left text-[var(--foreground)]"
+                          >
+                            <Bookmark className="h-3 w-3 shrink-0 text-[var(--primary)]" />
+                            <span className="truncate">{v.name}</span>
+                          </button>
+                          {v.owner_id === bootstrap?.user.id ? (
+                            <button
+                              type="button"
+                              aria-label={`Delete saved view ${v.name}`}
+                              onClick={() => void deleteViewMutation.mutateAsync(v.id)}
+                              className="rounded p-0.5 text-[var(--text-muted)] hover:text-[var(--status-danger-fg)]"
+                            >
+                              <Trash2 className="h-3 w-3" aria-hidden="true" />
+                            </button>
+                          ) : null}
+                        </li>
+                      ))}
+                    </ul>
+                  ) : (
+                    <p className="text-[11px] text-[var(--text-muted)]">No saved views yet.</p>
+                  )}
+                </div>
+              </div>
+            )}
+          </DropdownMenu>
+
+          {/* Columns menu */}
+          <DropdownMenu
+            align="left"
+            className="w-48 p-2"
+            trigger={({ toggle }) => (
+              <Button variant="secondary" size="md" onClick={toggle}>
+                <Columns3 className="h-3.5 w-3.5" aria-hidden="true" />
+                Columns
+              </Button>
+            )}
+          >
+            {() => (
+              <div className="space-y-1 text-xs">
+                <p className="px-2 py-1 text-[11px] font-semibold uppercase tracking-wider text-[var(--text-muted)]">
+                  Visible columns
                 </p>
-                {typeAhead.items.map((hit) => (
-                  <button
-                    key={hit.id}
-                    type="button"
-                    onClick={() => {
-                      setSearchInput(hit.display_name);
-                      setAppliedSearch(hit.display_name);
-                      resetPagination();
-                    }}
-                    className="flex w-full items-center justify-between rounded-md px-2 py-1.5 text-left text-xs hover:bg-[var(--surface-secondary)]"
-                  >
-                    <span className="font-medium text-foreground">
-                      {hit.display_name}
-                      {hit.company_name ? (
-                        <span className="ml-1.5 text-[var(--text-secondary)]">
-                          · {hit.company_name}
-                        </span>
+                {ALL_COLUMNS.map((col) => {
+                  const checked = visibleColumns.has(col.key);
+                  return (
+                    <button
+                      key={col.key}
+                      type="button"
+                      onClick={() => toggleColumn(col.key)}
+                      className="flex w-full cursor-pointer items-center justify-between rounded-lg px-2 py-1.5 text-left text-[var(--foreground)] hover:bg-[var(--surface-secondary)]"
+                    >
+                      <span>{col.label}</span>
+                      {checked ? (
+                        <Check className="h-3.5 w-3.5 text-[var(--primary)]" aria-hidden="true" />
                       ) : null}
-                    </span>
-                    <span className="text-[var(--text-secondary)]">
-                      {hit.primary_email ?? hit.primary_phone ?? ""}
+                    </button>
+                  );
+                })}
+                <div className="border-t border-[var(--border)] pt-1.5">
+                  <button
+                    type="button"
+                    onClick={() =>
+                      setDensity((d) => (d === "comfortable" ? "compact" : "comfortable"))
+                    }
+                    className="flex w-full cursor-pointer items-center justify-between rounded-lg px-2 py-1.5 text-left text-[var(--text-secondary)] hover:bg-[var(--surface-secondary)] hover:text-[var(--foreground)]"
+                  >
+                    <span>Density</span>
+                    <span className="capitalize font-medium text-[var(--foreground)]">
+                      {density}
                     </span>
                   </button>
-                ))}
+                </div>
               </div>
-            ) : null}
-          </div>
-
-          {/* Sort */}
-          <select
-            aria-label="Sort leads"
-            value={sort}
-            onChange={(e) => {
-              setSort(e.target.value as LeadSort);
-              resetPagination();
-            }}
-            className="h-9 shrink-0 rounded-lg border border-[var(--border)] bg-white px-3 text-xs font-medium text-foreground"
-          >
-            <option value="-id">Sort: Newest first</option>
-            <option value="next_follow_up_on">Sort: Next follow-up</option>
-            <option value="-last_activity_at">Sort: Last activity</option>
-            <option value="full_name_norm">Sort: Name A–Z</option>
-          </select>
-
-          {/* Density */}
-          <button
-            type="button"
-            onClick={() => setDensity((d) => (d === "comfortable" ? "compact" : "comfortable"))}
-            className="inline-flex h-9 shrink-0 items-center justify-center gap-1.5 whitespace-nowrap rounded-lg border border-[var(--border)] bg-white px-3 text-xs font-medium text-foreground transition hover:bg-[var(--surface-secondary)]"
-          >
-            <SlidersHorizontal className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-            {density === "compact" ? "Compact" : "Comfortable"}
-          </button>
-
-          {/* Column chooser */}
-          <div className="relative shrink-0">
-            <button
-              type="button"
-              onClick={() => setShowColumnMenu((s) => !s)}
-              className="inline-flex h-9 shrink-0 items-center justify-center gap-1.5 whitespace-nowrap rounded-lg border border-[var(--border)] bg-white px-3 text-xs font-medium text-foreground transition hover:bg-[var(--surface-secondary)]"
-            >
-              <Columns3 className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-              Columns
-            </button>
-            {showColumnMenu ? (
-              <div className="absolute right-0 top-10 z-30 w-44 rounded-lg border border-[var(--border)] bg-white p-2 shadow-lg">
-                {ALL_COLUMNS.map((col) => (
-                  <label
-                    key={col.key}
-                    className="flex cursor-pointer items-center gap-2 rounded px-2 py-1 text-xs text-foreground hover:bg-[var(--surface-secondary)]"
-                  >
-                    <input
-                      type="checkbox"
-                      checked={visibleColumns.has(col.key)}
-                      onChange={() => toggleColumn(col.key)}
-                    />
-                    {col.label}
-                  </label>
-                ))}
-              </div>
-            ) : null}
-          </div>
+            )}
+          </DropdownMenu>
         </div>
 
-        {/* Filter dropdowns */}
-        <div className="flex flex-wrap items-center gap-2 text-xs">
-          <select
-            aria-label="Filter by status"
-            value={statusId ?? ""}
-            onChange={(e) => {
-              setStatusId(e.target.value ? Number(e.target.value) : undefined);
-              resetPagination();
-            }}
-            className="rounded-lg border border-[var(--border)] bg-white px-2.5 py-1.5 text-foreground"
+        <div className="flex shrink-0 items-center gap-2">
+          <a
+            href={exportHref}
+            className={buttonClasses({ variant: "secondary", size: "md" })}
           >
-            <option value="">All statuses</option>
-            {statuses.map((st) => {
-              const facetCnt = facets?.by_status.find((f) => f.id === st.id)?.count;
-              return (
-                <option key={st.id} value={st.id}>
-                  {st.label}
-                  {facetCnt !== undefined ? ` (${facetCnt})` : ""}
-                </option>
-              );
-            })}
-          </select>
+            <Download className="h-3.5 w-3.5" aria-hidden="true" />
+            Export CSV
+          </a>
 
-          <select
-            aria-label="Filter by channel"
-            value={channel}
-            onChange={(e) => {
-              setChannel(e.target.value);
-              resetPagination();
-            }}
-            className="rounded-lg border border-[var(--border)] bg-white px-2.5 py-1.5 capitalize text-foreground"
-          >
-            <option value="">All channels</option>
-            {ALLOWED_CHANNELS.map((ch) => (
-              <option key={ch} value={ch}>
-                {ch}
-              </option>
-            ))}
-          </select>
+          {hideHeader && canAddLead ? (
+            <Button variant="primary" size="md" onClick={() => setShowAddModal(true)}>
+              <Plus className="h-4 w-4" aria-hidden="true" />
+              Add Lead
+            </Button>
+          ) : null}
+        </div>
+      </div>
 
-          <select
-            aria-label="Filter by country"
-            value={country}
-            onChange={(e) => {
-              setCountry(e.target.value);
-              resetPagination();
-            }}
-            className="rounded-lg border border-[var(--border)] bg-white px-2.5 py-1.5 text-foreground"
-          >
-            <option value="">All countries</option>
-            {(facets?.by_country ?? []).map((c) => (
-              <option key={c.code} value={c.code}>
-                {c.code} ({c.count})
-              </option>
-            ))}
-          </select>
+      {/* Preset filter chips row */}
+      <div className="flex flex-wrap items-center gap-1.5">
+        {(
+          [
+            { key: "replied", label: "Replied", icon: Inbox },
+            { key: "follow_up", label: "Follow-up Due", icon: CalendarClock },
+            { key: "meetings", label: "Meetings", icon: Video },
+            { key: "email_missing", label: "Email Missing", icon: MailX },
+          ] as const
+        ).map((chip) => {
+          const Icon = chip.icon;
+          const active = activePreset === chip.key;
+          return (
+            <button
+              key={chip.key}
+              type="button"
+              onClick={() => applyPreset(chip.key)}
+              className={`inline-flex h-7 cursor-pointer items-center gap-1.5 rounded-full border px-3 text-xs font-medium transition-colors ${
+                active
+                  ? "border-[var(--primary)] bg-[var(--primary-soft)] text-[var(--primary)]"
+                  : "border-[var(--border)] bg-[var(--surface)] text-[var(--text-secondary)] hover:bg-[var(--surface-secondary)] hover:text-[var(--foreground)]"
+              }`}
+            >
+              <Icon className="h-3 w-3" aria-hidden="true" />
+              {chip.label}
+            </button>
+          );
+        })}
 
-          <select
-            aria-label="Filter by tag"
-            value={tag}
-            onChange={(e) => {
-              setTag(e.target.value);
-              resetPagination();
-            }}
-            className="rounded-lg border border-[var(--border)] bg-white px-2.5 py-1.5 text-foreground"
-          >
-            <option value="">All tags</option>
-            {tags.map((t) => (
-              <option key={t.id} value={t.name}>
-                #{t.name}
-              </option>
-            ))}
-          </select>
-
+        {activeFilterCount > 0 || appliedSearch ? (
           <button
             type="button"
             onClick={clearAllFilters}
-            className="ml-auto inline-flex h-8 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-lg border border-[var(--border)] bg-white px-3 text-xs font-medium text-brand-cyan-deep transition hover:bg-[var(--surface-secondary)]"
+            className="inline-flex h-7 cursor-pointer items-center gap-1 rounded-full px-2.5 text-xs font-medium text-[var(--text-secondary)] hover:text-[var(--foreground)]"
           >
-            <RotateCcw className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-            Reset filters
+            <RotateCcw className="h-3 w-3" aria-hidden="true" />
+            Clear
           </button>
-        </div>
+        ) : null}
       </div>
 
-      {/* Bulk Action Bar */}
+      {/* Contextual Bulk Action Bar (ONLY visible when rows are selected and user can write) */}
       {canWrite && selectedIds.size > 0 ? (
-        <div className="flex flex-wrap items-center gap-2 rounded-xl border border-brand-cyan/40 bg-brand-cyan/10 px-4 py-2.5 text-xs">
-          <span className="font-semibold text-brand-cyan-deep">
-            {selectedIds.size} selected
-          </span>
-
-          <select
-            aria-label="Bulk action"
-            value={bulkAction}
-            onChange={(e) => {
-              setBulkAction(e.target.value);
-              setBulkValue("");
-            }}
-            className="rounded-lg border border-[var(--border)] bg-white px-2.5 py-1.5 text-foreground"
-          >
-            <option value="">Choose action…</option>
-            <option value="set_account">Assign account</option>
-            <option value="add_tag">Add tag</option>
-            <option value="remove_tag">Remove tag</option>
-            <option value="dnc_on">Mark do-not-contact</option>
-            <option value="dnc_off">Clear do-not-contact</option>
-          </select>
-
-          {bulkAction === "set_account" ? (
-            <select
-              value={bulkValue}
-              onChange={(e) => setBulkValue(e.target.value)}
-              className="rounded-lg border border-[var(--border)] bg-white px-2.5 py-1.5 text-foreground"
+        <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-[var(--primary)]/30 bg-[var(--primary-soft)] px-4 py-2.5 text-xs">
+          <div className="flex items-center gap-2 font-semibold text-[var(--foreground)]">
+            <span>{selectedIds.size} selected</span>
+            <button
+              type="button"
+              onClick={() => setSelectedIds(new Set())}
+              className="cursor-pointer font-normal text-[var(--text-secondary)] hover:underline"
             >
-              <option value="">(Unassigned)</option>
-              {accounts.map((a) => (
-                <option key={a.id} value={a.id}>
-                  {a.name} ({a.platform})
-                </option>
-              ))}
+              Clear
+            </button>
+          </div>
+
+          <div className="flex flex-wrap items-center gap-2">
+            <select
+              aria-label="Bulk action"
+              value={bulkAction}
+              onChange={(e) => {
+                setBulkAction(e.target.value);
+                setBulkValue("");
+              }}
+              className="h-8 rounded-lg border border-[var(--border)] bg-[var(--surface)] px-2.5 text-xs text-[var(--foreground)]"
+            >
+              <option value="">Choose bulk action…</option>
+              <option value="set_status">Set status</option>
+              <option value="set_account">Assign account</option>
+              <option value="add_tag">Add tag</option>
+              <option value="set_follow_up">Schedule follow-up</option>
+              <option value="dnc_on">Mark Do Not Contact</option>
+              <option value="dnc_off">Clear Do Not Contact</option>
             </select>
-          ) : null}
 
-          {bulkAction === "add_tag" || bulkAction === "remove_tag" ? (
-            <input
-              value={bulkValue}
-              onChange={(e) => setBulkValue(e.target.value)}
-              placeholder="tag name"
-              className="w-36 rounded-lg border border-[var(--border)] bg-white px-2.5 py-1.5 text-foreground"
-            />
-          ) : null}
+            {bulkAction === "set_status" ? (
+              <select
+                aria-label="Select status"
+                value={bulkValue}
+                onChange={(e) => setBulkValue(e.target.value)}
+                className="h-8 rounded-lg border border-[var(--border)] bg-[var(--surface)] px-2.5 text-xs text-[var(--foreground)]"
+              >
+                <option value="">Select status…</option>
+                {statuses.map((s) => (
+                  <option key={s.id} value={s.id}>
+                    {s.label}
+                  </option>
+                ))}
+              </select>
+            ) : null}
 
-          <button
-            type="button"
-            disabled={!bulkAction || bulkMutation.isPending}
-            onClick={() => void handleRunBulk()}
-            className="inline-flex h-8 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-lg bg-brand-cyan px-3.5 font-semibold text-white transition hover:bg-brand-cyan-deep disabled:opacity-50"
-          >
-            <Check className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-            {bulkMutation.isPending ? "Applying…" : "Apply"}
-          </button>
+            {bulkAction === "set_account" ? (
+              <select
+                aria-label="Select account"
+                value={bulkValue}
+                onChange={(e) => setBulkValue(e.target.value)}
+                className="h-8 rounded-lg border border-[var(--border)] bg-[var(--surface)] px-2.5 text-xs text-[var(--foreground)]"
+              >
+                <option value="">Unassigned</option>
+                {accounts.map((a) => (
+                  <option key={a.id} value={a.id}>
+                    {a.name} ({a.platform})
+                  </option>
+                ))}
+              </select>
+            ) : null}
 
-          <button
-            type="button"
-            onClick={() => setSelectedIds(new Set())}
-            className="ml-auto inline-flex h-8 shrink-0 items-center gap-1 whitespace-nowrap rounded-lg border border-brand-cyan/30 bg-white px-2.5 text-xs font-medium text-[var(--text-secondary)] transition hover:text-foreground"
-          >
-            <X className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-            Clear selection
-          </button>
+            {bulkAction === "add_tag" ? (
+              <input
+                type="text"
+                value={bulkValue}
+                onChange={(e) => setBulkValue(e.target.value)}
+                placeholder="Tag name…"
+                className="h-8 rounded-lg border border-[var(--border)] bg-[var(--surface)] px-2.5 text-xs text-[var(--foreground)]"
+              />
+            ) : null}
+
+            {bulkAction === "set_follow_up" ? (
+              <input
+                type="date"
+                value={bulkValue}
+                onChange={(e) => setBulkValue(e.target.value)}
+                className="h-8 rounded-lg border border-[var(--border)] bg-[var(--surface)] px-2.5 text-xs text-[var(--foreground)]"
+              />
+            ) : null}
+
+            <Button
+              variant="primary"
+              size="sm"
+              disabled={!bulkAction || bulkMutation.isPending}
+              onClick={() => void handleRunBulk()}
+            >
+              {bulkMutation.isPending ? "Applying…" : "Apply"}
+            </Button>
+          </div>
         </div>
       ) : null}
 
-      {bulkStatusMsg ? (
-        <p role="status" className="rounded-lg border border-emerald-200 bg-emerald-50 px-3 py-2 text-xs text-emerald-800">
-          {bulkStatusMsg}
-        </p>
-      ) : null}
-
-      {/* Table */}
-      <div className="overflow-hidden rounded-xl border border-[var(--border)] bg-white shadow-xs">
-        {leadsError ? (
-          <div role="alert" className="p-6 text-sm text-red-700">
-            Failed to load leads: {leadsError.message}
-          </div>
-        ) : (
-          <div className="overflow-x-auto">
-            <table className="min-w-full divide-y divide-[var(--border)] text-left text-sm">
-              <thead className="bg-[var(--surface-secondary)] text-xs font-semibold uppercase tracking-wide text-[var(--text-secondary)]">
-                <tr>
-                  {canWrite ? (
-                    <th className="w-10 px-3 py-2.5">
-                      <input
-                        type="checkbox"
-                        aria-label="Select all visible leads"
-                        checked={allVisibleSelected}
-                        onChange={toggleSelectAll}
-                      />
-                    </th>
-                  ) : null}
-                  <th className="px-3 py-2.5">Lead</th>
-                  {visibleColumns.has("company") ? <th className="px-3 py-2.5">Company</th> : null}
-                  {visibleColumns.has("country") ? <th className="px-3 py-2.5">Country</th> : null}
-                  {visibleColumns.has("status") ? <th className="px-3 py-2.5">Status</th> : null}
-                  {visibleColumns.has("email") ? <th className="px-3 py-2.5">Email</th> : null}
-                  {visibleColumns.has("phone") ? <th className="px-3 py-2.5">Phone</th> : null}
-                  {visibleColumns.has("account") ? <th className="px-3 py-2.5">Account</th> : null}
-                  {visibleColumns.has("follow_up") ? (
-                    <th className="px-3 py-2.5">Follow-up</th>
-                  ) : null}
-                  {visibleColumns.has("flags") ? <th className="px-3 py-2.5">Flags</th> : null}
-                </tr>
-              </thead>
+      {/* Table / Cards */}
+      {error ? (
+        <ErrorState message={error.message} onRetry={() => void refetch()} />
+      ) : isLoading ? (
+        <TableSkeleton rows={6} />
+      ) : items.length === 0 ? (
+        <EmptyState
+          icon={<Users className="h-5 w-5" />}
+          title="No leads match these filters"
+          description="Try clearing your search or filters, or add a new lead to get started."
+          action={
+            activeFilterCount > 0 || appliedSearch ? (
+              <Button variant="secondary" size="sm" onClick={clearAllFilters}>
+                Clear filters
+              </Button>
+            ) : canAddLead ? (
+              <Button variant="primary" size="sm" onClick={() => setShowAddModal(true)}>
+                <Plus className="h-3.5 w-3.5" aria-hidden="true" />
+                Add Lead
+              </Button>
+            ) : null
+          }
+        />
+      ) : (
+        <>
+          {/* Desktop table */}
+          <DataTableContainer className="hidden md:block">
+            <table className="w-full border-collapse text-sm">
+              <DataTableHeaderRow>
+                {canWrite ? (
+                  <th className="w-10 px-3 py-2.5">
+                    <input
+                      type="checkbox"
+                      aria-label="Select all leads on page"
+                      checked={allOnPageSelected}
+                      onChange={toggleSelectAll}
+                      className="h-4 w-4 rounded border-[var(--border-strong)] accent-[var(--primary)]"
+                    />
+                  </th>
+                ) : null}
+                <th className="px-4 py-2.5 font-medium">Name</th>
+                {visibleColumns.has("company") ? (
+                  <th className="px-4 py-2.5 font-medium">Company</th>
+                ) : null}
+                {visibleColumns.has("status") ? (
+                  <th className="px-4 py-2.5 font-medium">Status</th>
+                ) : null}
+                {visibleColumns.has("account") ? (
+                  <th className="px-4 py-2.5 font-medium">Account</th>
+                ) : null}
+                {visibleColumns.has("owner") ? (
+                  <th className="px-4 py-2.5 font-medium">Owner</th>
+                ) : null}
+                {visibleColumns.has("last_activity") ? (
+                  <th className="px-4 py-2.5 font-medium">Last activity</th>
+                ) : null}
+                {visibleColumns.has("email") ? (
+                  <th className="px-4 py-2.5 font-medium">Email</th>
+                ) : null}
+                {visibleColumns.has("phone") ? (
+                  <th className="px-4 py-2.5 font-medium">Phone</th>
+                ) : null}
+                {visibleColumns.has("country") ? (
+                  <th className="px-4 py-2.5 font-medium">Country</th>
+                ) : null}
+                {visibleColumns.has("follow_up") ? (
+                  <th className="px-4 py-2.5 font-medium">Next follow-up</th>
+                ) : null}
+                {visibleColumns.has("flags") ? (
+                  <th className="px-4 py-2.5 font-medium">Flags</th>
+                ) : null}
+              </DataTableHeaderRow>
               <tbody className="divide-y divide-[var(--border)]">
-                {leadsLoading ? (
-                  [1, 2, 3, 4, 5].map((n) => (
-                    <tr key={n}>
-                      <td colSpan={10} className="px-3 py-3">
-                        <div className="h-5 w-full animate-pulse rounded bg-slate-100" />
-                      </td>
-                    </tr>
-                  ))
-                ) : items.length === 0 ? (
-                  <tr>
-                    <td
-                      colSpan={10}
-                      className="px-4 py-10 text-center text-sm text-[var(--text-secondary)]"
-                    >
-                      No leads match the current filters.
-                    </td>
-                  </tr>
-                ) : (
-                  items.map((row) => {
-                    const stMeta = row.overall_status
-                      ? statusById.get(row.overall_status.id)
-                      : null;
-                    return (
-                      <tr
-                        key={row.id}
-                        className="transition-colors hover:bg-[var(--surface-secondary)]/50"
+                {items.map((row) => (
+                  <tr
+                    key={row.id}
+                    onMouseEnter={() => prefetchLeadDetail(queryClient, row.id)}
+                    onClick={() => router.push(`/leads/${row.id}`)}
+                    className="cursor-pointer transition-colors hover:bg-[var(--surface-hover)]"
+                  >
+                    {canWrite ? (
+                      <td
+                        className="px-3 py-2"
+                        onClick={(e) => e.stopPropagation()}
                       >
-                        {canWrite ? (
-                          <td className={cellPad}>
-                            <input
-                              type="checkbox"
-                              aria-label={`Select ${row.display_name}`}
-                              checked={selectedIds.has(row.id)}
-                              onChange={() => toggleRow(row.id)}
-                            />
-                          </td>
-                        ) : null}
-                        <td className={`${cellPad} font-medium text-foreground`}>
-                          <div className="flex items-center gap-1.5">
-                            <Link
-                              href={`/leads/${row.id}`}
-                              onMouseEnter={() => prefetchLeadDetail(queryClient, row.id)}
-                              className="text-brand-cyan-deep hover:underline"
-                            >
-                              {row.display_name}
-                            </Link>
-                            {row.do_not_contact ? (
-                              <span
-                                title="Do not contact"
-                                className="inline-flex items-center rounded bg-red-100 px-1.5 py-0.5 text-[10px] font-semibold text-red-800"
-                              >
-                                <Ban className="mr-0.5 h-3 w-3" aria-hidden="true" />
-                                DNC
-                              </span>
-                            ) : null}
-                          </div>
-                        </td>
-                        {visibleColumns.has("company") ? (
-                          <td className={`${cellPad} text-[var(--text-secondary)]`}>
-                            {row.company_name ?? "—"}
-                          </td>
-                        ) : null}
-                        {visibleColumns.has("country") ? (
-                          <td className={`${cellPad} text-xs font-medium text-foreground`}>
-                            {row.country_iso2 ?? "—"}
-                          </td>
-                        ) : null}
-                        {visibleColumns.has("status") ? (
-                          <td className={cellPad}>
-                            {row.overall_status ? (
-                              <span
-                                className="inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-medium text-white"
-                                style={{
-                                  backgroundColor: stMeta?.color || "var(--brand-cyan)",
-                                }}
-                              >
-                                {row.overall_status.label}
-                              </span>
-                            ) : (
-                              <span className="text-xs text-[var(--text-secondary)]">—</span>
-                            )}
-                          </td>
-                        ) : null}
-                        {visibleColumns.has("email") ? (
-                          <td className={`${cellPad} text-xs text-[var(--text-secondary)]`}>
-                            {row.primary_email ?? "—"}
-                          </td>
-                        ) : null}
-                        {visibleColumns.has("phone") ? (
-                          <td className={`${cellPad} text-xs text-[var(--text-secondary)]`}>
-                            {row.primary_phone ?? "—"}
-                          </td>
-                        ) : null}
-                        {visibleColumns.has("account") ? (
-                          <td className={`${cellPad} text-xs text-foreground`}>
-                            {row.account_id ? accountById.get(row.account_id) ?? `#${row.account_id}` : "—"}
-                          </td>
-                        ) : null}
-                        {visibleColumns.has("follow_up") ? (
-                          <td className={`${cellPad} text-xs tabular-nums text-[var(--text-secondary)]`}>
-                            {row.next_follow_up_on ?? "—"}
-                          </td>
-                        ) : null}
-                        {visibleColumns.has("flags") ? (
-                          <td className={cellPad}>
-                            <div className="flex flex-wrap gap-1">
-                              {row.needs_review ? (
-                                <span
-                                  title="Needs review"
-                                  className="inline-flex items-center gap-0.5 rounded bg-amber-100 px-1.5 py-0.5 text-[10px] font-semibold text-amber-900"
-                                >
-                                  <AlertTriangle className="h-3 w-3" aria-hidden="true" />
-                                  review
-                                </span>
-                              ) : null}
-                              {row.flags.map((fl) => (
-                                <span
-                                  key={fl}
-                                  title={FLAG_LABELS[fl] ?? fl}
-                                  className="rounded bg-slate-100 px-1.5 py-0.5 text-[10px] font-medium text-slate-700"
-                                >
-                                  {fl}
-                                </span>
-                              ))}
-                            </div>
-                          </td>
-                        ) : null}
-                      </tr>
-                    );
-                  })
-                )}
+                        <input
+                          type="checkbox"
+                          aria-label={`Select ${row.display_name}`}
+                          checked={selectedIds.has(row.id)}
+                          onChange={() => toggleSelectRow(row.id)}
+                          className="h-4 w-4 rounded border-[var(--border-strong)] accent-[var(--primary)]"
+                        />
+                      </td>
+                    ) : null}
+                    <td className={`${cellPad} font-medium text-[var(--foreground)]`}>
+                      <Link
+                        href={`/leads/${row.id}`}
+                        onClick={(e) => e.stopPropagation()}
+                        className="hover:text-[var(--primary)] hover:underline"
+                      >
+                        {row.display_name}
+                      </Link>
+                      {row.do_not_contact ? (
+                        <StatusBadge label="DNC" tone="danger" className="ml-2" />
+                      ) : null}
+                    </td>
+                    {visibleColumns.has("company") ? (
+                      <td className={`${cellPad} text-[var(--text-secondary)]`}>
+                        {row.company_name ?? "—"}
+                      </td>
+                    ) : null}
+                    {visibleColumns.has("status") ? (
+                      <td className={cellPad}>
+                        <StatusBadge
+                          label={row.overall_status?.label ?? "Not contacted"}
+                          kind={
+                            row.overall_status
+                              ? statusKindMap.get(row.overall_status.id)
+                              : null
+                          }
+                        />
+                      </td>
+                    ) : null}
+                    {visibleColumns.has("account") ? (
+                      <td className={`${cellPad} text-[var(--text-secondary)]`}>
+                        {row.account_id ? (accountMap.get(row.account_id) ?? `#${row.account_id}`) : "—"}
+                      </td>
+                    ) : null}
+                    {visibleColumns.has("owner") ? (
+                      <td className={`${cellPad} text-[var(--text-secondary)]`}>
+                        {renderLeadOwner(row)}
+                      </td>
+                    ) : null}
+                    {visibleColumns.has("last_activity") ? (
+                      <td className={`${cellPad} tabular-nums text-xs text-[var(--text-secondary)]`}>
+                        {formatRelativeDate(row.last_activity_at)}
+                      </td>
+                    ) : null}
+                    {visibleColumns.has("email") ? (
+                      <td className={`${cellPad} text-xs text-[var(--text-secondary)]`}>
+                        {row.primary_email ?? "—"}
+                      </td>
+                    ) : null}
+                    {visibleColumns.has("phone") ? (
+                      <td className={`${cellPad} text-xs tabular-nums text-[var(--text-secondary)]`}>
+                        {row.primary_phone ?? "—"}
+                      </td>
+                    ) : null}
+                    {visibleColumns.has("country") ? (
+                      <td className={`${cellPad} text-xs text-[var(--text-secondary)]`}>
+                        {row.country_iso2 ?? "—"}
+                      </td>
+                    ) : null}
+                    {visibleColumns.has("follow_up") ? (
+                      <td className={`${cellPad} text-xs tabular-nums text-[var(--text-secondary)]`}>
+                        {row.next_follow_up_on ?? "—"}
+                      </td>
+                    ) : null}
+                    {visibleColumns.has("flags") ? (
+                      <td className={cellPad}>
+                        {row.needs_review || row.flags.length > 0 ? (
+                          <span className="inline-flex items-center gap-1 text-xs text-[var(--status-warning-fg)]">
+                            <AlertTriangle className="h-3.5 w-3.5" aria-hidden="true" />
+                            {row.flags.length || 1}
+                          </span>
+                        ) : (
+                          <span className="text-xs text-[var(--text-muted)]">—</span>
+                        )}
+                      </td>
+                    ) : null}
+                  </tr>
+                ))}
               </tbody>
             </table>
-          </div>
-        )}
+          </DataTableContainer>
 
-        {/* Keyset pagination footer */}
-        <div className="flex flex-wrap items-center justify-between gap-3 border-t border-[var(--border)] bg-[var(--surface-secondary)]/40 px-4 py-2.5 text-xs text-[var(--text-secondary)]">
-          <div className="flex flex-wrap items-center gap-3">
-            <span>
-              Page <strong className="text-foreground">{cursorStack.length}</strong> · Showing{" "}
-              <strong className="text-foreground">
-                {items.length > 0
-                  ? `${(cursorStack.length - 1) * pageSize + 1}–${(cursorStack.length - 1) * pageSize + items.length}`
-                  : "0"}
-              </strong>{" "}
-              leads
-            </span>
-            <label className="inline-flex items-center gap-1.5">
-              <span>Per page:</span>
+          {/* Mobile stacked cards */}
+          <div className="space-y-2.5 md:hidden">
+            {items.map((row) => (
+              <Link
+                key={row.id}
+                href={`/leads/${row.id}`}
+                className="block rounded-xl border border-[var(--border)] bg-[var(--surface)] p-3.5 shadow-xs transition-colors hover:border-[var(--border-strong)]"
+              >
+                <div className="flex items-start justify-between gap-2">
+                  <div className="min-w-0">
+                    <p className="truncate text-sm font-semibold text-[var(--foreground)]">
+                      {row.display_name}
+                    </p>
+                    <p className="truncate text-xs text-[var(--text-secondary)]">
+                      {row.company_name ?? "No company"}
+                      {row.account_id && accountMap.get(row.account_id)
+                        ? ` · ${accountMap.get(row.account_id)}`
+                        : ""}
+                    </p>
+                  </div>
+                  <StatusBadge
+                    label={row.overall_status?.label ?? "Not contacted"}
+                    kind={
+                      row.overall_status
+                        ? statusKindMap.get(row.overall_status.id)
+                        : null
+                    }
+                  />
+                </div>
+                <div className="mt-2 flex items-center justify-between text-xs text-[var(--text-muted)]">
+                  <span>{renderLeadOwner(row)}</span>
+                  <span>Last activity: {formatRelativeDate(row.last_activity_at)}</span>
+                </div>
+              </Link>
+            ))}
+          </div>
+
+          {/* Pagination + page size footer */}
+          <div className="flex flex-wrap items-center justify-between gap-3 pt-1 text-xs text-[var(--text-secondary)]">
+            <div className="flex items-center gap-2">
+              <span>
+                Showing <strong className="text-[var(--foreground)]">{items.length}</strong>
+                {typeof data?.estimated_total === "number"
+                  ? ` of ~${data.estimated_total.toLocaleString()}`
+                  : ""}
+              </span>
               <select
-                aria-label="Leads per page"
+                aria-label="Rows per page"
                 value={pageSize}
                 onChange={(e) => {
                   setPageSize(Number(e.target.value));
-                  setCursorStack([null]);
-                  setSelectedIds(new Set());
+                  resetPagination();
                 }}
-                className="h-7 rounded-md border border-[var(--border)] bg-white px-2 text-xs font-medium text-foreground"
+                className="h-7 rounded-md border border-[var(--border)] bg-[var(--surface)] px-2 text-xs text-[var(--foreground)]"
               >
-                <option value={10}>10</option>
-                <option value={25}>25</option>
-                <option value={50}>50</option>
+                {[10, 25, 50, 100].map((n) => (
+                  <option key={n} value={n}>
+                    {n} / page
+                  </option>
+                ))}
               </select>
-            </label>
-          </div>
-          <div className="flex items-center gap-2">
-            {cursorStack.length > 2 ? (
-              <button
-                type="button"
+            </div>
+
+            <div className="flex items-center gap-1.5">
+              <Button
+                variant="secondary"
+                size="sm"
+                disabled={cursorStack.length <= 1}
                 onClick={() => {
-                  setCursorStack([null]);
+                  setCursorStack((prev) => prev.slice(0, -1));
                   setSelectedIds(new Set());
                 }}
-                className="inline-flex h-8 items-center rounded-lg border border-[var(--border)] bg-white px-2.5 font-medium text-foreground hover:bg-[var(--surface-secondary)]"
               >
-                First
-              </button>
-            ) : null}
-            <button
-              type="button"
-              disabled={cursorStack.length <= 1}
-              onClick={() => {
-                setCursorStack((prev) => (prev.length > 1 ? prev.slice(0, -1) : prev));
-                setSelectedIds(new Set());
-              }}
-              className="inline-flex h-8 items-center gap-1 rounded-lg border border-[var(--border)] bg-white px-2.5 font-medium text-foreground hover:bg-[var(--surface-secondary)] disabled:opacity-40"
-            >
-              <ChevronLeft className="h-3.5 w-3.5" aria-hidden="true" />
-              Previous
-            </button>
-            <button
-              type="button"
-              disabled={!leadsData?.next}
-              onClick={() => {
-                if (!leadsData?.next) return;
-                setCursorStack((prev) => [...prev, leadsData.next]);
-                setSelectedIds(new Set());
-              }}
-              className="inline-flex h-8 items-center gap-1 rounded-lg border border-[var(--border)] bg-white px-2.5 font-medium text-foreground hover:bg-[var(--surface-secondary)] disabled:opacity-40"
-            >
-              Next
-              <ChevronRight className="h-3.5 w-3.5" aria-hidden="true" />
-            </button>
+                <ChevronLeft className="h-3.5 w-3.5" aria-hidden="true" />
+                Previous
+              </Button>
+              <Button
+                variant="secondary"
+                size="sm"
+                disabled={!data?.next}
+                onClick={() => {
+                  if (!data?.next) return;
+                  setCursorStack((prev) => [...prev, data.next]);
+                  setSelectedIds(new Set());
+                }}
+              >
+                Next
+                <ChevronRight className="h-3.5 w-3.5" aria-hidden="true" />
+              </Button>
+            </div>
           </div>
-        </div>
-      </div>
+        </>
+      )}
 
-      <AddLeadModal
-        open={showAddModal}
-        onClose={() => setShowAddModal(false)}
-        accountId={lockedAccountId}
-      />
+      {showAddModal ? (
+        <AddLeadModal
+          open={showAddModal}
+          onClose={() => setShowAddModal(false)}
+          accountId={lockedAccountId}
+        />
+      ) : null}
     </div>
   );
 }

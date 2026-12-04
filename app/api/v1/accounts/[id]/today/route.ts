@@ -54,14 +54,48 @@ export async function GET(
       const acc = accountRes.rows[0];
       const usageRes = await client.query<{ daily_used: number; weekly_used: number }>(
         `select
-           count(*) filter (
-             where happened_at >= date_trunc('day', now() at time zone $2) at time zone $2
-           )::int as daily_used,
-           count(*)::int as weekly_used
-         from interaction
-         where account_id = $1
-           and direction = 'out'
-           and happened_at >= date_trunc('week', now() at time zone $2) at time zone $2`,
+           (select count(*)::int from (
+              select i.lead_id
+              from interaction i
+              where i.account_id = $1
+                and i.direction = 'out'
+                and (i.happened_at at time zone $2)::date = (now() at time zone $2)::date
+              union
+              select l.id as lead_id
+              from lead l
+              where l.account_id = $1
+                and l.deleted_at is null
+                and (
+                  (l.created_at at time zone $2)::date = (now() at time zone $2)::date
+                  or exists (
+                    select 1 from lead_channel lc
+                    where lc.lead_id = l.id
+                      and lc.account_id = $1
+                      and lc.date_contacted = (now() at time zone $2)::date
+                  )
+                )
+            ) d_used) as daily_used,
+           (select count(*)::int from (
+              select i.lead_id
+              from interaction i
+              where i.account_id = $1
+                and i.direction = 'out'
+                and (i.happened_at at time zone $2)::date >= date_trunc('week', (now() at time zone $2))::date
+              union
+              select l.id as lead_id
+              from lead l
+              where l.account_id = $1
+                and l.deleted_at is null
+                and (
+                  (l.created_at at time zone $2)::date >= date_trunc('week', (now() at time zone $2))::date
+                  or exists (
+                    select 1 from lead_channel lc
+                    where lc.lead_id = l.id
+                      and lc.account_id = $1
+                      and lc.date_contacted >= date_trunc('week', (now() at time zone $2))::date
+                  )
+                )
+            ) w_used) as weekly_used`,
         [accountId, timezone],
       );
 
