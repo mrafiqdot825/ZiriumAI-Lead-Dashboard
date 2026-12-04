@@ -40,6 +40,7 @@ import {
   useUndoImport,
 } from "@/lib/api/queries";
 import type { DryRunBatchResponse } from "@/lib/api/types";
+import { attachAccountToLeads } from "@/lib/import-client/attach-account";
 import {
   extractLeadEmailsClient,
   fetchExistingEmailsForLeads,
@@ -107,7 +108,11 @@ async function runWithConcurrency<T, R>(
   return results;
 }
 
-export function UploadWizard() {
+export interface UploadWizardProps {
+  lockedAccount?: { id: number; name: string; platform: string };
+}
+
+export function UploadWizard({ lockedAccount }: UploadWizardProps = {}) {
   const queryClient = useQueryClient();
   const toast = useToast();
   const { data: bootstrap } = useBootstrap();
@@ -194,7 +199,10 @@ export function UploadWizard() {
     setActionError(null);
 
     const baseName = wb.fileName.replace(/\.(xlsx|csv)$/i, "");
-    setSourceListName(sheet.name ? `${baseName} – ${sheet.name}` : baseName);
+    const sheetSuffix = sheet.name ? `${baseName} – ${sheet.name}` : baseName;
+    setSourceListName(
+      lockedAccount ? `${lockedAccount.name} – ${sheetSuffix}` : sheetSuffix,
+    );
   }
 
   async function processSelectedFile(file: File) {
@@ -262,7 +270,7 @@ export function UploadWizard() {
 
   const transformed = useMemo(() => {
     if (!workbook || !activeSheet) return null;
-    return transformSheetToLeads({
+    const base = transformSheetToLeads({
       fileName: workbook.fileName,
       sourceListName: sourceListName.trim() || workbook.fileName,
       sheet: activeSheet,
@@ -272,6 +280,15 @@ export function UploadWizard() {
       statusOverrides,
       countryOverrides,
     });
+    if (!lockedAccount) return base;
+    return {
+      ...base,
+      leads: attachAccountToLeads(
+        base.leads,
+        lockedAccount.name,
+        lockedAccount.platform,
+      ),
+    };
   }, [
     workbook,
     activeSheet,
@@ -281,6 +298,7 @@ export function UploadWizard() {
     useDateBanners,
     statusOverrides,
     countryOverrides,
+    lockedAccount,
   ]);
 
   const hasUnresolvedValues =
@@ -461,6 +479,13 @@ export function UploadWizard() {
 
       void queryClient.invalidateQueries({ queryKey: ["imports", "history"] });
       void queryClient.invalidateQueries({ queryKey: ["leads"] });
+      void queryClient.invalidateQueries({ queryKey: ["accounts"] });
+      void queryClient.invalidateQueries({ queryKey: ["linkedin-profiles"] });
+      if (lockedAccount) {
+        void queryClient.invalidateQueries({
+          queryKey: ["linkedin-profile", lockedAccount.id],
+        });
+      }
       void queryClient.invalidateQueries({ queryKey: queryKeys.sidebarCounts });
       void queryClient.invalidateQueries({ queryKey: queryKeys.bootstrap });
     } catch (err) {
@@ -559,16 +584,29 @@ export function UploadWizard() {
 
   return (
     <div className="w-full space-y-5">
-      <PageHeader
-        title="Import"
-        description="Upload spreadsheets in four guided steps. Existing emails are skipped automatically and unknown values are never guessed."
-        actions={
+      {lockedAccount ? (
+        <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-[var(--border)] bg-[var(--primary-soft)] px-4 py-3 text-xs text-[var(--foreground)]">
+          <span>
+            Uploading directly to <strong>{lockedAccount.name}</strong> (
+            <span className="capitalize">{lockedAccount.platform}</span>). Every lead in this spreadsheet will be automatically linked to this account.
+          </span>
           <Button variant="secondary" size="sm" onClick={handleDownloadTemplate}>
             <Download className="h-3.5 w-3.5" aria-hidden="true" />
             CSV template
           </Button>
-        }
-      />
+        </div>
+      ) : (
+        <PageHeader
+          title="Import"
+          description="Upload spreadsheets in four guided steps. Existing emails are skipped automatically and unknown values are never guessed."
+          actions={
+            <Button variant="secondary" size="sm" onClick={handleDownloadTemplate}>
+              <Download className="h-3.5 w-3.5" aria-hidden="true" />
+              CSV template
+            </Button>
+          }
+        />
+      )}
 
       <UnderlineTabs
         ariaLabel="Import sections"

@@ -178,6 +178,9 @@ export function StagedUploadsPanel({ isAdmin }: { isAdmin: boolean }) {
         queryClient.invalidateQueries({ queryKey: ["staged-uploads"] }),
         queryClient.invalidateQueries({ queryKey: ["imports", "history"] }),
         queryClient.invalidateQueries({ queryKey: ["leads"] }),
+        queryClient.invalidateQueries({ queryKey: ["accounts"] }),
+        queryClient.invalidateQueries({ queryKey: ["linkedin-profiles"] }),
+        queryClient.invalidateQueries({ queryKey: ["linkedin-profile"] }),
         queryClient.invalidateQueries({ queryKey: queryKeys.sidebarCounts }),
         queryClient.invalidateQueries({ queryKey: queryKeys.bootstrap }),
       ]);

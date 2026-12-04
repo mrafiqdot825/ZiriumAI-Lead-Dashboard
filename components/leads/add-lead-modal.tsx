@@ -26,6 +26,7 @@ import {
   transformSheetToLeads,
   type ColumnAssignment,
 } from "@/lib/import-client/mapper";
+import { attachAccountToLeads } from "@/lib/import-client/attach-account";
 import {
   extractLeadEmailsClient,
   fetchExistingEmailsForLeads,
@@ -37,36 +38,6 @@ import { ALLOWED_CHANNELS } from "@/lib/leads/filters";
 const BATCH_SIZE = 200;
 
 type AddMode = "manual" | "drop";
-
-function attachAccountToLeads(
-  leads: Record<string, unknown>[],
-  accountName: string,
-  platform: string,
-): Record<string, unknown>[] {
-  return leads.map((lead) => {
-    const rawEvents = Array.isArray(lead.channel_events)
-      ? (lead.channel_events as Array<Record<string, unknown>>)
-      : [];
-    const existingEvents = [...rawEvents];
-    const matchIdx = existingEvents.findIndex((ev) => ev.channel === platform);
-    if (matchIdx >= 0) {
-      existingEvents[matchIdx] = {
-        ...existingEvents[matchIdx],
-        account: existingEvents[matchIdx].account || accountName,
-      };
-    } else {
-      existingEvents.push({
-        channel: platform,
-        status: "new",
-        account: accountName,
-      });
-    }
-    return {
-      ...lead,
-      channel_events: existingEvents,
-    };
-  });
-}
 
 export function AddLeadModal({
   open,

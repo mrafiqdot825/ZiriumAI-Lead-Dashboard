@@ -1,7 +1,7 @@
 import { connection } from "next/server";
 import { z } from "zod";
 import { hashPassword } from "@/lib/auth/password";
-import { ADMIN_ONLY_ROLES } from "@/lib/auth/rbac";
+import { ADMIN_ONLY_ROLES, WRITE_LEAD_ROLES } from "@/lib/auth/rbac";
 import { requireAuth } from "@/lib/auth/session";
 import { withReadQuery, withUserTx } from "@/lib/db/pool";
 import { jsonResponse } from "@/lib/http/cache";
@@ -25,7 +25,7 @@ interface UserRow {
 
 export async function GET(request: Request) {
   await connection();
-  const auth = await requireAuth(request, { roles: ADMIN_ONLY_ROLES });
+  const auth = await requireAuth(request, { roles: WRITE_LEAD_ROLES });
   if (!auth.ok) return auth.response;
 
   try {

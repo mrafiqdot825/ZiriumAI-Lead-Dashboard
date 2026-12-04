@@ -43,14 +43,17 @@ describe("POST /api/v1/imports/[id]/batches", () => {
     expect(mockWithUserTx).not.toHaveBeenCalled();
   });
 
-  it("calls import_apply_batch and returns counts with no-store", async () => {
+  it("calls import_apply_batch, syncs lead.account_id, and returns counts with no-store", async () => {
+    const queryMock = vi
+      .fn()
+      .mockResolvedValueOnce({
+        rows: [{ result: { added: 150, merged: 40, review: 5, replayed: 0, failed: 5 } }],
+      })
+      .mockResolvedValueOnce({ rows: [] });
+
     mockWithUserTx.mockImplementation(
       async (_uid: number, fn: (client: unknown) => Promise<unknown>) =>
-        fn({
-          query: vi.fn().mockResolvedValueOnce({
-            rows: [{ result: { added: 150, merged: 40, review: 5, replayed: 0, failed: 5 } }],
-          }),
-        }),
+        fn({ query: queryMock }),
     );
 
     const res = await POST(
@@ -80,6 +83,7 @@ describe("POST /api/v1/imports/[id]/batches", () => {
       .mockResolvedValueOnce({
         rows: [{ result: { added: 1, merged: 0, review: 0, replayed: 0, failed: 0 } }],
       })
+      .mockResolvedValueOnce({ rows: [] })
       .mockResolvedValueOnce({ rows: [] });
 
     mockWithUserTx.mockImplementation(

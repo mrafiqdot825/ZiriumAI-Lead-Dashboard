@@ -59,6 +59,28 @@ export async function POST(
             [batchId, JSON.stringify(newRows), auth.user.id],
           );
           batchResult = res.rows[0]?.result ?? batchResult;
+
+          // Sync lead.account_id and owner_user_id from lead_channel for leads
+          // uploaded into a specific account (e.g. from a LinkedIn account tab).
+          await client.query(
+            `update lead l
+                set account_id = sub.account_id,
+                    owner_user_id = coalesce(l.owner_user_id, sub.owner_user_id)
+               from (
+                 select distinct on (ls.lead_id)
+                        ls.lead_id,
+                        lc.account_id,
+                        a.owner_user_id
+                   from lead_source ls
+                   join lead_channel lc on lc.lead_id = ls.lead_id and lc.account_id is not null
+                   join account a on a.id = lc.account_id
+                  where ls.import_batch_id = $1
+                  order by ls.lead_id, lc.last_event_at desc nulls last, lc.channel asc
+               ) sub
+              where l.id = sub.lead_id
+                and l.account_id is null`,
+            [batchId],
+          );
         }
 
         if (skippedCount > 0) {

@@ -10,6 +10,7 @@ import {
   Edit3,
   ExternalLink,
   FileEdit,
+  Upload,
   Users,
   X,
 } from "lucide-react";
@@ -17,6 +18,8 @@ import { LinkedInIcon } from "@/components/icons/linkedin-icon";
 import { RadialProgressRing } from "@/components/dashboard/dashboard-charts";
 import { LeadRegisterView } from "@/components/leads/lead-register-view";
 import { useToast } from "@/components/providers/toast-provider";
+import { UnderlineTabs } from "@/components/ui";
+import { UploadWizard } from "@/components/upload/upload-wizard";
 import {
   useAdminUsers,
   useBootstrap,
@@ -27,17 +30,16 @@ import {
   useUpdateLinkedInProfile,
 } from "@/lib/api/queries";
 
-type AssetTab = "leads" | "drafts" | "follow_ups";
+type AssetTab = "leads" | "upload" | "drafts" | "follow_ups";
 
 export function LinkedInProfileDetailView({ profileId }: { profileId: number }) {
   const toast = useToast();
   const { data: bootstrap } = useBootstrap();
-  const isAdmin = bootstrap?.user.role === "admin";
   const canManage =
     bootstrap?.user.role === "admin" || bootstrap?.user.role === "manager";
 
   const { data, isLoading, error } = useLinkedInProfile(profileId);
-  const { data: adminUsersData } = useAdminUsers(isAdmin);
+  const { data: adminUsersData } = useAdminUsers(canManage);
   const updateMutation = useUpdateLinkedInProfile(profileId);
   const draftsQ = useDrafts({ account: profileId, state: "open" });
   const followUpsQ = useFollowUps({ account: profileId });
@@ -81,7 +83,7 @@ export function LinkedInProfileDetailView({ profileId }: { profileId: number }) 
         daily_request_limit: /^\d+$/.test(editDaily) ? Number(editDaily) : null,
         weekly_request_limit: /^\d+$/.test(editWeekly) ? Number(editWeekly) : null,
         notes: editNotes.trim() || null,
-        ...(isAdmin
+        ...(canManage
           ? {
               owner_user_id: /^\d+$/.test(editOwnerId) ? Number(editOwnerId) : null,
               member_user_ids: editMemberIds,
@@ -109,11 +111,11 @@ export function LinkedInProfileDetailView({ profileId }: { profileId: number }) 
       <div className="w-full rounded-xl border border-red-200 bg-[var(--surface)] p-6 text-sm text-red-700">
         <p className="font-semibold">{error?.message ?? "LinkedIn profile not found."}</p>
         <Link
-          href="/linkedin"
+          href="/accounts?platform=linkedin"
           className="mt-3 inline-flex items-center gap-1 text-xs font-semibold text-brand-cyan-deep hover:underline"
         >
           <ArrowLeft className="h-3.5 w-3.5" />
-          Back to LinkedIn Profiles
+          Back to Accounts
         </Link>
       </div>
     );
@@ -126,11 +128,11 @@ export function LinkedInProfileDetailView({ profileId }: { profileId: number }) 
     <div className="w-full space-y-5">
       <div>
         <Link
-          href="/linkedin"
+          href="/accounts?platform=linkedin"
           className="inline-flex items-center gap-1 text-xs font-medium text-[var(--text-secondary)] hover:text-brand-cyan-deep"
         >
           <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />
-          All LinkedIn Profiles
+          All Accounts
         </Link>
       </div>
 
@@ -169,10 +171,10 @@ export function LinkedInProfileDetailView({ profileId }: { profileId: number }) 
               <button
                 type="button"
                 onClick={openEdit}
-                className="inline-flex h-8 items-center gap-1.5 rounded-lg border border-[var(--border)] bg-[var(--surface)] px-3 text-xs font-medium text-foreground hover:bg-[var(--surface-secondary)]"
+                className="inline-flex h-8 cursor-pointer items-center gap-1.5 rounded-lg border border-[var(--border)] bg-[var(--surface)] px-3 text-xs font-medium text-foreground hover:bg-[var(--surface-secondary)]"
               >
                 <Edit3 className="h-3.5 w-3.5" aria-hidden="true" />
-                Edit Profile
+                Edit &amp; Assign
               </button>
             ) : null}
           </div>
@@ -214,39 +216,37 @@ export function LinkedInProfileDetailView({ profileId }: { profileId: number }) 
         </div>
       </section>
 
-      {/* Asset Tabs */}
-      <div className="flex flex-wrap items-center gap-2 border-b border-[var(--border)] pb-3">
-        {[
-          { id: "leads" as const, label: "Leads", count: profile.leads_count, icon: Users },
-          { id: "drafts" as const, label: "Drafts", count: drafts.length, icon: FileEdit },
+      {/* Account Workspace Tabs */}
+      <UnderlineTabs
+        ariaLabel="LinkedIn account workspace tabs"
+        value={tab}
+        onChange={setTab}
+        options={[
           {
-            id: "follow_ups" as const,
+            value: "leads",
+            label: "Leads",
+            count: profile.leads_count,
+            icon: <Users className="h-4 w-4" aria-hidden="true" />,
+          },
+          {
+            value: "upload",
+            label: "Upload",
+            icon: <Upload className="h-4 w-4" aria-hidden="true" />,
+          },
+          {
+            value: "drafts",
+            label: "Drafts",
+            count: drafts.length,
+            icon: <FileEdit className="h-4 w-4" aria-hidden="true" />,
+          },
+          {
+            value: "follow_ups",
             label: "Follow-ups",
             count: followUps.length,
-            icon: CalendarClock,
+            icon: <CalendarClock className="h-4 w-4" aria-hidden="true" />,
           },
-        ].map((t) => {
-          const Icon = t.icon;
-          return (
-            <button
-              key={t.id}
-              type="button"
-              onClick={() => setTab(t.id)}
-              className={`inline-flex h-9 items-center gap-2 rounded-lg px-3.5 text-xs font-semibold transition ${
-                tab === t.id
-                  ? "bg-brand-cyan text-white shadow-xs"
-                  : "border border-[var(--border)] bg-[var(--surface)] text-foreground hover:bg-[var(--surface-secondary)]"
-              }`}
-            >
-              <Icon className="h-4 w-4" aria-hidden="true" />
-              {t.label}
-              <span className="rounded-full bg-black/15 px-2 py-0.5 text-[11px]">
-                {t.count}
-              </span>
-            </button>
-          );
-        })}
-      </div>
+        ]}
+      />
 
       {/* Tab 1: Leads */}
       {tab === "leads" ? (
@@ -254,6 +254,17 @@ export function LinkedInProfileDetailView({ profileId }: { profileId: number }) 
           title={`${profile.name} — Assigned Leads`}
           subtitle="All leads linked to this LinkedIn outreach profile."
           lockedAccountId={profile.id}
+        />
+      ) : null}
+
+      {/* Tab 2: Upload directly to this LinkedIn account */}
+      {tab === "upload" ? (
+        <UploadWizard
+          lockedAccount={{
+            id: profile.id,
+            name: profile.name,
+            platform: "linkedin",
+          }}
         />
       ) : null}
 
@@ -441,11 +452,11 @@ export function LinkedInProfileDetailView({ profileId }: { profileId: number }) 
                   />
                 </div>
               </div>
-              {isAdmin ? (
+              {canManage ? (
                 <>
                   <div>
                     <label className="block font-medium text-foreground">
-                      Primary Owner (Settings Users)
+                      Primary Owner
                     </label>
                     <select
                       value={editOwnerId}
@@ -462,7 +473,7 @@ export function LinkedInProfileDetailView({ profileId }: { profileId: number }) 
                   </div>
                   <div>
                     <label className="block font-medium text-foreground">
-                      Assigned Users (Settings Users)
+                      Assigned Team Members (Marketing / Manager / Admin)
                     </label>
                     <div className="mt-1.5 flex flex-wrap gap-1.5">
                       {activeTeamUsers.map((u) => {

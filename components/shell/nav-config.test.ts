@@ -32,6 +32,7 @@ describe("role-based navigation config", () => {
       "Today",
       "Leads",
       "Import",
+      "Accounts",
     ]);
   });
 

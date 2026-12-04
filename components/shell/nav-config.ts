@@ -44,7 +44,7 @@ export const PRIMARY_NAV_ITEMS: readonly PrimaryNavDefinition[] = [
     key: "accounts",
     label: "Accounts",
     href: "/accounts",
-    roles: ["admin", "manager"],
+    roles: ["admin", "manager", "marketing"],
     hasBadge: true,
     description: "All outreach accounts and LinkedIn profiles",
   },
